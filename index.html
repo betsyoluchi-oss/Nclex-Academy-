@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173b35">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="NCLEX Academy">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>NCLEX Academy</title>
+<style>
+:root{--green:#173b35;--sage:#dfe9e1;--cream:#faf8f2;--gold:#b28b50;--ink:#24312e;--muted:#687570;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:var(--green);color:white;padding:28px 20px 24px;border-radius:0 0 24px 24px}
+header small{letter-spacing:.13em;text-transform:uppercase;color:#d7dfd8;font-size:11px}
+h1{font-family:Georgia,serif;font-size:30px;line-height:1.12;margin:9px 0}
+header p{margin:8px 0 0;color:#e5ece7;font-size:14px}
+main{max-width:760px;margin:auto;padding:18px 16px 48px}
+.tabs{display:flex;gap:8px;overflow:auto;margin:0 0 18px}
+.tabs button{border:1px solid #d5ddd6;background:white;color:var(--green);padding:10px 14px;border-radius:22px;white-space:nowrap;font-weight:650}
+.tabs button.active{background:var(--green);color:white}
+.card{background:white;border:1px solid #e5e8e2;border-radius:18px;padding:18px;margin:12px 0;box-shadow:0 4px 16px #183b3510}
+h2{font-family:Georgia,serif;color:var(--green);font-size:24px;margin:0 0 8px}
+h3{color:var(--green);font-size:17px;margin:18px 0 6px}
+.muted{color:var(--muted);font-size:14px}
+.tag{display:inline-block;background:var(--sage);color:var(--green);padding:4px 9px;border-radius:20px;font-size:12px;font-weight:700}
+.progress{height:8px;background:#e9eee9;border-radius:20px;overflow:hidden;margin:10px 0}
+.progress span{display:block;height:100%;width:0;background:var(--gold);transition:width .2s}
+button.primary{background:var(--green);color:white;border:0;border-radius:12px;padding:12px 16px;font-weight:700}
+button.secondary{background:white;color:var(--green);border:1px solid #b9c8bd;border-radius:12px;padding:10px 14px;font-weight:650}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.lesson{border-left:3px solid var(--gold);padding-left:13px;margin:16px 0}
+.question{padding:14px;background:#f6f8f5;border-radius:14px;margin:12px 0}
+.option{display:block;width:100%;text-align:left;padding:11px;margin:7px 0;border:1px solid #d7dfd8;background:white;border-radius:10px;color:var(--ink)}
+.option.selected{border-color:var(--green);background:#eaf1eb}
+.feedback{padding:12px;border-radius:10px;margin-top:10px;background:#f4f0e6}
+.hidden{display:none}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:12px}
+ul{padding-left:21px}
+</style>
+</head>
+<body>
+<header>
+  <small>Six-month study programme</small>
+  <h1>NCLEX Academy</h1>
+  <p>Build your knowledge from the foundations, one focused study session at a time.</p>
+</header>
+<main>
+  <nav class="tabs" aria-label="Main navigation">
+    <button class="active" data-tab="home">Overview</button>
+    <button data-tab="lesson">Day 1 lesson</button>
+    <button data-tab="quiz">Knowledge check</button>
+    <button data-tab="plan">Study plan</button>
+  </nav>
+
+  <section id="home" class="panel">
+    <div class="card">
+      <span class="tag">Your programme</span>
+      <h2>Start with the essentials</h2>
+      <p>This bootcamp is planned for <b>2 hours a day</b> over <b>6 months</b>. Begin with core science and nursing principles, then build towards clinical judgement and NCLEX-style questions.</p>
+      <div class="progress"><span id="progressBar"></span></div>
+      <p class="muted" id="progressText">Day 1 not yet completed</p>
+      <div class="actions"><button class="primary" data-go="lesson">Start Day 1</button><button class="secondary" data-go="plan">View six-month plan</button></div>
+    </div>
+    <div class="card">
+      <h2>How to use the academy</h2>
+      <ul>
+        <li>Study the lesson before attempting the questions.</li>
+        <li>Read every rationale, including when your answer is correct.</li>
+        <li>Keep a notebook of concepts that need another review.</li>
+        <li>Use the progress marker to track completed study days on this device.</li>
+      </ul>
+      <p class="muted">This is an independent study aid, not an official NCSBN product or a substitute for the current NCLEX-RN Test Plan.</p>
+    </div>
+  </section>
+
+  <section id="lesson" class="panel hidden">
+    <div class="card">
+      <span class="tag">Day 1 · 2 hours</span>
+      <h2>What is nursing?</h2>
+      <p class="muted">Learning goals: explain the nursing process, describe levels of body organisation, define homeostasis and use basic anatomical terms.</p>
+      <div class="lesson">
+        <h3>1. Nursing and the nursing process (25 minutes)</h3>
+        <p>Nursing combines assessment, clinical judgement, person-centred care, health promotion, prevention of illness, and support for people experiencing illness or disability.</p>
+        <p>The nursing process is commonly remembered as <b>ADPIE</b>:</p>
+        <ul>
+          <li><b>Assessment:</b> collect subjective information (what the person reports) and objective information (what you observe or measure).</li>
+          <li><b>Diagnosis / analysis:</b> interpret the information and identify actual or potential health problems within the nurse’s scope.</li>
+          <li><b>Planning:</b> set priorities and measurable, person-centred outcomes.</li>
+          <li><b>Implementation:</b> carry out appropriate nursing interventions.</li>
+          <li><b>Evaluation:</b> compare the person’s response with the expected outcomes and revise the plan if needed.</li>
+        </ul>
+        <p class="muted">The process is dynamic: evaluation may lead to reassessment and a change in the plan.</p>
+      </div>
+      <div class="lesson">
+        <h3>2. Cells, tissues, organs and systems (30 minutes)</h3>
+        <p>The body is organised from simpler structures to more complex ones:</p>
+        <ol><li><b>Cell:</b> the basic structural and functional unit of the body.</li><li><b>Tissue:</b> a group of similar cells working together.</li><li><b>Organ:</b> two or more tissue types working together for specific functions.</li><li><b>Organ system:</b> organs coordinating to perform major body functions.</li><li><b>Organism:</b> the whole human being.</li></ol>
+        <p>Examples: cardiac muscle cells form cardiac muscle tissue; tissues form the heart; the heart works with blood vessels as part of the cardiovascular system.</p>
+      </div>
+      <div class="lesson">
+        <h3>3. Homeostasis (25 minutes)</h3>
+        <p><b>Homeostasis</b> is the body’s regulation of its internal environment within ranges that support normal function. It does not mean every measurement stays perfectly constant.</p>
+        <p>Many homeostatic systems use negative feedback: a change is detected, control mechanisms respond, and the response reduces the original change. For example, when body temperature rises, sweating and increased skin blood flow help lose heat.</p>
+      </div>
+      <div class="lesson">
+        <h3>4. Basic anatomical language (20 minutes)</h3>
+        <p>Directional terms are described from the standard anatomical position: standing upright, facing forward, arms by the sides, palms facing forward.</p>
+        <ul><li><b>Anterior:</b> toward the front.</li><li><b>Posterior:</b> toward the back.</li><li><b>Superior:</b> toward the head / above.</li><li><b>Inferior:</b> toward the feet / below.</li><li><b>Medial:</b> toward the midline.</li><li><b>Lateral:</b> away from the midline.</li><li><b>Proximal:</b> nearer the trunk or point of origin.</li><li><b>Distal:</b> farther from the trunk or point of origin.</li></ul>
+      </div>
+      <div class="lesson">
+        <h3>5. Clinical reasoning (20 minutes)</h3>
+        <p>Clinical reasoning means noticing relevant cues, interpreting them in context, deciding what matters most, taking an appropriate action, and checking the person’s response.</p>
+        <p>Example: a patient reports new shortness of breath. Do not jump straight to a diagnosis. Assess the patient promptly, including work of breathing, oxygen saturation, respiratory rate, vital signs and relevant history; escalate according to the patient’s condition and local policy.</p>
+      </div>
+      <div class="actions"><button class="primary" data-go="quiz">Take Day 1 knowledge check</button></div>
+    </div>
+  </section>
+
+  <section id="quiz" class="panel hidden">
+    <div class="card">
+      <span class="tag">Day 1 · Knowledge check</span>
+      <h2>Test your understanding</h2>
+      <p class="muted">Choose one answer for each question. Read the rationale after submitting.</p>
+      <div id="quizArea"></div>
+      <div class="actions"><button class="primary" id="submitQuiz">Submit answers</button><button class="secondary" id="resetQuiz">Try again</button></div>
+      <div id="quizResult" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section id="plan" class="panel hidden">
+    <div class="card">
+      <span class="tag">Six-month roadmap</span>
+      <h2>Your learning pathway</h2>
+      <ol>
+        <li><b>Month 1 — Foundations:</b> anatomy, physiology, cells, homeostasis, basic chemistry and core nursing concepts.</li>
+        <li><b>Month 2 — Fundamentals:</b> assessment, safety, infection prevention, mobility, skin, nutrition, elimination and documentation.</li>
+        <li><b>Month 3 — Adult health:</b> cardiovascular, respiratory, neurological, renal, endocrine, gastrointestinal and musculoskeletal conditions.</li>
+        <li><b>Month 4 — Pharmacology and lifespan:</b> medication principles, medication safety, maternal-newborn and paediatric nursing.</li>
+        <li><b>Month 5 — Mental health and professional practice:</b> mental health, community health, prioritisation, delegation, leadership and ethics.</li>
+        <li><b>Month 6 — Clinical judgement:</b> NGN-style case studies, mixed question sets, targeted revision and timed mock exams.</li>
+      </ol>
+      <p class="muted">The sequence is a teaching plan, not a prediction of the exact content or weighting on an individual NCLEX exam. The current NCSBN test plan should guide final preparation.</p>
+    </div>
+  </section>
+  <footer>NCLEX Academy · Independent learning resource</footer>
+</main>
+<script>
+const questions=[
+ {q:"Which sequence correctly represents the nursing process?",o:["Assessment, diagnosis/analysis, planning, implementation, evaluation","Planning, assessment, implementation, diagnosis, evaluation","Assessment, implementation, planning, evaluation, diagnosis"],a:0,r:"ADPIE stands for Assessment, Diagnosis/analysis, Planning, Implementation and Evaluation."},
+ {q:"What is the basic structural and functional unit of the human body?",o:["Tissue","Cell","Organ"],a:1,r:"The cell is the basic structural and functional unit. Similar cells form tissues."},
+ {q:"A group of different tissue types working together forms a(n):",o:["Cell","Organ","Organism"],a:1,r:"An organ contains two or more tissue types that work together for specific functions."},
+ {q:"What is the main effect of a negative-feedback response?",o:["It amplifies the initial change","It reduces or reverses the initial change","It prevents all changes in the body"],a:1,r:"Negative feedback counteracts the initial change and helps maintain homeostasis."},
+ {q:"The term distal means:",o:["Closer to the trunk or point of origin","Farther from the trunk or point of origin","Toward the midline"],a:1,r:"Distal means farther from the trunk or point of origin; proximal means nearer."}
+];
+let answers={};
+const quizArea=document.getElementById("quizArea");
+function renderQuiz(){quizArea.innerHTML="";answers={};questions.forEach((q,i)=>{const box=document.createElement("div");box.className="question";box.innerHTML=`<b>${i+1}. ${q.q}</b>`;q.o.forEach((op,j)=>{const b=document.createElement("button");b.className="option";b.textContent=String.fromCharCode(65+j)+". "+op;b.onclick=()=>{answers[i]=j;[...box.querySelectorAll("button")].forEach(x=>x.classList.remove("selected"));b.classList.add("selected")};box.appendChild(b)});quizArea.appendChild(box)})}
+renderQuiz();
+document.getElementById("submitQuiz").onclick=()=>{let score=0;let details=questions.map((q,i)=>{const correct=answers[i]===q.a;if(correct)score++;return `<p><b>${i+1}. ${correct?"Correct":"Review"}.</b> ${q.r}</p>`}).join("");document.getElementById("quizResult").innerHTML=`<div class="feedback"><b>Score: ${score} / ${questions.length}</b>${details}</div>`;if(score===questions.length){localStorage.setItem("nclexDay1Complete","yes");updateProgress()}};
+document.getElementById("resetQuiz").onclick=()=>{document.getElementById("quizResult").innerHTML="";renderQuiz()};
+function updateProgress(){const done=localStorage.getItem("nclexDay1Complete")==="yes";document.getElementById("progressBar").style.width=done?"16.66%":"0%";document.getElementById("progressText").textContent=done?"Day 1 knowledge check completed":"Day 1 not yet completed"}
+function showTab(id){document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("hidden",p.id!==id));document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));window.scrollTo(0,0)}
+document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
+document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>showTab(b.dataset.go));
+updateProgress();
+if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(()=>{}))}
+</script>
+</body>
+</html>

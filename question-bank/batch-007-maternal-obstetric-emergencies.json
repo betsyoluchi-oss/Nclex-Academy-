@@ -51,6 +51,14 @@
       "updated": "2024-05-15",
       "accessed": "2026-12-06",
       "use": "Urgent warning signs during pregnancy and up to one year postpartum, including headache, visual changes, fever, breathing difficulty, bleeding, limb symptoms and self-harm thoughts."
+    },
+    {
+      "source_id": "SRC-AHRQ-MGSO4",
+      "title": "AHRQ: Safe Medication Administration—Magnesium Sulfate",
+      "url": "https://www.ahrq.gov/patient-safety/settings/labor-delivery/perinatal-care/modules/strategies/medication/tool-safe-mgso4.html",
+      "publisher": "Agency for Healthcare Research and Quality, United States",
+      "accessed": "2026-12-06",
+      "use": "US patient-safety guidance for magnesium sulfate administration, monitoring and recognition/response to suspected toxicity."
     }
   ],
   "items": [
@@ -332,7 +340,8 @@
       ],
       "rationale": "Severe persistent headache and visual disturbance are warning features of pre-eclampsia with severe features. Arrange immediate maternity assessment and maternal/fetal evaluation.",
       "sources": [
-        "SRC-CDC-MAT"
+        "SRC-CDC-MAT",
+        "SRC-ACOG-PREECLAMPSIA"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -514,7 +523,8 @@
       ],
       "rationale": "Postpartum pre-eclampsia can occur after delivery. Severe headache and visual changes are urgent warning signs and require immediate assessment, not routine follow-up.",
       "sources": [
-        "SRC-CDC-MAT"
+        "SRC-CDC-MAT",
+        "SRC-ACOG-PREECLAMPSIA"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -775,46 +785,47 @@
       "version": 1,
       "course": "Maternal and Newborn Nursing",
       "subject": "Maternal Nursing",
-      "topic": "Pre-eclampsia",
-      "objective": "Classify severe-range blood pressure in pregnancy",
+      "topic": "Magnesium sulfate toxicity",
+      "objective": "Recognise and respond to signs of magnesium sulfate toxicity during treatment for severe pre-eclampsia.",
       "client_needs": "Physiological Integrity",
-      "subcategory": "Reduction of Risk Potential",
+      "subcategory": "Pharmacological and Parenteral Therapies",
       "cjmm": [
         "Recognise cues",
-        "Analyse cues"
+        "Prioritise hypotheses",
+        "Take action"
       ],
-      "cognitive_level": "Apply",
+      "cognitive_level": "Analyse",
       "difficulty": "Moderate",
       "format": "single_best_answer",
-      "stem": "A pregnant patient's blood pressure is 168/114 mmHg. Which classification is most appropriate?",
+      "stem": "A patient receiving magnesium sulfate for severe pre-eclampsia becomes increasingly drowsy. The respiratory rate is 10/min and the patellar reflexes are absent. What is the priority nursing response?",
       "options": [
         {
           "id": "A",
-          "text": "Severe-range hypertension in pregnancy."
+          "text": "Stop the magnesium sulfate infusion, summon urgent help, support airway and breathing, and follow the toxicity protocol."
         },
         {
           "id": "B",
-          "text": "Non-severe hypertension requiring routine follow-up only."
+          "text": "Continue the infusion and repeat the observations in one hour."
         },
         {
           "id": "C",
-          "text": "Hypotension."
+          "text": "Encourage the patient to walk to improve circulation."
         },
         {
           "id": "D",
-          "text": "A normal blood pressure for late pregnancy."
+          "text": "Give the next dose more quickly to prevent seizures."
         }
       ],
       "answer": [
         "A"
       ],
-      "rationale": "A systolic pressure of 168 mmHg or diastolic pressure of 114 mmHg is severe-range hypertension in pregnancy. Confirm promptly and initiate urgent treatment under the obstetric emergency pathway.",
+      "rationale": "Reduced or absent deep-tendon reflexes, respiratory depression and increasing drowsiness are concerning for magnesium toxicity. Stop the infusion, urgently notify the responsible team, support airway and breathing, and follow the local emergency protocol; calcium gluconate may be required as the antidote. Do not wait for a serum magnesium result before responding to clinical deterioration.",
       "sources": [
         "SRC-ACOG-PREECLAMPSIA",
-        "SRC-ACOG-ACUTE-HTN"
+        "SRC-AHRQ-MGSO4"
       ],
       "review_status": "Source checked; clinical review pending",
-      "risk_level": "Clinical assessment"
+      "risk_level": "High—medication toxicity"
     },
     {
       "id": "OB007-017",
@@ -920,46 +931,53 @@
       "version": 1,
       "course": "Maternal and Newborn Nursing",
       "subject": "Maternal Nursing",
-      "topic": "Postpartum haemorrhage",
-      "objective": "Understand uterotonic and cause-directed care",
+      "topic": "Eclampsia",
+      "objective": "Select immediate nursing actions during an eclamptic seizure.",
       "client_needs": "Physiological Integrity",
       "subcategory": "Reduction of Risk Potential",
       "cjmm": [
         "Recognise cues",
-        "Analyse cues"
+        "Take action"
       ],
       "cognitive_level": "Apply",
       "difficulty": "Moderate",
-      "format": "single_best_answer",
-      "stem": "A patient continues bleeding after birth. Why must the team assess the likely source of bleeding rather than assuming uterine atony in every case?",
+      "format": "multiple_response",
+      "stem": "A patient with pre-eclampsia suddenly develops a generalised tonic-clonic seizure. Which immediate nursing actions are appropriate? Select all that apply.",
       "options": [
         {
           "id": "A",
-          "text": "Postpartum bleeding can have different causes, so management must be guided by assessment of the source and the patient's condition."
+          "text": "Call for emergency assistance and activate the obstetric emergency response."
         },
         {
           "id": "B",
-          "text": "Assume uterine atony in every case and do not examine for other causes."
+          "text": "Protect the patient from injury and move nearby hazards."
         },
         {
           "id": "C",
-          "text": "Stop assessment if the uterus feels firm, regardless of ongoing bleeding."
+          "text": "Support airway and breathing and position laterally when this can be done safely."
         },
         {
           "id": "D",
-          "text": "Give repeated uterotonics without assessing the bleeding source."
+          "text": "Time the seizure and continue urgent maternal assessment."
+        },
+        {
+          "id": "E",
+          "text": "Restrain the patient's limbs and place an object in the mouth."
         }
       ],
       "answer": [
-        "A"
+        "A",
+        "B",
+        "C",
+        "D"
       ],
-      "rationale": "Postpartum haemorrhage has multiple potential causes, commonly grouped as tone, trauma, tissue and thrombin. Assess the source and the woman's condition rather than assuming atony.",
+      "rationale": "Eclampsia is an obstetric emergency. Call for help, protect the patient from injury, support airway and breathing, position laterally when feasible, and time the seizure. Do not restrain the patient or place anything in the mouth. The team should initiate magnesium sulfate and further management under the current obstetric emergency protocol.",
       "sources": [
-        "SRC-ACOG-PPH",
-        "SRC-FMOH-PPH"
+        "SRC-ACOG-PREECLAMPSIA",
+        "SRC-AHRQ-MGSO4"
       ],
       "review_status": "Source checked; clinical review pending",
-      "risk_level": "Clinical assessment"
+      "risk_level": "High—obstetric emergency"
     },
     {
       "id": "OB007-020",

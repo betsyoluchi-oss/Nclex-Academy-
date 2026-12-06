@@ -7,12 +7,12 @@ function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className
 function field(parent,id,key){const n=el("select");n.id="bank-"+id+"-"+key;n.dataset.item=id;n.dataset.key=key;const first=el("option","","Choose…");first.value="";n.appendChild(first);n.addEventListener("change",()=>{submitted=false;$("bankResult").replaceChildren()});parent.appendChild(n);return n}
 function fieldLabel(parent,input,text){const n=el("label","bank-field-label",text);n.htmlFor=input.id;if(input.parentNode===parent)parent.insertBefore(n,input);else parent.appendChild(n)}
 function label(parent,input,text){const n=el("label","bank-option");n.append(input,document.createTextNode(" "+text));parent.appendChild(n)}
-function render(q,index,cases){
+function render(q,index,cases,showExhibit=true){
  const card=el("article","question bank-question");card.dataset.question=q.id;
  card.appendChild(el("h3","",(index+1)+". "+(q.topic||"Practice question")));
  card.appendChild(el("p","muted",(q.format||"").replaceAll("_"," ")+" · "+(q.difficulty||"")+" · "+(q.client_needs||"")));
  const exhibit=q.case_exhibit||(q.case_id?cases[q.case_id]:null);
- if(exhibit){const box=el("div","notice");box.appendChild(el("b","","Clinical case"));box.appendChild(el("p","",exhibit));card.appendChild(box)}
+ if(exhibit&&showExhibit){const box=el("div","notice");box.appendChild(el("b","","Clinical case"));box.appendChild(el("p","",exhibit));card.appendChild(box)}
  card.appendChild(el("p","",q.stem||""));const area=el("div","bank-answer-area");const f=q.format||"";
  if(["single_best_answer","case_study_single_best_answer","multiple_response","case_study_multiple_response","case_study_extended_multiple_response"].includes(f)){
   const group=el("fieldset","bank-choice-group");const legend=el("legend","",f.includes("multiple")?"Select all that apply":"Select one answer");group.appendChild(legend);
@@ -123,7 +123,24 @@ async function init(){
   if(new Set(items.map(q=>q.id)).size!==items.length)throw Error("duplicate question IDs");
   const cases={};items.forEach(q=>{if(q.case_id&&q.case_exhibit)cases[q.case_id]=q.case_exhibit});
   const selector=$("bankSetSize");selector.replaceChildren();[10,20,items.length].forEach(n=>{const o=el("option","",n===items.length?"All "+n+" questions":String(n));o.value=String(n);selector.appendChild(o)});selector.value="20";
-  function draw(){const n=Number(selector.value);const shuffled=items.slice();for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]]}state.shown=shuffled.slice(0,n);submitted=false;$("bankResult").replaceChildren();area.replaceChildren();state.shown.forEach((q,i)=>area.appendChild(render(q,i,cases)));status.textContent=items.length+" original draft questions available across "+batches.length+" batches. "+state.shown.length+" randomly selected without repeats in this set. All await qualified human clinical review."}
+  function draw(){
+   const n=Number(selector.value),grouped=new Map(),units=[];
+   items.forEach(q=>{if(q.case_id){if(!grouped.has(q.case_id))grouped.set(q.case_id,[]);grouped.get(q.case_id).push(q)}else units.push({type:"single",items:[q]})});
+   grouped.forEach((questions,caseId)=>units.push({type:"case",caseId,items:questions}));
+   for(let i=units.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[units[i],units[j]]=[units[j],units[i]]}
+   const chosen=[];let count=0;
+   for(const unit of units){if(count+unit.items.length<=n){chosen.push(unit);count+=unit.items.length}if(count===n)break}
+   state.shown=chosen.flatMap(unit=>unit.items);submitted=false;$("bankResult").replaceChildren();area.replaceChildren();
+   let index=0;
+   chosen.forEach(unit=>{
+    if(unit.type==="single"){area.appendChild(render(unit.items[0],index++,cases));return}
+    const section=el("section","bank-case-group");section.dataset.caseGroup=unit.caseId;
+    const heading=el("div","bank-case-heading");heading.appendChild(el("h3","","Linked case practice"));heading.appendChild(el("p","muted",unit.items.length+" connected questions · answer in the order shown"));section.appendChild(heading);
+    const exhibit=cases[unit.caseId];if(exhibit){const box=el("div","notice bank-case-exhibit");box.appendChild(el("b","","Client information"));box.appendChild(el("p","",exhibit));section.appendChild(box)}
+    unit.items.forEach(q=>section.appendChild(render(q,index++,cases,false)));area.appendChild(section);
+   });
+   status.textContent=items.length+" original draft questions available across "+batches.length+" batches. "+state.shown.length+" questions selected without splitting linked case sets. Case sets may make the requested 10- or 20-question set slightly shorter when a complete set will not fit. All items await qualified human clinical review.";
+  }
   selector.addEventListener("change",draw);draw();$("submitBank").addEventListener("click",submit);$("resetBank").addEventListener("click",resetAnswers);
   refreshHistory();
  }catch(e){status.textContent="The practice bank could not be loaded. Please refresh while online."}

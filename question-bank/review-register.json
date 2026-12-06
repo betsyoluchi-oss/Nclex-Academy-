@@ -19,19 +19,20 @@
   ],
   "approval_rule": "An item may be marked approved only after a qualified US RN clinical reviewer and an independent nurse educator/NCLEX educator have recorded approval, source currency and accuracy have been checked, and technical validation has passed. Specialist items require a suitably qualified reviewer. Any change after approval resets affected review gates to pending.",
   "reviewer_record_fields": [
-    "reviewer_name",
+    "reviewer_code",
     "credentials",
-    "licence_or_registration",
     "jurisdiction",
     "role",
     "decision",
     "date",
     "comments",
-    "evidence_checked"
+    "evidence_checked",
+    "credential_verification_method",
+    "credential_verification_date"
   ],
   "audit_record_fields": [
     "date",
-    "actor",
+    "reviewer_code_or_maintainer",
     "action",
     "previous_value",
     "new_value",
@@ -2640,5 +2641,6 @@
       "reviewers": [],
       "audit_trail": []
     }
-  ]
+  ],
+  "privacy_note": "Do not store licence numbers, contact details, signatures, or other unnecessary personal data in this repository. Use a reviewer code; retain credential verification evidence securely outside the public repository."
 }

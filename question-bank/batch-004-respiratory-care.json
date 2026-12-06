@@ -503,7 +503,13 @@
         "SRC-RCUK-ABCDE"
       ],
       "review_status": "Source checked; clinical review pending",
-      "risk_level": "Clinical assessment"
+      "risk_level": "Clinical assessment",
+      "answer_order": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
     },
     {
       "id": "MS004-011",
@@ -562,7 +568,25 @@
         "SRC-OPENRN-RESP"
       ],
       "review_status": "Source checked; clinical review pending",
-      "risk_level": "Clinical assessment"
+      "risk_level": "Clinical assessment",
+      "answer_pairs": [
+        [
+          "Inspection",
+          "Observe work of breathing, symmetry and pattern"
+        ],
+        [
+          "Auscultation",
+          "Listen to breath sounds"
+        ],
+        [
+          "Pulse oximetry",
+          "Estimate peripheral oxygen saturation"
+        ],
+        [
+          "Focused history",
+          "Explore symptoms and relevant exposures"
+        ]
+      ]
     },
     {
       "id": "MS004-012",

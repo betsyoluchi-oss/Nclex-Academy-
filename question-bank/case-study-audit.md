@@ -1,0 +1,46 @@
+# Linked case-study completeness audit
+
+**Audit date:** 6 December 2026  
+**Scope:** All question-bank items with a non-empty `case_id` in batches 001–003.  
+**Purpose:** Determine whether existing linked practice sets can accurately be described as complete six-item NCJMM case studies.
+
+## Standard used
+
+The NCSBN 2026 NCLEX-RN Test Plan describes six-item case studies that assess the six clinical-judgement functions in sequence:
+
+1. Recognize cues
+2. Analyze cues
+3. Prioritize hypotheses
+4. Generate solutions
+5. Take action
+6. Evaluate outcomes
+
+A linked set with fewer than six items, or without a distinct item for each function, must not be represented as a complete six-item NCJMM case study. The current bank therefore labels these as **Linked case practice**.
+
+Official test-plan source: https://www.nclex.com/test-plans.page  
+Official 2026 NCLEX-RN Test Plan PDF: https://www.ncsbn.org/public-files/2026_RN_Test_Plan-English.pdf
+
+## Findings
+
+| Case ID | Existing item count | Current topic progression | Gap / decision |
+|---|---:|---|---|
+| FE001-CASE-01 | 5 | Recognize cues; analyze cues; prioritize hypothesis; generate solutions; combined take-action/evaluate-outcomes matrix | Incomplete. The last item is an evaluation matrix after a management plan starts; there is no distinct take-action item. Split the last stage and add a separate action item before claiming six-step coverage. |
+| FU002-CASE-01 | 4 | Recognize infection risk; analyze contamination risk; select safe actions; evaluate infection prevention | Incomplete. No distinct prioritise-hypotheses item; the safe-action item does not clearly separate generating solutions from taking action. Expand with separate judgement steps. |
+| PH003-CASE-01 | 2 | Insulin safety factors; evaluate safe action | Incomplete. The current pair does not provide a six-stage progression. Rebuild as a coherent unfolding medication-safety case rather than padding with loosely related questions. |
+
+## Required work before calling these complete NCJMM case studies
+
+- Create a six-item blueprint for each new or rebuilt case, with one item mapped to each clinical-judgement function.
+- Make the client information unfold in clinically meaningful stages. Later items may provide new observations, results or response to interventions; do not reveal future information in earlier items.
+- Ensure the keyed answer and rationale are consistent with the information available at that point in the case.
+- Use an independent qualified US RN clinical reviewer and an independent nurse educator/NCLEX educator; use relevant specialist review for high-risk specialist content.
+- Validate the six-step sequence, item formats, answer-key logic, accessibility and scoring before approval.
+- Keep existing short linked sets labelled as practice sets until they have been rebuilt and approved. Do not add superficial questions solely to reach six.
+
+## Current application behaviour
+
+The practice engine groups items sharing a `case_id`, displays the shared client exhibit once, and keeps the authored item order intact. Random practice selection treats each linked group as a single unit so a learner is not given a fragment of a case. The requested question count may be slightly lower when a complete group cannot fit. The all-questions mode includes all items.
+
+## Review status
+
+This is a structural design audit, not clinical approval. The 200-item question bank remains draft content; no item has received qualified human clinical or educational approval. Browser and assistive-technology testing also remain outstanding.

@@ -1,4 +1,4 @@
-const CACHE="nclex-academy-v3";
+const CACHE="nclex-academy-v4";
 const FILES=["./","./index.html","./manifest.json","./courses.json","./question-bank.js","./question-bank/index.json","./question-bank/batch-001-fluid-electrolytes.json","./question-bank/batch-002-fundamentals-safety-infection.json","./icon-192.png","./icon-512.png"];
 self.addEventListener("install",event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES))));
 self.addEventListener("activate",event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k))))));

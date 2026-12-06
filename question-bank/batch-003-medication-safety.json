@@ -1,7 +1,7 @@
 {
   "bank_id": "NCLEXA-PH-003",
   "title": "Pharmacology — Medication Safety and Administration — Batch 003",
-  "version": 1,
+  "version": 2,
   "created_date": "2026-12-06",
   "content_scope": "Foundational pharmacology, safe medication administration, medication reconciliation, high-alert medicines, pharmacokinetics and dosage calculations",
   "provenance": "Original questions written for NCLEX Academy; not copied from commercial question banks or recalled examination content.",
@@ -57,6 +57,23 @@
       "publisher": "Nursing and Midwifery Council of Nigeria",
       "accessed": "2026-12-06",
       "use": "Nigeria-specific professional context for patient autonomy, informed consent, refusal of care, confidentiality and professional accountability. Not a substitute for applicable law or facility policy."
+    },
+    {
+      "source_id": "SRC-AHRQ-MATCH",
+      "title": "Medications at Transitions and Clinical Handoffs (MATCH) Toolkit for Medication Reconciliation",
+      "url": "https://www.ahrq.gov/patient-safety/settings/hospital/match/intro.html",
+      "publisher": "Agency for Healthcare Research and Quality",
+      "accessed": "2026-12-06",
+      "use": "Medication reconciliation and obtaining/verifying prescribed, over-the-counter and herbal medication histories."
+    },
+    {
+      "source_id": "SRC-NCC-MERP-MEDADMIN",
+      "title": "Recommendations to Enhance Accuracy of Administration of Medications",
+      "url": "https://www.nccmerp.org/recommendations-enhance-accuracy-administration-medications",
+      "publisher": "National Coordinating Council for Medication Error Reporting and Prevention",
+      "revised": "2023-03-30",
+      "accessed": "2026-12-06",
+      "use": "Clarifying incomplete or concerning orders, access to patient-specific medication information, safe labelling and medication administration safeguards."
     }
   ],
   "items": [
@@ -106,7 +123,7 @@
       },
       "sources": [
         "SRC-OPENRN-MEDSAFE",
-        "SRC-OPENRN-PHARM"
+        "SRC-NCC-MERP-MEDADMIN"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "High—medication safety"
@@ -257,7 +274,8 @@
         "D": "Faster onset is not a reason to select an unprescribed route."
       },
       "sources": [
-        "SRC-OPENRN-MEDSAFE"
+        "SRC-OPENRN-MEDSAFE",
+        "SRC-NCC-MERP-MEDADMIN"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "High—medication safety"
@@ -618,7 +636,8 @@
       },
       "sources": [
         "SRC-OPENRN-MEDSAFE",
-        "SRC-OPENRN-PHARM"
+        "SRC-OPENRN-PHARM",
+        "SRC-AHRQ-MATCH"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Moderate"
@@ -669,7 +688,8 @@
         "D": "Patients should receive honest communication in accordance with applicable policy and law."
       },
       "sources": [
-        "SRC-OPENRN-MEDSAFE"
+        "SRC-OPENRN-MEDSAFE",
+        "SRC-NCC-MERP-MEDADMIN"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "High—medication error"

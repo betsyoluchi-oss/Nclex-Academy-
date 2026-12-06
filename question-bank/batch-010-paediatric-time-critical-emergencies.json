@@ -338,9 +338,6 @@
       "format": "numeric_fill_in",
       "stem": "A child weighing 18 kg is prescribed an initial 10 mL/kg isotonic crystalloid aliquot for septic shock under a paediatric resuscitation plan. What volume is prescribed for this aliquot?",
       "options": [],
-      "answer": [
-        180
-      ],
       "rationale": "10 mL/kg × 18 kg = 180 mL. The 2025 AHA/AAP PALS guideline considers 10- or 20-mL/kg aliquots reasonable in paediatric septic shock, with frequent reassessment after each bolus. This is a calculation exercise, not an instruction to give fluid without an authorised plan and reassessment.",
       "sources": [
         "SRC-AHA-PALS-2025"
@@ -551,7 +548,7 @@
       ],
       "cognitive_level": "Apply",
       "difficulty": "Moderate",
-      "format": "ordered_response",
+      "format": "multiple_response",
       "stem": "A child is suspected of having anaphylaxis in a clinical setting. Which actions are appropriate? Select all that apply.",
       "options": [
         {
@@ -579,16 +576,10 @@
       ],
       "rationale": "Promptly activate emergency help, stop/remove the trigger if possible, administer intramuscular epinephrine without delay and support airway, breathing and circulation. Position appropriately, monitor continuously and reassess; do not delay epinephrine for antihistamines or non-essential tasks.",
       "sources": [
-        "SRC-AHA-PALS-2025"
+        "SRC-AAAAI-ANAPHYLAXIS-2023"
       ],
       "review_status": "Source checked; clinical review pending",
-      "risk_level": "Time-critical clinical assessment",
-      "answer_order": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ]
+      "risk_level": "Time-critical clinical assessment"
     },
     {
       "id": "PE010-012",

@@ -248,6 +248,7 @@ async function loadCourseCatalogue(){
    const label=active?"Sample lesson available":"Planned";
    return `<details class="course-item"><summary>${course.title}<span class="status-pill ${active?"active":""}">${label}</span></summary><ul>${course.topics.map(topic=>`<li>${topic}</li>`).join("")}</ul>${active?'<p><button class="secondary" data-go="lesson">Open Day 1 sample lesson</button></p>':""}</details>`;
   }).join("")}</div>`).join("");
+  target.addEventListener("click",event=>{const button=event.target.closest("[data-go]");if(button)showTab(button.dataset.go)});
  }catch(error){target.innerHTML='<p class="muted">The course catalogue could not be loaded. Please refresh when you are online.</p>'}
 }
 loadCourseCatalogue();

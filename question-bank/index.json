@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 8,
+  "version": 9,
   "last_updated": "2026-12-06",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -59,9 +59,16 @@
       "title": "Newborn Nursing: Transition, Assessment and Preventive Care",
       "item_count": 20,
       "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-PA-009",
+      "path": "./question-bank/batch-009-paediatric-acute-care-development.json",
+      "title": "Paediatric Nursing: Acute Illness, Hydration, Respiratory Care and Development",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
     }
   ],
-  "actual_item_count": 160,
+  "actual_item_count": 180,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

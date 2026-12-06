@@ -49,6 +49,14 @@
       "accessed": "2026-12-06",
       "licence": "Open educational resource; verify applicable licence notice in source",
       "use": "Medication administration process and nursing checks."
+    },
+    {
+      "source_id": "SRC-NMCN-CODE",
+      "title": "Nursing and Midwifery Council of Nigeria: Code of Professional Conduct",
+      "url": "https://nmcn.gov.ng/codec.html",
+      "publisher": "Nursing and Midwifery Council of Nigeria",
+      "accessed": "2026-12-06",
+      "use": "Nigeria-specific professional context for patient autonomy, informed consent, refusal of care, confidentiality and professional accountability. Not a substitute for applicable law or facility policy."
     }
   ],
   "items": [
@@ -705,14 +713,15 @@
       "answer": [
         "B"
       ],
-      "rationale": "A patient with capacity has the right to make informed decisions, including refusing treatment. The nurse should explore concerns, provide balanced information, notify the appropriate clinician when needed and document accurately according to policy.",
+      "rationale": "US NCLEX-RN principle: a patient with decision-making capacity has the right to make an informed decision, including refusing treatment. Explore the concern, provide balanced information, notify the appropriate clinician when needed and document accurately. Nigeria practice context: the NMCN Code of Professional Conduct also directs nurses to respect patient autonomy and the right to refuse an intervention, while recognising applicable legal and emergency exceptions. Apply the law and facility policy relevant to the practice setting.",
       "distractor_rationales": {
         "A": "Covert administration without an appropriate legal and clinical framework is not acceptable.",
         "C": "Threatening the patient is coercive and inappropriate.",
         "D": "Documentation must reflect what actually occurred."
       },
       "sources": [
-        "SRC-OPENRN-MEDSAFE"
+        "SRC-OPENRN-MEDSAFE",
+        "SRC-NMCN-CODE"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Moderate"

@@ -443,7 +443,7 @@
         },
         {
           "id": "B",
-          "text": "The nurse wore gloves during the first client's care."
+          "text": "The gloves contacted wound drainage before the nurse handled the cuff."
         },
         {
           "id": "C",
@@ -460,12 +460,12 @@
       ],
       "answer": [
         "A",
+        "B",
         "C",
         "D"
       ],
-      "rationale": "The wound-care task creates potential contamination risk, and the shared cuff has not been cleaned/disinfected before planned use on another client. Standard precautions apply to both clients. Glove use is relevant to the care episode but does not itself establish that transmission occurred.",
+      "rationale": "The draining wound and contact with wound drainage are relevant exposure cues. The nurse then handled shared equipment with those gloves, creating a plausible contamination route. Because the cuff has not been cleaned and disinfected before planned use on another client, the equipment must not be reused yet. Standard precautions apply to both clients.",
       "distractor_rationales": {
-        "B": "Glove use alone does not show whether equipment became contaminated or was appropriately cleaned.",
         "E": "Standard precautions apply to every patient, regardless of known infection status."
       },
       "sources": [

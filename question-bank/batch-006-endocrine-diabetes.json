@@ -1,11 +1,11 @@
 {
   "bank_id": "NCLEXA-EN-006",
   "title": "Endocrine Nursing — Diabetes, Hypoglycaemia and Hyperglycaemic Emergencies — Batch 006",
-  "version": 1,
+  "version": 2,
   "created_date": "2026-12-06",
   "content_scope": "Hypoglycaemia, insulin safety, sick-day management, DKA, euglycaemic DKA, HHS and diabetes foot-care safety",
   "provenance": "Original questions written for NCLEX Academy; not copied from commercial question banks or recalled examination content.",
-  "status_note": "Source-checked draft. Qualified human clinical review is required before approval or publication.",
+  "status_note": "Source-checked draft using the American Diabetes Association 2026 Standards of Care. Nigerian medication availability, prescribing and facility pathways must be checked locally; no Nigeria-specific treatment threshold is inferred. Qualified human clinical review is required.",
   "source_registry": [
     {
       "source_id": "SRC-ADA-2026-HYPO",
@@ -14,7 +14,7 @@
       "publisher": "American Diabetes Association",
       "page_date": "2026",
       "accessed": "2026-12-06",
-      "use": "Hypoglycaemia recognition, treatment principles, sick-day safety and hyperglycaemic crisis recognition."
+      "use": "Hypoglycaemia recognition and treatment, sick-day safety and hyperglycaemic crisis recognition."
     },
     {
       "source_id": "SRC-ADA-2026-HOSP",
@@ -26,28 +26,21 @@
       "use": "Inpatient hypoglycaemia protocols and DKA/HHS principles."
     },
     {
-      "source_id": "SRC-NHS-HYPO",
-      "title": "Low blood sugar (hypoglycaemia)",
-      "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
-      "publisher": "NHS",
+      "source_id": "SRC-ADA-2026-FOOT",
+      "title": "12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2026",
+      "url": "https://doi.org/10.2337/dc26-s012",
+      "publisher": "American Diabetes Association",
+      "page_date": "2026",
       "accessed": "2026-12-06",
-      "use": "UK hypoglycaemia threshold, symptoms and immediate management principles."
+      "use": "Peripheral neuropathy, foot-risk screening, foot examination and urgent referral for open ulcers or unexplained swelling, erythema or increased skin temperature."
     },
     {
-      "source_id": "SRC-NHS-DKA",
-      "title": "Diabetic ketoacidosis",
-      "url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/",
-      "publisher": "NHS",
+      "source_id": "SRC-NMCN-CODE",
+      "title": "Code of Professional Conduct",
+      "url": "https://nmcn.gov.ng/codec.html",
+      "publisher": "Nursing and Midwifery Council of Nigeria",
       "accessed": "2026-12-06",
-      "use": "DKA symptoms, urgency and hospital treatment."
-    },
-    {
-      "source_id": "SRC-NICE-DIABETES",
-      "title": "Type 1 diabetes in adults: diagnosis and management (NG17)",
-      "url": "https://www.nice.org.uk/guidance/ng17",
-      "publisher": "NICE",
-      "accessed": "2026-12-06",
-      "use": "Adult type 1 diabetes care and education; individualised clinical management."
+      "use": "Nigerian professional accountability and scope context; clinical care follows current facility protocols."
     }
   ],
   "items": [
@@ -89,9 +82,9 @@
       "answer": [
         "A"
       ],
-      "rationale": "A glucose below 4 mmol/L is commonly used as the UK alert threshold. Sweating, tremor and confusion are compatible symptoms; act promptly and reassess.",
+      "rationale": "A glucose of 3.2 mmol/L is below the ADA hypoglycaemia alert threshold of 3.9 mmol/L (70 mg/dL). Sweating, tremor and confusion are compatible symptoms; treat promptly according to the patient's clinical status and protocol, then recheck glucose.",
       "sources": [
-        "SRC-NHS-HYPO"
+        "SRC-ADA-2026-HYPO"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -134,7 +127,7 @@
       "answer": [
         "A"
       ],
-      "rationale": "For a conscious person able to swallow, fast-acting glucose is preferred. The ADA recommends reassessment after 15 minutes; UK local protocols commonly use 10–15 minutes.",
+      "rationale": "For a conscious person who can swallow safely, give fast-acting glucose or carbohydrate containing glucose. Recheck glucose after 15 minutes and repeat treatment if it remains below 3.9 mmol/L (70 mg/dL), following the patient's plan and local protocol.",
       "sources": [
         "SRC-ADA-2026-HYPO"
       ],
@@ -179,9 +172,9 @@
       "answer": [
         "A"
       ],
-      "rationale": "An unconscious patient cannot swallow safely. Oral intake risks aspiration; call for emergency assistance and follow the severe hypoglycaemia protocol, including prescribed or authorised glucagon or IV glucose as appropriate.",
+      "rationale": "An unconscious patient cannot swallow safely, so oral intake risks aspiration. Call for emergency assistance and follow the severe hypoglycaemia protocol, including IV glucose or glucagon as appropriate to the setting and authorised plan.",
       "sources": [
-        "SRC-NHS-HYPO"
+        "SRC-ADA-2026-HYPO"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -271,7 +264,7 @@
       ],
       "rationale": "DKA may present with nausea, vomiting, abdominal pain, dehydration and Kussmaul-type respiration. It is a medical emergency requiring urgent assessment.",
       "sources": [
-        "SRC-NHS-DKA"
+        "SRC-ADA-2026-HYPO"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -584,9 +577,9 @@
       "answer": [
         "A"
       ],
-      "rationale": "Peripheral neuropathy can reduce protective sensation, so minor injuries may progress. New foot lesions require timely assessment and individualised foot-care advice.",
+      "rationale": "Peripheral neuropathy can reduce protective sensation, allowing minor injuries to progress. A new blister or open lesion requires timely assessment; ADA 2026 recommends comprehensive foot evaluation and urgent referral for open ulceration or unexplained swelling, redness or increased skin temperature.",
       "sources": [
-        "SRC-NICE-DIABETES"
+        "SRC-ADA-2026-FOOT"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -692,7 +685,7 @@
       ],
       "rationale": "Autonomic symptoms include sweating, tremor, palpitations and hunger; neuroglycopenic symptoms can include confusion. Presentation varies.",
       "sources": [
-        "SRC-NHS-HYPO"
+        "SRC-ADA-2026-HYPO"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -753,7 +746,7 @@
       ],
       "rationale": "These findings may accompany DKA. Symptoms plus raised ketones or deterioration require urgent clinical advice or emergency assessment according to severity.",
       "sources": [
-        "SRC-NHS-DKA"
+        "SRC-ADA-2026-HYPO"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -902,7 +895,6 @@
       ],
       "rationale": "Treat promptly with fast-acting glucose, reassess after the protocol interval, repeat if needed and plan to prevent recurrence. Exact timing and follow-on food should follow the applicable local protocol and patient plan.",
       "sources": [
-        "SRC-NHS-HYPO",
         "SRC-ADA-2026-HYPO"
       ],
       "review_status": "Source checked; clinical review pending",
@@ -1000,8 +992,7 @@
       ],
       "rationale": "Vomiting, abdominal pain, deep breathing, altered mental state, dehydration and raised ketones are concerning for DKA or deterioration and need prompt assessment. Individual ketone action thresholds and care plans apply.",
       "sources": [
-        "SRC-ADA-2026-HYPO",
-        "SRC-NHS-DKA"
+        "SRC-ADA-2026-HYPO"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -1056,8 +1047,7 @@
       ],
       "rationale": "Sick-day plans are individualised. More frequent glucose monitoring and ketone testing may be needed, and persistent vomiting, inability to hydrate, altered mental state or worsening illness require urgent assessment.",
       "sources": [
-        "SRC-ADA-2026-HYPO",
-        "SRC-NHS-DKA"
+        "SRC-ADA-2026-HYPO"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"

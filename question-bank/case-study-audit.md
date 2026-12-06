@@ -76,3 +76,5 @@ A source-led review of Batch 011 identified and corrected four issues before wid
 4. `PH011-003` now prioritises the documented current hypoglycaemia, while recognising the added risk from administering rapid-acting insulin before the low glucose is addressed and the ambiguous order is clarified.
 
 These are editorial/source-alignment corrections, not human clinical approval. All 18 items remain `not_approved`.
+
+A further answer-key check clarified `FU011-001`: the glove contact with wound drainage is now an explicitly worded relevant cue and is included in the correct multi-response key. Static answer-key checks were rerun after this correction.

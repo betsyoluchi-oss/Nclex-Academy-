@@ -1,0 +1,1017 @@
+{
+  "bank_id": "NCLEXA-MS-004",
+  "title": "Medical-Surgical Nursing — Respiratory Assessment and Clinical Judgement — Batch 004",
+  "version": 1,
+  "created_date": "2026-12-06",
+  "content_scope": "Respiratory assessment, acute deterioration, pulse oximetry, oxygen safety, ABG pattern recognition and clinical judgement",
+  "provenance": "Original questions written for NCLEX Academy; not copied from commercial question banks or recalled examination content.",
+  "status_note": "Source-checked draft. Qualified human clinical review is required before approval or publication.",
+  "source_registry": [
+    {
+      "source_id": "SRC-OPENRN-RESP",
+      "title": "Open RN Nursing Skills, Chapter 10: Respiratory Assessment",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK596716/",
+      "publisher": "Open Resources for Nursing",
+      "accessed": "2026-12-06",
+      "use": "Respiratory history, assessment, pulse oximetry and nursing observations."
+    },
+    {
+      "source_id": "SRC-MERCK-PULM",
+      "title": "Merck Manual Professional Edition: Evaluation of the Patient With Pulmonary Issues",
+      "url": "https://www.merckmanuals.com/professional/pulmonary-disorders/approach-to-the-pulmonary-patient/evaluation-of-the-patient-with-pulmonary-issues",
+      "publisher": "Merck Manual",
+      "page_date": "Updated October 2025",
+      "accessed": "2026-12-06",
+      "use": "Clinical respiratory assessment and diagnostic evaluation."
+    },
+    {
+      "source_id": "SRC-RCUK-ABCDE",
+      "title": "The ABCDE Approach",
+      "url": "https://www.resus.org.uk/library/abcde-approach",
+      "publisher": "Resuscitation Council UK",
+      "accessed": "2026-12-06",
+      "use": "Structured recognition and immediate response to acute deterioration."
+    },
+    {
+      "source_id": "SRC-BTS-O2",
+      "title": "BTS Guideline for oxygen use in adults in healthcare and emergency settings",
+      "url": "https://doi.org/10.1136/thoraxjnl-2016-209729",
+      "publisher": "British Thoracic Society",
+      "page_date": "2017",
+      "accessed": "2026-12-06",
+      "use": "Prescribed oxygen target ranges, monitoring and safe oxygen administration."
+    }
+  ],
+  "items": [
+    {
+      "id": "MS004-001",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Respiratory assessment",
+      "objective": "Recognise increased work of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient is sitting upright, speaking in short phrases and using accessory muscles. Which interpretation is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "These are signs of increased work of breathing requiring prompt assessment."
+        },
+        {
+          "id": "B",
+          "text": "The findings are expected in a relaxed adult."
+        },
+        {
+          "id": "C",
+          "text": "The patient is demonstrating effective diaphragmatic relaxation."
+        },
+        {
+          "id": "D",
+          "text": "The findings indicate that oxygenation is definitely normal."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Accessory muscle use, difficulty speaking in full sentences and an upright posture can indicate respiratory distress. Assess airway, breathing, oxygenation and overall clinical status promptly.",
+      "sources": [
+        "SRC-OPENRN-RESP",
+        "SRC-MERCK-PULM"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS004-002",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Pulse oximetry",
+      "objective": "Interpret pulse oximetry in context",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with cold fingers has a pulse oximeter reading that fluctuates between 84% and 96%. What should the nurse do first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accept the lowest value as definitive and document it."
+        },
+        {
+          "id": "B",
+          "text": "Assess the patient and check signal quality, probe placement and perfusion; obtain a reliable measurement."
+        },
+        {
+          "id": "C",
+          "text": "Increase oxygen without assessing the patient or prescription."
+        },
+        {
+          "id": "D",
+          "text": "Remove the probe and assume oxygenation is adequate."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Pulse oximetry can be affected by poor peripheral perfusion, movement, probe position and signal quality. Interpret the number alongside the patient's clinical presentation and verify an unreliable reading.",
+      "sources": [
+        "SRC-OPENRN-RESP",
+        "SRC-MERCK-PULM"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS004-003",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Acute deterioration",
+      "objective": "Prioritise an acute respiratory change",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A hospitalised patient suddenly becomes confused and increasingly breathless. Which action best reflects the initial nursing response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Complete routine documentation before reassessment."
+        },
+        {
+          "id": "B",
+          "text": "Use a structured ABCDE assessment, call for urgent help according to local escalation policy and address immediate threats within scope."
+        },
+        {
+          "id": "C",
+          "text": "Wait for the next scheduled observations."
+        },
+        {
+          "id": "D",
+          "text": "Offer oral fluids and reassess in one hour."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Acute confusion with breathlessness may signal life-threatening deterioration. A structured ABCDE assessment supports prioritisation while urgent assistance is summoned and immediate threats are managed within competence and local policy.",
+      "sources": [
+        "SRC-RCUK-ABCDE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS004-004",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Oxygen therapy",
+      "objective": "Use an individual prescribed oxygen target",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Generate solutions",
+        "Evaluate outcomes"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient is receiving supplemental oxygen. The prescription specifies an individual target saturation range. Which approach is safest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Adjust oxygen to achieve 100% in every patient."
+        },
+        {
+          "id": "B",
+          "text": "Use the prescribed target range, monitor response and escalate if the patient is outside target or deteriorating."
+        },
+        {
+          "id": "C",
+          "text": "Discontinue oxygen whenever the patient is asleep."
+        },
+        {
+          "id": "D",
+          "text": "Use the same target range for every patient regardless of clinical context."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Oxygen should be prescribed and titrated to an appropriate target range for the individual, with monitoring and escalation for deterioration. Avoid assuming that one target is appropriate for every patient.",
+      "sources": [
+        "SRC-BTS-O2"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—oxygen safety"
+    },
+    {
+      "id": "MS004-005",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Respiratory history",
+      "objective": "Identify important respiratory history",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which history is particularly relevant when assessing a patient with new shortness of breath?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Onset and progression of breathlessness"
+        },
+        {
+          "id": "B",
+          "text": "Associated chest pain, cough or fever"
+        },
+        {
+          "id": "C",
+          "text": "Relevant smoking, occupational and respiratory history"
+        },
+        {
+          "id": "D",
+          "text": "Current medicines and allergies"
+        },
+        {
+          "id": "E",
+          "text": "Favourite television programme"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": "A focused respiratory history explores onset, progression, associated symptoms, exposures, past respiratory or cardiac disease and current medicines. Unrelated preferences do not establish the cause of acute breathlessness.",
+      "sources": [
+        "SRC-OPENRN-RESP",
+        "SRC-MERCK-PULM"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS004-006",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Respiratory assessment",
+      "objective": "Differentiate assessment findings",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which findings should prompt urgent clinical reassessment in a patient with respiratory symptoms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "New cyanosis"
+        },
+        {
+          "id": "B",
+          "text": "New inability to speak in full sentences"
+        },
+        {
+          "id": "C",
+          "text": "Increasing drowsiness"
+        },
+        {
+          "id": "D",
+          "text": "Stable comfortable breathing with no new symptoms"
+        },
+        {
+          "id": "E",
+          "text": "Markedly increasing work of breathing"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "rationale": "Cyanosis, impaired speech due to breathlessness, altered consciousness and increasing work of breathing are concerning features. A stable comfortable patient without new symptoms is not equivalent to these deterioration cues.",
+      "sources": [
+        "SRC-OPENRN-RESP",
+        "SRC-MERCK-PULM"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS004-007",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "ABG interpretation",
+      "objective": "Interpret a respiratory acidosis pattern",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "An arterial blood gas shows pH 7.30, PaCO2 58 mmHg and HCO3− 25 mmol/L. Which primary acid–base disturbance is present?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Respiratory acidosis"
+        },
+        {
+          "id": "B",
+          "text": "Respiratory alkalosis"
+        },
+        {
+          "id": "C",
+          "text": "Metabolic acidosis"
+        },
+        {
+          "id": "D",
+          "text": "Metabolic alkalosis"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The pH is low, indicating acidaemia, and PaCO2 is elevated, supporting a primary respiratory acidosis. The bicarbonate is within a typical reference range and does not indicate substantial metabolic compensation. Interpret against the laboratory's ranges and clinical context.",
+      "sources": [
+        "SRC-MERCK-PULM"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS004-008",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Respiratory assessment",
+      "objective": "Document respiratory rate accurately",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "numeric_fill_in",
+      "stem": "A nurse counts 9 breaths in 30 seconds while the patient is resting. What respiratory rate should be recorded in breaths per minute?",
+      "answer_numeric": 18,
+      "tolerance": 0,
+      "unit": "breaths/min",
+      "calculation_check": "9 breaths counted in 30 seconds × 2 = 18 breaths/min.",
+      "rationale": "9 breaths in 30 seconds multiplied by 2 equals 18 breaths per minute. Count and document the rate accurately; assess rhythm, depth and effort as well.",
+      "sources": [
+        "SRC-OPENRN-RESP"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS004-009",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Oxygen safety",
+      "objective": "Select safe oxygen practices",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which actions support safe oxygen administration?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Verify the prescribed device and target range."
+        },
+        {
+          "id": "B",
+          "text": "Monitor the patient's clinical response and oxygen saturation."
+        },
+        {
+          "id": "C",
+          "text": "Keep oxygen away from flames and smoking materials."
+        },
+        {
+          "id": "D",
+          "text": "Apply petroleum-based products around oxygen equipment without checking compatibility."
+        },
+        {
+          "id": "E",
+          "text": "Escalate unexpected deterioration."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "rationale": "Safe oxygen care includes checking the prescription and device, monitoring response, preventing ignition hazards and escalating deterioration. Use products compatible with oxygen equipment and local fire-safety guidance.",
+      "sources": [
+        "SRC-BTS-O2",
+        "SRC-RCUK-ABCDE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—oxygen safety"
+    },
+    {
+      "id": "MS004-010",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Respiratory assessment",
+      "objective": "Sequence an initial focused assessment",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Prioritise hypotheses",
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "ordered_response",
+      "stem": "Place these actions in a reasonable initial sequence when a patient is newly breathless and acutely unwell.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assess airway patency and immediate breathing effort."
+        },
+        {
+          "id": "B",
+          "text": "Call for urgent assistance using the local escalation pathway."
+        },
+        {
+          "id": "C",
+          "text": "Assess circulation, disability and exposure as part of a structured ABCDE assessment."
+        },
+        {
+          "id": "D",
+          "text": "Reassess response after each intervention."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": "Identify and address immediate airway and breathing threats while summoning help. Continue the structured ABCDE assessment and reassess after interventions. In practice, actions may occur in parallel within a team.",
+      "sources": [
+        "SRC-RCUK-ABCDE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS004-011",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Respiratory assessment",
+      "objective": "Match assessment method to information",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "matching",
+      "stem": "Match each assessment approach with the information it primarily provides.",
+      "pairs": [
+        {
+          "left": "Inspection",
+          "right": "Observe work of breathing, symmetry and pattern"
+        },
+        {
+          "left": "Auscultation",
+          "right": "Listen to breath sounds"
+        },
+        {
+          "left": "Pulse oximetry",
+          "right": "Estimate peripheral oxygen saturation"
+        },
+        {
+          "left": "Focused history",
+          "right": "Explore symptoms and relevant exposures"
+        }
+      ],
+      "answer": [
+        [
+          "Inspection",
+          "Observe work of breathing, symmetry and pattern"
+        ],
+        [
+          "Auscultation",
+          "Listen to breath sounds"
+        ],
+        [
+          "Pulse oximetry",
+          "Estimate peripheral oxygen saturation"
+        ],
+        [
+          "Focused history",
+          "Explore symptoms and relevant exposures"
+        ]
+      ],
+      "rationale": "Inspection assesses visible effort, symmetry and pattern; auscultation assesses breath sounds; pulse oximetry estimates peripheral oxygen saturation; history explores symptoms and relevant exposures.",
+      "sources": [
+        "SRC-OPENRN-RESP"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS004-012",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Respiratory assessment",
+      "objective": "Classify respiratory findings by significance",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "matrix",
+      "stem": "For each finding, classify whether it is a concerning deterioration cue or a finding that requires context but is not by itself proof of acute deterioration.",
+      "rows": [
+        {
+          "finding": "New cyanosis"
+        },
+        {
+          "finding": "Increasing work of breathing"
+        },
+        {
+          "finding": "Reduced level of consciousness"
+        },
+        {
+          "finding": "One fluctuating oximeter value with poor signal"
+        }
+      ],
+      "answer_rows": [
+        [
+          "New cyanosis",
+          "Concerning deterioration cue"
+        ],
+        [
+          "Increasing work of breathing",
+          "Concerning deterioration cue"
+        ],
+        [
+          "Reduced level of consciousness",
+          "Concerning deterioration cue"
+        ],
+        [
+          "One fluctuating oximeter value with poor signal",
+          "Interpret with context and verify"
+        ]
+      ],
+      "answer": [
+        [
+          "New cyanosis",
+          "Concerning deterioration cue"
+        ],
+        [
+          "Increasing work of breathing",
+          "Concerning deterioration cue"
+        ],
+        [
+          "Reduced level of consciousness",
+          "Concerning deterioration cue"
+        ],
+        [
+          "One fluctuating oximeter value with poor signal",
+          "Interpret with context and verify"
+        ]
+      ],
+      "rationale": "New cyanosis, increasing work of breathing and reduced consciousness are concerning cues. A single pulse-oximeter value must be interpreted with signal quality, baseline, prescribed target and clinical assessment.",
+      "sources": [
+        "SRC-OPENRN-RESP",
+        "SRC-MERCK-PULM"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS004-013",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Clinical judgement case",
+      "objective": "Recognise cues in acute breathlessness",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Case: A patient admitted with a lower respiratory infection is now more breathless than at the previous observation round. The patient is newly restless, has a rising respiratory rate and is using accessory muscles. Which cues are most important to communicate urgently?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Change from the patient's previous respiratory status"
+        },
+        {
+          "id": "B",
+          "text": "New restlessness"
+        },
+        {
+          "id": "C",
+          "text": "Rising respiratory rate"
+        },
+        {
+          "id": "D",
+          "text": "Accessory muscle use"
+        },
+        {
+          "id": "E",
+          "text": "The colour of the patient's meal tray"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": "Trend and change from baseline matter. Restlessness may accompany hypoxaemia or other deterioration; rising respiratory rate and accessory muscle use indicate increased respiratory effort. Communicate the complete picture and escalate promptly.",
+      "sources": [
+        "SRC-RCUK-ABCDE",
+        "SRC-OPENRN-RESP"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS004-014",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Clinical judgement case",
+      "objective": "Choose an immediate priority",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "Case: The same patient becomes difficult to rouse. What is the priority response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Allow the patient to sleep and return later."
+        },
+        {
+          "id": "B",
+          "text": "Activate urgent clinical assistance and assess airway and breathing using ABCDE."
+        },
+        {
+          "id": "C",
+          "text": "Give food to improve energy."
+        },
+        {
+          "id": "D",
+          "text": "Record the finding for the end-of-shift handover only."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "A reduced level of consciousness in a deteriorating breathless patient is an emergency cue. Call for urgent help and assess airway and breathing immediately using the local emergency response system and ABCDE approach.",
+      "sources": [
+        "SRC-RCUK-ABCDE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS004-015",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Clinical judgement case",
+      "objective": "Evaluate response to intervention",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Evaluate outcomes"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Case: After an intervention prescribed by the treating team, the patient's work of breathing decreases and the patient can speak more comfortably. What should the nurse do next?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stop observations because the patient looks better."
+        },
+        {
+          "id": "B",
+          "text": "Reassess and document respiratory effort, observations and response; continue monitoring and escalation as indicated."
+        },
+        {
+          "id": "C",
+          "text": "Assume the underlying cause has resolved."
+        },
+        {
+          "id": "D",
+          "text": "Remove all monitoring without checking the plan."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Improvement should be evaluated objectively and documented. Continue monitoring and follow the treatment and escalation plan; an initial response does not prove that the underlying problem has resolved.",
+      "sources": [
+        "SRC-RCUK-ABCDE",
+        "SRC-OPENRN-RESP"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS004-016",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Respiratory assessment",
+      "objective": "Identify factors affecting pulse oximetry",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which factors can make a pulse oximeter reading unreliable?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Patient movement"
+        },
+        {
+          "id": "B",
+          "text": "Poor peripheral perfusion"
+        },
+        {
+          "id": "C",
+          "text": "Incorrect probe placement"
+        },
+        {
+          "id": "D",
+          "text": "A stable, well-perfused finger with a good signal"
+        },
+        {
+          "id": "E",
+          "text": "Nail products or other probe-related interference"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "rationale": "Movement, poor perfusion, placement problems and some nail products or device interference can affect readings. Check the signal and patient rather than relying uncritically on a single number.",
+      "sources": [
+        "SRC-OPENRN-RESP",
+        "SRC-MERCK-PULM"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS004-017",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Respiratory assessment",
+      "objective": "Complete a respiratory observation statement",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "cloze_dropdown",
+      "stem": "Complete the statement: Respiratory assessment should include rate, rhythm, depth and ______ of breathing.",
+      "blanks": [
+        {
+          "id": "effort",
+          "options": [
+            "effort",
+            "temperature",
+            "appetite"
+          ]
+        }
+      ],
+      "answer": [
+        "effort"
+      ],
+      "rationale": "The missing term is effort. A useful respiratory assessment includes rate, rhythm, depth and effort, alongside the patient's overall appearance and relevant oxygenation data.",
+      "sources": [
+        "SRC-OPENRN-RESP"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS004-018",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Respiratory assessment",
+      "objective": "Differentiate inspection and auscultation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues"
+      ],
+      "cognitive_level": "Remember",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which assessment technique is used to listen for air entry and additional breath sounds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inspection"
+        },
+        {
+          "id": "B",
+          "text": "Auscultation"
+        },
+        {
+          "id": "C",
+          "text": "Palpation"
+        },
+        {
+          "id": "D",
+          "text": "Percussion only"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Auscultation uses a stethoscope to listen to breath sounds. Findings must be interpreted alongside the patient's symptoms, work of breathing and other assessment data.",
+      "sources": [
+        "SRC-OPENRN-RESP"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS004-019",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Oxygen therapy",
+      "objective": "Respond to a patient outside the prescribed target",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient's oxygen saturation is persistently below the individually prescribed target range despite the current prescribed oxygen device. What is the best nursing response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ignore the reading if the patient is talking."
+        },
+        {
+          "id": "B",
+          "text": "Check the patient and equipment, reassess promptly and escalate according to the clinical urgency and local protocol."
+        },
+        {
+          "id": "C",
+          "text": "Change to any available oxygen device without reassessment or authority."
+        },
+        {
+          "id": "D",
+          "text": "Document the reading and wait until the next shift."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "A persistent value outside the patient's prescribed target requires prompt assessment of the patient, probe and oxygen delivery system, followed by escalation and treatment adjustment by an appropriately authorised clinician in line with local protocol.",
+      "sources": [
+        "SRC-BTS-O2",
+        "SRC-RCUK-ABCDE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—oxygen safety"
+    },
+    {
+      "id": "MS004-020",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Respiratory Care",
+      "topic": "Clinical judgement",
+      "objective": "Select an appropriate escalation handover",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "When escalating acute respiratory deterioration, which information is most useful?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Current observations and trends"
+        },
+        {
+          "id": "B",
+          "text": "Relevant baseline and recent change"
+        },
+        {
+          "id": "C",
+          "text": "Work of breathing, consciousness and other clinical findings"
+        },
+        {
+          "id": "D",
+          "text": "Oxygen device, prescribed target and response to interventions"
+        },
+        {
+          "id": "E",
+          "text": "Only the patient's bed number"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": "A concise structured handover includes current observations and trends, baseline and change, key assessment findings, current oxygen therapy and response to interventions. Bed number alone is not clinically sufficient.",
+      "sources": [
+        "SRC-RCUK-ABCDE",
+        "SRC-OPENRN-RESP"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    }
+  ]
+}

@@ -12,9 +12,10 @@
 | NCLEXA-EN-006 | Diabetes and hyperglycaemic emergencies | 20 | Source checked; clinical review pending |
 | NCLEXA-OB-007 | Obstetric emergencies and maternal warning signs | 20 | Source checked; clinical review pending |
 | NCLEXA-NB-008 | Newborn transition, assessment and preventive care | 20 | Source checked; clinical review pending |
-| **Total authored** | | **160** | **0 clinically approved** |
+| NCLEXA-PA-009 | Paediatric acute illness, hydration, respiratory care and development | 20 | Source checked; clinical review pending |
+| **Total authored** | | **180** | **0 clinically approved** |
 
-The 160-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
+The 180-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
 
 ## Content safeguards
 
@@ -45,6 +46,7 @@ The question bank is available in the app's **Question bank** tab. Learners can 
 - `batch-006-endocrine-diabetes.json` — sixth content batch.
 - `batch-007-maternal-obstetric-emergencies.json` — seventh content batch.
 - `batch-008-newborn-transition-screening.json` — eighth content batch.
+- `batch-009-paediatric-acute-care-development.json` — ninth content batch.
 - `../question-bank.js` — app-side rendering and scoring engine.
 
 ## Development target and next steps

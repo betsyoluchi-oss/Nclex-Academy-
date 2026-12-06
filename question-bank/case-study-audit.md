@@ -44,3 +44,10 @@ The practice engine groups items sharing a `case_id`, displays the shared client
 ## Review status
 
 This is a structural design audit, not clinical approval. The 200-item question bank remains draft content; no item has received qualified human clinical or educational approval. Browser and assistive-technology testing also remain outstanding.
+
+
+## Blueprint follow-up — 6 December 2026
+
+- Added `case-blueprints.md`, which maps the fluid-volume/perfusion, infection-prevention and insulin-safety scenarios to six distinct NCSBN clinical-judgment functions each.
+- Each blueprint identifies the information to reveal at each stage, the intended judgement target, possible item formats, clinical guardrails and source gaps to resolve before drafting.
+- These are design documents only: no new case questions have been authored or approved by this change. Existing linked sets remain incomplete practice sets until they are rebuilt and reviewed.

@@ -14,9 +14,10 @@
 | NCLEXA-NB-008 | Newborn transition, assessment and preventive care | 20 | Source checked; clinical review pending |
 | NCLEXA-PA-009 | Paediatric acute illness, hydration, respiratory care and development | 20 | Source checked; clinical review pending |
 | NCLEXA-PE-010 | Paediatric time-critical emergencies: sepsis, anaphylaxis, seizures and acute asthma | 20 | Source checked; clinical review pending |
-| **Total authored** | | **200** | **0 clinically approved** |
+| NCLEXA-CASE-011 | Three six-item clinical-judgment unfolding cases: fluid/perfusion, infection prevention and mealtime insulin safety | 18 | Draft; human clinical and educational review pending |
+| **Total authored** | | **218** | **0 clinically approved** |
 
-The 200-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
+The 218-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
 
 ## Content safeguards
 
@@ -49,6 +50,7 @@ The question bank is available in the app's **Question bank** tab. Learners can 
 - `batch-008-newborn-transition-screening.json` — eighth content batch.
 - `batch-009-paediatric-acute-care-development.json` — ninth content batch.
 - `batch-010-paediatric-time-critical-emergencies.json` — tenth content batch.
+- `batch-011-clinical-judgment-cases.json` — three six-item unfolding clinical-judgment cases (18 draft items).
 - `../question-bank.js` — app-side rendering and scoring engine.
 
 ## Development target and next steps
@@ -126,6 +128,10 @@ The dashboard is a read-only summary. It does not authenticate reviewers, save a
 
 
 - `case-study-audit.md` — structural audit of the existing linked cases against the 2026 NCSBN six-item case-study model.
-- `case-blueprints.md` — six-stage design blueprints for fluid-volume/perfusion, infection prevention and insulin safety cases; design only, not approved questions.
+- `case-blueprints.md` — six-stage design blueprints for fluid-volume/perfusion, infection prevention and insulin safety cases.
+- `batch-011-clinical-judgment-cases.json` — authored draft case items based on those blueprints; all remain unapproved.
 
 - `batch-011-clinical-judgment-cases.json` — 18 original draft questions across three six-item unfolding clinical-judgment case studies (fluid/perfusion, infection prevention and mealtime insulin safety). All require qualified human clinical and educational review.
+
+
+- **Batch 011 case authoring — 6 December 2026:** Added 18 original questions as three six-item unfolding case studies. Each case maps in sequence to the six NCSBN clinical-judgment functions. Added the batch to the manifest and item-level review register; all 18 records are `not_approved`, with human verification and review pending. Added the batch to the service-worker precache and advanced the cache to v30. Static structure/answer-key checks passed; no browser or assistive-technology test has been performed.

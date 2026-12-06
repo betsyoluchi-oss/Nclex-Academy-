@@ -122,7 +122,8 @@
       "rationale": "Altered mental status and impaired peripheral perfusion in a child with suspected infection are concerning for sepsis-associated organ dysfunction. Escalate immediately, obtain urgent senior/critical-care assessment and follow the local paediatric sepsis pathway.",
       "sources": [
         "SRC-SSC-PEDS-2026",
-        "SRC-AHA-PALS-2025"
+        "SRC-AHA-PALS-2025",
+        "SRC-FMOH-CHILD-SURVIVAL"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -222,7 +223,8 @@
       "rationale": "New or increasing oxygen need, altered mental status, reduced peripheral perfusion and temperature abnormalities may occur in paediatric sepsis. Assess the whole child, trend observations and use the relevant local sepsis pathway; no single finding confirms or excludes sepsis.",
       "sources": [
         "SRC-SSC-PEDS-2026",
-        "SRC-AHA-PALS-2025"
+        "SRC-AHA-PALS-2025",
+        "SRC-FMOH-CHILD-SURVIVAL"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -435,7 +437,8 @@
       ],
       "rationale": "Reduced responsiveness and unusual inactivity in a febrile young child are concerning for serious illness, including meningitis or sepsis. Seek immediate emergency assessment; do not wait for a rash.",
       "sources": [
-        "SRC-CDC-MENINGOCOCCAL"
+        "SRC-CDC-MENINGOCOCCAL",
+        "SRC-FMOH-CHILD-SURVIVAL"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -481,7 +484,8 @@
       ],
       "rationale": "Fever, headache, neck stiffness and photophobia are concerning for meningitis. A rash is not required; altered mental status, vomiting and other systemic features may also occur. Arrange immediate emergency assessment.",
       "sources": [
-        "SRC-CDC-MENINGOCOCCAL"
+        "SRC-CDC-MENINGOCOCCAL",
+        "SRC-FMOH-CHILD-SURVIVAL"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -807,7 +811,8 @@
       ],
       "rationale": "Initial management follows paediatric resuscitation priorities: protect the airway, assess breathing and circulation, provide oxygen when indicated, monitor, obtain IV/IO access, check blood glucose and prepare time-critical antiseizure treatment. Do not restrain the child or place anything in the mouth.",
       "sources": [
-        "SRC-AHA-PALS-2025"
+        "SRC-AHA-PALS-2025",
+        "SRC-NMCN-CODE"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -1000,7 +1005,8 @@
       "rationale": "New altered mental status and impaired perfusion in a child with suspected infection are high-concern signs of sepsis-associated organ dysfunction. Prioritise immediate assessment, escalation and resuscitation.",
       "sources": [
         "SRC-SSC-PEDS-2026",
-        "SRC-AHA-PALS-2025"
+        "SRC-AHA-PALS-2025",
+        "SRC-FMOH-CHILD-SURVIVAL"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"

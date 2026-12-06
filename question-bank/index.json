@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 2,
+  "version": 3,
   "last_updated": "2026-12-06",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -23,10 +23,10 @@
       "path": "./question-bank/batch-003-medication-safety.json",
       "title": "Pharmacology: Medication Safety and Administration",
       "item_count": 20,
-      "review_status": "Planned"
+      "review_status": "Source checked; clinical review pending"
     }
   ],
-  "actual_item_count": 40,
+  "actual_item_count": 60,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

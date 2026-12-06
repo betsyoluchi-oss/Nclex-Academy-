@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
+  "months": [
+    {
+      "month": 1,
+      "title": "Scientific foundations",
+      "courses": [
+        {
+          "id": "anatomy-physiology",
+          "title": "Anatomy and physiology",
+          "status": "planned",
+          "topics": [
+            "Body organisation and anatomical terminology",
+            "Cells, membranes and transport",
+            "Integumentary system",
+            "Skeletal and muscular systems",
+            "Nervous and special senses",
+            "Endocrine system",
+            "Cardiovascular and lymphatic systems",
+            "Respiratory system",
+            "Digestive system",
+            "Renal and urinary systems",
+            "Reproductive system"
+          ]
+        },
+        {
+          "id": "pathophysiology",
+          "title": "Introductory pathophysiology",
+          "status": "planned",
+          "topics": [
+            "Homeostasis and feedback",
+            "Cellular adaptation and injury",
+            "Inflammation and healing",
+            "Fluid, electrolyte and acid-base principles",
+            "Immunity and hypersensitivity"
+          ]
+        },
+        {
+          "id": "microbiology",
+          "title": "Microbiology and infection",
+          "status": "planned",
+          "topics": [
+            "Microorganisms and infection chain",
+            "Transmission and standard precautions",
+            "Asepsis and specimen principles",
+            "Antimicrobial resistance basics"
+          ]
+        },
+        {
+          "id": "nursing-foundations",
+          "title": "Nursing foundations",
+          "status": "active-sample",
+          "topics": [
+            "Nursing role and person-centred care",
+            "Nursing process and clinical reasoning",
+            "Communication and documentation",
+            "Evidence-informed practice"
+          ]
+        },
+        {
+          "id": "dosage-basics",
+          "title": "Mathematics for medication safety",
+          "status": "planned",
+          "topics": [
+            "Metric units and conversions",
+            "Safe calculation setup",
+            "Oral dose calculations",
+            "Weight-based calculation principles"
+          ]
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "title": "Fundamentals and safe care",
+      "courses": [
+        {
+          "id": "assessment",
+          "title": "Nursing assessment",
+          "status": "planned",
+          "topics": [
+            "Health history and general survey",
+            "Vital signs and pain assessment",
+            "Focused physical assessment",
+            "Recognising deterioration"
+          ]
+        },
+        {
+          "id": "safety",
+          "title": "Safety and infection prevention",
+          "status": "planned",
+          "topics": [
+            "Patient identification and safety checks",
+            "Falls and injury prevention",
+            "Standard and transmission-based precautions",
+            "Aseptic technique",
+            "Pressure injury prevention"
+          ]
+        },
+        {
+          "id": "fundamental-care",
+          "title": "Basic care and comfort",
+          "status": "planned",
+          "topics": [
+            "Mobility and positioning",
+            "Nutrition and hydration",
+            "Elimination and continence",
+            "Skin integrity and wound basics",
+            "Sleep, comfort and pain"
+          ]
+        },
+        {
+          "id": "clinical-procedures",
+          "title": "Core clinical procedures",
+          "status": "planned",
+          "topics": [
+            "Specimen collection",
+            "Urinary catheter care principles",
+            "Oxygen delivery and pulse oximetry",
+            "Enteral feeding safety",
+            "Wound care and dressing principles",
+            "Peripheral IV care principles"
+          ]
+        },
+        {
+          "id": "medication-safety",
+          "title": "Medication administration",
+          "status": "planned",
+          "topics": [
+            "Medication reconciliation",
+            "Rights and checks of medication administration",
+            "Allergy and adverse reaction response",
+            "Documentation and patient education"
+          ]
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "title": "Adult medical-surgical nursing",
+      "courses": [
+        {
+          "id": "cardiovascular",
+          "title": "Cardiovascular and haematology",
+          "status": "planned",
+          "topics": [
+            "Hypertension and dyslipidaemia",
+            "Coronary artery disease and acute coronary syndromes",
+            "Heart failure and dysrhythmias",
+            "Peripheral vascular disorders",
+            "Anaemia, clotting and transfusion principles"
+          ]
+        },
+        {
+          "id": "respiratory",
+          "title": "Respiratory nursing",
+          "status": "planned",
+          "topics": [
+            "Asthma and COPD",
+            "Pneumonia and respiratory infections",
+            "Pulmonary embolism",
+            "Oxygenation and respiratory failure"
+          ]
+        },
+        {
+          "id": "neurology",
+          "title": "Neurological nursing",
+          "status": "planned",
+          "topics": [
+            "Stroke and transient ischaemic attack",
+            "Seizures and epilepsy",
+            "Raised intracranial pressure",
+            "Parkinson disease and dementia"
+          ]
+        },
+        {
+          "id": "renal",
+          "title": "Renal and urinary nursing",
+          "status": "planned",
+          "topics": [
+            "Acute kidney injury and chronic kidney disease",
+            "Fluid balance and electrolyte disturbance",
+            "Urinary infection and obstruction",
+            "Dialysis principles"
+          ]
+        },
+        {
+          "id": "endocrine",
+          "title": "Endocrine and metabolic nursing",
+          "status": "planned",
+          "topics": [
+            "Diabetes mellitus and hypoglycaemia",
+            "Thyroid and adrenal disorders",
+            "Diabetes complications"
+          ]
+        },
+        {
+          "id": "gi-msk-other",
+          "title": "Gastrointestinal, musculoskeletal and integumentary care",
+          "status": "planned",
+          "topics": [
+            "GI and hepatobiliary disorders",
+            "Pancreatic disorders",
+            "Fractures and joint disorders",
+            "Arthritis and osteoporosis",
+            "Burns and wound complications"
+          ]
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "title": "Pharmacology and lifespan care",
+      "courses": [
+        {
+          "id": "pharmacology",
+          "title": "Pharmacology",
+          "status": "planned",
+          "topics": [
+            "Pharmacokinetics and pharmacodynamics",
+            "Autonomic and cardiovascular medicines",
+            "Respiratory and endocrine medicines",
+            "Antimicrobials",
+            "Analgesics and anti-inflammatory medicines",
+            "Psychotropic medicines",
+            "High-alert medicines and monitoring"
+          ]
+        },
+        {
+          "id": "maternal-newborn",
+          "title": "Maternal and newborn nursing",
+          "status": "planned",
+          "topics": [
+            "Reproductive health and prenatal care",
+            "Pregnancy complications",
+            "Labour and birth",
+            "Postpartum care",
+            "Newborn transition and complications"
+          ]
+        },
+        {
+          "id": "paediatrics",
+          "title": "Paediatric nursing",
+          "status": "planned",
+          "topics": [
+            "Growth and development",
+            "Paediatric assessment and vital signs",
+            "Common acute and chronic conditions",
+            "Paediatric medication safety",
+            "Family-centred care"
+          ]
+        },
+        {
+          "id": "older-adult",
+          "title": "Older-adult nursing",
+          "status": "planned",
+          "topics": [
+            "Age-related physiological changes",
+            "Frailty, falls and delirium",
+            "Polypharmacy and functional support"
+          ]
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "title": "Psychosocial, community and professional practice",
+      "courses": [
+        {
+          "id": "mental-health",
+          "title": "Mental health nursing",
+          "status": "planned",
+          "topics": [
+            "Therapeutic communication and mental status assessment",
+            "Depression, bipolar disorder and suicide safety",
+            "Anxiety, trauma and stress-related disorders",
+            "Psychosis and schizophrenia",
+            "Substance use and withdrawal safety",
+            "Cognitive disorders"
+          ]
+        },
+        {
+          "id": "community-health",
+          "title": "Community and population health",
+          "status": "planned",
+          "topics": [
+            "Primary, secondary and tertiary prevention",
+            "Screening and health promotion",
+            "Epidemiology and outbreak principles",
+            "Community assessment and vulnerable populations"
+          ]
+        },
+        {
+          "id": "leadership",
+          "title": "Leadership and management",
+          "status": "planned",
+          "topics": [
+            "Prioritisation and time management",
+            "Delegation and assignment",
+            "Team communication and conflict",
+            "Care coordination and discharge planning"
+          ]
+        },
+        {
+          "id": "professional-practice",
+          "title": "Ethics, law and professional practice",
+          "status": "planned",
+          "topics": [
+            "Consent and decision-making",
+            "Confidentiality and documentation",
+            "Advocacy and professional boundaries",
+            "Scope, accountability and ethical dilemmas",
+            "Culturally responsive care"
+          ]
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "title": "Clinical judgement and exam preparation",
+      "courses": [
+        {
+          "id": "clinical-judgement",
+          "title": "Clinical judgement and NGN",
+          "status": "planned",
+          "topics": [
+            "Recognise cues",
+            "Analyse cues",
+            "Prioritise hypotheses",
+            "Generate solutions",
+            "Take action",
+            "Evaluate outcomes",
+            "Unfolding case studies and item formats"
+          ]
+        },
+        {
+          "id": "exam-review",
+          "title": "Integrated NCLEX review",
+          "status": "planned",
+          "topics": [
+            "Management of Care",
+            "Safety and Infection Prevention and Control",
+            "Health Promotion and Maintenance",
+            "Psychosocial Integrity",
+            "Basic Care and Comfort",
+            "Pharmacological and Parenteral Therapies",
+            "Reduction of Risk Potential",
+            "Physiological Adaptation",
+            "Timed mixed practice and remediation"
+          ]
+        }
+      ]
+    }
+  ]
+}

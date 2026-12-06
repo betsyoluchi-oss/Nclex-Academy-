@@ -251,7 +251,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Arrange urgent senior clinical assessment, indicated investigations and broad-spectrum antimicrobials without delay, within 1 hour of identifying a high-risk criterion."
+          "text": "Arrange urgent senior clinical assessment and start empiric broad-spectrum antimicrobials as soon as possible, ideally within 1 hour of recognising suspected septic shock."
         },
         {
           "id": "B",
@@ -269,7 +269,7 @@
       "answer": [
         "A"
       ],
-      "rationale": "For children with suspected septic shock, the 2026 Surviving Sepsis Campaign recommends starting antimicrobial therapy as soon as possible, ideally within 1 hour of recognition. Obtain cultures first only when this does not substantially delay treatment; urgent resuscitation and senior escalation proceed in parallel.",
+      "rationale": "For children with suspected septic shock, the 2026 Surviving Sepsis Campaign recommends starting antimicrobial therapy as soon as possible, ideally within 1 hour of recognition of sepsis. Obtain cultures first only when this does not substantially delay treatment; urgent resuscitation and senior escalation proceed in parallel.",
       "sources": [
         "SRC-SSC-PEDS-2026"
       ],
@@ -297,7 +297,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Continuous monitoring, or at least every 30 minutes depending on the setting, with mental-state assessment."
+          "text": "Frequent repeated assessment of heart rate, blood pressure, perfusion, mental status and urine output, with continuous monitoring where available."
         },
         {
           "id": "B",
@@ -315,7 +315,7 @@
       "answer": [
         "A"
       ],
-      "rationale": "Monitor continuously where available and reassess frequently, including heart rate, blood pressure, capillary refill, extremity temperature, pulse quality, level of consciousness, urine output and lactate as indicated. The 2026 guideline emphasises clinical reassessment rather than a universal fixed observation interval for every setting.",
+      "rationale": "Reassess frequently using clinical markers of haemodynamic status, including heart rate, blood pressure, capillary refill, extremity temperature, pulse quality, level of consciousness and urine output. Use continuous monitoring where available and adapt the frequency to acuity and setting; the guideline does not prescribe one universal 30-minute interval for every child.",
       "sources": [
         "SRC-SSC-PEDS-2026"
       ],
@@ -532,7 +532,8 @@
       ],
       "rationale": "Sudden airway or breathing compromise after exposure to a likely allergen is consistent with anaphylaxis. Skin findings may be absent. Activate emergency help and administer intramuscular epinephrine promptly according to the paediatric protocol.",
       "sources": [
-        "SRC-AHA-PALS-2025"
+        "SRC-AHA-PALS-2025",
+        "SRC-AAAAI-ANAPHYLAXIS-2023"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -673,7 +674,8 @@
       ],
       "rationale": "If serious symptoms persist or worsen, activate emergency medical support and administer a further intramuscular epinephrine dose according to the prescribed/local protocol; repeat dosing is commonly considered at 5–15-minute intervals. Continue ABC support and monitoring.",
       "sources": [
-        "SRC-AAAAI-ANAPHYLAXIS-2023"
+        "SRC-AAAAI-ANAPHYLAXIS-2023",
+        "SRC-AHA-PALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"

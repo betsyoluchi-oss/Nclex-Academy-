@@ -123,3 +123,7 @@ The dashboard is a read-only summary. It does not authenticate reviewers, save a
 - Learner-facing grouping is labelled Linked case practice, not a complete NCJMM case study. This avoids implying official six-step completeness.
 - The shared case exhibit is no longer repeated above every question. Each connected question retains its own topic/clinical-judgement label and individual scoring.
 - Static source inspection confirms group sizes and authored topic labels. No browser, keyboard, screen-reader or mobile interaction test has yet been completed. Human clinical and educational review remains outstanding.
+
+
+- `case-study-audit.md` — structural audit of the existing linked cases against the 2026 NCSBN six-item case-study model.
+- `case-blueprints.md` — six-stage design blueprints for fluid-volume/perfusion, infection prevention and insulin safety cases; design only, not approved questions.

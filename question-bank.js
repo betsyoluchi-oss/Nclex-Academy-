@@ -83,6 +83,7 @@ function submit(){
 function resetAnswers(){
  submitted=false;
  $("bankResult").replaceChildren();
+ $("bankArea").querySelectorAll(".bank-question .feedback").forEach(feedback=>feedback.remove());
  $("bankArea").querySelectorAll("input,select").forEach(control=>{
   control.disabled=false;
   if(control.type==="checkbox"||control.type==="radio")control.checked=false;

@@ -127,3 +127,5 @@ The dashboard is a read-only summary. It does not authenticate reviewers, save a
 
 - `case-study-audit.md` — structural audit of the existing linked cases against the 2026 NCSBN six-item case-study model.
 - `case-blueprints.md` — six-stage design blueprints for fluid-volume/perfusion, infection prevention and insulin safety cases; design only, not approved questions.
+
+- `batch-011-clinical-judgment-cases.json` — 18 original draft questions across three six-item unfolding clinical-judgment case studies (fluid/perfusion, infection prevention and mealtime insulin safety). All require qualified human clinical and educational review.

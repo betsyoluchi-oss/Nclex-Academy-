@@ -93,7 +93,7 @@
       "format": "case_study_extended_multiple_response",
       "case_id": "FE011-CASE-01",
       "case_sequence": 1,
-      "case_exhibit": "A 72-year-old client with chronic heart failure is admitted after 2 days of vomiting and poor oral intake. The client takes a prescribed loop diuretic. The client reports dizziness when sitting upright and markedly less urine than usual. Compared with the documented baseline, the current heart rate is higher and blood pressure is lower. Respiratory rate is 18/min; oxygen saturation is 96% on room air. No current laboratory results or treatment orders are available in this exhibit.",
+      "case_exhibit": "A 72-year-old client with chronic heart failure is admitted after 2 days of vomiting and poor oral intake. The client takes a prescribed loop diuretic. The client reports dizziness when sitting upright and markedly less urine than usual. Current heart rate is 108/min (documented baseline 78/min) and blood pressure is 104/66 mmHg (documented baseline 132/78 mmHg). Respiratory rate is 18/min; oxygen saturation is 96% on room air. No current laboratory results or treatment orders are available in this exhibit.",
       "stem": "Which findings are relevant cues that require further assessment? Select all that apply.",
       "options": [
         {
@@ -660,14 +660,18 @@
       "options": [
         {
           "id": "A",
-          "text": "Perform hand hygiene after removing the gloves."
+          "text": "Remove and discard the gloves used for the previous client."
         },
         {
           "id": "B",
-          "text": "Obtain a clean, patient-dedicated cuff or a shared cuff that has been cleaned and disinfected according to instructions."
+          "text": "Perform hand hygiene."
         },
         {
           "id": "C",
+          "text": "Obtain a patient-dedicated cuff or a shared cuff cleaned and disinfected according to instructions."
+        },
+        {
+          "id": "D",
           "text": "Proceed with Client B's blood-pressure measurement using the prepared cuff."
         }
       ],
@@ -684,7 +688,8 @@
       "answer_order": [
         "A",
         "B",
-        "C"
+        "C",
+        "D"
       ]
     },
     {

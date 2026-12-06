@@ -39,6 +39,16 @@ button.secondary{background:white;color:var(--green);border:1px solid #b9c8bd;bo
 .hidden{display:none}
 footer{text-align:center;color:var(--muted);font-size:12px;padding:12px}
 ul{padding-left:21px}
+
+.community-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px}
+.metric{background:#f6f8f5;border:1px solid #e5e8e2;border-radius:14px;padding:13px}
+.metric strong{display:block;color:var(--green);font-size:23px}
+.metric small{color:var(--muted)}
+.rank-row{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid #edf0eb}
+.rank-row:last-child{border:0}
+input,select{font:inherit;padding:10px;border:1px solid #cbd6ce;border-radius:10px;max-width:100%}
+.timer{font-variant-numeric:tabular-nums;font-size:30px;font-weight:750;color:var(--green)}
+.notice{background:#f8f3e8;border-left:3px solid var(--gold);padding:12px;border-radius:8px;font-size:13px}
 </style>
 </head>
 <body>
@@ -52,7 +62,7 @@ ul{padding-left:21px}
     <button class="active" data-tab="home">Overview</button>
     <button data-tab="lesson">Day 1 lesson</button>
     <button data-tab="quiz">Knowledge check</button>
-    <button data-tab="plan">Study plan</button>
+    <button data-tab="plan">Study plan</button>\n    <button data-tab="progress">My progress</button>\n    <button data-tab="community">Community</button>
   </nav>
 
   <section id="home" class="panel">
@@ -145,6 +155,59 @@ ul{padding-left:21px}
       <p class="muted">The sequence is a teaching plan, not a prediction of the exact content or weighting on an individual NCLEX exam. The current NCSBN test plan should guide final preparation.</p>
     </div>
   </section>
+
+  <section id="progress" class="panel hidden">
+    <div class="card">
+      <span class="tag">Personal learning dashboard</span>
+      <h2>My progress</h2>
+      <label for="studentName">Display name (saved on this device)</label><br>
+      <input id="studentName" maxlength="24" placeholder="Choose a display name">
+      <div class="community-grid" style="margin-top:16px">
+        <div class="metric"><strong id="studyHours">0m</strong><small>Study time logged</small></div>
+        <div class="metric"><strong id="starCount">0 ⭐</strong><small>Academy stars</small></div>
+        <div class="metric"><strong id="quizScore">—</strong><small>Latest quiz score</small></div>
+        <div class="metric"><strong id="dayStatus">In progress</strong><small>Day 1 status</small></div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Study session timer</h2>
+      <p class="muted">Start when you begin focused study. Pause when you take a break.</p>
+      <div class="timer" id="studyClock">00:00:00</div>
+      <div class="actions">
+        <button class="primary" id="timerStart">Start session</button>
+        <button class="secondary" id="timerPause">Pause</button>
+        <button class="secondary" id="timerSave">Save session</button>
+      </div>
+      <p class="muted" id="timerMessage" aria-live="polite">No active session.</p>
+    </div>
+    <div class="card">
+      <h2>Learning record</h2>
+      <div id="studyHistory" class="muted">Your saved study sessions will appear here.</div>
+    </div>
+    <div class="card">
+      <h2>How stars are earned</h2>
+      <ul><li>Complete a knowledge check with a passing score: earn stars based on your result.</li><li>Finish a study session: earn one star per completed 30 minutes, capped at four per session.</li><li>Complete learning milestones as new courses are added.</li></ul>
+    </div>
+  </section>
+  <section id="community" class="panel hidden">
+    <div class="card">
+      <span class="tag">Community preview</span>
+      <h2>Learn together</h2>
+      <p>Study groups, friendly challenges and academy-wide rankings are planned for the shared online version.</p>
+      <div class="notice"><b>Preview only:</b> This version does not yet have student accounts or a shared database. Your progress is saved only in this browser on this device. No real students or live rankings are shown here.</div>
+    </div>
+    <div class="card">
+      <h2>Leaderboard design preview</h2>
+      <div class="rank-row"><span>🥇 1 · Consistency champion</span><b>— ⭐</b></div>
+      <div class="rank-row"><span>🥈 2 · Clinical reasoning star</span><b>— ⭐</b></div>
+      <div class="rank-row"><span>🥉 3 · Study streak achiever</span><b>— ⭐</b></div>
+      <p class="muted">Real rankings will appear only after secure student accounts are connected and learners opt in.</p>
+    </div>
+    <div class="card">
+      <h2>Study groups</h2>
+      <p class="muted">Planned features include private invite codes, group goals, weekly challenges and group progress summaries. Individual quiz mistakes and private notes will not be shared with other members.</p>
+    </div>
+  </section>
   <footer>NCLEX Academy · Independent learning resource</footer>
 </main>
 <script>
@@ -159,7 +222,7 @@ let answers={};
 const quizArea=document.getElementById("quizArea");
 function renderQuiz(){quizArea.innerHTML="";answers={};questions.forEach((q,i)=>{const box=document.createElement("div");box.className="question";box.innerHTML=`<b>${i+1}. ${q.q}</b>`;q.o.forEach((op,j)=>{const b=document.createElement("button");b.className="option";b.textContent=String.fromCharCode(65+j)+". "+op;b.onclick=()=>{answers[i]=j;[...box.querySelectorAll("button")].forEach(x=>x.classList.remove("selected"));b.classList.add("selected")};box.appendChild(b)});quizArea.appendChild(box)})}
 renderQuiz();
-document.getElementById("submitQuiz").onclick=()=>{let score=0;let details=questions.map((q,i)=>{const correct=answers[i]===q.a;if(correct)score++;return `<p><b>${i+1}. ${correct?"Correct":"Review"}.</b> ${q.r}</p>`}).join("");document.getElementById("quizResult").innerHTML=`<div class="feedback"><b>Score: ${score} / ${questions.length}</b>${details}</div>`;if(score===questions.length){localStorage.setItem("nclexDay1Complete","yes");updateProgress()}};
+document.getElementById("submitQuiz").onclick=()=>{let score=0;let details=questions.map((q,i)=>{const correct=answers[i]===q.a;if(correct)score++;return `<p><b>${i+1}. ${correct?"Correct":"Review"}.</b> ${q.r}</p>`}).join("");document.getElementById("quizResult").innerHTML=`<div class="feedback"><b>Score: ${score} / ${questions.length}</b>${details}</div>`;localStorage.setItem("nclexLatestQuiz",JSON.stringify({score,total:questions.length,at:new Date().toISOString()}));if(score>=3){localStorage.setItem("nclexDay1Complete","yes");localStorage.setItem("nclexQuizStars",String(Math.max(Number(localStorage.getItem("nclexQuizStars")||0),score)));updateProgress()}updateStudentDashboard()};
 document.getElementById("resetQuiz").onclick=()=>{document.getElementById("quizResult").innerHTML="";renderQuiz()};
 function updateProgress(){const done=localStorage.getItem("nclexDay1Complete")==="yes";document.getElementById("progressBar").style.width=done?"16.66%":"0%";document.getElementById("progressText").textContent=done?"Day 1 knowledge check completed":"Day 1 not yet completed"}
 function showTab(id){document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("hidden",p.id!==id));document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));window.scrollTo(0,0)}

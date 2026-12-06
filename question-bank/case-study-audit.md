@@ -51,3 +51,16 @@ This is a structural design audit, not clinical approval. The 200-item question 
 - Added `case-blueprints.md`, which maps the fluid-volume/perfusion, infection-prevention and insulin-safety scenarios to six distinct NCSBN clinical-judgment functions each.
 - Each blueprint identifies the information to reveal at each stage, the intended judgement target, possible item formats, clinical guardrails and source gaps to resolve before drafting.
 - These are design documents only: no new case questions have been authored or approved by this change. Existing linked sets remain incomplete practice sets until they are rebuilt and reviewed.
+
+
+## Batch 011 implementation follow-up — 6 December 2026
+
+A new file, `batch-011-clinical-judgment-cases.json`, now contains three new six-item unfolding cases (18 questions total):
+
+- `FE011-CASE-01`: fluid-volume/perfusion assessment in a client with heart failure.
+- `FU011-CASE-01`: standard precautions and shared blood-pressure equipment during a transition between clients.
+- `PH011-CASE-01`: rapid-acting mealtime insulin safety, including a low glucose result and clarification of an ambiguous order.
+
+Each case contains one item for each NCSBN function in the specified order. The batch has been added to the manifest and review register; all 18 records are `not_approved`, with source verification and human clinical/educational review pending. The new questions do not replace the older incomplete linked sets, which remain labelled as practice sets.
+
+Static validation performed on the new batch: 18 unique IDs; six items per case; six distinct functions in sequence; supported renderer formats; answer keys refer to available options; ordered-response key uses the engine's `answer_order` field; all source IDs resolve within the batch registry; manifest and review-register counts agree at 218 total items. This does not constitute browser, accessibility or clinical validation.

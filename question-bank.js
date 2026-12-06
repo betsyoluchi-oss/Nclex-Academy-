@@ -4,7 +4,8 @@ const $=id=>document.getElementById(id);
 let items=[],sources={},submitted=false;
 const state={shown:[]};
 function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=String(text);return n}
-function field(parent,id,key){const n=el("select");n.dataset.item=id;n.dataset.key=key;const first=el("option","","Choose…");first.value="";n.appendChild(first);n.addEventListener("change",()=>{submitted=false;$("bankResult").replaceChildren()});parent.appendChild(n);return n}
+function field(parent,id,key){const n=el("select");n.id="bank-"+id+"-"+key;n.dataset.item=id;n.dataset.key=key;const first=el("option","","Choose…");first.value="";n.appendChild(first);n.addEventListener("change",()=>{submitted=false;$("bankResult").replaceChildren()});parent.appendChild(n);return n}
+function fieldLabel(parent,input,text){const n=el("label","bank-field-label",text);n.htmlFor=input.id;parent.appendChild(n)}
 function label(parent,input,text){const n=el("label","bank-option");n.append(input,document.createTextNode(" "+text));parent.appendChild(n)}
 function render(q,index,cases){
  const card=el("article","question bank-question");card.dataset.question=q.id;
@@ -14,17 +15,18 @@ function render(q,index,cases){
  if(exhibit){const box=el("div","notice");box.appendChild(el("b","","Clinical case"));box.appendChild(el("p","",exhibit));card.appendChild(box)}
  card.appendChild(el("p","",q.stem||""));const area=el("div","bank-answer-area");const f=q.format||"";
  if(["single_best_answer","case_study_single_best_answer","multiple_response","case_study_multiple_response","case_study_extended_multiple_response"].includes(f)){
-  (q.options||[]).forEach(o=>{const input=document.createElement("input");input.type=f.includes("multiple")?"checkbox":"radio";input.name="ans-"+q.id;input.value=o.id;input.dataset.item=q.id;input.dataset.key=o.id;label(area,input,o.id+". "+o.text)});
+  const group=el("fieldset","bank-choice-group");const legend=el("legend","",f.includes("multiple")?"Select all that apply":"Select one answer");group.appendChild(legend);
+  (q.options||[]).forEach(o=>{const input=document.createElement("input");input.type=f.includes("multiple")?"checkbox":"radio";input.name="ans-"+q.id;input.value=o.id;input.dataset.item=q.id;input.dataset.key=o.id;label(group,input,o.id+". "+o.text)});area.appendChild(group);
  }else if(f==="numeric_fill_in"){
-  const input=document.createElement("input");input.type="number";input.step="any";input.placeholder="Enter answer";input.dataset.item=q.id;input.dataset.key="numeric";input.addEventListener("input",()=>{submitted=false;$("bankResult").replaceChildren()});area.appendChild(input);if(q.unit)area.appendChild(el("span","muted"," "+q.unit));
+  const input=document.createElement("input");input.type="number";input.step="any";input.id="bank-"+q.id+"-numeric";input.dataset.item=q.id;input.dataset.key="numeric";input.addEventListener("input",()=>{submitted=false;$("bankResult").replaceChildren()});fieldLabel(area,input,"Enter your numerical answer"+(q.unit?" ("+q.unit+")":""));area.appendChild(input);
  }else if(f==="cloze_dropdown"){
-  (q.blanks||[]).forEach((b,i)=>{area.appendChild(el("label","bank-field-label","Blank "+(i+1)));const s=field(area,q.id,b.id);b.options.forEach(v=>{const o=el("option","",v);o.value=v;s.appendChild(o)})});
+  (q.blanks||[]).forEach((b,i)=>{const s=field(area,q.id,b.id);fieldLabel(area,s,"Blank "+(i+1));b.options.forEach(v=>{const o=el("option","",v);o.value=v;s.appendChild(o)})});
  }else if(f==="matching"){
-  (q.pairs||[]).forEach(p=>{area.appendChild(el("label","bank-field-label",p.left));const s=field(area,q.id,p.left);q.pairs.forEach(v=>{const o=el("option","",v.right);o.value=v.right;s.appendChild(o)})});
+  (q.pairs||[]).forEach(p=>{const s=field(area,q.id,p.left);fieldLabel(area,s,p.left);q.pairs.forEach(v=>{const o=el("option","",v.right);o.value=v.right;s.appendChild(o)})});
  }else if(f==="ordered_response"||f==="case_study_ordered_response"){
-  (q.options||[]).forEach(o=>{const line=el("div","bank-order-row");line.appendChild(el("span","",o.text));const s=field(line,q.id,o.id);for(let i=1;i<=q.options.length;i++){const opt=el("option","",String(i));opt.value=String(i);s.appendChild(opt)}area.appendChild(line)});
+  (q.options||[]).forEach(o=>{const line=el("div","bank-order-row");line.appendChild(el("span","",o.text));const s=field(line,q.id,o.id);fieldLabel(line,s,"Position for "+o.text);for(let i=1;i<=q.options.length;i++){const opt=el("option","",String(i));opt.value=String(i);s.appendChild(opt)}area.appendChild(line)});
  }else if(f==="matrix"||f==="case_study_matrix"){
-  (q.rows||[]).forEach((r,i)=>{area.appendChild(el("label","bank-field-label",r.action||r.finding||("Row "+(i+1))));const s=field(area,q.id,String(i));[...new Set((q.answer_rows||[]).map(x=>x[1]))].forEach(v=>{const o=el("option","",v);o.value=v;s.appendChild(o)})});
+  (q.rows||[]).forEach((r,i)=>{const s=field(area,q.id,String(i));fieldLabel(area,s,r.action||r.finding||("Row "+(i+1)));[...new Set((q.answer_rows||[]).map(x=>x[1]))].forEach(v=>{const o=el("option","",v);o.value=v;s.appendChild(o)})});
  }else area.appendChild(el("p","muted","This item format is not yet supported."));
  card.appendChild(area);return card
 }

@@ -1,0 +1,1014 @@
+{
+  "bank_id": "NCLEXA-NB-008",
+  "title": "Newborn Nursing — Transition, Assessment and Preventive Care — Batch 008",
+  "version": 1,
+  "created_date": "2026-12-06",
+  "content_scope": "Immediate newborn transition and assessment, thermoregulation, feeding, neonatal hypoglycaemia risk, jaundice assessment, vitamin K, safe sleep, screening, cord care and urgent warning signs",
+  "provenance": "Original questions written for NCLEX Academy; not copied from commercial question banks or recalled examination content.",
+  "status_note": "Source-checked draft. Qualified human clinical review is required before approval or publication.",
+  "source_registry": [
+    {
+      "source_id": "SRC-AAP-HYPERBILI",
+      "title": "AAP Clinical Practice Guideline: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation",
+      "url": "https://www.aap.org/en/patient-care/hyperbilirubinemia/",
+      "publisher": "American Academy of Pediatrics",
+      "updated": "2022-08",
+      "accessed": "2026-12-06",
+      "use": "Jaundice assessment, bilirubin measurement, risk factors and hour-specific treatment decisions; guideline applies to infants at least 35 weeks' gestation."
+    },
+    {
+      "source_id": "SRC-CDC-VITK",
+      "title": "Vitamin K and Breastfeeding",
+      "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/diet-micronutrients/vitamin-k.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "updated": "2025-09-23",
+      "accessed": "2026-12-06",
+      "use": "Vitamin K deficiency bleeding prevention and US recommendation for intramuscular vitamin K at birth."
+    },
+    {
+      "source_id": "SRC-CDC-SAFESLEEP",
+      "title": "Providing Care for Babies to Sleep Safely",
+      "url": "https://www.cdc.gov/sudden-infant-death/sleep-safely/",
+      "publisher": "Centers for Disease Control and Prevention",
+      "updated": "2024-09-17",
+      "accessed": "2026-12-06",
+      "use": "Back sleeping, firm flat surface, room sharing and removal of soft bedding."
+    },
+    {
+      "source_id": "SRC-CDC-CCHD",
+      "title": "Screening for Critical Congenital Heart Defects",
+      "url": "https://www.cdc.gov/heart-defects/screening/",
+      "publisher": "Centers for Disease Control and Prevention",
+      "accessed": "2026-12-06",
+      "use": "Pulse-oximetry screening purpose, timing and limitations."
+    },
+    {
+      "source_id": "SRC-NHS-NEWBORN",
+      "title": "Getting to know your newborn baby",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/getting-to-know-your-newborn/",
+      "publisher": "NHS",
+      "accessed": "2026-12-06",
+      "use": "Newborn physical examination, vitamin K offer and umbilical cord care."
+    },
+    {
+      "source_id": "SRC-NHS-BLOODSPOT",
+      "title": "Newborn blood spot test",
+      "url": "https://www.nhs.uk/baby/newborn-screening/blood-spot-test/",
+      "publisher": "NHS",
+      "accessed": "2026-12-06",
+      "use": "Purpose and process of newborn blood spot screening."
+    },
+    {
+      "source_id": "SRC-AAP-HYPO",
+      "title": "Hypoglycemia",
+      "url": "https://publications.aap.org/pediatriccare/article/doi/10.1542/aap.ppcqr.396259/90/Hypoglycemia",
+      "publisher": "American Academy of Pediatrics",
+      "updated": "2024-10-30",
+      "accessed": "2026-12-06",
+      "use": "Risk groups for neonatal hypoglycaemia and need for risk-based screening; local neonatal protocols determine testing and treatment."
+    },
+    {
+      "source_id": "SRC-CDC-MAT",
+      "title": "Newborn screening process",
+      "url": "https://newbornscreening.hrsa.gov/newborn-screening-process",
+      "publisher": "Health Resources and Services Administration",
+      "accessed": "2026-12-06",
+      "use": "Three components of US newborn screening: blood spot, pulse oximetry and hearing screening."
+    }
+  ],
+  "items": [
+    {
+      "id": "NB008-001",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Jaundice",
+      "objective": "Recognise jaundice requiring prompt investigation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A newborn is noted to have yellow discoloration of the skin at 10 hours of age. What is the nurse's priority action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Notify the neonatal clinician promptly and arrange bilirubin measurement according to the newborn pathway."
+        },
+        {
+          "id": "B",
+          "text": "Document the finding as physiological jaundice and wait until the routine day-two review."
+        },
+        {
+          "id": "C",
+          "text": "Place the newborn in direct sunlight near a window."
+        },
+        {
+          "id": "D",
+          "text": "Stop all feeding until the skin colour returns to normal."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Jaundice appearing in the first 24 hours requires prompt assessment and bilirubin measurement because it may indicate haemolysis or another pathological process. Visual inspection alone cannot determine the bilirubin concentration.",
+      "sources": [
+        "SRC-AAP-HYPERBILI"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-002",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Jaundice",
+      "objective": "Explain why visual assessment alone is insufficient",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A nurse observes increasing jaundice in a 2-day-old newborn. Which action best supports safe assessment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Obtain or review an objective transcutaneous or serum bilirubin measurement and interpret it using age in hours and relevant risk factors."
+        },
+        {
+          "id": "B",
+          "text": "Estimate the bilirubin concentration from the depth of yellow skin colour and decide treatment from appearance alone."
+        },
+        {
+          "id": "C",
+          "text": "Use the same bilirubin treatment threshold for every newborn regardless of gestational age."
+        },
+        {
+          "id": "D",
+          "text": "Delay assessment unless jaundice extends below the knees."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Visual assessment is useful for surveillance but cannot accurately quantify bilirubin. The AAP guideline uses measured bilirubin, age in hours, gestational age and neurotoxicity risk factors to guide decisions.",
+      "sources": [
+        "SRC-AAP-HYPERBILI"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-003",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Jaundice",
+      "objective": "Identify the scope of the AAP hyperbilirubinaemia guideline",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A nurse is consulting the 2022 AAP hyperbilirubinaemia guideline. Which newborn population is covered by this guideline?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Newborn infants born at 35 or more weeks of gestation."
+        },
+        {
+          "id": "B",
+          "text": "All infants born before 28 weeks of gestation."
+        },
+        {
+          "id": "C",
+          "text": "Only newborns who have already received phototherapy."
+        },
+        {
+          "id": "D",
+          "text": "All children up to 5 years of age."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The AAP 2022 guideline is specifically for newborn infants at least 35 weeks' gestation. Infants born before 35 weeks require an appropriate preterm neonatal protocol and specialist guidance.",
+      "sources": [
+        "SRC-AAP-HYPERBILI"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-004",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Neonatal hypoglycaemia",
+      "objective": "Identify newborns at increased risk of hypoglycaemia",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which newborns are recognised as being at increased risk of neonatal hypoglycaemia and may require glucose screening under the local protocol? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "An infant born preterm."
+        },
+        {
+          "id": "B",
+          "text": "An infant who is small for gestational age."
+        },
+        {
+          "id": "C",
+          "text": "An infant born to a mother with diabetes."
+        },
+        {
+          "id": "D",
+          "text": "An infant who is large for gestational age."
+        },
+        {
+          "id": "E",
+          "text": "A healthy term infant with no risk factors and no symptoms, solely because all newborns require repeated glucose checks."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": "Risk groups include preterm, small-for-gestational-age, large-for-gestational-age infants and infants of mothers with diabetes. Screening frequency and management should follow the neonatal protocol; universal repeated testing of every well term infant is not implied.",
+      "sources": [
+        "SRC-AAP-HYPO"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-005",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Neonatal hypoglycaemia",
+      "objective": "Recognise possible symptomatic hypoglycaemia",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A newborn at risk of hypoglycaemia becomes jittery and feeds poorly. What is the priority nursing response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assess the newborn promptly and obtain a blood glucose measurement according to the neonatal protocol while escalating the symptoms."
+        },
+        {
+          "id": "B",
+          "text": "Wait until the next scheduled routine observation because jitteriness is always normal."
+        },
+        {
+          "id": "C",
+          "text": "Give plain water and reassess in several hours."
+        },
+        {
+          "id": "D",
+          "text": "Assume the newborn is cold without checking temperature or glucose."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Jitteriness and poor feeding can be manifestations of neonatal hypoglycaemia but are not specific. Prompt assessment, glucose testing and escalation are required; treatment depends on symptoms, measured values and local neonatal guidance.",
+      "sources": [
+        "SRC-AAP-HYPO"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-006",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Newborn transition",
+      "objective": "Recognise signs of respiratory distress",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which finding in a newborn requires immediate clinical assessment for respiratory compromise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Persistent grunting with chest retractions and increased work of breathing."
+        },
+        {
+          "id": "B",
+          "text": "Brief sneezing while settling after birth."
+        },
+        {
+          "id": "C",
+          "text": "Occasional hiccups after a feed."
+        },
+        {
+          "id": "D",
+          "text": "Hands and feet that are briefly cool while the trunk remains warm."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Grunting and retractions indicate increased work of breathing and require prompt assessment of airway, breathing, oxygenation and overall transition. Do not dismiss persistent respiratory signs as normal adaptation.",
+      "sources": [
+        "SRC-NHS-NEWBORN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-007",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Thermoregulation",
+      "objective": "Select interventions that reduce newborn heat loss",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "A stable newborn is wet immediately after birth. Which nursing actions help reduce heat loss? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dry the newborn promptly and remove wet linen."
+        },
+        {
+          "id": "B",
+          "text": "Provide skin-to-skin contact with a warm caregiver when clinically appropriate."
+        },
+        {
+          "id": "C",
+          "text": "Use a warm environment and a hat or warm covering as indicated by local policy."
+        },
+        {
+          "id": "D",
+          "text": "Leave the newborn wet to allow evaporative cooling."
+        },
+        {
+          "id": "E",
+          "text": "Place the newborn on a cold surface for routine observation."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "rationale": "Drying reduces evaporative heat loss; skin-to-skin contact and a warm environment support thermal stability. Wet linen and cold surfaces increase heat loss.",
+      "sources": [
+        "SRC-NHS-NEWBORN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-008",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Vitamin K",
+      "objective": "Explain the purpose of newborn vitamin K prophylaxis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A parent asks why vitamin K is offered to their newborn. Which explanation is most accurate in the US NCLEX context?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Newborns have low vitamin K stores, and prophylaxis helps prevent vitamin K deficiency bleeding."
+        },
+        {
+          "id": "B",
+          "text": "It is given to prevent neonatal jaundice."
+        },
+        {
+          "id": "C",
+          "text": "It replaces the need for routine newborn screening."
+        },
+        {
+          "id": "D",
+          "text": "It prevents all infections during the first six months."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Vitamin K is needed for normal blood clotting. Newborns have low stores, and intramuscular vitamin K is recommended by the AAP to prevent vitamin K deficiency bleeding. Local national guidance and informed parental discussion should be followed.",
+      "sources": [
+        "SRC-CDC-VITK"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-009",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Vitamin K",
+      "objective": "Identify the US recommended route and timing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "According to CDC information reflecting AAP recommendations, which statement about newborn vitamin K prophylaxis is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A one-time intramuscular dose is recommended within 6 hours after birth."
+        },
+        {
+          "id": "B",
+          "text": "Vitamin K is only needed if the newborn is formula-fed."
+        },
+        {
+          "id": "C",
+          "text": "Oral vitamin K is consistently absorbed and is the preferred US AAP regimen."
+        },
+        {
+          "id": "D",
+          "text": "Vitamin K should be withheld until the newborn develops bleeding."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "CDC states that AAP recommends a one-time intramuscular vitamin K shot within 6 hours after birth, whether the infant is breastfed or formula-fed. Recommendations and accepted regimens differ across countries; follow the applicable local policy.",
+      "sources": [
+        "SRC-CDC-VITK"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-010",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Safe sleep",
+      "objective": "Teach the safest sleep position",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A caregiver places a healthy 2-week-old newborn prone to sleep because the infant seems more settled. What should the nurse teach?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Place the infant supine for every sleep, including naps."
+        },
+        {
+          "id": "B",
+          "text": "Use the prone position whenever an adult is in the room."
+        },
+        {
+          "id": "C",
+          "text": "Use a side-lying position with rolled blankets to prevent turning."
+        },
+        {
+          "id": "D",
+          "text": "Place the infant on an inclined sleep surface after feeding."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The CDC recommends placing infants on their backs for every sleep. Side or prone positioning and inclined sleep surfaces are not safe substitutes.",
+      "sources": [
+        "SRC-CDC-SAFESLEEP"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-011",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Safe sleep",
+      "objective": "Identify a safe sleep environment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which sleep-space arrangement is safest for a healthy infant?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A separate crib or bassinet with a firm, flat surface and fitted sheet, in the caregiver's room, with no loose bedding or soft objects."
+        },
+        {
+          "id": "B",
+          "text": "An adult bed with pillows positioned around the infant."
+        },
+        {
+          "id": "C",
+          "text": "A soft nest with raised padded sides."
+        },
+        {
+          "id": "D",
+          "text": "A car seat used as the infant's routine overnight sleep space."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "A firm, flat, level sleep surface with only a fitted sheet and no soft objects reduces sleep-related hazards. Room-sharing is recommended; bed-sharing and routine sleep in sitting devices are not safe alternatives.",
+      "sources": [
+        "SRC-CDC-SAFESLEEP"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-012",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Newborn screening",
+      "objective": "Explain the purpose of the newborn blood spot test",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A parent asks why a heel-prick blood spot sample is collected. Which response is best?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It screens for selected rare but serious conditions so that affected infants can be identified and treated early."
+        },
+        {
+          "id": "B",
+          "text": "It confirms that the infant has no possible genetic or metabolic condition."
+        },
+        {
+          "id": "C",
+          "text": "It replaces the newborn physical examination."
+        },
+        {
+          "id": "D",
+          "text": "It diagnoses every infection the infant may develop."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Newborn blood spot screening looks for selected conditions where early identification can enable monitoring and treatment. It is a screening test, not a guarantee that an infant has no health conditions.",
+      "sources": [
+        "SRC-NHS-BLOODSPOT"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-013",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Newborn screening",
+      "objective": "Recognise the components of US newborn screening",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which three screening components are commonly included in the US newborn screening system?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Blood spot screening, pulse-oximetry screening for critical congenital heart defects, and hearing screening."
+        },
+        {
+          "id": "B",
+          "text": "Chest radiography, full-body MRI, and routine lumbar puncture."
+        },
+        {
+          "id": "C",
+          "text": "Blood culture, daily echocardiography, and visual acuity testing."
+        },
+        {
+          "id": "D",
+          "text": "Urinalysis, stool culture, and routine EEG."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "HRSA describes three parts of US newborn screening: blood spot screening, pulse oximetry screening for certain critical congenital heart defects, and hearing screening.",
+      "sources": [
+        "SRC-CDC-MAT"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-014",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Critical congenital heart disease",
+      "objective": "Explain the purpose and limitation of pulse oximetry screening",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A newborn passes pulse-oximetry screening for critical congenital heart disease. Which statement should the nurse include when educating the family?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A passing result lowers concern for certain critical defects but does not exclude every congenital heart defect."
+        },
+        {
+          "id": "B",
+          "text": "A passing result proves that the newborn has a structurally normal heart."
+        },
+        {
+          "id": "C",
+          "text": "Pulse oximetry replaces the newborn physical examination."
+        },
+        {
+          "id": "D",
+          "text": "A passing result means that future cardiac symptoms can be ignored."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Pulse oximetry can identify some critical congenital heart defects, but it does not detect every defect. It complements rather than replaces history and physical examination.",
+      "sources": [
+        "SRC-CDC-CCHD"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-015",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Critical congenital heart disease",
+      "objective": "Identify typical timing of US CCHD screening",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "When is routine pulse-oximetry screening for critical congenital heart defects generally performed in the US, if the newborn remains in hospital?",
+      "options": [
+        {
+          "id": "A",
+          "text": "At or after 24 hours of age, or as late as possible before an earlier discharge."
+        },
+        {
+          "id": "B",
+          "text": "Immediately after the first breath in every newborn."
+        },
+        {
+          "id": "C",
+          "text": "Only at the 6-week immunisation visit."
+        },
+        {
+          "id": "D",
+          "text": "Only if a murmur is heard."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "CDC advises screening at 24 hours or older; if discharge is planned before 24 hours, screening should be performed as late as possible before discharge.",
+      "sources": [
+        "SRC-CDC-CCHD"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-016",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Umbilical cord care",
+      "objective": "Teach routine umbilical cord care",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A parent asks how to care for an uncomplicated newborn umbilical stump. Which instruction is appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keep the stump clean and dry and seek advice if there are signs of infection or the baby becomes unwell."
+        },
+        {
+          "id": "B",
+          "text": "Apply household powders and oils several times daily."
+        },
+        {
+          "id": "C",
+          "text": "Pull the stump off once it begins to loosen."
+        },
+        {
+          "id": "D",
+          "text": "Cover the stump tightly with an airtight dressing until it falls off."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "NHS guidance advises keeping the cord clean and dry until it separates. Do not pull it off; local guidance may specify additional care in particular circumstances.",
+      "sources": [
+        "SRC-NHS-NEWBORN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-017",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Newborn assessment",
+      "objective": "Recognise abnormal newborn temperature and behaviour",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A newborn is unusually sleepy, difficult to wake for feeds and feels abnormally cold. What is the nurse's priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Promptly assess temperature, airway, breathing, circulation and feeding, and escalate because illness may present subtly in newborns."
+        },
+        {
+          "id": "B",
+          "text": "Assume this is normal deep sleep and defer assessment until the next shift."
+        },
+        {
+          "id": "C",
+          "text": "Give an unprescribed medication to improve alertness."
+        },
+        {
+          "id": "D",
+          "text": "Encourage the caregiver to wait until a rash develops."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Temperature instability, poor feeding and altered responsiveness can indicate significant neonatal illness, including infection or metabolic problems. Newborns need prompt assessment and escalation rather than watchful waiting.",
+      "sources": [
+        "SRC-NHS-NEWBORN",
+        "SRC-AAP-HYPO"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-018",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Feeding and hydration",
+      "objective": "Identify cues requiring feeding assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A newborn has repeated ineffective feeds and fewer wet nappies than expected for age. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assess feeding effectiveness, hydration and weight trend, and arrange timely review by the neonatal or feeding-support team."
+        },
+        {
+          "id": "B",
+          "text": "Tell the caregiver that output and feeding are irrelevant during the first week."
+        },
+        {
+          "id": "C",
+          "text": "Restrict feeds to avoid worsening jaundice."
+        },
+        {
+          "id": "D",
+          "text": "Give water between feeds without clinical direction."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Poor feeding and reduced urine output can signal inadequate intake or illness and may contribute to worsening jaundice. Assess the whole clinical picture and support effective feeding; do not prescribe water or restrict feeds routinely.",
+      "sources": [
+        "SRC-AAP-HYPERBILI",
+        "SRC-NHS-NEWBORN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "NB008-019",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Newborn assessment",
+      "objective": "Sequence an initial newborn assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "ordered_response",
+      "stem": "A nurse begins an initial assessment of a newborn who appears unsettled. Place these broad assessment priorities in a sensible sequence: assess immediate airway and breathing; assess circulation and colour; assess temperature and glucose risk; then complete the wider newborn examination when stable.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assess immediate airway and breathing."
+        },
+        {
+          "id": "B",
+          "text": "Assess circulation and colour."
+        },
+        {
+          "id": "C",
+          "text": "Assess temperature and glucose risk."
+        },
+        {
+          "id": "D",
+          "text": "Complete the wider newborn examination when stable."
+        }
+      ],
+      "answer": [
+        null
+      ],
+      "rationale": "The first priority is to identify and address immediate threats to airway and breathing, followed by circulation and perfusion. Temperature and metabolic risk are then assessed promptly, with the full examination completed once the infant is stable. This is a learning sequence, not a substitute for local neonatal resuscitation or assessment protocols.",
+      "sources": [
+        "SRC-NHS-NEWBORN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment",
+      "answer_order": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "NB008-020",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Newborn Nursing",
+      "topic": "Newborn screening",
+      "objective": "Match screening test to its purpose",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "matching",
+      "stem": "Match each newborn screening test with its primary purpose.",
+      "options": [],
+      "answer": [
+        null
+      ],
+      "rationale": "Blood spot screening looks for selected rare conditions; pulse oximetry screens for certain critical congenital heart defects; hearing screening identifies infants who may be deaf or hard of hearing. Screening does not replace clinical assessment.",
+      "sources": [
+        "SRC-CDC-MAT",
+        "SRC-NHS-BLOODSPOT"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment",
+      "pairs": [
+        {
+          "left": "Blood spot test",
+          "right": "Screens for selected rare conditions"
+        },
+        {
+          "left": "Pulse oximetry",
+          "right": "Screens for certain critical congenital heart defects"
+        },
+        {
+          "left": "Hearing screen",
+          "right": "Identifies possible hearing loss"
+        }
+      ],
+      "answer_pairs": [
+        [
+          "Blood spot test",
+          "Screens for selected rare conditions"
+        ],
+        [
+          "Pulse oximetry",
+          "Screens for certain critical congenital heart defects"
+        ],
+        [
+          "Hearing screen",
+          "Identifies possible hearing loss"
+        ]
+      ]
+    }
+  ]
+}

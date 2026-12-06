@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 6,
+  "version": 7,
   "last_updated": "2026-12-06",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -45,9 +45,16 @@
       "title": "Endocrine Nursing: Diabetes and Hyperglycaemic Emergencies",
       "item_count": 20,
       "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-OB-007",
+      "path": "./question-bank/batch-007-maternal-obstetric-emergencies.json",
+      "title": "Maternal Nursing: Obstetric Emergencies and Maternal Warning Signs",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
     }
   ],
-  "actual_item_count": 120,
+  "actual_item_count": 140,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

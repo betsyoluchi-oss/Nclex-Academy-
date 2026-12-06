@@ -1,0 +1,1205 @@
+{
+  "bank_id": "NCLEXA-FU-002",
+  "title": "Fundamentals — Infection Prevention, Safety, Oxygenation, Skin Integrity and Pain — Batch 002",
+  "version": 1,
+  "created_date": "2026-12-06",
+  "content_scope": "Adult nursing fundamentals; standard precautions, hand hygiene, falls, pressure injury, pain assessment and oxygenation",
+  "provenance": "All items are newly authored for NCLEX Academy. They are not copied from commercial question banks or recalled examination content.",
+  "status_note": "Source-checked draft batch. Qualified human clinical review remains required before approval or publication.",
+  "source_registry": [
+    {
+      "source_id": "SRC-OPENRN-BOOK",
+      "title": "Open RN Nursing Fundamentals, 2nd edition (2024)",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK610815/",
+      "publisher": "Chippewa Valley Technical College / Open Resources for Nursing",
+      "licence": "Creative Commons Attribution 4.0 International",
+      "accessed": "2026-12-06",
+      "use": "Fundamentals framework and linked chapter content."
+    },
+    {
+      "source_id": "SRC-CDC-STANDARD",
+      "title": "CDC: Standard Precautions for All Patient Care",
+      "url": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "page_date": "2024-04-03",
+      "accessed": "2026-12-06",
+      "use": "Standard precautions and PPE risk assessment."
+    },
+    {
+      "source_id": "SRC-CDC-HAND",
+      "title": "CDC: Clinical Safety—Hand Hygiene for Healthcare Workers",
+      "url": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/",
+      "publisher": "Centers for Disease Control and Prevention",
+      "page_date": "2026-12-04",
+      "accessed": "2026-12-06",
+      "use": "Hand hygiene moments, gloves, alcohol hand rub and soap/water guidance."
+    },
+    {
+      "source_id": "SRC-OPENRN-INFECTION",
+      "title": "Open RN Nursing Fundamentals, Chapter 9: Infection",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK610837/",
+      "publisher": "Open Resources for Nursing",
+      "accessed": "2026-12-06",
+      "use": "Standard precautions and transmission-based precautions."
+    },
+    {
+      "source_id": "SRC-OPENRN-SAFETY",
+      "title": "Open RN Nursing Fundamentals, Chapter 5: Safety",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK610816/",
+      "publisher": "Open Resources for Nursing",
+      "accessed": "2026-12-06",
+      "use": "Universal fall precautions and individualised fall prevention."
+    },
+    {
+      "source_id": "SRC-OPENRN-PAIN",
+      "title": "Open RN Nursing Fundamentals, Chapter 11: Comfort",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK610831/",
+      "publisher": "Open Resources for Nursing",
+      "accessed": "2026-12-06",
+      "use": "Pain assessment and patient-reported pain."
+    },
+    {
+      "source_id": "SRC-OPENRN-SKIN",
+      "title": "Open RN Nursing Fundamentals, Chapter 10: Integumentary",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK610817/",
+      "publisher": "Open Resources for Nursing",
+      "accessed": "2026-12-06",
+      "use": "Pressure injury definition, prevention and staging concepts."
+    },
+    {
+      "source_id": "SRC-OPENRN-OXYGEN",
+      "title": "Open RN Nursing Fundamentals, Chapter 8: Oxygenation",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK610832/",
+      "publisher": "Open Resources for Nursing",
+      "accessed": "2026-12-06",
+      "use": "Airway, breathing and circulation priorities; oxygenation assessment."
+    }
+  ],
+  "items": [
+    {
+      "id": "FU002-001",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Infection Prevention",
+      "topic": "Standard precautions",
+      "objective": "Apply standard precautions to routine care regardless of known infection status.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A nurse is preparing to perform a routine dressing change for a patient with no known infection. Which statement best describes the use of standard precautions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They are used only when a patient has a confirmed blood-borne infection."
+        },
+        {
+          "id": "B",
+          "text": "They apply to all patient care, with PPE selected according to anticipated exposure risk."
+        },
+        {
+          "id": "C",
+          "text": "They are unnecessary when gloves are worn."
+        },
+        {
+          "id": "D",
+          "text": "They are replaced by transmission-based precautions for every patient."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Standard precautions apply to all patient care. Hand hygiene, risk-based PPE, safe injection practices, respiratory hygiene and appropriate equipment/environmental handling are included. Additional transmission-based precautions are added when indicated.",
+      "distractor_rationales": {
+        "A": "Standard precautions do not depend on a known diagnosis.",
+        "C": "Gloves do not replace hand hygiene or other precautions.",
+        "D": "Transmission-based precautions are added for specific suspected or confirmed infections; they do not replace standard precautions."
+      },
+      "sources": [
+        "SRC-CDC-STANDARD",
+        "SRC-OPENRN-INFECTION"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FU002-002",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Infection Prevention",
+      "topic": "Hand hygiene",
+      "objective": "Identify when hand hygiene is required after glove use.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "After removing gloves used to assist a patient with personal care, what should the nurse do next?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perform hand hygiene."
+        },
+        {
+          "id": "B",
+          "text": "Put on a new pair of gloves without cleaning the hands."
+        },
+        {
+          "id": "C",
+          "text": "Wipe the gloves and reuse them if they look clean."
+        },
+        {
+          "id": "D",
+          "text": "Perform hand hygiene only if visible soil is present."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Hand hygiene is required immediately after glove removal. Gloves can become contaminated or develop unnoticed defects, and removal can contaminate hands.",
+      "distractor_rationales": {
+        "B": "New gloves do not replace hand hygiene.",
+        "C": "Disposable gloves are not cleaned and reused for routine care.",
+        "D": "Hand hygiene after glove removal is required even when hands do not appear visibly soiled."
+      },
+      "sources": [
+        "SRC-CDC-HAND",
+        "SRC-OPENRN-INFECTION"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FU002-003",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Infection Prevention",
+      "topic": "PPE selection",
+      "objective": "Select PPE based on anticipated exposure.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "A nurse is irrigating a wound and anticipates splashing of drainage. Which PPE components may be indicated based on this exposure risk? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gloves"
+        },
+        {
+          "id": "B",
+          "text": "Gown or apron to protect clothing/skin"
+        },
+        {
+          "id": "C",
+          "text": "Eye or face protection"
+        },
+        {
+          "id": "D",
+          "text": "No PPE because the wound is covered before irrigation"
+        },
+        {
+          "id": "E",
+          "text": "A respirator automatically for every wound dressing"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "rationale": "PPE is selected by assessing anticipated exposure. Gloves protect hands; gown/apron protects clothing and skin; eye/face protection is appropriate where splashes may reach the face. Respiratory protection depends on the pathogen and transmission risk, not every routine wound dressing.",
+      "distractor_rationales": {
+        "D": "The task itself creates a foreseeable splash exposure.",
+        "E": "A respirator is not automatically required for every dressing; use pathogen-specific and task-specific guidance."
+      },
+      "sources": [
+        "SRC-CDC-STANDARD",
+        "SRC-OPENRN-INFECTION"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FU002-004",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Infection Prevention",
+      "topic": "Hand hygiene product selection",
+      "objective": "Choose hand hygiene method when hands are visibly soiled.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A nurse's hands are visibly contaminated with body fluid after glove removal. Which hand hygiene method is appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alcohol-based hand rub only, regardless of visible soil."
+        },
+        {
+          "id": "B",
+          "text": "Wash with soap and water."
+        },
+        {
+          "id": "C",
+          "text": "Put on gloves over the contaminated hands."
+        },
+        {
+          "id": "D",
+          "text": "Wipe hands on a clean towel and continue."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "When hands are visibly soiled, wash with soap and water. Alcohol-based hand rub is preferred in most routine clinical situations when hands are not visibly soiled, subject to organism-specific guidance and local policy.",
+      "distractor_rationales": {
+        "A": "CDC guidance specifies soap and water when hands are visibly soiled.",
+        "C": "Gloves do not make contaminated hands clean.",
+        "D": "A towel wipe is not an adequate hand hygiene method."
+      },
+      "sources": [
+        "SRC-CDC-HAND"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FU002-005",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Infection Prevention",
+      "topic": "Transmission-based precautions",
+      "objective": "Recognise when additional precautions are needed beyond standard precautions.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Generate solutions"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "cloze_dropdown",
+      "stem": "Standard precautions are used for all patients. When a patient has a suspected or confirmed infection that requires additional controls, the nurse implements [transmission-based / routine-only] precautions in addition to standard precautions. The categories include contact, droplet and [airborne / nutritional] precautions.",
+      "blanks": [
+        {
+          "id": "blank1",
+          "options": [
+            "transmission-based",
+            "routine-only"
+          ],
+          "answer": "transmission-based"
+        },
+        {
+          "id": "blank2",
+          "options": [
+            "airborne",
+            "nutritional"
+          ],
+          "answer": "airborne"
+        }
+      ],
+      "answer": [
+        "transmission-based",
+        "airborne"
+      ],
+      "rationale": "Transmission-based precautions supplement standard precautions when the suspected or confirmed pathogen requires additional measures. The three categories are contact, droplet and airborne.",
+      "sources": [
+        "SRC-OPENRN-INFECTION",
+        "SRC-CDC-STANDARD"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FU002-006",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Patient Safety",
+      "topic": "Universal fall precautions",
+      "objective": "Select environmental measures that reduce routine fall hazards.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "multiple_response",
+      "stem": "Which actions are appropriate universal fall precautions for a patient resting in bed? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keep the bed in a low position and brakes locked."
+        },
+        {
+          "id": "B",
+          "text": "Keep the call light within reach and confirm the patient can use it."
+        },
+        {
+          "id": "C",
+          "text": "Keep the floor dry and the area uncluttered."
+        },
+        {
+          "id": "D",
+          "text": "Leave personal items out of reach to discourage movement."
+        },
+        {
+          "id": "E",
+          "text": "Ensure suitable non-slip footwear is available for mobilisation."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "rationale": "Universal precautions include a low locked bed, accessible call light and possessions, dry uncluttered environment, adequate lighting and safe footwear. Individualised measures are added according to assessed risks.",
+      "distractor_rationales": {
+        "D": "Items should be within safe reach to reduce unnecessary unassisted movement."
+      },
+      "sources": [
+        "SRC-OPENRN-SAFETY"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FU002-007",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Patient Safety",
+      "topic": "Fall risk and mobilisation",
+      "objective": "Respond to an unsteady patient attempting to mobilise without assistance.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient who has been assessed as a high fall risk begins to stand without assistance and appears unsteady. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tell the patient to continue independently to promote confidence."
+        },
+        {
+          "id": "B",
+          "text": "Stay with the patient, provide immediate safe assistance, and use the patient's individualised mobility plan."
+        },
+        {
+          "id": "C",
+          "text": "Leave to obtain a walking aid while the patient remains standing."
+        },
+        {
+          "id": "D",
+          "text": "Apply a restraint without assessment or authorisation."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The immediate priority is to prevent a fall while maintaining the patient's dignity and using the individualised mobility plan and appropriate assistance. Do not leave an unsteady patient unsupported or use restraints as a routine fall-prevention measure.",
+      "distractor_rationales": {
+        "A": "Encouraging independent movement despite observed instability creates avoidable risk.",
+        "C": "Leaving the patient unsupported increases risk.",
+        "D": "Restraints are not a routine substitute for assessment and least-restrictive fall prevention."
+      },
+      "sources": [
+        "SRC-OPENRN-SAFETY"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—immediate safety"
+    },
+    {
+      "id": "FU002-008",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Skin Integrity",
+      "topic": "Pressure injury stage 1",
+      "objective": "Recognise the defining feature of a stage 1 pressure injury.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "During a skin assessment, the nurse finds intact skin over the sacrum with a localised area of non-blanchable erythema. Which interpretation is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "This finding is consistent with a stage 1 pressure injury."
+        },
+        {
+          "id": "B",
+          "text": "This is automatically a stage 2 pressure injury."
+        },
+        {
+          "id": "C",
+          "text": "Intact skin rules out a pressure injury."
+        },
+        {
+          "id": "D",
+          "text": "The area should be massaged vigorously to restore circulation."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "A stage 1 pressure injury is characterised by intact skin with localised non-blanchable erythema. Skin tone can affect visual appearance, so assessment should include temperature, consistency, pain and comparison with surrounding tissue. Do not massage an area of suspected pressure damage.",
+      "distractor_rationales": {
+        "B": "Stage 2 involves partial-thickness skin loss with exposed dermis, not intact skin.",
+        "C": "Stage 1 pressure injury occurs with intact skin.",
+        "D": "Massaging tissue over a pressure injury can cause further damage."
+      },
+      "sources": [
+        "SRC-OPENRN-SKIN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FU002-009",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Skin Integrity",
+      "topic": "Pressure injury risk assessment",
+      "objective": "Identify components of a structured pressure injury risk assessment.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which factors are included in the Braden Scale domains used to assess pressure injury risk? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sensory perception"
+        },
+        {
+          "id": "B",
+          "text": "Moisture"
+        },
+        {
+          "id": "C",
+          "text": "Activity"
+        },
+        {
+          "id": "D",
+          "text": "Mobility"
+        },
+        {
+          "id": "E",
+          "text": "Nutrition"
+        },
+        {
+          "id": "F",
+          "text": "Friction and shear"
+        },
+        {
+          "id": "G",
+          "text": "Blood group"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "rationale": "The Braden Scale includes sensory perception, moisture, activity, mobility, nutrition, and friction/shear. It supports, but does not replace, comprehensive clinical assessment.",
+      "distractor_rationales": {
+        "G": "Blood group is not a Braden Scale domain."
+      },
+      "sources": [
+        "SRC-OPENRN-SKIN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Low"
+    },
+    {
+      "id": "FU002-010",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Skin Integrity",
+      "topic": "Pressure injury prevention planning",
+      "objective": "Choose individualised preventive care for a patient with limited mobility.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "matrix",
+      "stem": "A patient has limited mobility and requires assistance to reposition. Classify each proposed action as an appropriate prevention measure or an action that should be avoided.",
+      "rows": [
+        {
+          "action": "Assess skin and pressure injury risk according to policy and when condition changes",
+          "classification": "Appropriate prevention measure"
+        },
+        {
+          "action": "Develop an individualised repositioning plan",
+          "classification": "Appropriate prevention measure"
+        },
+        {
+          "action": "Keep skin clean and manage moisture",
+          "classification": "Appropriate prevention measure"
+        },
+        {
+          "action": "Massage persistent non-blanchable redness over a bony prominence",
+          "classification": "Avoid"
+        },
+        {
+          "action": "Use pressure-redistributing support surfaces as indicated by assessment and policy",
+          "classification": "Appropriate prevention measure"
+        }
+      ],
+      "answer_rows": [
+        [
+          "Assess skin and pressure injury risk according to policy and when condition changes",
+          "Appropriate prevention measure"
+        ],
+        [
+          "Develop an individualised repositioning plan",
+          "Appropriate prevention measure"
+        ],
+        [
+          "Keep skin clean and manage moisture",
+          "Appropriate prevention measure"
+        ],
+        [
+          "Massage persistent non-blanchable redness over a bony prominence",
+          "Avoid"
+        ],
+        [
+          "Use pressure-redistributing support surfaces as indicated by assessment and policy",
+          "Appropriate prevention measure"
+        ]
+      ],
+      "rationale": "Prevention is based on risk assessment, skin surveillance, moisture management, nutrition and an individualised repositioning/support-surface plan. Fixed repositioning intervals should not be applied without considering patient condition, support surface and local policy. Avoid massaging suspected pressure damage.",
+      "sources": [
+        "SRC-OPENRN-SKIN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FU002-011",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Comfort and Pain",
+      "topic": "Patient-reported pain",
+      "objective": "Prioritise the patient's self-report when assessing pain.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A patient rates their pain as 8 out of 10 but is smiling and talking with visitors. Which interpretation is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The patient is not in pain because they are smiling."
+        },
+        {
+          "id": "B",
+          "text": "The patient's self-report should be taken seriously and followed by a comprehensive pain assessment."
+        },
+        {
+          "id": "C",
+          "text": "Pain should be assessed only when vital signs are abnormal."
+        },
+        {
+          "id": "D",
+          "text": "The nurse should reduce the reported score based on observed behaviour."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Pain is subjective. A patient's self-report is the primary source when they can communicate. Facial expression and activity may provide additional cues but do not invalidate the report. A comprehensive assessment includes characteristics, timing, aggravating/relieving factors and functional impact.",
+      "distractor_rationales": {
+        "A": "Behaviour does not reliably rule out pain.",
+        "C": "Pain assessment is not dependent on abnormal vital signs.",
+        "D": "The nurse should not substitute their impression for the patient's report."
+      },
+      "sources": [
+        "SRC-OPENRN-PAIN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FU002-012",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Comfort and Pain",
+      "topic": "PQRSTU pain assessment",
+      "objective": "Use structured questions to clarify a pain complaint.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "matching",
+      "stem": "Match each PQRSTU element with the best example question.",
+      "pairs": [
+        {
+          "left": "Provocation/Palliation",
+          "right": "What makes the pain better or worse?"
+        },
+        {
+          "left": "Quality",
+          "right": "How would you describe the pain?"
+        },
+        {
+          "left": "Region/Radiation",
+          "right": "Where is the pain, and does it spread?"
+        },
+        {
+          "left": "Severity",
+          "right": "How severe is the pain on a suitable scale?"
+        },
+        {
+          "left": "Timing/Treatment",
+          "right": "When did it start, and what have you tried?"
+        },
+        {
+          "left": "Understanding",
+          "right": "What do you think may be causing it?"
+        }
+      ],
+      "answer_pairs": [
+        [
+          "Provocation/Palliation",
+          "What makes the pain better or worse?"
+        ],
+        [
+          "Quality",
+          "How would you describe the pain?"
+        ],
+        [
+          "Region/Radiation",
+          "Where is the pain, and does it spread?"
+        ],
+        [
+          "Severity",
+          "How severe is the pain on a suitable scale?"
+        ],
+        [
+          "Timing/Treatment",
+          "When did it start, and what have you tried?"
+        ],
+        [
+          "Understanding",
+          "What do you think may be causing it?"
+        ]
+      ],
+      "rationale": "PQRSTU provides a structured framework for obtaining a comprehensive pain history. The nurse should use open questions and clarify any inconsistencies.",
+      "sources": [
+        "SRC-OPENRN-PAIN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Low"
+    },
+    {
+      "id": "FU002-013",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Comfort and Pain",
+      "topic": "Reassessment after intervention",
+      "objective": "Evaluate the effect of a pain intervention using the patient's goal and function.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Evaluate outcomes"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient receives an authorised analgesic for pain. Which finding best evaluates whether the intervention met the patient's goal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The nurse documents that the medication was administered."
+        },
+        {
+          "id": "B",
+          "text": "The nurse reassesses pain at an appropriate time and asks whether the patient's agreed comfort-function goal has been met."
+        },
+        {
+          "id": "C",
+          "text": "The nurse assumes the medication worked because the patient is resting."
+        },
+        {
+          "id": "D",
+          "text": "The nurse waits until the next shift to ask about pain."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Evaluation requires reassessment after an appropriate interval, including the patient's reported pain and whether their individualised functional goal has been achieved. Documentation of administration alone does not establish effectiveness.",
+      "distractor_rationales": {
+        "A": "Administration is an intervention, not evidence of the response.",
+        "C": "Resting does not prove adequate pain relief.",
+        "D": "Delayed reassessment may miss inadequate relief or adverse effects."
+      },
+      "sources": [
+        "SRC-OPENRN-PAIN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FU002-014",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Oxygenation",
+      "topic": "Airway and breathing priorities",
+      "objective": "Prioritise assessment when a patient develops acute respiratory distress.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient suddenly becomes breathless, cannot complete full sentences and has visibly increased work of breathing. What is the nurse's priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Complete the routine medication reconciliation first."
+        },
+        {
+          "id": "B",
+          "text": "Immediately assess airway and breathing, call for urgent assistance and follow the emergency response pathway."
+        },
+        {
+          "id": "C",
+          "text": "Ask the patient to walk to improve ventilation."
+        },
+        {
+          "id": "D",
+          "text": "Wait for a routine oxygen saturation observation in 30 minutes."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Acute respiratory distress is an immediate threat. Assess airway and breathing, summon urgent help and initiate emergency measures within scope and local protocol. Do not delay for routine tasks or observations.",
+      "distractor_rationales": {
+        "A": "Routine administrative work must not delay response to respiratory compromise.",
+        "C": "Exertion may worsen distress.",
+        "D": "A delay is unsafe in a patient with visible respiratory distress."
+      },
+      "sources": [
+        "SRC-OPENRN-OXYGEN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—emergency"
+    },
+    {
+      "id": "FU002-015",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Oxygenation",
+      "topic": "Oxygen delivery and assessment",
+      "objective": "Recognise that oxygenation depends on multiple body systems.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which systems or components contribute directly to oxygen delivery to body tissues? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Patent airways and effective ventilation"
+        },
+        {
+          "id": "B",
+          "text": "Alveolar gas exchange"
+        },
+        {
+          "id": "C",
+          "text": "Adequate cardiac output and circulation"
+        },
+        {
+          "id": "D",
+          "text": "Sufficient haemoglobin to carry oxygen"
+        },
+        {
+          "id": "E",
+          "text": "Intact renal filtration as the only determinant"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": "Oxygen delivery requires air to reach alveoli, gas exchange, circulation to transport oxygen and haemoglobin to carry it. Renal function is important to health but is not the sole determinant of oxygen delivery.",
+      "distractor_rationales": {
+        "E": "Oxygen delivery is a multi-system process; renal filtration alone does not determine it."
+      },
+      "sources": [
+        "SRC-OPENRN-OXYGEN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Low"
+    },
+    {
+      "id": "FU002-016",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Oxygenation",
+      "topic": "Oxygenation deterioration cues",
+      "objective": "Identify cues that require prompt reassessment of respiratory status.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "A patient being treated for pneumonia becomes increasingly restless. Which additional findings would heighten concern for worsening oxygenation? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increasing work of breathing"
+        },
+        {
+          "id": "B",
+          "text": "New cyanosis"
+        },
+        {
+          "id": "C",
+          "text": "Falling oxygen saturation compared with the patient's baseline"
+        },
+        {
+          "id": "D",
+          "text": "Improved ability to speak in full sentences"
+        },
+        {
+          "id": "E",
+          "text": "New reduced level of consciousness"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "rationale": "Increasing work of breathing, cyanosis, falling oxygen saturation and altered consciousness are concerning cues that require prompt assessment and escalation. Restlessness can also be an early sign of hypoxia. Trends and the patient's baseline matter.",
+      "distractor_rationales": {
+        "D": "Improved speech tolerance is generally a reassuring trend, although it must be interpreted in context."
+      },
+      "sources": [
+        "SRC-OPENRN-OXYGEN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—deterioration"
+    },
+    {
+      "id": "FU002-017",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Infection Prevention",
+      "topic": "Unfolding case—recognise infection risk",
+      "objective": "Recognise infection transmission risk during a sequence of care.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "case_study_multiple_response",
+      "case_id": "FU002-CASE-01",
+      "case_sequence": 1,
+      "case_exhibit": "A nurse is caring for two patients in adjacent rooms. Patient A has a draining wound requiring a dressing change. Patient B is receiving routine care and has no known infection. The nurse plans to move from Patient A's wound care to measuring Patient B's blood pressure.",
+      "stem": "Which infection-prevention principles apply to this sequence? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use standard precautions for both patients."
+        },
+        {
+          "id": "B",
+          "text": "Perform hand hygiene after glove removal and before patient contact with Patient B."
+        },
+        {
+          "id": "C",
+          "text": "Change gloves between patients."
+        },
+        {
+          "id": "D",
+          "text": "The absence of a known infection in Patient B means hand hygiene is optional."
+        },
+        {
+          "id": "E",
+          "text": "Select PPE for Patient A according to anticipated exposure during wound care."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "rationale": "Standard precautions apply to every patient. Hand hygiene is required after glove removal and between patients, gloves must be changed between patients, and PPE is selected according to exposure risk. A patient without a known infection still receives standard precautions.",
+      "sources": [
+        "SRC-CDC-STANDARD",
+        "SRC-CDC-HAND",
+        "SRC-OPENRN-INFECTION"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FU002-018",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Infection Prevention",
+      "topic": "Unfolding case—analyse contamination risk",
+      "objective": "Identify the unsafe break in infection prevention during care.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "case_study_single_best_answer",
+      "case_id": "FU002-CASE-01",
+      "case_sequence": 2,
+      "stem": "During Patient A's dressing change, the nurse removes the soiled dressing with gloves, then uses the same gloves to handle clean supplies. Which issue should the nurse identify?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The gloves can be used throughout the procedure if they are not torn."
+        },
+        {
+          "id": "B",
+          "text": "Moving from a contaminated task to a clean task with the same gloves risks cross-contamination; gloves should be changed and hand hygiene performed as indicated."
+        },
+        {
+          "id": "C",
+          "text": "Only sterile gloves prevent cross-contamination."
+        },
+        {
+          "id": "D",
+          "text": "Hand hygiene is required only at the end of the shift."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Gloves can become contaminated during care. They should be changed when moving from a soiled body site or task to a clean task, with hand hygiene performed at the indicated moments. Gloves do not eliminate the need for hand hygiene.",
+      "sources": [
+        "SRC-CDC-HAND",
+        "SRC-OPENRN-INFECTION"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FU002-019",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Infection Prevention",
+      "topic": "Unfolding case—select safe actions",
+      "objective": "Choose actions that interrupt transmission between patients.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "case_study_ordered_response",
+      "case_id": "FU002-CASE-01",
+      "case_sequence": 3,
+      "stem": "After completing Patient A's dressing care, place the following actions in a safe sequence before beginning routine care for Patient B. Follow local workflow and hand hygiene policy.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Remove and discard used gloves and other disposable PPE safely."
+        },
+        {
+          "id": "B",
+          "text": "Perform hand hygiene."
+        },
+        {
+          "id": "C",
+          "text": "Prepare clean equipment and select any PPE needed for Patient B's care."
+        },
+        {
+          "id": "D",
+          "text": "Perform hand hygiene at the indicated point before patient contact or an aseptic task."
+        }
+      ],
+      "answer_order": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": "Remove contaminated PPE safely and perform hand hygiene. Prepare clean equipment and perform hand hygiene again at the indicated moment before patient contact or an aseptic task. Exact workflow can vary by task and facility policy; hand hygiene must occur at all required moments.",
+      "sources": [
+        "SRC-CDC-HAND",
+        "SRC-CDC-STANDARD"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FU002-020",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Infection Prevention",
+      "topic": "Unfolding case—evaluate infection prevention",
+      "objective": "Evaluate whether actions reduced cross-transmission risk.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Evaluate outcomes"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "case_study_matrix",
+      "case_id": "FU002-CASE-01",
+      "case_sequence": 4,
+      "stem": "Classify each action as consistent with standard precautions or inconsistent with standard precautions.",
+      "rows": [
+        {
+          "action": "Perform hand hygiene after removing gloves",
+          "classification": "Consistent"
+        },
+        {
+          "action": "Use the same gloves to care for two different patients",
+          "classification": "Inconsistent"
+        },
+        {
+          "action": "Select PPE based on anticipated exposure",
+          "classification": "Consistent"
+        },
+        {
+          "action": "Skip hand hygiene when the patient has no known infection",
+          "classification": "Inconsistent"
+        },
+        {
+          "action": "Clean and disinfect shared equipment between patients according to policy",
+          "classification": "Consistent"
+        }
+      ],
+      "answer_rows": [
+        [
+          "Perform hand hygiene after removing gloves",
+          "Consistent"
+        ],
+        [
+          "Use the same gloves to care for two different patients",
+          "Inconsistent"
+        ],
+        [
+          "Select PPE based on anticipated exposure",
+          "Consistent"
+        ],
+        [
+          "Skip hand hygiene when the patient has no known infection",
+          "Inconsistent"
+        ],
+        [
+          "Clean and disinfect shared equipment between patients according to policy",
+          "Consistent"
+        ]
+      ],
+      "rationale": "Standard precautions apply to all patients. Hand hygiene, appropriate PPE, safe equipment handling and changing gloves between patients reduce the risk of transmission.",
+      "sources": [
+        "SRC-CDC-STANDARD",
+        "SRC-CDC-HAND"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    }
+  ],
+  "batch_quality_checks": {
+    "item_count": 20,
+    "unique_item_ids": true,
+    "format_variety": [
+      "single_best_answer",
+      "multiple_response",
+      "cloze_dropdown",
+      "matrix",
+      "matching",
+      "case_study_multiple_response",
+      "case_study_single_best_answer",
+      "case_study_ordered_response"
+    ],
+    "anti_duplication": "Concept-level comparison performed against batch 001. This batch covers new fundamentals objectives; no deliberate reuse of the earlier fluid/electrolyte learning objectives.",
+    "source_check": "Each item is linked to the relevant authoritative chapter or CDC guidance; links and key claims checked on 2026-12-06.",
+    "calculation_checks": "No medication or infusion arithmetic included in this batch.",
+    "unresolved_checks": [
+      "Qualified human clinical reviewer approval",
+      "Automated schema validation in the application",
+      "Near-duplicate scan against all future batches",
+      "Final accessibility and interaction testing"
+    ],
+    "publication_status": "Not approved for publication; all items remain clinical-review-pending"
+  }
+}

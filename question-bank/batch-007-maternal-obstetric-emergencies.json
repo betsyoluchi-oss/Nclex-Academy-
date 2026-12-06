@@ -244,12 +244,9 @@
         "D",
         "E"
       ],
-      "rationale": [
-        "Wait for routine postnatal observations",
-        "Delay escalation until the next haemoglobin result"
-      ],
+      "rationale": "NICE immediate management includes calling for help, uterine massage, uterotonic drugs, IV fluids and continuous assessment. Specific roles and treatment sequence follow local protocol.",
       "sources": [
-        "NICE immediate management includes calling for help, uterine massage, uterotonic drugs, IV fluids and continuous assessment. Specific roles and treatment sequence follow local protocol."
+        "SRC-NICE-PPH"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -582,11 +579,9 @@
         "D",
         "E"
       ],
-      "rationale": [
-        "Assess only the fetal heart rate and omit maternal assessment"
-      ],
+      "rationale": "NICE recommends maternal clinical assessment, blood pressure monitoring, relevant blood tests and fetal assessment. Frequency depends on severity and clinical circumstances.",
       "sources": [
-        "NICE recommends maternal clinical assessment, blood pressure monitoring, relevant blood tests and fetal assessment. Frequency depends on severity and clinical circumstances."
+        "SRC-NICE-HTN"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -649,11 +644,9 @@
         "D",
         "E"
       ],
-      "rationale": [
-        "Mild tiredness after an interrupted night of sleep"
-      ],
+      "rationale": "CDC lists heavy bleeding, breathing difficulty, severe headache or visual changes, unilateral limb symptoms and thoughts of self-harm or harm to the baby among urgent maternal warning signs.",
       "sources": [
-        "CDC lists heavy bleeding, breathing difficulty, severe headache or visual changes, unilateral limb symptoms and thoughts of self-harm or harm to the baby among urgent maternal warning signs."
+        "SRC-CDC-MAT"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -789,9 +782,9 @@
         "C",
         "D"
       ],
-      "rationale": null,
+      "rationale": "The response starts with calling for help and activating the local emergency pathway, followed by immediate clinical measures and continuous reassessment. Team members may perform tasks in parallel.",
       "sources": [
-        "The response starts with calling for help and activating the local emergency pathway, followed by immediate clinical measures and continuous reassessment. Team members may perform tasks in parallel."
+        "SRC-NICE-PPH"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment",
@@ -905,11 +898,9 @@
         "D",
         "E"
       ],
-      "rationale": [
-        "Mild ankle swelling alone without other symptoms"
-      ],
+      "rationale": "NICE lists severe headache, visual symptoms, nausea or vomiting, epigastric pain, oliguria with severe hypertension and worsening laboratory results as concerning features.",
       "sources": [
-        "NICE lists severe headache, visual symptoms, nausea/vomiting, epigastric pain, oliguria with severe hypertension and worsening laboratory results as concerning features."
+        "SRC-NICE-HTN"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"

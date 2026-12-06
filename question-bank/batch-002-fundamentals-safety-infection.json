@@ -1,7 +1,7 @@
 {
   "bank_id": "NCLEXA-FU-002",
   "title": "Fundamentals — Infection Prevention, Safety, Oxygenation, Skin Integrity and Pain — Batch 002",
-  "version": 1,
+  "version": 2,
   "created_date": "2026-12-06",
   "content_scope": "Adult nursing fundamentals; standard precautions, hand hygiene, falls, pressure injury, pain assessment and oxygenation",
   "provenance": "All items are newly authored for NCLEX Academy. They are not copied from commercial question banks or recalled examination content.",
@@ -73,6 +73,15 @@
       "publisher": "Open Resources for Nursing",
       "accessed": "2026-12-06",
       "use": "Airway, breathing and circulation priorities; oxygenation assessment."
+    },
+    {
+      "source_id": "SRC-INT-GUIDELINE-PI-2026",
+      "title": "Prevention and Treatment of Pressure Ulcers/Injuries: International Guideline, Fourth Edition",
+      "url": "https://www.internationalguideline.com/the-international-guideline",
+      "publisher": "NPIAP / EPUAP / PPPIA",
+      "published": "2026",
+      "accessed": "2026-12-06",
+      "use": "Current international pressure-injury risk prevention, individualised repositioning and skin/tissue assessment, including assessment considerations for medium and dark skin tones."
     }
   ],
   "items": [
@@ -451,7 +460,7 @@
       "cognitive_level": "Understand",
       "difficulty": "Moderate",
       "format": "single_best_answer",
-      "stem": "During a skin assessment, the nurse finds intact skin over the sacrum with a localised area of non-blanchable erythema. Which interpretation is most appropriate?",
+      "stem": "During a skin assessment of a patient with light skin, the nurse finds intact skin over the sacrum with a localised area of non-blanchable erythema. Which interpretation is most appropriate?",
       "options": [
         {
           "id": "A",
@@ -473,14 +482,15 @@
       "answer": [
         "A"
       ],
-      "rationale": "A stage 1 pressure injury is characterised by intact skin with localised non-blanchable erythema. Skin tone can affect visual appearance, so assessment should include temperature, consistency, pain and comparison with surrounding tissue. Do not massage an area of suspected pressure damage.",
+      "rationale": "This finding is consistent with a Category/Stage 1 pressure injury: intact skin with localised non-blanchable redness, usually over a pressure point. In medium and dark skin tones, erythema may be difficult to see; do not rely on colour or blanching alone. Assess for changes in temperature, tissue consistency, focal oedema and localised pain, and compare with surrounding tissue. Do not massage suspected pressure damage.",
       "distractor_rationales": {
         "B": "Stage 2 involves partial-thickness skin loss with exposed dermis, not intact skin.",
         "C": "Stage 1 pressure injury occurs with intact skin.",
         "D": "Massaging tissue over a pressure injury can cause further damage."
       },
       "sources": [
-        "SRC-OPENRN-SKIN"
+        "SRC-OPENRN-SKIN",
+        "SRC-INT-GUIDELINE-PI-2026"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Moderate"
@@ -611,9 +621,10 @@
           "Appropriate prevention measure"
         ]
       ],
-      "rationale": "Prevention is based on risk assessment, skin surveillance, moisture management, nutrition and an individualised repositioning/support-surface plan. Fixed repositioning intervals should not be applied without considering patient condition, support surface and local policy. Avoid massaging suspected pressure damage.",
+      "rationale": "Pressure-injury prevention includes risk assessment, comprehensive skin and tissue surveillance, moisture management, nutrition, appropriate pressure-redistributing support surfaces and an individualised repositioning plan. The 2026 International Guideline advises individualising intervals according to mobility, ability to reposition, skin/tissue tolerance, clinical condition, comfort, sleep, goals of care and the support surface. Two- or three-hour intervals may be considered for many at-risk individuals when an appropriate pressure-redistributing surface is used, but this is not a universal schedule. Avoid massaging suspected pressure damage.",
       "sources": [
-        "SRC-OPENRN-SKIN"
+        "SRC-OPENRN-SKIN",
+        "SRC-INT-GUIDELINE-PI-2026"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Moderate"

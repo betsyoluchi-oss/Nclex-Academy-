@@ -104,6 +104,10 @@
       "stem": "A patient reports new central chest pressure, nausea and diaphoresis. Which action is a priority in the initial assessment?",
       "options": [
         {
+          "id": "A",
+          "text": "Obtain and arrange interpretation of a 12-lead ECG promptly, aiming for completion within 10 minutes of presentation."
+        },
+        {
           "id": "B",
           "text": "Obtain a chest radiograph before performing any cardiac assessment."
         },
@@ -145,6 +149,10 @@
       "stem": "A patient has ongoing chest discomfort but the first 12-lead ECG is nondiagnostic. Which interpretation is safest?",
       "options": [
         {
+          "id": "A",
+          "text": "A nondiagnostic initial ECG does not exclude acute coronary syndrome; reassessment and serial ECGs may be required."
+        },
+        {
           "id": "B",
           "text": "Repeat the ECG if symptoms persist or change, while continuing clinical reassessment."
         },
@@ -185,6 +193,10 @@
       "format": "single_best_answer",
       "stem": "A patient with suspected myocardial infarction has a first troponin result within the laboratory reference range shortly after symptom onset. What should the nurse understand?",
       "options": [
+        {
+          "id": "A",
+          "text": "A single early result may be nondiagnostic; interpret it within the clinical pathway and prescribed serial testing."
+        },
         {
           "id": "B",
           "text": "A single early normal troponin result excludes myocardial injury."
@@ -288,6 +300,10 @@
       "stem": "A patient has an ECG interpreted by the treating team as showing STEMI. The troponin result is not yet available. Which principle is correct?",
       "options": [
         {
+          "id": "A",
+          "text": "Do not delay the reperfusion pathway solely to await the troponin result."
+        },
+        {
           "id": "B",
           "text": "Wait for troponin confirmation before activating the STEMI pathway."
         },
@@ -385,6 +401,10 @@
       "stem": "A patient with heart failure is suddenly severely breathless, cannot speak in full sentences and has falling oxygen saturation. What is the priority?",
       "options": [
         {
+          "id": "A",
+          "text": "Urgently assess airway and breathing, summon appropriate emergency support and initiate actions within the local deterioration pathway."
+        },
+        {
           "id": "B",
           "text": "Encourage the patient to walk to improve ventilation."
         },
@@ -425,6 +445,10 @@
       "format": "single_best_answer",
       "stem": "Why is a consistent daily weight useful for a patient with heart failure?",
       "options": [
+        {
+          "id": "A",
+          "text": "A trend can help identify fluid retention when measured consistently under comparable conditions."
+        },
         {
           "id": "B",
           "text": "Measure weight at varying times and on different scales to capture daily variation."
@@ -467,6 +491,10 @@
       "stem": "A patient suddenly develops facial droop, unilateral arm weakness and slurred speech. What is the priority response?",
       "options": [
         {
+          "id": "A",
+          "text": "Activate the emergency stroke response immediately and establish the time the patient was last known well."
+        },
+        {
           "id": "B",
           "text": "Arrange a routine neurological review later in the shift if symptoms persist."
         },
@@ -508,6 +536,10 @@
       "format": "single_best_answer",
       "stem": "A patient's unilateral weakness and speech difficulty resolve after several minutes. What should the nurse advise?",
       "options": [
+        {
+          "id": "A",
+          "text": "The patient still requires immediate emergency assessment because transient symptoms may represent a TIA."
+        },
         {
           "id": "B",
           "text": "Arrange a routine appointment because the neurological symptoms have resolved."
@@ -612,6 +644,10 @@
       "stem": "A patient is found with new neurological deficits. Which time-related information should the nurse establish and communicate?",
       "options": [
         {
+          "id": "A",
+          "text": "The last time the patient was known to be at their neurological baseline."
+        },
+        {
           "id": "B",
           "text": "The time the patient was discovered, even if they were last seen well earlier."
         },
@@ -681,6 +717,10 @@
       "format": "single_best_answer",
       "stem": "A patient on cardiac monitoring reports palpitations and becomes dizzy. The monitor displays a new rapid rhythm. What should the nurse do first?",
       "options": [
+        {
+          "id": "A",
+          "text": "Assess the patient immediately, including responsiveness, pulse and haemodynamic status, while activating help according to local protocol."
+        },
         {
           "id": "B",
           "text": "Check the monitor leads and waveform while another team member assesses the symptomatic patient."
@@ -789,6 +829,10 @@
       "stem": "A patient with a history of hypertension reports sudden severe chest pain and breathlessness. Which response is most appropriate?",
       "options": [
         {
+          "id": "A",
+          "text": "Treat the new symptoms as a potential acute emergency and arrange immediate assessment rather than attributing them to chronic hypertension."
+        },
+        {
           "id": "B",
           "text": "Repeat the blood pressure after a period of quiet rest and defer further action if it falls."
         },
@@ -885,6 +929,10 @@
       "format": "single_best_answer",
       "stem": "Which statement about cardiac troponin is most accurate?",
       "options": [
+        {
+          "id": "A",
+          "text": "An elevated troponin indicates myocardial injury, but the cause must be determined using the clinical context and other findings."
+        },
         {
           "id": "B",
           "text": "An elevated troponin by itself confirms a type 1 myocardial infarction in every clinical setting."

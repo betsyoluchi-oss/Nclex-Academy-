@@ -6,9 +6,10 @@
 |---|---|---:|---|
 | NCLEXA-FE-001 | Fluid, electrolyte and acid–base foundations | 20 | Source checked; clinical review pending |
 | NCLEXA-FU-002 | Infection prevention, safety, oxygenation, skin integrity and pain | 20 | Source checked; clinical review pending |
-| **Total authored** | | **40** | **0 clinically approved** |
+| NCLEXA-PH-003 | Pharmacology and medication safety | 20 | Source checked; clinical review pending |
+| **Total authored** | | **60** | **0 clinically approved** |
 
-The 40-item count is an inventory of original draft questions. It is not a claim that 40 questions have completed qualified human clinical review or are ready for publication.
+The 60-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
 
 ## Content safeguards
 
@@ -22,18 +23,26 @@ The 40-item count is an inventory of original draft questions. It is not a claim
 
 ## Format coverage
 
-Current batches include single-best-answer, multiple-response, numeric fill-in, cloze/drop-down, matching, ordered-response, matrix/grid and linked case-study items. These are a mix of NCLEX-style formats and supplementary learning activities; not every format is an official NCLEX item type.
+Current batches include single-best-answer, multiple-response, numeric fill-in, cloze/drop-down, matching, ordered-response, matrix/grid and linked case-study items. This includes NCLEX-style formats and supplementary learning activities; not every format is an official NCLEX item type.
+
+## Application
+
+The question bank is available in the app's **Question bank** tab. Learners can choose a 10-, 20- or full-bank practice set, submit responses, read rationales and open the linked references. Practice results are stored locally in the current browser only.
 
 ## File structure
 
 - `index.json` — manifest loaded by the app.
 - `batch-001-fluid-electrolytes.json` — first content batch.
 - `batch-002-fundamentals-safety-infection.json` — second content batch.
+- `batch-003-medication-safety.json` — third content batch.
+- `../question-bank.js` — app-side rendering and scoring engine.
 
-## Next steps
+## Development target and next steps
 
-1. Qualified human clinical review and correction log.
-2. Automated schema and near-duplicate checks.
-3. Application rendering and interaction testing for each item format.
-4. Expand coverage across the full 2026 NCSBN RN Test Plan.
+The minimum development target is **4,000 original questions**, with scope to grow beyond that. This is a target, not the current bank size.
+
+1. Continue writing balanced batches across all 2026 NCSBN RN Test Plan categories.
+2. Qualified human clinical review and a correction log.
+3. Automated schema, answer-key and near-duplicate checks.
+4. Browser testing for every item format and accessibility.
 5. Build baseline, course-level and four-weekly assessments only when enough distinct reviewed items exist for meaningful alternate forms.

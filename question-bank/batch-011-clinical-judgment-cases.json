@@ -671,11 +671,6 @@
           "text": "Proceed with Client B's blood-pressure measurement using the prepared cuff."
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C"
-      ],
       "rationale": "Remove contaminated gloves and perform hand hygiene before moving to the next client. Ensure the cuff is patient-dedicated or appropriately cleaned and disinfected before use. Then proceed with the measurement.",
       "distractor_rationales": {},
       "sources": [
@@ -685,7 +680,12 @@
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Moderate",
-      "provenance": "Original NCLEX Academy item"
+      "provenance": "Original NCLEX Academy item",
+      "answer_order": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "FU011-006",

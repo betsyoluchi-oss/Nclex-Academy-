@@ -1,11 +1,11 @@
 {
   "bank_id": "NCLEXA-MS-005",
   "title": "Medical-Surgical Nursing — Cardiovascular and Cerebrovascular Care — Batch 005",
-  "version": 1,
+  "version": 2,
   "created_date": "2026-12-06",
   "content_scope": "Acute coronary syndrome, heart failure, stroke recognition, cardiac assessment, peripheral ischaemia, anticoagulant safety and clinical judgement",
   "provenance": "Original questions written for NCLEX Academy; not copied from commercial question banks or recalled examination content.",
-  "status_note": "Source-checked draft. Qualified human clinical review is required before approval or publication.",
+  "status_note": "Source-checked draft using US ACC/AHA/CDC guidance and US National Library of Medicine patient-safety information. No Nigeria-specific acute cardiovascular protocol is asserted; use current Nigerian facility pathways and NMCN professional requirements. Qualified human clinical review is required.",
   "source_registry": [
     {
       "source_id": "SRC-ACS-2025",
@@ -17,12 +17,13 @@
       "use": "Initial suspected ACS assessment, ECG timing, serial ECGs and troponin interpretation."
     },
     {
-      "source_id": "SRC-NHS-STROKE",
-      "title": "NHS: Symptoms of a stroke",
-      "url": "https://www.nhs.uk/conditions/stroke/symptoms/",
-      "publisher": "NHS",
+      "source_id": "SRC-AHA-STROKE-2026",
+      "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+      "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513",
+      "publisher": "American Heart Association / American Stroke Association",
+      "published": "2026-01-26",
       "accessed": "2026-12-06",
-      "use": "FAST signs and emergency response, including transient symptoms."
+      "use": "Current US early acute ischaemic stroke assessment and management; the item bank uses it for urgent recognition and time-sensitive team escalation, not independent treatment decisions."
     },
     {
       "source_id": "SRC-CDC-STROKE",
@@ -33,20 +34,22 @@
       "use": "Sudden stroke symptoms and the importance of recording symptom onset."
     },
     {
-      "source_id": "SRC-RCUK-ABCDE",
-      "title": "The ABCDE Approach",
-      "url": "https://www.resus.org.uk/library/abcde-approach",
-      "publisher": "Resuscitation Council UK",
+      "source_id": "SRC-AHA-ADULT-ALS-2025",
+      "title": "2025 AHA Guidelines: Adult Advanced Life Support",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+      "publisher": "American Heart Association",
+      "published": "2025-10",
       "accessed": "2026-12-06",
-      "use": "Structured assessment and escalation for acute deterioration."
+      "use": "Adult cardiac arrest, respiratory arrest and life-threatening cardiovascular emergencies."
     },
     {
-      "source_id": "SRC-HF",
-      "title": "Heart failure: diagnosis and management (NG106)",
-      "url": "https://www.nice.org.uk/guidance/ng106",
-      "publisher": "NICE",
+      "source_id": "SRC-HF-AHA-2022",
+      "title": "2022 ACC/AHA/HFSA Guideline for the Management of Heart Failure",
+      "url": "https://hfsa.org/hfguidelines2022",
+      "publisher": "American College of Cardiology, American Heart Association and Heart Failure Society of America",
+      "published": "2022-04-01",
       "accessed": "2026-12-06",
-      "use": "Heart failure monitoring and recognition of worsening symptoms; apply individualised plans."
+      "use": "US heart failure diagnosis, treatment and ongoing management."
     },
     {
       "source_id": "SRC-OPENRN-VITALS",
@@ -65,12 +68,20 @@
       "use": "Clinical features of acute limb ischaemia."
     },
     {
-      "source_id": "SRC-NHS-ANTICOAG",
-      "title": "NHS: Anticoagulant medicines",
-      "url": "https://www.nhs.uk/conditions/anticoagulants/",
-      "publisher": "NHS",
+      "source_id": "SRC-MEDLINEPLUS-ANTICOAG",
+      "title": "Blood Thinners",
+      "url": "https://medlineplus.gov/bloodthinners.html",
+      "publisher": "US National Library of Medicine",
       "accessed": "2026-12-06",
-      "use": "Bleeding risk and safety advice for anticoagulant medicines."
+      "use": "Patient safety, interactions and warning signs of serious bleeding with anticoagulants and antiplatelet medicines."
+    },
+    {
+      "source_id": "SRC-NMCN-CODE",
+      "title": "Code of Professional Conduct",
+      "url": "https://nmcn.gov.ng/codec.html",
+      "publisher": "Nursing and Midwifery Council of Nigeria",
+      "accessed": "2026-12-06",
+      "use": "Nigerian professional accountability and escalation context; clinical management follows local facility protocols."
     }
   ],
   "items": [
@@ -366,7 +377,7 @@
       ],
       "rationale": "These findings can indicate worsening fluid congestion and require assessment of respiratory status, perfusion and overall clinical condition.",
       "sources": [
-        "SRC-HF"
+        "SRC-HF-AHA-2022"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -411,7 +422,7 @@
       ],
       "rationale": "Acute respiratory compromise is immediately life-threatening. Use a structured ABCDE assessment and escalate without delay.",
       "sources": [
-        "SRC-RCUK-ABCDE"
+        "SRC-AHA-ADULT-ALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -456,7 +467,7 @@
       ],
       "rationale": "Weight trends can contribute to monitoring fluid status. Interpret alongside symptoms, examination and the individual care plan; do not use one isolated value alone.",
       "sources": [
-        "SRC-HF"
+        "SRC-HF-AHA-2022"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -501,7 +512,8 @@
       ],
       "rationale": "Sudden facial weakness, arm weakness and speech disturbance are stroke warning signs. Time information is important for urgent assessment and treatment decisions.",
       "sources": [
-        "SRC-NHS-STROKE"
+        "SRC-AHA-STROKE-2026",
+        "SRC-CDC-STROKE"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -546,7 +558,8 @@
       ],
       "rationale": "Symptoms that resolve can still indicate a transient ischaemic attack and require urgent medical evaluation.",
       "sources": [
-        "SRC-NHS-STROKE"
+        "SRC-AHA-STROKE-2026",
+        "SRC-CDC-STROKE"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -726,7 +739,7 @@
       ],
       "rationale": "Treat the patient, not just the monitor. A new rhythm with symptoms may represent instability and requires immediate assessment and escalation.",
       "sources": [
-        "SRC-RCUK-ABCDE"
+        "SRC-AHA-ADULT-ALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -837,7 +850,7 @@
       ],
       "rationale": "A history of hypertension must not distract from acute symptoms that may indicate a time-critical cardiovascular or respiratory emergency.",
       "sources": [
-        "SRC-RCUK-ABCDE"
+        "SRC-AHA-ADULT-ALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -893,7 +906,7 @@
       ],
       "rationale": "These may indicate significant bleeding. Escalate promptly and follow the local anticoagulant safety pathway.",
       "sources": [
-        "SRC-NHS-ANTICOAG"
+        "SRC-MEDLINEPLUS-ANTICOAG"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -1030,7 +1043,8 @@
       ],
       "rationale": "Stroke symptoms and clinical status can evolve. Maintain close observation and escalate changes; follow local stroke pathway instructions.",
       "sources": [
-        "SRC-NHS-STROKE"
+        "SRC-AHA-STROKE-2026",
+        "SRC-CDC-STROKE"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"

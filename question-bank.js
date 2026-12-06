@@ -5,7 +5,7 @@ let items=[],sources={},submitted=false;
 const state={shown:[]};
 function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=String(text);return n}
 function field(parent,id,key){const n=el("select");n.id="bank-"+id+"-"+key;n.dataset.item=id;n.dataset.key=key;const first=el("option","","Choose…");first.value="";n.appendChild(first);n.addEventListener("change",()=>{submitted=false;$("bankResult").replaceChildren()});parent.appendChild(n);return n}
-function fieldLabel(parent,input,text){const n=el("label","bank-field-label",text);n.htmlFor=input.id;parent.appendChild(n)}
+function fieldLabel(parent,input,text){const n=el("label","bank-field-label",text);n.htmlFor=input.id;parent.insertBefore(n,input)}
 function label(parent,input,text){const n=el("label","bank-option");n.append(input,document.createTextNode(" "+text));parent.appendChild(n)}
 function render(q,index,cases){
  const card=el("article","question bank-question");card.dataset.question=q.id;

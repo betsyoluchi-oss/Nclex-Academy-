@@ -64,19 +64,19 @@
       "options": [
         {
           "id": "A",
-          "text": "The patient is hypoglycaemic and needs prompt treatment using the local protocol."
+          "text": "The patient has hypoglycaemia and needs prompt treatment under the protocol."
         },
         {
           "id": "B",
-          "text": "Delay assessment until the next routine review."
+          "text": "The result is within the usual adult target range and needs no action."
         },
         {
           "id": "C",
-          "text": "Assume the finding is expected and requires no action."
+          "text": "The symptoms are more consistent with hyperglycaemia; administer the usual correction insulin."
         },
         {
           "id": "D",
-          "text": "Change treatment independently without checking the prescription or protocol."
+          "text": "Repeat the test at the next routine observation before taking any action."
         }
       ],
       "answer": [
@@ -109,19 +109,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Give fast-acting glucose or carbohydrate according to the local hypoglycaemia protocol, then recheck glucose after the protocol interval."
+          "text": "Give fast-acting glucose or carbohydrate, then recheck blood glucose after 15 minutes."
         },
         {
           "id": "B",
-          "text": "Delay assessment until the next routine review."
+          "text": "Give a high-fat snack as the initial treatment because it raises glucose most rapidly."
         },
         {
           "id": "C",
-          "text": "Assume the finding is expected and requires no action."
+          "text": "Give the patient's usual rapid-acting insulin to prevent rebound hyperglycaemia."
         },
         {
           "id": "D",
-          "text": "Change treatment independently without checking the prescription or protocol."
+          "text": "Withhold all carbohydrate and repeat the glucose measurement in one hour."
         }
       ],
       "answer": [
@@ -154,19 +154,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Giving food, drink or oral glucose gel by mouth."
+          "text": "Give food, drink or oral glucose gel by mouth."
         },
         {
           "id": "B",
-          "text": "Delay assessment until the next routine review."
+          "text": "Activate emergency assistance and assess airway, breathing and circulation."
         },
         {
           "id": "C",
-          "text": "Assume the finding is expected and requires no action."
+          "text": "Use the prescribed emergency glucagon or IV glucose pathway as appropriate to the setting."
         },
         {
           "id": "D",
-          "text": "Change treatment independently without checking the prescription or protocol."
+          "text": "Protect the patient from injury and position safely while help arrives."
         }
       ],
       "answer": [
@@ -199,19 +199,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Recheck blood glucose at the interval specified by the protocol and continue assessment for recurrence."
+          "text": "Recheck blood glucose after the treatment interval and continue monitoring for recurrence."
         },
         {
           "id": "B",
-          "text": "Delay assessment until the next routine review."
+          "text": "Stop monitoring because symptom relief confirms that glucose is normal."
         },
         {
           "id": "C",
-          "text": "Assume the finding is expected and requires no action."
+          "text": "Administer the next scheduled insulin dose immediately without reviewing timing or intake."
         },
         {
           "id": "D",
-          "text": "Change treatment independently without checking the prescription or protocol."
+          "text": "Wait until the next meal before checking whether hypoglycaemia has resolved."
         }
       ],
       "answer": [
@@ -248,15 +248,15 @@
         },
         {
           "id": "B",
-          "text": "Delay assessment until the next routine review."
+          "text": "Hyperglycaemic hyperosmolar state without ketosis."
         },
         {
           "id": "C",
-          "text": "Assume the finding is expected and requires no action."
+          "text": "Isolated hypoglycaemia."
         },
         {
           "id": "D",
-          "text": "Change treatment independently without checking the prescription or protocol."
+          "text": "Uncomplicated gastroenteritis without metabolic disturbance."
         }
       ],
       "answer": [
@@ -264,7 +264,7 @@
       ],
       "rationale": "DKA may present with nausea, vomiting, abdominal pain, dehydration and Kussmaul-type respiration. It is a medical emergency requiring urgent assessment.",
       "sources": [
-        "SRC-ADA-2026-HYPO"
+        "SRC-ADA-2026-HOSP"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -289,19 +289,19 @@
       "options": [
         {
           "id": "A",
-          "text": "DKA can occur without marked hyperglycaemia; the patient requires urgent clinical assessment."
+          "text": "DKA can occur without marked hyperglycaemia; arrange urgent clinical assessment."
         },
         {
           "id": "B",
-          "text": "Delay assessment until the next routine review."
+          "text": "DKA is excluded whenever the glucose is below 14 mmol/L."
         },
         {
           "id": "C",
-          "text": "Assume the finding is expected and requires no action."
+          "text": "Raised ketones are expected with SGLT2 inhibitors and do not require assessment."
         },
         {
           "id": "D",
-          "text": "Change treatment independently without checking the prescription or protocol."
+          "text": "Stop the SGLT2 inhibitor and manage the patient at home without clinical review."
         }
       ],
       "answer": [
@@ -334,19 +334,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Frequent assessment of glucose, ketones, electrolytes, acid–base status, fluid balance and clinical condition as directed by the treatment protocol."
+          "text": "Monitor glucose, ketones, electrolytes (especially potassium), acid–base status, fluid balance and clinical condition according to the treatment protocol."
         },
         {
           "id": "B",
-          "text": "Delay assessment until the next routine review."
+          "text": "Monitor capillary glucose alone; electrolyte results are not relevant once insulin has started."
         },
         {
           "id": "C",
-          "text": "Assume the finding is expected and requires no action."
+          "text": "Stop monitoring ketones as soon as glucose begins to fall, regardless of acidosis."
         },
         {
           "id": "D",
-          "text": "Change treatment independently without checking the prescription or protocol."
+          "text": "Restrict reassessment to routine observations because IV insulin acts predictably."
         }
       ],
       "answer": [
@@ -379,19 +379,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Explain that basal insulin should not be stopped without individual clinical advice and arrange prompt diabetes-team guidance."
+          "text": "Explain that basal insulin should not be stopped without individual clinical advice, and arrange prompt diabetes-team guidance."
         },
         {
           "id": "B",
-          "text": "Delay assessment until the next routine review."
+          "text": "Advise stopping both basal and mealtime insulin until normal eating resumes."
         },
         {
           "id": "C",
-          "text": "Assume the finding is expected and requires no action."
+          "text": "Recommend doubling the next basal insulin dose to compensate for the missed doses."
         },
         {
           "id": "D",
-          "text": "Change treatment independently without checking the prescription or protocol."
+          "text": "Advise replacing insulin with oral fluids alone until vomiting resolves."
         }
       ],
       "answer": [
@@ -428,15 +428,15 @@
         },
         {
           "id": "B",
-          "text": "Delay assessment until the next routine review."
+          "text": "Diabetic ketoacidosis is excluded because the patient has type 2 diabetes."
         },
         {
           "id": "C",
-          "text": "Assume the finding is expected and requires no action."
+          "text": "An uncomplicated urinary tract infection without metabolic disturbance."
         },
         {
           "id": "D",
-          "text": "Change treatment independently without checking the prescription or protocol."
+          "text": "An expected age-related change in thirst and cognition."
         }
       ],
       "answer": [
@@ -469,19 +469,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Pause and verify the timing and administration plan against the prescription, meal status and local insulin policy before giving the dose."
+          "text": "Pause and verify the prescribed timing and administration plan against meal status and local insulin policy before giving the dose."
         },
         {
           "id": "B",
-          "text": "Delay assessment until the next routine review."
+          "text": "Administer the dose immediately because rapid-acting insulin must always precede the meal by a fixed interval."
         },
         {
           "id": "C",
-          "text": "Assume the finding is expected and requires no action."
+          "text": "Substitute an equivalent dose of long-acting insulin without contacting the prescriber."
         },
         {
           "id": "D",
-          "text": "Change treatment independently without checking the prescription or protocol."
+          "text": "Omit the dose permanently and do not document or communicate the delay."
         }
       ],
       "answer": [
@@ -514,19 +514,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Withhold the dose until the discrepancy is resolved through the appropriate medication-safety process."
+          "text": "Withhold the dose until the product and prescription discrepancy is resolved through the medication-safety process."
         },
         {
           "id": "B",
-          "text": "Delay assessment until the next routine review."
+          "text": "Administer the insulin because the pen colour is similar to the prescribed product."
         },
         {
           "id": "C",
-          "text": "Assume the finding is expected and requires no action."
+          "text": "Ask the patient to identify the pen and administer it without checking the record."
         },
         {
           "id": "D",
-          "text": "Change treatment independently without checking the prescription or protocol."
+          "text": "Estimate which insulin was intended from the dose written on the chart."
         }
       ],
       "answer": [
@@ -563,15 +563,15 @@
         },
         {
           "id": "B",
-          "text": "Delay assessment until the next routine review."
+          "text": "Advise soaking the foot in hot water to soften the blister."
         },
         {
           "id": "C",
-          "text": "Assume the finding is expected and requires no action."
+          "text": "Recommend cutting away the blister roof and applying an over-the-counter corn treatment."
         },
         {
           "id": "D",
-          "text": "Change treatment independently without checking the prescription or protocol."
+          "text": "Reassure the patient that reduced sensation means the blister is unlikely to cause harm."
         }
       ],
       "answer": [
@@ -608,15 +608,15 @@
         },
         {
           "id": "B",
-          "text": "Delay assessment until the next routine review."
+          "text": "Assess only the temperature because glucose values are unaffected by acute illness."
         },
         {
           "id": "C",
-          "text": "Assume the finding is expected and requires no action."
+          "text": "Withhold all fluids until the patient has a normal glucose reading."
         },
         {
           "id": "D",
-          "text": "Change treatment independently without checking the prescription or protocol."
+          "text": "Delay assessment of vomiting unless the patient develops a foot lesion."
         }
       ],
       "answer": [
@@ -624,7 +624,8 @@
       ],
       "rationale": "Intercurrent illness can precipitate both hypo- and hyperglycaemia and hyperglycaemic crisis. Assess the whole patient and follow an individual sick-day and escalation plan.",
       "sources": [
-        "SRC-ADA-2026-HYPO"
+        "SRC-ADA-2026-HYPO",
+        "SRC-ADA-2026-HOSP"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -863,7 +864,8 @@
       ],
       "rationale": "The ADA identifies inability to tolerate oral hydration, ongoing emesis, altered mental status and worsening illness as reasons for immediate medical attention in people at risk of DKA.",
       "sources": [
-        "SRC-ADA-2026-HYPO"
+        "SRC-ADA-2026-HYPO",
+        "SRC-ADA-2026-HOSP"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -893,7 +895,7 @@
         "D",
         "E"
       ],
-      "rationale": "Treat promptly with fast-acting glucose, reassess after the protocol interval, repeat if needed and plan to prevent recurrence. Exact timing and follow-on food should follow the applicable local protocol and patient plan.",
+      "rationale": "For a conscious person who can swallow safely, give fast-acting glucose or carbohydrate, wait 15 minutes, recheck blood glucose and symptoms, and repeat treatment if hypoglycaemia persists. Once corrected, consider longer-acting carbohydrate or the next meal when appropriate to the person's plan. The ADA 2026 Standards specify the 15-minute reassessment interval.",
       "sources": [
         "SRC-ADA-2026-HYPO"
       ],
@@ -906,7 +908,7 @@
         },
         {
           "id": "B",
-          "text": "Wait the protocol-specified interval (commonly 10–15 minutes)."
+          "text": "Wait 15 minutes after the initial carbohydrate treatment."
         },
         {
           "id": "C",

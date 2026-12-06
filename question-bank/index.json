@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 1,
+  "version": 2,
   "last_updated": "2026-12-06",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -17,6 +17,13 @@
       "title": "Fundamentals: Infection Prevention, Safety, Oxygenation, Skin Integrity and Pain",
       "item_count": 20,
       "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-PH-003",
+      "path": "./question-bank/batch-003-medication-safety.json",
+      "title": "Pharmacology: Medication Safety and Administration",
+      "item_count": 20,
+      "review_status": "Planned"
     }
   ],
   "actual_item_count": 40,

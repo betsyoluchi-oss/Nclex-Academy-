@@ -64,3 +64,15 @@ A new file, `batch-011-clinical-judgment-cases.json`, now contains three new six
 Each case contains one item for each NCSBN function in the specified order. The batch has been added to the manifest and review register; all 18 records are `not_approved`, with source verification and human clinical/educational review pending. The new questions do not replace the older incomplete linked sets, which remain labelled as practice sets.
 
 Static validation performed on the new batch: 18 unique IDs; six items per case; six distinct functions in sequence; supported renderer formats; answer keys refer to available options; ordered-response key uses the engine's `answer_order` field; all source IDs resolve within the batch registry; manifest and review-register counts agree at 218 total items. This does not constitute browser, accessibility or clinical validation.
+
+
+## Clinical-content audit refinements — 6 December 2026
+
+A source-led review of Batch 011 identified and corrected four issues before wider testing:
+
+1. `FE011-006` now presents actual follow-up observations (symptom improvement, urine-output trend, vital signs and absence of new respiratory congestion cues) and asks the learner to compare observed outcomes with the expected response. This more directly tests the NCSBN evaluate-outcomes function.
+2. `FU011-001` now explicitly states that gloves that contacted wound drainage handled the outer surface of the shared cuff. The transmission route is therefore present in the initial exhibit rather than appearing for the first time in item 2.
+3. `FU011-002` now tests the correct interpretation of a noncritical device that contacts intact skin: shared blood-pressure cuffs still require cleaning and disinfection before reuse, in line with CDC recommendations and manufacturer instructions.
+4. `PH011-003` now prioritises the documented current hypoglycaemia, while recognising the added risk from administering rapid-acting insulin before the low glucose is addressed and the ambiguous order is clarified.
+
+These are editorial/source-alignment corrections, not human clinical approval. All 18 items remain `not_approved`.

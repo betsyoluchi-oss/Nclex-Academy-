@@ -115,6 +115,14 @@ The platform should explain US terminology and practice expectations clearly, wi
 
 Use globally understandable clinical language and explain US-specific terms (for example, common role titles and care-setting terminology) when introduced.
 
+## 5A. Jurisdictional clinical standards: United States and Nigeria
+
+- **US / NCLEX is the primary examination frame.** Use the current NCSBN RN Test Plan for examination structure and clinical-judgment alignment, and current US federal or professional guidance for US clinical decisions.
+- **Nigeria is a distinct practice context.** Use verified Federal Ministry of Health and Social Welfare policies, NMCN professional requirements, NCDC/PHE guidance and Nigerian facility protocols where available. Do not infer a detailed clinical treatment standard from a broad policy document.
+- **International references such as WHO/IMCI must be labelled accurately.** They may be relevant to Nigerian child-health programmes where adopted, but are not automatically a national Nigerian hospital protocol or a US NCLEX rule.
+- **Do not use UK guidance as the primary standard for this academy.** Earlier question-bank batches 001–008 require a separate audit to identify and replace UK-specific clinical thresholds and pathways. Batches 009 and 010 have been revised to the US/Nigeria framework but still require human clinical review.
+- Where a current Nigerian condition-specific guideline cannot be verified, state that limitation and use a clearly labelled global or US source for the relevant educational point; never imply that it is Nigerian policy.
+
 ## 6. Source and safety standard
 
 Use current primary guidance first: NCSBN/NCLEX for examination structure; relevant US federal agencies and professional organisations for US clinical recommendations; and NMCN or Nigerian public-health authorities for Nigerian-specific standards. Textbooks can support foundational teaching but must be edition-checked before citing. Record the source date and review changeable guidance periodically.

@@ -49,6 +49,7 @@ ul{padding-left:21px}
 input,select{font:inherit;padding:10px;border:1px solid #cbd6ce;border-radius:10px;max-width:100%}
 .timer{font-variant-numeric:tabular-nums;font-size:30px;font-weight:750;color:var(--green)}
 .notice{background:#f8f3e8;border-left:3px solid var(--gold);padding:12px;border-radius:8px;font-size:13px}
+.course-month{margin:18px 0}.course-month h3{border-bottom:1px solid #e5e8e2;padding-bottom:8px}.course-item{border:1px solid #e5e8e2;border-radius:12px;padding:12px;margin:9px 0}.course-item summary{cursor:pointer;color:var(--green);font-weight:700}.course-item ul{margin-bottom:4px}.status-pill{display:inline-block;margin-left:6px;padding:2px 7px;border-radius:20px;background:#f1f2ee;color:#56635d;font-size:11px;font-weight:650}.status-pill.active{background:#e4efe6;color:#24533d}
 </style>
 </head>
 <body>
@@ -63,9 +64,19 @@ input,select{font:inherit;padding:10px;border:1px solid #cbd6ce;border-radius:10
     <button data-tab="lesson">Day 1 lesson</button>
     <button data-tab="quiz">Knowledge check</button>
     <button data-tab="plan">Study plan</button>
+    <button data-tab="courses">Courses</button>
     <button data-tab="progress">My progress</button>
     <button data-tab="community">Community</button>
   </nav>
+
+  <section id="courses" class="panel hidden">
+    <div class="card">
+      <span class="tag">Course catalogue</span>
+      <h2>Six-month learning pathway</h2>
+      <p class="muted">Browse the planned subjects and topic sequence. A subject marked “planned” is an outline; its full lessons, activities and assessments are still being developed.</p>
+      <div id="courseCatalogue" aria-live="polite"><p class="muted">Loading course catalogue…</p></div>
+    </div>
+  </section>
 
   <section id="home" class="panel">
     <div class="card">
@@ -226,6 +237,20 @@ function renderQuiz(){quizArea.innerHTML="";answers={};questions.forEach((q,i)=>
 renderQuiz();
 document.getElementById("submitQuiz").onclick=()=>{let score=0;let details=questions.map((q,i)=>{const correct=answers[i]===q.a;if(correct)score++;return `<p><b>${i+1}. ${correct?"Correct":"Review"}.</b> ${q.r}</p>`}).join("");document.getElementById("quizResult").innerHTML=`<div class="feedback"><b>Score: ${score} / ${questions.length}</b>${details}</div>`;localStorage.setItem("nclexLatestQuiz",JSON.stringify({score,total:questions.length,at:new Date().toISOString()}));if(score>=3){localStorage.setItem("nclexDay1Complete","yes");localStorage.setItem("nclexQuizStars",String(Math.max(Number(localStorage.getItem("nclexQuizStars")||0),score)));updateProgress()}updateStudentDashboard()};
 document.getElementById("resetQuiz").onclick=()=>{document.getElementById("quizResult").innerHTML="";renderQuiz()};
+async function loadCourseCatalogue(){
+ const target=document.getElementById("courseCatalogue");
+ try{
+  const response=await fetch("./courses.json");
+  if(!response.ok) throw new Error("Course catalogue unavailable");
+  const data=await response.json();
+  target.innerHTML=data.months.map(month=>`<div class="course-month"><h3>Month ${month.month} — ${month.title}</h3>${month.courses.map(course=>{
+   const active=course.status==="active-sample";
+   const label=active?"Sample lesson available":"Planned";
+   return `<details class="course-item"><summary>${course.title}<span class="status-pill ${active?"active":""}">${label}</span></summary><ul>${course.topics.map(topic=>`<li>${topic}</li>`).join("")}</ul>${active?'<p><button class="secondary" data-go="lesson">Open Day 1 sample lesson</button></p>':""}</details>`;
+  }).join("")}</div>`).join("");
+ }catch(error){target.innerHTML='<p class="muted">The course catalogue could not be loaded. Please refresh when you are online.</p>'}
+}
+loadCourseCatalogue();
 function updateProgress(){const done=localStorage.getItem("nclexDay1Complete")==="yes";document.getElementById("progressBar").style.width=done?"16.66%":"0%";document.getElementById("progressText").textContent=done?"Day 1 knowledge check completed":"Day 1 not yet completed"}
 function showTab(id){document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("hidden",p.id!==id));document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));window.scrollTo(0,0)}
 document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));

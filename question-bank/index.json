@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 3,
+  "version": 4,
   "last_updated": "2026-12-06",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -24,9 +24,16 @@
       "title": "Pharmacology: Medication Safety and Administration",
       "item_count": 20,
       "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-MS-004",
+      "path": "./question-bank/batch-004-respiratory-care.json",
+      "title": "Medical-Surgical Nursing: Respiratory Assessment and Clinical Judgement",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
     }
   ],
-  "actual_item_count": 60,
+  "actual_item_count": 80,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

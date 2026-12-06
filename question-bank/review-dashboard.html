@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NCLEX Academy · Review dashboard</title>
+<style>
+:root{color-scheme:light;--ink:#18352d;--muted:#65756f;--paper:#f7f5ee;--card:#fff;--line:#dedfd5;--gold:#a9874c}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1120px;margin:auto;padding:28px 18px 60px}header{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.eyebrow{letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-size:.76rem;font-weight:700}
+h1{font-family:Georgia,serif;font-size:clamp(2rem,5vw,3rem);font-weight:500;margin:.35rem 0}
+p{color:var(--muted)}.notice{background:#fff8e9;border:1px solid #e8d8b7;padding:14px 16px;border-radius:12px;margin:18px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px;margin:20px 0}
+.metric,.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.metric strong{display:block;font-size:1.8rem;font-weight:650}.metric span{color:var(--muted);font-size:.9rem}
+.controls{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+input,select{font:inherit;padding:11px 12px;border:1px solid #bdc7c0;border-radius:9px;background:white;color:var(--ink)}
+input{flex:1;min-width:220px}
+table{width:100%;border-collapse:collapse;background:white}th,td{text-align:left;padding:11px 9px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:.83rem;color:var(--muted)}
+.status{display:inline-block;border-radius:999px;padding:3px 9px;background:#f0eee6;font-size:.82rem;white-space:nowrap}
+.small{font-size:.88rem;color:var(--muted)}.table-wrap{overflow-x:auto}
+@media(max-width:600px){main{padding:20px 12px}th,td{padding:9px 7px;font-size:.9rem}}
+</style></head>
+<body><main>
+<header><div class="eyebrow">The Nursing Atelier · NCLEX Academy</div><h1>Question review dashboard</h1><p>Human review status for the original practice question bank.</p></header>
+<div class="notice"><strong>Publication gate:</strong> all questions remain drafts until qualified human clinical review, independent educational review, source verification and technical validation are recorded. This dashboard is read-only and does not authenticate reviewers.</div>
+<section class="grid" aria-label="Review totals">
+<div class="metric"><strong id="total">—</strong><span>Questions in register</span></div>
+<div class="metric"><strong id="approved">—</strong><span>Fully approved</span></div>
+<div class="metric"><strong id="clinical">—</strong><span>Clinical reviews recorded</span></div>
+<div class="metric"><strong id="changes">—</strong><span>Changes requested / rejected</span></div>
+</section>
+<section class="panel"><h2>Item-level register</h2><div class="controls">
+<input id="search" type="search" placeholder="Search question ID, topic or case ID" aria-label="Search question register">
+<select id="status" aria-label="Filter by final status"><option value="">All final statuses</option><option value="not_approved">Not approved</option><option value="approved">Approved</option><option value="changes_requested">Changes requested</option><option value="rejected">Rejected</option></select>
+</div><div class="table-wrap"><table><thead><tr><th>Question</th><th>Topic</th><th>Clinical</th><th>Educational</th><th>Technical</th><th>Final status</th></tr></thead><tbody id="rows"><tr><td colspan="6">Loading register…</td></tr></tbody></table></div><p class="small" id="count" aria-live="polite"></p></section>
+<p class="small">Source of truth: <code>review-register.json</code>. Review decisions and evidence must be recorded through reviewed changes to that register. Never place personal contact details or licence numbers in this public-facing file.</p>
+</main>
+<script>
+(async()=>{const rows=document.getElementById("rows"),search=document.getElementById("search"),filter=document.getElementById("status");let items=[];
+const text=(v)=>String(v||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const label=v=>String(v||"pending").replaceAll("_"," ");
+function draw(){const q=search.value.trim().toLowerCase(),s=filter.value;const found=items.filter(x=>(!s||x.final_status===s)&&(!q||[x.question_id,x.topic,x.case_id].join(" ").toLowerCase().includes(q)));rows.innerHTML=found.length?found.map(x=>'<tr><td><strong>'+text(x.question_id)+'</strong><br><span class="small">'+text(x.batch_id)+'</span></td><td>'+text(x.topic)+'</td><td><span class="status">'+text(label(x.clinical_review))+'</span></td><td><span class="status">'+text(label(x.educational_review))+'</span></td><td><span class="status">'+text(label(x.technical_validation))+'</span></td><td><span class="status">'+text(label(x.final_status))+'</span></td></tr>').join(""):'<tr><td colspan="6">No matching questions.</td></tr>';document.getElementById("count").textContent="Showing "+found.length+" of "+items.length+" questions."}
+try{const r=await fetch("./review-register.json");if(!r.ok)throw Error("Could not load review register");const data=await r.json();items=data.items||[];document.getElementById("total").textContent=items.length;document.getElementById("approved").textContent=items.filter(x=>x.final_status==="approved").length;document.getElementById("clinical").textContent=items.filter(x=>x.clinical_review==="approved").length;document.getElementById("changes").textContent=items.filter(x=>["changes_requested","rejected"].includes(x.final_status)).length;draw();search.addEventListener("input",draw);filter.addEventListener("change",draw)}catch(e){rows.innerHTML='<tr><td colspan="6">Review register could not be loaded. Open this page through the project site rather than as a local file.</td></tr>'}
+})();
+</script></body></html>

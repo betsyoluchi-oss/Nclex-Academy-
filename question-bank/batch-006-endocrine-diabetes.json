@@ -893,13 +893,6 @@
       "difficulty": "Moderate",
       "format": "ordered_response",
       "stem": "A conscious adult with diabetes has a low glucose reading and can swallow safely. Place the actions in a safe sequence, following the local hypoglycaemia protocol.",
-      "steps": [
-        "Give fast-acting glucose/carbohydrate according to the protocol.",
-        "Wait the protocol-specified interval (commonly 10–15 minutes).",
-        "Recheck blood glucose and reassess symptoms.",
-        "Repeat treatment if still below the threshold, as directed by protocol.",
-        "Once corrected, consider longer-acting carbohydrate/meal if appropriate to the person's plan."
-      ],
       "answer_order": [
         "Give fast-acting glucose/carbohydrate according to the protocol.",
         "Wait the protocol-specified interval (commonly 10–15 minutes).",
@@ -913,7 +906,36 @@
         "SRC-ADA-2026-HYPO"
       ],
       "review_status": "Source checked; clinical review pending",
-      "risk_level": "Clinical assessment"
+      "risk_level": "Clinical assessment",
+      "options": [
+        {
+          "id": "A",
+          "text": "Give fast-acting glucose/carbohydrate according to the protocol."
+        },
+        {
+          "id": "B",
+          "text": "Wait the protocol-specified interval (commonly 10–15 minutes)."
+        },
+        {
+          "id": "C",
+          "text": "Recheck blood glucose and reassess symptoms."
+        },
+        {
+          "id": "D",
+          "text": "Repeat treatment if still below the threshold, as directed by protocol."
+        },
+        {
+          "id": "E",
+          "text": "Once corrected, consider longer-acting carbohydrate/meal if appropriate to the person's plan."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
     },
     {
       "id": "EN006-019",

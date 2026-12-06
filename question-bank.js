@@ -98,7 +98,7 @@ function submit(){
   saved=true;
  }catch(e){}
  const summary=el("div","feedback");summary.appendChild(el("h3","", "Your result: "+score+" / "+state.shown.length+" ("+pct+"%)"));summary.appendChild(el("p","","This is a practice-learning score, not a validated NCLEX pass prediction."));
- summary.appendChild(el("p","muted",saved?"Result saved on this device.":"Score calculated, but it could not be saved on this device. Check browser storage settings or available space; this score may be lost when you leave."));
+ summary.appendChild(el("p","muted",saved?"Result saved on this device.":"Score calculated, but saving was incomplete. Your latest result or attempt history may not have been fully updated on this device."));
  $("bankResult").replaceChildren(summary);refreshHistory();
  state.shown.forEach(q=>{const card=document.querySelector('[data-question="'+q.id+'"]');const d=details.find(x=>x.id===q.id);if(card){card.appendChild(feedback(q,d.correct));card.querySelectorAll("input,select").forEach(control=>{control.disabled=true})}});
 }

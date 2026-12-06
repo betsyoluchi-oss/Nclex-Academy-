@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 9,
+  "version": 10,
   "last_updated": "2026-12-06",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -66,9 +66,16 @@
       "title": "Paediatric Nursing: Acute Illness, Hydration, Respiratory Care and Development",
       "item_count": 20,
       "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-PE-010",
+      "path": "./question-bank/batch-010-paediatric-time-critical-emergencies.json",
+      "title": "Paediatric Nursing: Time-Critical Emergencies — Sepsis, Anaphylaxis, Seizures and Acute Asthma",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
     }
   ],
-  "actual_item_count": 180,
+  "actual_item_count": 200,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

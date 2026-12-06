@@ -246,6 +246,14 @@
         {
           "id": "E",
           "text": "Unexplained fatigue"
+        },
+        {
+          "id": "F",
+          "text": "Absence of chest pain rules out ACS"
+        },
+        {
+          "id": "G",
+          "text": "A normal appetite is a diagnostic sign of ACS"
         }
       ],
       "answer": [
@@ -340,6 +348,14 @@
         {
           "id": "D",
           "text": "New peripheral oedema"
+        },
+        {
+          "id": "E",
+          "text": "Improved exercise tolerance"
+        },
+        {
+          "id": "F",
+          "text": "A consistently lower body weight without other changes"
         }
       ],
       "answer": [
@@ -572,6 +588,14 @@
         {
           "id": "E",
           "text": "Sudden severe headache without known cause"
+        },
+        {
+          "id": "F",
+          "text": "A gradual, unchanged visual prescription over several years"
+        },
+        {
+          "id": "G",
+          "text": "A chronic, familiar joint ache"
         }
       ],
       "answer": [
@@ -650,15 +674,17 @@
       "difficulty": "Moderate",
       "format": "numeric_fill_in",
       "stem": "A patient's blood pressure is 146/88 mmHg. Calculate the pulse pressure in mmHg. Enter a number only.",
-      "answer": [
-        "58"
-      ],
       "rationale": "Pulse pressure = systolic pressure − diastolic pressure = 146 − 88 = 58 mmHg. Interpret in clinical context; it is not a standalone diagnosis.",
       "sources": [
         "SRC-OPENRN-VITALS"
       ],
       "review_status": "Source checked; clinical review pending",
-      "risk_level": "Clinical assessment"
+      "risk_level": "Clinical assessment",
+      "scoring": "exact_numeric_with_tolerance",
+      "answer_numeric": 58,
+      "unit": "mmHg",
+      "accepted_tolerance": 0,
+      "calculation_check": "146 mmHg − 88 mmHg = 58 mmHg."
     },
     {
       "id": "MS005-014",
@@ -746,6 +772,14 @@
         {
           "id": "F",
           "text": "A cold affected limb"
+        },
+        {
+          "id": "G",
+          "text": "Bilateral warm limbs with normal sensation"
+        },
+        {
+          "id": "H",
+          "text": "A longstanding, unchanged skin pigmentation"
         }
       ],
       "answer": [
@@ -841,6 +875,14 @@
         {
           "id": "D",
           "text": "Persistent bleeding that does not stop"
+        },
+        {
+          "id": "E",
+          "text": "A small bruise that is unchanged for months"
+        },
+        {
+          "id": "F",
+          "text": "Mild thirst after exercise"
         }
       ],
       "answer": [

@@ -68,10 +68,11 @@ These are learning blueprints, not a claim that the current NCLEX uses only thes
 
 **Core US / international sources**
 - CDC, [Standard Precautions for All Patient Care](https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html) — Standard Precautions for every client, risk-based PPE and hand hygiene.
+- CDC, [Fundamental Elements Needed to Prevent Transmission](https://www.cdc.gov/infection-control/hcp/isolation-precautions/prevention.html) and [Disinfection and Sterilization: Summary Recommendations](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/summary-recommendations.html) — shared noncritical equipment, blood-pressure cuffs and cleaning/disinfection before reuse.
 - WHO, [Five Moments for Hand Hygiene](https://www.who.int/publications/m/item/five-moments-for-hand-hygiene) — international hand-hygiene framework. Use as supplementary context, not as a substitute for US CDC guidance.
 - NCSBN, [2026 NCLEX-RN Test Plan](https://www.ncsbn.org/files/2026_rn_test-plan.pdf#page=8) — six-step case structure.
 
-**Source gap before item writing:** Verify a current CDC or other US primary source for the precise shared-equipment cleaning/disinfection statement and ensure any stated method is compatible with the specific device and facility policy.
+**Source check completed:** CDC guidance explicitly states that shared noncritical equipment must be cleaned and disinfected before use on another patient; its recommendations also address disinfection of noncritical devices such as blood-pressure cuffs and following product-label instructions. Use the specific device manufacturer's instructions and the facility's assigned cleaning process when writing the item. Do not invent a disinfectant or contact time.
 
 ---
 

@@ -103,3 +103,14 @@ Batches 004–010 have been revised to remove UK-specific sources as primary ref
 - Question-bank progress-history audit: renamed the displayed prior result to “Last saved practice result”, made the device-local storage scope explicit, and showed the number of saved attempts (history remains capped at 50). Submission now reports when saving fails instead of silently presenting an unsaved score as persisted. Invalid history data is not silently overwritten; the learner receives a read warning. Changing set size and resetting answers do not erase saved attempts. Static review only; browser persistence/reload/quota testing remains outstanding.
 
 - Question-bank accessibility pass: added fieldset/legend semantics to single-answer and multiple-response choice groups, and explicit programmatic labels for numeric entry, cloze blanks, matching controls, ordered-response positions and matrix rows. Added consistent label styling and placed labels before their controls. Static markup-generation review only; keyboard, screen-reader and mobile browser testing remain outstanding.
+
+
+## Human review and approval controls
+
+The live development review register is `review-register.json` and the read-only status dashboard is `review-dashboard.html`. The register contains one record for each of the 200 authored questions. Every item starts with all human-review gates pending and `final_status: not_approved`.
+
+**No item is approved by source checking or AI review alone.** The required gates are source verification, qualified US RN clinical review, independent educational/NCLEX review, technical validation and recorded final approval. Specialist items require a reviewer with relevant competence. A material content change resets the affected gates and must be recorded in the audit trail.
+
+Use reviewer codes in this repository. Do not commit licence numbers, personal contact details, signatures or other unnecessary personal data. Credential verification evidence should be retained securely outside the public repository. GitHub pull-request review history provides an additional change-control record; it does not replace item-level decisions in the register.
+
+The dashboard is a read-only summary. It does not authenticate reviewers, save approvals, or establish that credentials are valid. Register changes must be made through a reviewed Git commit on the development branch. Do not mark an item approved until every gate has supporting evidence.

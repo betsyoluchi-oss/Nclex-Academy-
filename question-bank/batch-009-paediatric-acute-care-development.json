@@ -1,0 +1,980 @@
+{
+  "bank_id": "NCLEXA-PA-009",
+  "title": "Paediatric Nursing — Acute Illness, Hydration, Respiratory Care and Development — Batch 009",
+  "version": 1,
+  "created_date": "2026-12-06",
+  "content_scope": "Paediatric respiratory distress and bronchiolitis, fever risk stratification, gastroenteritis and dehydration, oral rehydration, developmental surveillance and caregiver safety-netting",
+  "provenance": "Original questions written for NCLEX Academy; not copied from commercial question banks or recalled examination content.",
+  "status_note": "Source-checked draft. Qualified human clinical review is required before approval or publication.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NICE-BRONCH",
+      "title": "NICE NG9: Bronchiolitis in children — diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations",
+      "publisher": "NICE",
+      "accessed": "2026-12-06",
+      "use": "Respiratory distress, referral, oxygen thresholds, suctioning and hydration in bronchiolitis; thresholds are UK guideline-specific."
+    },
+    {
+      "source_id": "SRC-NICE-FEVER",
+      "title": "NICE NG143: Fever in under 5s — assessment and initial management",
+      "url": "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations",
+      "publisher": "NICE",
+      "accessed": "2026-12-06",
+      "use": "Age-specific fever risk, assessment for dehydration and escalation."
+    },
+    {
+      "source_id": "SRC-NICE-GE",
+      "title": "NICE CG84: Diarrhoea and vomiting caused by gastroenteritis in under 5s",
+      "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+      "publisher": "NICE",
+      "accessed": "2026-12-06",
+      "use": "Dehydration assessment, oral rehydration solution, feeding and escalation."
+    },
+    {
+      "source_id": "SRC-CDC-MILESTONES",
+      "title": "CDC Developmental Milestones",
+      "url": "https://www.cdc.gov/act-early/milestones/",
+      "publisher": "Centers for Disease Control and Prevention",
+      "updated": "2026-02-17",
+      "accessed": "2026-12-06",
+      "use": "Developmental milestone surveillance across infancy and early childhood; milestones are not diagnostic tests."
+    },
+    {
+      "source_id": "SRC-NHS-URGENT",
+      "title": "When to get urgent medical help for babies and children under 5",
+      "url": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+      "publisher": "NHS",
+      "accessed": "2026-12-06",
+      "use": "Caregiver-facing urgent warning signs including breathing difficulty, non-blanching rash, reduced responsiveness and low urine output."
+    }
+  ],
+  "items": [
+    {
+      "id": "PA009-001",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Bronchiolitis",
+      "objective": "Recognise signs of severe respiratory distress",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A 5-month-old with bronchiolitis has marked chest recession, grunting and a respiratory rate of 74/min. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arrange immediate emergency paediatric assessment and support airway and breathing while help is mobilised."
+        },
+        {
+          "id": "B",
+          "text": "Offer a large feed and reassess in four hours."
+        },
+        {
+          "id": "C",
+          "text": "Discharge with routine advice because bronchiolitis is usually viral."
+        },
+        {
+          "id": "D",
+          "text": "Begin routine chest physiotherapy."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "NICE identifies grunting, marked chest recession and respiratory rate over 70/min as severe respiratory distress requiring emergency hospital referral. Assess and support the child while escalating.",
+      "sources": [
+        "SRC-NICE-BRONCH"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "PA009-002",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Bronchiolitis",
+      "objective": "Identify impending respiratory failure cues",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which change in an infant with bronchiolitis is most concerning for impending respiratory failure?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The infant becomes exhausted and less responsive, with decreasing respiratory effort."
+        },
+        {
+          "id": "B",
+          "text": "The infant cries vigorously during examination."
+        },
+        {
+          "id": "C",
+          "text": "The infant sneezes after nasal saline."
+        },
+        {
+          "id": "D",
+          "text": "The infant briefly coughs while being repositioned."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Exhaustion, listlessness, decreased respiratory effort, recurrent apnoea or inability to maintain oxygenation despite support are signs of possible impending respiratory failure. A quieter infant may be deteriorating rather than improving.",
+      "sources": [
+        "SRC-NICE-BRONCH"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "PA009-003",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Bronchiolitis",
+      "objective": "Select supportive care for bronchiolitis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "An infant with bronchiolitis has nasal secretions that interfere with feeding. Which interventions may be appropriate under the clinical pathway? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assess respiratory effort and oxygenation."
+        },
+        {
+          "id": "B",
+          "text": "Consider upper-airway suction when secretions are contributing to respiratory distress or feeding difficulty."
+        },
+        {
+          "id": "C",
+          "text": "Assess hydration and feeding adequacy."
+        },
+        {
+          "id": "D",
+          "text": "Routinely administer salbutamol to every infant with bronchiolitis."
+        },
+        {
+          "id": "E",
+          "text": "Routinely administer antibiotics when no bacterial infection is suspected."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "rationale": "NICE supports assessment of oxygenation and hydration, and consideration of upper-airway suction when secretions cause respiratory distress or feeding difficulty. It advises against routine salbutamol and antibiotics for uncomplicated bronchiolitis.",
+      "sources": [
+        "SRC-NICE-BRONCH"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "PA009-004",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Bronchiolitis",
+      "objective": "Identify when supplemental hydration is needed",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "An infant with bronchiolitis is taking very little milk because of respiratory distress. What should the nurse anticipate if oral intake remains inadequate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assessment for supplemental hydration, with nasogastric or orogastric fluids considered under the clinical plan."
+        },
+        {
+          "id": "B",
+          "text": "Withhold all fluids until the cough resolves."
+        },
+        {
+          "id": "C",
+          "text": "Give unrestricted oral feeds despite unsafe coordination of breathing and swallowing."
+        },
+        {
+          "id": "D",
+          "text": "Use antibiotics as a substitute for hydration."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "NICE recommends nasogastric or orogastric fluids when infants with bronchiolitis cannot take enough fluid orally. The route and plan depend on clinical assessment and local guidance.",
+      "sources": [
+        "SRC-NICE-BRONCH"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "PA009-005",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Fever in infants",
+      "objective": "Apply age-specific fever risk",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A 7-week-old infant has a measured temperature of 38.1°C. How should this finding be interpreted using NICE guidance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The infant is in a high-risk group for serious illness and needs urgent clinical assessment."
+        },
+        {
+          "id": "B",
+          "text": "This is low risk because the temperature is below 39°C."
+        },
+        {
+          "id": "C",
+          "text": "Fever is only concerning if it lasts longer than five days."
+        },
+        {
+          "id": "D",
+          "text": "Give an antipyretic and wait until the next routine appointment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "NICE identifies infants younger than 3 months with a temperature of 38°C or higher as high risk for serious illness. The child needs prompt assessment, not reassurance based on fever duration.",
+      "sources": [
+        "SRC-NICE-FEVER"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "PA009-006",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Fever in children",
+      "objective": "Identify dehydration cues in a febrile child",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A 2-year-old with fever has cool extremities, a weak pulse and prolonged capillary refill. What should the nurse suspect?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Possible dehydration with circulatory compromise requiring urgent assessment."
+        },
+        {
+          "id": "B",
+          "text": "Normal temperature regulation during sleep."
+        },
+        {
+          "id": "C",
+          "text": "An expected effect of teething."
+        },
+        {
+          "id": "D",
+          "text": "An isolated skin condition."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "NICE lists prolonged capillary refill, abnormal skin turgor, abnormal respiratory pattern, weak pulse and cool extremities as signs to assess for dehydration in a child with fever.",
+      "sources": [
+        "SRC-NICE-FEVER"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "PA009-007",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Fever in children",
+      "objective": "Prioritise a non-blanching rash",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A 3-year-old with fever develops a purple-red rash that does not fade under pressure. What is the priority response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arrange immediate emergency assessment for possible serious infection."
+        },
+        {
+          "id": "B",
+          "text": "Document the rash and review it at the next routine visit."
+        },
+        {
+          "id": "C",
+          "text": "Apply moisturiser and observe for 24 hours."
+        },
+        {
+          "id": "D",
+          "text": "Assume it is a harmless viral rash because the child has a fever."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "A non-blanching rash with fever is a red-flag feature requiring urgent emergency assessment because serious causes, including meningococcal disease, must be considered.",
+      "sources": [
+        "SRC-NICE-FEVER",
+        "SRC-NHS-URGENT"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "PA009-008",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Gastroenteritis",
+      "objective": "Identify children at increased dehydration risk",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which child with gastroenteritis is at increased risk of dehydration? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "A 4-month-old infant."
+        },
+        {
+          "id": "B",
+          "text": "A child who has passed more than five diarrhoeal stools in 24 hours."
+        },
+        {
+          "id": "C",
+          "text": "A child who has vomited more than twice in 24 hours."
+        },
+        {
+          "id": "D",
+          "text": "An infant who has stopped breastfeeding during the illness."
+        },
+        {
+          "id": "E",
+          "text": "A healthy 9-year-old with one loose stool and normal fluid intake."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": "NICE identifies age under 1 year, especially under 6 months, frequent diarrhoea or vomiting, inability to tolerate supplementary fluids and cessation of breastfeeding as risk factors for dehydration.",
+      "sources": [
+        "SRC-NICE-GE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "PA009-009",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Gastroenteritis",
+      "objective": "Recognise clinical dehydration",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A toddler with diarrhoea is increasingly lethargic, has dry mucous membranes and reduced urine output. What is the best interpretation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "These findings are concerning for clinical dehydration and require prompt assessment."
+        },
+        {
+          "id": "B",
+          "text": "They are expected and do not need reassessment until diarrhoea stops."
+        },
+        {
+          "id": "C",
+          "text": "They confirm a food allergy without further assessment."
+        },
+        {
+          "id": "D",
+          "text": "They indicate that all oral fluids should be permanently stopped."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Altered responsiveness, dry mucous membranes and reduced urine output are concerning findings in a child with gastroenteritis. Assess hydration and circulation and follow the rehydration pathway.",
+      "sources": [
+        "SRC-NICE-GE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "PA009-010",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Oral rehydration",
+      "objective": "Choose the preferred rehydration fluid",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A child with gastroenteritis has clinical dehydration but no signs of shock and can drink. Which fluid is recommended for rehydration under NICE CG84?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Low-osmolarity oral rehydration solution."
+        },
+        {
+          "id": "B",
+          "text": "Undiluted fruit juice."
+        },
+        {
+          "id": "C",
+          "text": "Carbonated soft drink."
+        },
+        {
+          "id": "D",
+          "text": "Plain water as the sole replacement for ongoing losses."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "NICE recommends low-osmolarity oral rehydration solution for children with clinical dehydration unless IV therapy is indicated. Fruit juice and carbonated drinks are discouraged during gastroenteritis.",
+      "sources": [
+        "SRC-NICE-GE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "PA009-011",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Oral rehydration",
+      "objective": "Calculate the fluid-deficit replacement component",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "numeric_fill_in",
+      "stem": "A child weighs 12 kg and is prescribed the NICE CG84 oral rehydration deficit-replacement component of 50 mL/kg over 4 hours, in addition to maintenance fluid. How many millilitres are required for the deficit-replacement component?",
+      "options": [],
+      "answer": [
+        null
+      ],
+      "rationale": "50 mL/kg × 12 kg = 600 mL. This is the deficit-replacement component only; NICE specifies that maintenance fluid is additional. This calculation is a guideline-based learning example, not an individual prescription.",
+      "sources": [
+        "SRC-NICE-GE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment",
+      "answer_numeric": 600,
+      "unit": "mL",
+      "tolerance": 0.1
+    },
+    {
+      "id": "PA009-012",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Oral rehydration",
+      "objective": "Plan administration of oral rehydration solution",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A child is prescribed oral rehydration solution for clinical dehydration and is able to drink. Which administration approach is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Offer the solution frequently in small amounts and reassess clinical response."
+        },
+        {
+          "id": "B",
+          "text": "Give the entire prescribed volume as one rapid drink."
+        },
+        {
+          "id": "C",
+          "text": "Replace the solution with fruit juice if the child dislikes the taste."
+        },
+        {
+          "id": "D",
+          "text": "Stop breastfeeding throughout rehydration."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "NICE advises giving oral rehydration solution frequently and in small amounts, monitoring response, and continuing breastfeeding. Persistent vomiting or inability to take solution requires reassessment.",
+      "sources": [
+        "SRC-NICE-GE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "PA009-013",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Gastroenteritis",
+      "objective": "Identify indications for escalation to IV fluids",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A child with gastroenteritis is receiving oral rehydration but develops signs of shock. What should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Emergency escalation and IV fluid therapy under the paediatric resuscitation and fluid-management protocol."
+        },
+        {
+          "id": "B",
+          "text": "Continue oral fluids alone and reassess the following day."
+        },
+        {
+          "id": "C",
+          "text": "Give an antidiarrhoeal medication and discharge."
+        },
+        {
+          "id": "D",
+          "text": "Withhold all assessment until the next urine output."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "NICE recommends IV fluid therapy when shock is suspected or confirmed, or when red-flag deterioration occurs despite oral or nasogastric rehydration. Shock requires emergency management.",
+      "sources": [
+        "SRC-NICE-GE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "PA009-014",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Gastroenteritis",
+      "objective": "Teach feeding during gastroenteritis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A caregiver asks whether breastfeeding should stop while an infant receives oral rehydration solution. Which response is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue breastfeeding during rehydration."
+        },
+        {
+          "id": "B",
+          "text": "Stop breastfeeding until all diarrhoea has resolved."
+        },
+        {
+          "id": "C",
+          "text": "Replace breast milk with fruit juice."
+        },
+        {
+          "id": "D",
+          "text": "Offer only carbonated drinks until stools become formed."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "NICE advises continuing breastfeeding during rehydration. Milk feeds and the usual diet should be resumed after rehydration according to the guidance.",
+      "sources": [
+        "SRC-NICE-GE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "PA009-015",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Developmental surveillance",
+      "objective": "Interpret developmental milestone guidance",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A caregiver is worried because a 2-year-old does not yet use two words together. Which response is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Explore the concern, review developmental milestones and arrange appropriate developmental assessment rather than dismissing it."
+        },
+        {
+          "id": "B",
+          "text": "Tell the caregiver that all children reach every milestone at exactly the same age."
+        },
+        {
+          "id": "C",
+          "text": "Diagnose a specific developmental disorder from this single observation."
+        },
+        {
+          "id": "D",
+          "text": "Advise waiting until school age before discussing the concern."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "CDC milestone checklists describe skills most children (at least 75%) can do by a given age. They support surveillance and discussion, not diagnosis. A concern warrants developmental screening or assessment and follow-up.",
+      "sources": [
+        "SRC-CDC-MILESTONES"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "PA009-016",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Developmental surveillance",
+      "objective": "Recognise the role of milestone checklists",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which statement best describes the purpose of developmental milestone checklists?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They support ongoing developmental surveillance and help identify when further screening or evaluation may be needed."
+        },
+        {
+          "id": "B",
+          "text": "They diagnose autism or intellectual disability on their own."
+        },
+        {
+          "id": "C",
+          "text": "They replace hearing, vision and physical examinations."
+        },
+        {
+          "id": "D",
+          "text": "They establish a child's future academic ability."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "CDC milestone checklists help caregivers and clinicians monitor development and identify concerns. They are not validated diagnostic tools and should lead to further screening or evaluation when concerns arise.",
+      "sources": [
+        "SRC-CDC-MILESTONES"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "PA009-017",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Developmental surveillance",
+      "objective": "Identify an 18-month milestone example",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which behaviour is listed by CDC as a developmental milestone commonly expected by 18 months?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tries to say three or more words besides 'mama' or 'dada'."
+        },
+        {
+          "id": "B",
+          "text": "Writes their full name independently."
+        },
+        {
+          "id": "C",
+          "text": "Reads a short paragraph aloud."
+        },
+        {
+          "id": "D",
+          "text": "Rides a two-wheel bicycle without assistance."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "CDC's 18-month milestone examples include trying to say three or more words besides mama or dada, pointing to show something interesting, and trying to use a spoon. Milestones are surveillance prompts, not pass/fail diagnostic criteria.",
+      "sources": [
+        "SRC-CDC-MILESTONES"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "PA009-018",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Caregiver education",
+      "objective": "Provide safety-net advice after paediatric assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A child is being managed at home after assessment for gastroenteritis. Which caregiver instruction is most important?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Explain warning signs of dehydration or deterioration and exactly how to obtain urgent reassessment if they occur."
+        },
+        {
+          "id": "B",
+          "text": "Advise that no further help is needed even if the child becomes difficult to wake."
+        },
+        {
+          "id": "C",
+          "text": "Recommend avoiding all fluids until stools are normal."
+        },
+        {
+          "id": "D",
+          "text": "Tell the caregiver to return only if symptoms last longer than one month."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "NICE recommends safety-netting with information about red flags and how to access immediate healthcare if they develop. Advice should be specific and understandable to the caregiver.",
+      "sources": [
+        "SRC-NICE-GE",
+        "SRC-NHS-URGENT"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "PA009-019",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Bronchiolitis",
+      "objective": "Order a focused initial assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "ordered_response",
+      "stem": "An infant presents with suspected bronchiolitis. Put these broad priorities in order: assess airway and breathing effort; assess oxygenation and circulation; assess feeding and hydration; plan ongoing monitoring and escalation based on findings.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assess airway and breathing effort."
+        },
+        {
+          "id": "B",
+          "text": "Assess oxygenation and circulation."
+        },
+        {
+          "id": "C",
+          "text": "Assess feeding and hydration."
+        },
+        {
+          "id": "D",
+          "text": "Plan monitoring and escalation based on findings."
+        }
+      ],
+      "answer": [
+        null
+      ],
+      "rationale": "Immediate airway and breathing assessment comes first, followed by oxygenation and circulation, then feeding and hydration assessment. Monitoring and escalation are determined by the full assessment. This sequence is a learning aid, not a substitute for local paediatric emergency protocols.",
+      "sources": [
+        "SRC-NICE-BRONCH"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment",
+      "answer_order": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "PA009-020",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Nursing",
+      "topic": "Gastroenteritis",
+      "objective": "Match dehydration findings with their significance",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "matching",
+      "stem": "Match each finding in a child with gastroenteritis with the clinical concern it supports.",
+      "options": [],
+      "answer": [
+        null
+      ],
+      "rationale": "Reduced urine output, altered responsiveness, dry mucous membranes and cool extremities can indicate dehydration or deterioration. Interpret findings together with age, history, vital signs and the overall examination.",
+      "sources": [
+        "SRC-NICE-GE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment",
+      "pairs": [
+        {
+          "left": "Reduced urine output",
+          "right": "Reduced fluid output; possible dehydration"
+        },
+        {
+          "left": "Lethargy or altered responsiveness",
+          "right": "Possible clinical deterioration"
+        },
+        {
+          "left": "Dry mucous membranes",
+          "right": "Possible dehydration"
+        },
+        {
+          "left": "Cool extremities with weak pulse",
+          "right": "Possible circulatory compromise"
+        }
+      ],
+      "answer_pairs": [
+        [
+          "Reduced urine output",
+          "Reduced fluid output; possible dehydration"
+        ],
+        [
+          "Lethargy or altered responsiveness",
+          "Possible clinical deterioration"
+        ],
+        [
+          "Dry mucous membranes",
+          "Possible dehydration"
+        ],
+        [
+          "Cool extremities with weak pulse",
+          "Possible circulatory compromise"
+        ]
+      ]
+    }
+  ]
+}

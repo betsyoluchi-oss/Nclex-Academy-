@@ -109,7 +109,7 @@ Batches 004–010 have been revised to remove UK-specific sources as primary ref
 
 ## Human review and approval controls
 
-The live development review register is `review-register.json` and the read-only status dashboard is `review-dashboard.html`. The register contains one record for each of the 200 authored questions. Every item starts with all human-review gates pending and `final_status: not_approved`.
+The live development review register is `review-register.json` and the read-only status dashboard is `review-dashboard.html`. The register contains one record for each of the 218 authored questions. Every item starts with all human-review gates pending and `final_status: not_approved`.
 
 **No item is approved by source checking or AI review alone.** The required gates are source verification, qualified US RN clinical review, independent educational/NCLEX review, technical validation and recorded final approval. Specialist items require a reviewer with relevant competence. A material content change resets the affected gates and must be recorded in the audit trail.
 
@@ -137,3 +137,6 @@ The dashboard is a read-only summary. It does not authenticate reviewers, save a
 - **Batch 011 case authoring — 6 December 2026:** Added 18 original questions as three six-item unfolding case studies. Each case maps in sequence to the six NCSBN clinical-judgment functions. Added the batch to the manifest and item-level review register; all 18 records are `not_approved`, with human verification and review pending. Added the batch to the service-worker precache and advanced the cache to v30. Static structure/answer-key checks passed; no browser or assistive-technology test has been performed.
 
 - **Batch 011 audit refinements:** Updated the fluid/perfusion evaluation item to use actual follow-up observations, clarified the glove-to-cuff contamination route, strengthened the CDC noncritical-equipment item, and made the insulin priority item address current hypoglycaemia. All 18 questions remain drafts awaiting human review.
+
+
+- **Batch 011 source-attribution follow-up — 6 December 2026:** Added the AHRQ Patient Safety Network rapid-response systems primer to the source registry and linked it to `FE011-005`, whose acute-confusion deterioration scenario tests escalation. The AHRQ source lists acute mental-status change and staff concern among common activation criteria; local facility policy remains controlling. This corrects the source mismatch without treating a general heart-failure guideline as the sole evidence for rapid-response activation. All Batch 011 items remain unapproved.

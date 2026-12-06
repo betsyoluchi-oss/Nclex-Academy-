@@ -53,13 +53,14 @@
       "use": "US evidence-based treatment algorithm; operational treatment begins at 5 minutes of continuous convulsive seizure activity. Confirm any newer institutional protocol at clinical review."
     },
     {
-      "source_id": "SRC-NHLBI-ASTHMA",
-      "title": "2020 Focused Updates to the Asthma Management Guidelines",
-      "url": "https://www.nhlbi.nih.gov/health-topics/asthma-management-guidelines-2020-updates",
-      "publisher": "National Heart, Lung, and Blood Institute",
+      "source_id": "SRC-MERCK-ASTHMA",
+      "title": "Asthma — Merck Manual Professional Edition",
+      "url": "https://www.merckmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma",
+      "publisher": "Merck Manual Professional Edition",
       "published": "2020-12",
       "accessed": "2026-12-06",
-      "use": "US asthma management reference; these focused updates do not replace emergency department or local acute-exacerbation pathways. Severe clinical features require emergency escalation."
+      "use": "Clinical features of severe exacerbation and impending respiratory failure, including silent chest, altered consciousness, cyanosis and hypoxaemia.",
+      "page_date": "Updated 2025"
     },
     {
       "source_id": "SRC-FMOH-CHILD-SURVIVAL",
@@ -912,7 +913,7 @@
       ],
       "rationale": "Exhaustion, confusion, cyanosis, markedly reduced air entry and hypoxaemia indicate a life-threatening asthma exacerbation. Initiate emergency escalation and support airway, breathing and oxygenation under the local paediatric acute-asthma pathway; do not wait for further deterioration.",
       "sources": [
-        "SRC-NHLBI-ASTHMA"
+        "SRC-MERCK-ASTHMA"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -958,7 +959,7 @@
       ],
       "rationale": "A silent chest with poor respiratory effort and exhaustion can indicate critically reduced airflow, not resolution of bronchospasm. Treat this as life-threatening deterioration and escalate immediately.",
       "sources": [
-        "SRC-NHLBI-ASTHMA"
+        "SRC-MERCK-ASTHMA"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"

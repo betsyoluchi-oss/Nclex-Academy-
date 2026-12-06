@@ -1,7 +1,7 @@
 {
   "bank_id": "NCLEXA-PE-010",
   "title": "Paediatric Nursing — Time-Critical Emergencies: Sepsis, Anaphylaxis, Seizures and Acute Asthma",
-  "version": 2,
+  "version": 3,
   "created_date": "2026-12-06",
   "content_scope": "Recognition and escalation of paediatric sepsis and septic shock, meningitis warning signs, anaphylaxis, convulsive status epilepticus, and acute asthma severity.",
   "provenance": "Original NCLEX Academy practice items. Not copied from commercial question banks or recalled examination content.",
@@ -414,7 +414,7 @@
       "cognitive_level": "Apply",
       "difficulty": "Moderate",
       "format": "single_best_answer",
-      "stem": "A 2-year-old is febrile, unusually floppy, difficult to wake and has a weak, high-pitched cry. What is the priority?",
+      "stem": "A 2-year-old is febrile, unusually floppy and difficult to wake. What is the priority?",
       "options": [
         {
           "id": "A",
@@ -436,7 +436,7 @@
       "answer": [
         "A"
       ],
-      "rationale": "Reduced responsiveness, unusual floppiness and a weak or high-pitched cry in a febrile young child are concerning for serious illness, including meningitis or sepsis. Seek immediate emergency assessment; do not wait for a rash.",
+      "rationale": "Reduced responsiveness and unusual inactivity in a febrile young child are concerning for serious illness, including meningitis or sepsis. Seek immediate emergency assessment; do not wait for a rash.",
       "sources": [
         "SRC-CDC-MENINGOCOCCAL"
       ],
@@ -596,7 +596,7 @@
       "course": "Paediatric Nursing",
       "subject": "Paediatric Emergency Nursing",
       "topic": "Anaphylaxis",
-      "objective": "Identify correct injection site for IM adrenaline",
+      "objective": "Identify the preferred intramuscular epinephrine injection site",
       "client_needs": "Physiological Integrity",
       "subcategory": "Physiological Adaptation",
       "cjmm": [
@@ -606,7 +606,7 @@
       ],
       "cognitive_level": "Apply",
       "difficulty": "Moderate",
-      "format": "matching",
+      "format": "single_best_answer",
       "stem": "Where is intramuscular epinephrine administered for anaphylaxis?",
       "options": [
         {
@@ -631,46 +631,10 @@
       ],
       "rationale": "Intramuscular epinephrine into the anterolateral thigh is the preferred first-line route and site for anaphylaxis. IV epinephrine is not routine first-line treatment and requires experienced clinicians in a closely monitored setting.",
       "sources": [
-        "SRC-AHA-PALS-2025"
+        "SRC-AAAAI-ANAPHYLAXIS-2023"
       ],
       "review_status": "Source checked; clinical review pending",
-      "risk_level": "Time-critical clinical assessment",
-      "pairs": [
-        {
-          "left": "Hoarse voice or stridor",
-          "right": "Airway involvement"
-        },
-        {
-          "left": "Wheeze, fatigue or cyanosis",
-          "right": "Breathing involvement"
-        },
-        {
-          "left": "Hypotension or signs of shock",
-          "right": "Circulatory involvement"
-        },
-        {
-          "left": "Anterolateral middle third of thigh",
-          "right": "Recommended IM adrenaline injection site"
-        }
-      ],
-      "answer_pairs": [
-        [
-          "Hoarse voice or stridor",
-          "Airway involvement"
-        ],
-        [
-          "Wheeze, fatigue or cyanosis",
-          "Breathing involvement"
-        ],
-        [
-          "Hypotension or signs of shock",
-          "Circulatory involvement"
-        ],
-        [
-          "Anterolateral middle third of thigh",
-          "Recommended IM adrenaline injection site"
-        ]
-      ]
+      "risk_level": "Time-critical clinical assessment"
     },
     {
       "id": "PE010-013",
@@ -713,7 +677,7 @@
       ],
       "rationale": "If serious symptoms persist or worsen, activate emergency medical support and administer a further intramuscular epinephrine dose according to the prescribed/local protocol; repeat dosing is commonly considered at 5–15-minute intervals. Continue ABC support and monitoring.",
       "sources": [
-        "SRC-AHA-PALS-2025"
+        "SRC-AAAAI-ANAPHYLAXIS-2023"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -759,7 +723,7 @@
       ],
       "rationale": "Persistent respiratory or circulatory compromise despite repeated IM epinephrine indicates refractory anaphylaxis. Continue emergency resuscitation and obtain immediate expert/critical-care support for advanced management; antihistamines are not a substitute for epinephrine.",
       "sources": [
-        "SRC-AHA-PALS-2025"
+        "SRC-AAAAI-ANAPHYLAXIS-2023"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -952,7 +916,7 @@
       ],
       "rationale": "Exhaustion, confusion, cyanosis, markedly reduced air entry and hypoxaemia indicate a life-threatening asthma exacerbation. Initiate emergency escalation and support airway, breathing and oxygenation under the local paediatric acute-asthma pathway; do not wait for further deterioration.",
       "sources": [
-        "SRC-AHA-PALS-2025"
+        "SRC-NHLBI-ASTHMA"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -998,7 +962,7 @@
       ],
       "rationale": "A silent chest with poor respiratory effort and exhaustion can indicate critically reduced airflow, not resolution of bronchospasm. Treat this as life-threatening deterioration and escalate immediately.",
       "sources": [
-        "SRC-AHA-PALS-2025"
+        "SRC-NHLBI-ASTHMA"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"

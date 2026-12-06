@@ -114,3 +114,12 @@ The live development review register is `review-register.json` and the read-only
 Use reviewer codes in this repository. Do not commit licence numbers, personal contact details, signatures or other unnecessary personal data. Credential verification evidence should be retained securely outside the public repository. GitHub pull-request review history provides an additional change-control record; it does not replace item-level decisions in the register.
 
 The dashboard is a read-only summary. It does not authenticate reviewers, save approvals, or establish that credentials are valid. Register changes must be made through a reviewed Git commit on the development branch. Do not mark an item approved until every gate has supporting evidence.
+
+
+### Linked clinical case presentation audit — 6 December 2026
+
+- The three existing linked case groups contain 5 items (fluid-volume/perfusion), 4 items (infection prevention) and 2 items (insulin safety). Their topics show partial clinical-judgement progression, but none currently contains the six items needed to represent a complete NCSBN six-item case study. Do not market these as complete six-item NCJMM case studies.
+- The practice renderer now keeps each linked case group together, displays its shared client exhibit once, and presents its connected questions in the authored sequence. Random selection treats a linked case group as one unit; a requested 10- or 20-question set may contain fewer questions if a complete group cannot fit. The full-bank set still includes every item.
+- Learner-facing grouping is labelled Linked case practice, not a complete NCJMM case study. This avoids implying official six-step completeness.
+- The shared case exhibit is no longer repeated above every question. Each connected question retains its own topic/clinical-judgement label and individual scoring.
+- Static source inspection confirms group sizes and authored topic labels. No browser, keyboard, screen-reader or mobile interaction test has yet been completed. Human clinical and educational review remains outstanding.

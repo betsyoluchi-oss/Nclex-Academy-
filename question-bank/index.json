@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 4,
+  "version": 5,
   "last_updated": "2026-12-06",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -31,9 +31,16 @@
       "title": "Medical-Surgical Nursing: Respiratory Assessment and Clinical Judgement",
       "item_count": 20,
       "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-MS-005",
+      "path": "./question-bank/batch-005-cardiovascular-cerebrovascular.json",
+      "title": "Medical-Surgical Nursing: Cardiovascular and Cerebrovascular Care",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
     }
   ],
-  "actual_item_count": 80,
+  "actual_item_count": 100,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

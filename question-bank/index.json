@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 21,
+  "version": 22,
   "last_updated": "2026-12-06",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -73,9 +73,16 @@
       "title": "Paediatric Nursing: Time-Critical Emergencies — Sepsis, Anaphylaxis, Seizures and Acute Asthma",
       "item_count": 20,
       "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-CASE-011",
+      "path": "./question-bank/batch-011-clinical-judgment-cases.json",
+      "title": "Clinical Judgment: Three Six-Item Unfolding Case Studies",
+      "item_count": 18,
+      "review_status": "Draft; source checking and qualified human clinical/educational review pending"
     }
   ],
-  "actual_item_count": 200,
+  "actual_item_count": 218,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

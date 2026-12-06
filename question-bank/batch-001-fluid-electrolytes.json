@@ -1,0 +1,1139 @@
+{
+  "bank_id": "NCLEXA-FE-001",
+  "title": "Fluid, Electrolyte and Acid–Base Foundations — Batch 001",
+  "version": 1,
+  "created_date": "2026-12-06",
+  "content_scope": "Adult nursing foundations; fluid balance, electrolytes, acid–base interpretation and clinical judgement",
+  "provenance": "All items in this batch are newly authored for NCLEX Academy. They are not copied from commercial question banks or recalled examination content.",
+  "status_note": "Source-checked draft batch. Human clinical review is still required before any item can be marked approved or published.",
+  "source_registry": [
+    {
+      "source_id": "SRC-OPENRN-FE",
+      "title": "Open RN, Nursing Fundamentals, Chapter 15: Fluids and Electrolytes",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK591820/",
+      "publisher": "National Library of Medicine Bookshelf",
+      "accessed": "2026-12-06",
+      "use": "Fluid balance assessment, electrolyte concepts and nursing process."
+    },
+    {
+      "source_id": "SRC-MERCK-VOLUME",
+      "title": "Merck Manual Professional Edition: Overview of Disorders of Fluid Volume",
+      "url": "https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/overview-of-disorders-of-fluid-volume",
+      "publisher": "Merck Manual Professional Edition",
+      "last_updated": "2026-06",
+      "accessed": "2026-12-06",
+      "use": "Volume depletion causes and clinical cues."
+    },
+    {
+      "source_id": "SRC-MERCK-K",
+      "title": "Merck Manual Professional Edition: Hypokalemia",
+      "url": "https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia",
+      "publisher": "Merck Manual Professional Edition",
+      "last_updated": "2025-12",
+      "accessed": "2026-12-06",
+      "use": "Hypokalaemia causes, manifestations and vomiting/diuretic associations."
+    },
+    {
+      "source_id": "SRC-MERCK-HK",
+      "title": "Merck Manual Professional Edition: Hyperkalemia",
+      "url": "https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyperkalemia",
+      "publisher": "Merck Manual Professional Edition",
+      "accessed": "2026-12-06",
+      "use": "Hyperkalaemia, ECG changes and clinical urgency."
+    },
+    {
+      "source_id": "SRC-MERCK-NA",
+      "title": "Merck Manual Professional Edition: Hyponatremia",
+      "url": "https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyponatremia",
+      "publisher": "Merck Manual Professional Edition",
+      "last_updated": "2025-12",
+      "accessed": "2026-12-06",
+      "use": "Neurological manifestations of hyponatraemia."
+    },
+    {
+      "source_id": "SRC-MERCK-HNA",
+      "title": "Merck Manual Professional Edition: Hypernatremia",
+      "url": "https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypernatremia",
+      "publisher": "Merck Manual Professional Edition",
+      "last_updated": "2025-06",
+      "accessed": "2026-12-06",
+      "use": "Water deficit and neurological manifestations of hypernatraemia."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AB",
+      "title": "OpenStax Anatomy and Physiology 2e, Section 26.4: Acid-Base Balance",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance",
+      "publisher": "OpenStax",
+      "accessed": "2026-12-06",
+      "use": "Buffer, respiratory and renal regulation of acid-base balance."
+    },
+    {
+      "source_id": "SRC-MERCK-AB",
+      "title": "Merck Manual Professional Edition: Acid-Base Disorders",
+      "url": "https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders",
+      "publisher": "Merck Manual Professional Edition",
+      "last_updated": "2025-03",
+      "accessed": "2026-12-06",
+      "use": "Primary metabolic acidosis patterns and causes."
+    },
+    {
+      "source_id": "SRC-MERCK-MALK",
+      "title": "Merck Manual Professional Edition: Metabolic Alkalosis",
+      "url": "https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/metabolic-alkalosis",
+      "publisher": "Merck Manual Professional Edition",
+      "last_updated": "2026-09",
+      "accessed": "2026-12-06",
+      "use": "Vomiting, volume depletion and metabolic alkalosis."
+    },
+    {
+      "source_id": "SRC-MERCK-GE",
+      "title": "Merck Manual Professional Edition: Overview of Gastroenteritis",
+      "url": "https://www.merckmanuals.com/professional/gastrointestinal-disorders/gastroenteritis/overview-of-gastroenteritis",
+      "publisher": "Merck Manual Professional Edition",
+      "accessed": "2026-12-06",
+      "use": "Clinical consequences of vomiting and diarrhoea."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-FV",
+      "title": "OpenStax Anatomy and Physiology, Section 25.9: Regulation of Fluid Volume and Composition",
+      "url": "https://openstax.org/books/anatomy-and-physiology/pages/25-9-regulation-of-fluid-volume-and-composition",
+      "publisher": "OpenStax",
+      "accessed": "2026-12-06",
+      "use": "Renal regulation and aldosterone-related sodium/potassium handling."
+    }
+  ],
+  "items": [
+    {
+      "id": "FE001-001",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Fluid and Electrolyte Balance",
+      "topic": "Fluid-volume deficit",
+      "objective": "Identify priority assessment when cues suggest reduced circulating volume.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "A patient has had frequent watery stools for 2 days. The patient reports dizziness when standing. The nurse notes a rising heart rate compared with the patient's baseline and reduced urine output. Which action should the nurse take first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assess current vital signs, peripheral perfusion and mental status."
+        },
+        {
+          "id": "B",
+          "text": "Offer a large glass of water without further assessment."
+        },
+        {
+          "id": "C",
+          "text": "Document the findings and reassess at the end of the shift."
+        },
+        {
+          "id": "D",
+          "text": "Encourage the patient to walk to improve circulation."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The findings raise concern for extracellular volume depletion and reduced perfusion. The nurse should first determine current stability using focused assessment and trends, then escalate and implement the authorised plan according to findings. Oral fluids may not be appropriate for every patient and do not replace assessment.",
+      "distractor_rationales": {
+        "B": "Fluid intake may be appropriate in some circumstances, but the patient's current stability, swallowing status and clinical plan must be assessed first.",
+        "C": "Deferring reassessment risks missing deterioration.",
+        "D": "Ambulation may increase fall risk in a patient reporting postural dizziness."
+      },
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-MERCK-VOLUME",
+        "SRC-MERCK-GE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE001-002",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Fluid and Electrolyte Balance",
+      "topic": "Fluid-volume excess",
+      "objective": "Select assessment findings that may indicate fluid-volume excess.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "scoring": "all_or_nothing",
+      "stem": "A patient with a history of heart failure is being assessed for possible fluid-volume excess. Which findings support this concern? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "New bilateral ankle oedema"
+        },
+        {
+          "id": "B",
+          "text": "Rapid weight gain over 48 hours"
+        },
+        {
+          "id": "C",
+          "text": "New crackles on lung auscultation"
+        },
+        {
+          "id": "D",
+          "text": "Dry oral mucosa with a postural blood-pressure drop"
+        },
+        {
+          "id": "E",
+          "text": "New orthopnoea"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "rationale": "Peripheral oedema, rapid weight gain, pulmonary crackles and orthopnoea can support fluid-volume excess. Findings must be interpreted together with history, examination and trends; oedema alone does not establish intravascular volume status.",
+      "distractor_rationales": {
+        "D": "Dry mucosa and postural hypotension are more consistent with possible volume depletion, although mixed or complex states can occur."
+      },
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-MERCK-VOLUME"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE001-003",
+      "version": 1,
+      "course": "Dosage and Calculation Basics",
+      "subject": "Mathematical Nursing Skills",
+      "topic": "Infusion-rate calculation",
+      "objective": "Calculate a prescribed pump rate using volume divided by time.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "numeric_fill_in",
+      "scoring": "exact_numeric_with_tolerance",
+      "stem": "A prescription states that 750 mL of IV fluid is to infuse over 6 hours. What pump rate in mL/hour should the nurse programme? Enter a whole number. This is an arithmetic practice item; in practice, verify the prescription, fluid, patient and local policy before administration.",
+      "answer_numeric": 125,
+      "unit": "mL/hour",
+      "accepted_tolerance": 0,
+      "rationale": "Rate = total volume ÷ time = 750 mL ÷ 6 hours = 125 mL/hour.",
+      "calculation_check": "Independent check: 125 mL/hour × 6 hours = 750 mL.",
+      "distractor_rationales": {
+        "common_error": "Multiplying volume by time or confusing mL/hour with total volume."
+      },
+      "sources": [
+        "SRC-OPENRN-FE"
+      ],
+      "review_status": "Calculation independently recomputed; clinical review pending",
+      "risk_level": "High—calculation",
+      "provenance": "Original arithmetic item; not a medication dose"
+    },
+    {
+      "id": "FE001-004",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Fluid and Electrolyte Balance",
+      "topic": "Daily weight and fluid balance",
+      "objective": "Interpret a short-term weight change as a possible fluid-balance cue.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "numeric_fill_in",
+      "scoring": "exact_numeric_with_tolerance",
+      "stem": "A patient's weight increases from 68.2 kg to 69.0 kg in 24 hours. Assuming the measurements were obtained under comparable conditions, what is the weight increase in kilograms? Enter a decimal to one place.",
+      "answer_numeric": 0.8,
+      "unit": "kg",
+      "accepted_tolerance": 0,
+      "rationale": "69.0 − 68.2 = 0.8 kg. A rapid weight change may reflect fluid change, but scale, clothing, timing and clinical context must be considered before drawing conclusions.",
+      "calculation_check": "69.0 kg − 68.2 kg = 0.8 kg.",
+      "sources": [
+        "SRC-OPENRN-FE"
+      ],
+      "review_status": "Calculation independently recomputed; clinical review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original arithmetic item"
+    },
+    {
+      "id": "FE001-005",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Electrolyte Disorders",
+      "topic": "Hyperkalaemia",
+      "objective": "Recognise ECG cues associated with hyperkalaemia and identify urgency.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with acute kidney injury has a potassium result of 6.7 mmol/L. The ECG shows new tall, peaked T waves. Which response is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arrange routine review at the next scheduled ward round."
+        },
+        {
+          "id": "B",
+          "text": "Escalate immediately and follow the local emergency hyperkalaemia pathway."
+        },
+        {
+          "id": "C",
+          "text": "Encourage foods rich in potassium."
+        },
+        {
+          "id": "D",
+          "text": "Assume the result is spurious because the patient has no muscle weakness."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "A markedly elevated potassium result with new ECG changes is potentially life-threatening and requires immediate escalation and management under the emergency pathway. Absence of symptoms does not make the finding safe.",
+      "distractor_rationales": {
+        "A": "Routine review is not appropriate when there are potentially dangerous ECG changes.",
+        "C": "Increasing potassium intake is unsafe in this context.",
+        "D": "Hyperkalaemia may be asymptomatic until cardiac effects occur; a result should not be dismissed."
+      },
+      "sources": [
+        "SRC-MERCK-HK",
+        "SRC-OPENRN-FE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—emergency"
+    },
+    {
+      "id": "FE001-006",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Electrolyte Disorders",
+      "topic": "Pseudohyperkalaemia and specimen quality",
+      "objective": "Respond safely to a potentially haemolysed potassium specimen.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A routine blood sample reports potassium 6.1 mmol/L and is flagged as haemolysed. The patient has no new symptoms and the ECG is unchanged. What is the best nursing response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ignore the result because haemolysis always explains an elevated potassium."
+        },
+        {
+          "id": "B",
+          "text": "Promptly notify the appropriate clinician, assess the patient and arrange repeat sampling as directed without delaying escalation if the patient deteriorates."
+        },
+        {
+          "id": "C",
+          "text": "Wait until the next routine blood collection."
+        },
+        {
+          "id": "D",
+          "text": "Ask the patient to eat a meal before repeating the sample."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Haemolysis can cause a falsely elevated potassium, but a potentially significant result requires prompt clinical review and repeat sampling using appropriate collection technique. Clinical instability or ECG changes require urgent action and must not wait for repeat testing.",
+      "distractor_rationales": {
+        "A": "Haemolysis raises suspicion of pseudohyperkalaemia but does not prove it.",
+        "C": "A delay may be unsafe.",
+        "D": "Food intake does not resolve specimen haemolysis or verify the result."
+      },
+      "sources": [
+        "SRC-MERCK-HK"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—potentially critical lab result"
+    },
+    {
+      "id": "FE001-007",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Electrolyte Disorders",
+      "topic": "Hyponatraemia and neurological deterioration",
+      "objective": "Prioritise emergency care for a seizure in a patient with hyponatraemia.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with a documented low serum sodium suddenly has a generalised seizure. Which action is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Offer oral water as soon as the seizure begins."
+        },
+        {
+          "id": "B",
+          "text": "Protect the patient from injury, support airway and breathing, and activate the emergency response."
+        },
+        {
+          "id": "C",
+          "text": "Restrain the patient's limbs to stop movement."
+        },
+        {
+          "id": "D",
+          "text": "Wait for a repeat sodium result before calling for help."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "A seizure is an emergency. Protect from injury, support airway and breathing, summon urgent assistance and follow emergency seizure protocols. Do not place anything in the mouth or restrain the patient. Sodium correction is prescribed and closely monitored.",
+      "distractor_rationales": {
+        "A": "Do not give oral intake during a seizure or when consciousness is impaired.",
+        "C": "Restraint can cause injury and is not recommended during a seizure.",
+        "D": "Emergency response must not be delayed for repeat laboratory testing."
+      },
+      "sources": [
+        "SRC-MERCK-NA",
+        "SRC-OPENRN-FE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—emergency"
+    },
+    {
+      "id": "FE001-008",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Electrolyte Disorders",
+      "topic": "Hypernatraemia",
+      "objective": "Relate hypernatraemia to relative water deficit and neurological cues.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "cloze_dropdown",
+      "stem": "A serum sodium of 151 mmol/L is above the usual adult reference interval. Hypernatraemia most often indicates a relative deficit of [water / potassium / calcium] compared with total body sodium. A possible neurological manifestation is [confusion / bradykinesia only / isolated joint pain].",
+      "blanks": [
+        {
+          "id": "blank1",
+          "options": [
+            "water",
+            "potassium",
+            "calcium"
+          ],
+          "answer": "water"
+        },
+        {
+          "id": "blank2",
+          "options": [
+            "confusion",
+            "bradykinesia only",
+            "isolated joint pain"
+          ],
+          "answer": "confusion"
+        }
+      ],
+      "answer": [
+        "water",
+        "confusion"
+      ],
+      "rationale": "Hypernatraemia reflects excess sodium relative to total body water, commonly from water loss or inadequate intake. Neurological manifestations can include confusion, neuromuscular excitability, seizures or coma depending on severity and rate of onset.",
+      "sources": [
+        "SRC-MERCK-HNA"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FE001-009",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Acid–Base Balance",
+      "topic": "ABG interpretation—respiratory acidosis",
+      "objective": "Identify a primary respiratory acidosis pattern from ABG values.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "An arterial blood gas shows pH 7.29, PaCO₂ 58 mmHg and HCO₃⁻ 24 mmol/L. Which primary acid–base disorder is most consistent with these results?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Respiratory acidosis"
+        },
+        {
+          "id": "B",
+          "text": "Respiratory alkalosis"
+        },
+        {
+          "id": "C",
+          "text": "Metabolic acidosis"
+        },
+        {
+          "id": "D",
+          "text": "Metabolic alkalosis"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The pH indicates acidemia. PaCO₂ is elevated and moves in the acidifying direction; bicarbonate is within the stated typical teaching range. This supports a primary respiratory acidosis pattern. Assess the patient and investigate the cause rather than interpreting the numbers in isolation.",
+      "distractor_rationales": {
+        "B": "Respiratory alkalosis would involve a decreased PaCO₂ with alkalemia or respiratory compensation.",
+        "C": "Metabolic acidosis is primarily associated with reduced bicarbonate.",
+        "D": "Metabolic alkalosis is primarily associated with increased bicarbonate."
+      },
+      "sources": [
+        "SRC-OPENSTAX-AB",
+        "SRC-MERCK-AB"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FE001-010",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Acid–Base Balance",
+      "topic": "Respiratory and renal compensation",
+      "objective": "Distinguish the response times of respiratory and renal acid–base regulation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "matching",
+      "stem": "Match each regulator with its principal role in acid–base homeostasis.",
+      "pairs": [
+        {
+          "left": "Chemical buffers",
+          "right": "Act rapidly to limit immediate pH change"
+        },
+        {
+          "left": "Lungs",
+          "right": "Alter carbon dioxide elimination through ventilation"
+        },
+        {
+          "left": "Kidneys",
+          "right": "Regulate hydrogen-ion excretion and bicarbonate handling"
+        }
+      ],
+      "answer_pairs": [
+        [
+          "Chemical buffers",
+          "Act rapidly to limit immediate pH change"
+        ],
+        [
+          "Lungs",
+          "Alter carbon dioxide elimination through ventilation"
+        ],
+        [
+          "Kidneys",
+          "Regulate hydrogen-ion excretion and bicarbonate handling"
+        ]
+      ],
+      "rationale": "Chemical buffers act within seconds; respiratory regulation changes CO₂ over minutes; renal regulation of hydrogen ions and bicarbonate is slower and has a substantial capacity to maintain balance.",
+      "sources": [
+        "SRC-OPENSTAX-AB",
+        "SRC-OPENSTAX-FV"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Low"
+    },
+    {
+      "id": "FE001-011",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Acid–Base Balance",
+      "topic": "Vomiting and metabolic alkalosis",
+      "objective": "Connect gastric acid loss with metabolic alkalosis.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "A patient has had prolonged vomiting. Which acid–base or electrolyte changes may be associated with this history? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Metabolic alkalosis"
+        },
+        {
+          "id": "B",
+          "text": "Loss of gastric hydrochloric acid"
+        },
+        {
+          "id": "C",
+          "text": "Possible hypokalaemia"
+        },
+        {
+          "id": "D",
+          "text": "Metabolic acidosis is the expected direct effect of isolated vomiting"
+        },
+        {
+          "id": "E",
+          "text": "Possible extracellular fluid-volume depletion"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "rationale": "Vomiting removes gastric hydrochloric acid and can contribute to metabolic alkalosis. Ongoing losses and volume depletion can stimulate renal potassium loss, and hypokalaemia may coexist. Clinical assessment and laboratory confirmation are required.",
+      "distractor_rationales": {
+        "D": "Diarrhoea with bicarbonate loss is a more typical gastrointestinal cause of metabolic acidosis; vomiting is commonly associated with metabolic alkalosis."
+      },
+      "sources": [
+        "SRC-MERCK-MALK",
+        "SRC-MERCK-K",
+        "SRC-MERCK-GE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FE001-012",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Acid–Base Balance",
+      "topic": "Diarrhoea and metabolic acidosis",
+      "objective": "Identify bicarbonate loss as a cause of metabolic acidosis.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with several days of profuse diarrhoea has an arterial blood gas showing pH 7.31 and HCO₃⁻ 18 mmol/L. Which mechanism best explains a possible metabolic acidosis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gastrointestinal loss of bicarbonate"
+        },
+        {
+          "id": "B",
+          "text": "Retention of carbon dioxide due to hypoventilation"
+        },
+        {
+          "id": "C",
+          "text": "Loss of gastric hydrochloric acid"
+        },
+        {
+          "id": "D",
+          "text": "Increased renal bicarbonate retention as the primary cause"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Diarrhoea can cause gastrointestinal bicarbonate loss, producing a metabolic acidosis pattern. The pH and bicarbonate are both reduced in the direction expected for metabolic acidosis. Additional assessment is needed to identify the full cause and any mixed disorder.",
+      "distractor_rationales": {
+        "B": "CO₂ retention causes a primary respiratory acidosis pattern.",
+        "C": "Loss of gastric acid is associated with metabolic alkalosis.",
+        "D": "Bicarbonate retention would tend to raise bicarbonate rather than explain the low result."
+      },
+      "sources": [
+        "SRC-MERCK-AB",
+        "SRC-MERCK-GE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FE001-013",
+      "version": 1,
+      "course": "Dosage and Calculation Basics",
+      "subject": "Mathematical Nursing Skills",
+      "topic": "Oral liquid dose calculation",
+      "objective": "Calculate a volume from a stated concentration and prescribed dose.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "numeric_fill_in",
+      "stem": "For arithmetic practice only, a hypothetical medication label states 100 mg in 5 mL. The prescription is 60 mg. What volume contains 60 mg? Enter the answer in mL to one decimal place. In practice, verify the actual medicine, prescription, patient, route and local policy.",
+      "answer_numeric": 3,
+      "unit": "mL",
+      "accepted_tolerance": 0,
+      "rationale": "Concentration = 100 mg ÷ 5 mL = 20 mg/mL. Volume = prescribed dose ÷ concentration = 60 mg ÷ 20 mg/mL = 3 mL.",
+      "calculation_check": "Independent proportion check: 60/100 × 5 mL = 3 mL.",
+      "sources": [
+        "SRC-OPENRN-FE"
+      ],
+      "review_status": "Calculation independently recomputed; clinical review pending",
+      "risk_level": "High—medication calculation",
+      "provenance": "Hypothetical arithmetic example; not a treatment recommendation"
+    },
+    {
+      "id": "FE001-014",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Fluid and Electrolyte Balance",
+      "topic": "Aldosterone and potassium handling",
+      "objective": "Explain the renal effect of aldosterone on sodium and potassium.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which renal effect is associated with aldosterone?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increased sodium reabsorption and increased potassium secretion"
+        },
+        {
+          "id": "B",
+          "text": "Increased sodium excretion and increased potassium reabsorption"
+        },
+        {
+          "id": "C",
+          "text": "Complete inhibition of water movement across renal tubules"
+        },
+        {
+          "id": "D",
+          "text": "Reduced renal handling of both sodium and potassium"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Aldosterone promotes sodium reabsorption in the distal nephron and promotes potassium secretion. Water may follow sodium depending on the physiological context and other regulatory mechanisms.",
+      "distractor_rationales": {
+        "B": "This reverses the usual direction of aldosterone's effect.",
+        "C": "Aldosterone does not completely inhibit water movement.",
+        "D": "Aldosterone has important effects on sodium and potassium handling."
+      },
+      "sources": [
+        "SRC-OPENSTAX-FV"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Low"
+    },
+    {
+      "id": "FE001-015",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Fluid and Electrolyte Balance",
+      "topic": "Clinical assessment sequence",
+      "objective": "Order core assessment activities when fluid imbalance is suspected.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "ordered_response",
+      "stem": "A patient is newly reported to have dizziness, reduced urine output and possible fluid imbalance. Place these nursing actions in the most appropriate initial sequence. Adapt to immediate threats and local emergency policy.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Review relevant history, fluid losses, intake/output and medication risks."
+        },
+        {
+          "id": "B",
+          "text": "Assess immediate stability, vital signs, mental status and perfusion."
+        },
+        {
+          "id": "C",
+          "text": "Review trends and relevant investigations, then escalate findings and act within the agreed plan."
+        },
+        {
+          "id": "D",
+          "text": "Reassess the patient's response and document the findings and actions."
+        }
+      ],
+      "answer_order": [
+        "B",
+        "A",
+        "C",
+        "D"
+      ],
+      "rationale": "Immediate stability comes first. A focused history and review of fluid balance and medication risks then help analyse the cues. Findings guide escalation and the authorised care plan, followed by reassessment and documentation. If the patient is unstable, emergency escalation takes precedence over completing a routine history.",
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-MERCK-VOLUME"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FE001-016",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Fluid and Electrolyte Balance",
+      "topic": "Unfolding case—initial cue recognition",
+      "objective": "Recognise cues in an evolving patient with possible fluid-volume deficit.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "case_study_extended_multiple_response",
+      "case_id": "FE001-CASE-01",
+      "case_sequence": 1,
+      "case_exhibit": "A 74-year-old patient is admitted after 3 days of vomiting and poor oral intake. The patient takes a prescribed loop diuretic for heart failure. Current observations: heart rate 108/min (baseline 78/min), blood pressure 104/66 mmHg (baseline 132/78 mmHg), respiratory rate 18/min, temperature 37.0°C. The patient reports dizziness when sitting up and says urine output has been much lower than usual. No laboratory results are available yet.",
+      "stem": "Which findings in the exhibit are relevant cues for possible fluid-volume deficit? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Three days of vomiting"
+        },
+        {
+          "id": "B",
+          "text": "Poor oral intake"
+        },
+        {
+          "id": "C",
+          "text": "Heart rate increased from the documented baseline"
+        },
+        {
+          "id": "D",
+          "text": "Blood pressure lower than the documented baseline"
+        },
+        {
+          "id": "E",
+          "text": "Reduced urine output"
+        },
+        {
+          "id": "F",
+          "text": "Age 74 years, by itself, confirms fluid-volume deficit"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "rationale": "Vomiting and poor intake can reduce fluid volume; tachycardia, a downward blood-pressure trend, postural dizziness and reduced urine output add concern. Age may affect vulnerability but does not independently confirm a diagnosis.",
+      "distractor_rationales": {
+        "F": "Age is a contextual risk factor, not a diagnostic finding on its own."
+      },
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-MERCK-VOLUME"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FE001-017",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Fluid and Electrolyte Balance",
+      "topic": "Unfolding case—analyse cues",
+      "objective": "Analyse combined history and observations to identify the most likely concern.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "case_study_single_best_answer",
+      "case_id": "FE001-CASE-01",
+      "case_sequence": 2,
+      "stem": "Based on the case exhibit in item FE001-016, which hypothesis best explains the cluster of findings?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Possible extracellular fluid-volume depletion with reduced renal perfusion"
+        },
+        {
+          "id": "B",
+          "text": "Confirmed fluid-volume excess because the patient has heart failure"
+        },
+        {
+          "id": "C",
+          "text": "Isolated respiratory alkalosis"
+        },
+        {
+          "id": "D",
+          "text": "A normal age-related change requiring no assessment"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Vomiting, poor intake, diuretic exposure, tachycardia, a lower blood-pressure trend, dizziness and reduced urine output are consistent with possible volume depletion and reduced perfusion. A history of heart failure does not prove current fluid excess; mixed states are possible and require assessment.",
+      "distractor_rationales": {
+        "B": "A diagnosis of heart failure does not establish current volume status.",
+        "C": "The exhibit does not provide evidence of a primary respiratory alkalosis.",
+        "D": "These changes are not safely dismissed as normal ageing."
+      },
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-MERCK-VOLUME"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "FE001-018",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Fluid and Electrolyte Balance",
+      "topic": "Unfolding case—prioritise hypothesis",
+      "objective": "Prioritise the immediate risk in a patient with possible volume depletion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "case_study_single_best_answer",
+      "case_id": "FE001-CASE-01",
+      "case_sequence": 3,
+      "stem": "The patient becomes more light-headed on sitting and is slower to respond to questions. Which concern should the nurse prioritise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Possible worsening perfusion and acute clinical deterioration"
+        },
+        {
+          "id": "B",
+          "text": "A need to complete routine discharge teaching"
+        },
+        {
+          "id": "C",
+          "text": "A need to encourage independent ambulation"
+        },
+        {
+          "id": "D",
+          "text": "A need to delay assessment until laboratory results return"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "A change in responsiveness with worsening postural symptoms in this context may indicate deteriorating perfusion. Immediate reassessment and escalation are required; do not delay for routine tasks or pending laboratory results.",
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-MERCK-VOLUME"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—deterioration"
+    },
+    {
+      "id": "FE001-019",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Fluid and Electrolyte Balance",
+      "topic": "Unfolding case—generate solutions",
+      "objective": "Select appropriate assessment and escalation actions without independently prescribing treatment.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Generate solutions"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "case_study_multiple_response",
+      "case_id": "FE001-CASE-01",
+      "case_sequence": 4,
+      "stem": "Which actions are appropriate to include in the immediate nursing plan? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Repeat a focused assessment of vital signs, perfusion and mental status."
+        },
+        {
+          "id": "B",
+          "text": "Review the fluid balance, recent losses and medication chart."
+        },
+        {
+          "id": "C",
+          "text": "Escalate the deterioration using the local pathway."
+        },
+        {
+          "id": "D",
+          "text": "Independently prescribe a fluid bolus and change the diuretic dose."
+        },
+        {
+          "id": "E",
+          "text": "Review ordered investigations and communicate relevant trends."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "rationale": "The nurse should reassess, review relevant data and medicines, escalate deterioration and communicate findings. Prescribing fluids or changing prescribed medication is outside the general RN role unless a specific authorised prescribing arrangement and scope apply.",
+      "distractor_rationales": {
+        "D": "Do not independently prescribe or alter treatment outside authorised scope, orders and local policy."
+      },
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-MERCK-VOLUME"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—scope and escalation"
+    },
+    {
+      "id": "FE001-020",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Fluid and Electrolyte Balance",
+      "topic": "Unfolding case—take action and evaluate outcomes",
+      "objective": "Identify appropriate reassessment indicators after an authorised plan is initiated.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "case_study_matrix",
+      "case_id": "FE001-CASE-01",
+      "case_sequence": 5,
+      "stem": "After the clinician reviews the patient and an authorised management plan is started, classify each observation as an indicator to continue close monitoring and escalation if worsening, or as a possible improvement when interpreted with the full clinical picture.",
+      "rows": [
+        {
+          "finding": "Heart rate trends towards the patient's baseline",
+          "classification": "Possible improvement"
+        },
+        {
+          "finding": "Urine output remains markedly below the patient's expected pattern",
+          "classification": "Continue close monitoring and escalate as indicated"
+        },
+        {
+          "finding": "Mental status returns to documented baseline",
+          "classification": "Possible improvement"
+        },
+        {
+          "finding": "Increasing dizziness and falling blood pressure",
+          "classification": "Continue close monitoring and escalate as indicated"
+        },
+        {
+          "finding": "New breathlessness or falling oxygen saturation",
+          "classification": "Continue close monitoring and escalate as indicated"
+        }
+      ],
+      "answer_rows": [
+        [
+          "Heart rate trends towards the patient's baseline",
+          "Possible improvement"
+        ],
+        [
+          "Urine output remains markedly below the patient's expected pattern",
+          "Continue close monitoring and escalate as indicated"
+        ],
+        [
+          "Mental status returns to documented baseline",
+          "Possible improvement"
+        ],
+        [
+          "Increasing dizziness and falling blood pressure",
+          "Continue close monitoring and escalate as indicated"
+        ],
+        [
+          "New breathlessness or falling oxygen saturation",
+          "Continue close monitoring and escalate as indicated"
+        ]
+      ],
+      "rationale": "Evaluate response through trends in perfusion, vital signs, mental status, urine output and respiratory status. No single measure proves resolution. New respiratory symptoms may indicate a complication or a change in volume status and require prompt assessment.",
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-MERCK-VOLUME"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—clinical reassessment"
+    }
+  ],
+  "batch_quality_checks": {
+    "item_count": 20,
+    "format_variety": [
+      "single_best_answer",
+      "multiple_response",
+      "numeric_fill_in",
+      "cloze_dropdown",
+      "matching",
+      "ordered_response",
+      "case_study_extended_multiple_response",
+      "case_study_single_best_answer",
+      "case_study_multiple_response",
+      "case_study_matrix"
+    ],
+    "duplicate_review": "Manual concept-level review performed during authoring; automated near-duplicate comparison against the full bank remains outstanding because no prior item bank exists.",
+    "arithmetic_checks": [
+      "FE001-003: 750 ÷ 6 = 125 mL/hour; reverse check 125 × 6 = 750 mL.",
+      "FE001-004: 69.0 − 68.2 = 0.8 kg.",
+      "FE001-013: 100 mg/5 mL = 20 mg/mL; 60 mg ÷ 20 mg/mL = 3 mL; proportion check 60/100 × 5 = 3 mL."
+    ],
+    "answer_key_review": "Source-based desk check completed against the references listed per item. This is not a substitute for qualified human clinical review.",
+    "unresolved_checks": [
+      "Qualified human clinical reviewer approval",
+      "Automated schema validation in the application",
+      "Near-duplicate scan against future batches",
+      "Final accessibility and interaction testing"
+    ],
+    "publication_status": "Not approved for publication; all items remain clinical-review-pending"
+  }
+}

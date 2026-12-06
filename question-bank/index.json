@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 5,
+  "version": 6,
   "last_updated": "2026-12-06",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -38,9 +38,16 @@
       "title": "Medical-Surgical Nursing: Cardiovascular and Cerebrovascular Care",
       "item_count": 20,
       "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-EN-006",
+      "path": "./question-bank/batch-006-endocrine-diabetes.json",
+      "title": "Endocrine Nursing: Diabetes and Hyperglycaemic Emergencies",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
     }
   ],
-  "actual_item_count": 100,
+  "actual_item_count": 120,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

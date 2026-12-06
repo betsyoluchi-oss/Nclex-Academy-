@@ -47,7 +47,7 @@ function grade(q,u){
  if(["multiple_response","case_study_multiple_response","case_study_extended_multiple_response"].includes(f))return same(u,(q.answer||[]).slice().sort());
  if(f==="cloze_dropdown")return same(u,q.answer||[]);
  if(f==="matching")return same(u,q.answer_pairs||q.pairs.map(p=>[p.left,p.right]));
- if(f==="ordered_response"||f==="case_study_ordered_response"){const order=(q.answer_order||[]),got=(u||[]).slice().sort((a,b)=>Number(a[1])-Number(b[1])).map(x=>x[0]);return same(got,order)}
+ if(f==="ordered_response"||f==="case_study_ordered_response"){const order=(q.answer_order||[]),positions=(u||[]).map(x=>Number(x[1])),unique=new Set(positions);if(positions.length!==order.length||unique.size!==order.length||positions.some(n=>!Number.isInteger(n)||n<1||n>order.length))return false;const got=(u||[]).slice().sort((a,b)=>Number(a[1])-Number(b[1])).map(x=>x[0]);return same(got,order)}
  if(f==="matrix"||f==="case_study_matrix")return same(u,q.answer_rows||[]);
  return false
 }
@@ -71,7 +71,7 @@ function feedback(q,correct){
 }
 function submit(){
  if(submitted)return;
- const missing=state.shown.filter(q=>{const a=collect(q);return a===null||a===""||(Array.isArray(a)&&(a.length===0||a.some(v=>v===""||v===null)))});
+ const incomplete=value=>value===null||value===""||(Array.isArray(value)&&(value.length===0||value.some(incomplete)));const missing=state.shown.filter(q=>incomplete(collect(q)));
  if(missing.length){$("bankResult").textContent="Please answer every question before submitting. "+missing.length+" remain unanswered.";return}
  submitted=true;let score=0;const details=[];
  state.shown.forEach(q=>{const ok=grade(q,collect(q));if(ok)score++;details.push({id:q.id,correct:ok})});

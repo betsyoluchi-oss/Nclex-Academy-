@@ -18,7 +18,7 @@ The NCSBN 2026 NCLEX-RN Test Plan describes six-item case studies that assess th
 A linked set with fewer than six items, or without a distinct item for each function, must not be represented as a complete six-item NCJMM case study. The current bank therefore labels these as **Linked case practice**.
 
 Official test-plan source: https://www.nclex.com/test-plans.page  
-Official 2026 NCLEX-RN Test Plan PDF: https://www.ncsbn.org/public-files/2026_RN_Test_Plan-English.pdf
+Official 2026 NCLEX-RN Test Plan PDF: https://www.ncsbn.org/files/2026_rn_test-plan.pdf#page=8
 
 ## Findings
 

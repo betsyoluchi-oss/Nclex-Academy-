@@ -7,9 +7,10 @@
 | NCLEXA-FE-001 | Fluid, electrolyte and acid–base foundations | 20 | Source checked; clinical review pending |
 | NCLEXA-FU-002 | Infection prevention, safety, oxygenation, skin integrity and pain | 20 | Source checked; clinical review pending |
 | NCLEXA-PH-003 | Pharmacology and medication safety | 20 | Source checked; clinical review pending |
-| **Total authored** | | **60** | **0 clinically approved** |
+| NCLEXA-MS-004 | Respiratory assessment and clinical judgement | 20 | Source checked; clinical review pending |
+| **Total authored** | | **80** | **0 clinically approved** |
 
-The 60-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
+The 80-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
 
 ## Content safeguards
 
@@ -35,6 +36,7 @@ The question bank is available in the app's **Question bank** tab. Learners can 
 - `batch-001-fluid-electrolytes.json` — first content batch.
 - `batch-002-fundamentals-safety-infection.json` — second content batch.
 - `batch-003-medication-safety.json` — third content batch.
+- `batch-004-respiratory-care.json` — fourth content batch.
 - `../question-bank.js` — app-side rendering and scoring engine.
 
 ## Development target and next steps

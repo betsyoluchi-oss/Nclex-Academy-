@@ -1,0 +1,25 @@
+{
+  "bank_name": "NCLEX Academy Original Practice Question Bank",
+  "version": 1,
+  "last_updated": "2026-12-06",
+  "status": "Development content; items require qualified human clinical approval before publication.",
+  "batches": [
+    {
+      "id": "NCLEXA-FE-001",
+      "path": "./question-bank/batch-001-fluid-electrolytes.json",
+      "title": "Fluid, Electrolyte and Acid–Base Foundations",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-FU-002",
+      "path": "./question-bank/batch-002-fundamentals-safety-infection.json",
+      "title": "Fundamentals: Infection Prevention, Safety, Oxygenation, Skin Integrity and Pain",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
+    }
+  ],
+  "actual_item_count": 40,
+  "approved_item_count": 0,
+  "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
+}

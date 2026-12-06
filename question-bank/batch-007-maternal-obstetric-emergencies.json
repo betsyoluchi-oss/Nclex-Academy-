@@ -1,0 +1,1053 @@
+{
+  "bank_id": "NCLEXA-OB-007",
+  "title": "Maternal and Newborn Nursing — Obstetric Emergencies and Maternal Warning Signs — Batch 007",
+  "version": 1,
+  "created_date": "2026-12-06",
+  "content_scope": "Postpartum haemorrhage, pre-eclampsia, severe hypertension, eclampsia prevention, postpartum warning signs, fetal movement and maternal safety",
+  "provenance": "Original questions written for NCLEX Academy; not copied from commercial question banks or recalled examination content.",
+  "status_note": "Source-checked draft. Qualified human clinical review is required before approval or publication.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NICE-PPH",
+      "title": "NICE NG235: Intrapartum care — management of postpartum haemorrhage",
+      "url": "https://www.nice.org.uk/guidance/NG235/chapter/recommendations",
+      "publisher": "NICE",
+      "accessed": "2026-12-06",
+      "use": "Immediate response and management principles for postpartum haemorrhage."
+    },
+    {
+      "source_id": "SRC-NICE-HTN",
+      "title": "NICE NG133: Hypertension in pregnancy — diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations",
+      "publisher": "NICE",
+      "updated": "2023-04-17",
+      "accessed": "2026-12-06",
+      "use": "Pre-eclampsia symptoms, severe hypertension, monitoring and magnesium sulfate indications."
+    },
+    {
+      "source_id": "SRC-NHS-PREE",
+      "title": "Pre-eclampsia",
+      "url": "https://www.nhs.uk/conditions/pre-eclampsia/",
+      "publisher": "NHS",
+      "accessed": "2026-12-06",
+      "use": "Symptoms, postnatal onset and urgent assessment."
+    },
+    {
+      "source_id": "SRC-CDC-MAT",
+      "title": "Urgent Maternal Warning Signs and Symptoms",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "updated": "2024-05-15",
+      "accessed": "2026-12-06",
+      "use": "Urgent maternal warning signs during pregnancy and up to one year postpartum."
+    },
+    {
+      "source_id": "SRC-RCOG-PREE",
+      "title": "Pre-eclampsia",
+      "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/pre-eclampsia/",
+      "publisher": "Royal College of Obstetricians and Gynaecologists",
+      "accessed": "2026-12-06",
+      "use": "Clinical features, complications and postnatal monitoring."
+    }
+  ],
+  "items": [
+    {
+      "id": "OB007-001",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Postpartum haemorrhage",
+      "objective": "Recognise postpartum haemorrhage response",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A woman develops heavy vaginal bleeding shortly after birth. The uterus feels boggy. What is the priority nursing response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Call for urgent help and initiate the local postpartum haemorrhage response while assessing the woman and source of bleeding."
+        },
+        {
+          "id": "B",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "NICE recommends calling for help and immediate clinical treatment, including uterine massage, uterotonic drugs, IV fluids and continuous assessment. Follow local obstetric emergency protocol.",
+      "sources": [
+        "SRC-NICE-PPH"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-002",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Postpartum haemorrhage",
+      "objective": "Recognise uterine atony",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A postpartum patient has heavy bleeding and a soft, enlarged uterus. Which cause is most likely?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uterine atony."
+        },
+        {
+          "id": "B",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "A poorly contracted uterus is a common cause of postpartum haemorrhage. Prompt escalation and protocol-led treatment are essential.",
+      "sources": [
+        "SRC-NICE-PPH"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-003",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Postpartum haemorrhage",
+      "objective": "Assess maternal status during bleeding",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "During a postpartum haemorrhage, which assessment should continue alongside interventions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Repeated assessment of blood loss and maternal condition, including vital signs and response to treatment."
+        },
+        {
+          "id": "B",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "NICE advises continuous assessment of blood loss and the woman's condition while identifying the bleeding source.",
+      "sources": [
+        "SRC-NICE-PPH"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-004",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Postpartum haemorrhage",
+      "objective": "Identify immediate response components",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which actions may be included in the immediate response to postpartum haemorrhage under the obstetric emergency protocol? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Call for help"
+        },
+        {
+          "id": "B",
+          "text": "Uterine massage when indicated"
+        },
+        {
+          "id": "C",
+          "text": "Administer prescribed uterotonic medication"
+        },
+        {
+          "id": "D",
+          "text": "Establish or maintain IV access and give fluids as directed"
+        },
+        {
+          "id": "E",
+          "text": "Continuously assess blood loss and maternal condition"
+        },
+        {
+          "id": "F",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "G",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "H",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "rationale": [
+        "Wait for routine postnatal observations",
+        "Delay escalation until the next haemoglobin result"
+      ],
+      "sources": [
+        "NICE immediate management includes calling for help, uterine massage, uterotonic drugs, IV fluids and continuous assessment. Specific roles and treatment sequence follow local protocol."
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-005",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Postpartum haemorrhage",
+      "objective": "Recognise ongoing haemorrhage escalation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Bleeding continues despite initial postpartum haemorrhage measures. What should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Urgent escalation to the obstetric team for further assessment and advanced haemorrhage management, including consideration of blood products or additional interventions."
+        },
+        {
+          "id": "B",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Persistent haemorrhage requires continued escalation and assessment for the source. NICE includes consideration of coagulation testing, blood products, examination and further interventions.",
+      "sources": [
+        "SRC-NICE-PPH"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-006",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Pre-eclampsia",
+      "objective": "Recognise warning symptoms",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A pregnant patient at 31 weeks reports a severe persistent headache and flashing lights in her vision. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arrange immediate maternity assessment for possible pre-eclampsia with severe features."
+        },
+        {
+          "id": "B",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Severe headache and visual disturbance are warning symptoms that require immediate assessment. Pre-eclampsia can progress to serious maternal and fetal complications.",
+      "sources": [
+        "SRC-NHS-PREE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-007",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Pre-eclampsia",
+      "objective": "Identify severe hypertension threshold",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A pregnant patient has a blood pressure of 164/112 mmHg. How should the nurse interpret this finding?",
+      "options": [
+        {
+          "id": "A",
+          "text": "This is severe hypertension in pregnancy and requires urgent assessment and treatment under the maternity pathway."
+        },
+        {
+          "id": "B",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "NICE defines severe hypertension as systolic pressure over 160 mmHg or diastolic pressure over 110 mmHg and recommends urgent management.",
+      "sources": [
+        "SRC-NICE-HTN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-008",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Pre-eclampsia",
+      "objective": "Recognise that proteinuria is not always present",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient after 20 weeks has new hypertension, severe epigastric pain and abnormal liver tests, but no protein is detected in the urine. Which interpretation is safest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pre-eclampsia remains a concern; absence of proteinuria does not exclude serious disease when other organ features are present."
+        },
+        {
+          "id": "B",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Pre-eclampsia may affect organs such as liver, kidneys and clotting without proteinuria. Clinical assessment must consider the full picture.",
+      "sources": [
+        "SRC-RCOG-PREE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-009",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Pre-eclampsia",
+      "objective": "Understand magnesium sulfate purpose",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with severe pre-eclampsia is prescribed magnesium sulfate. What is the primary purpose of this medication?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To reduce the risk of eclamptic seizures."
+        },
+        {
+          "id": "B",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "NICE recommends considering magnesium sulfate in severe pre-eclampsia in specified circumstances and giving it when eclamptic seizure has occurred. It is an anticonvulsant, not an antihypertensive.",
+      "sources": [
+        "SRC-NICE-HTN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-010",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Pre-eclampsia",
+      "objective": "Recognise postpartum onset",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient who gave birth five days ago calls with a severe headache and blurred vision. Which response is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Advise immediate medical assessment for possible postpartum pre-eclampsia."
+        },
+        {
+          "id": "B",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Pre-eclampsia can first develop after birth, including days or weeks postpartum. Severe headache and visual symptoms need immediate assessment.",
+      "sources": [
+        "SRC-NHS-PREE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-011",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Pre-eclampsia",
+      "objective": "Identify maternal and fetal monitoring",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "A patient is admitted with pre-eclampsia. Which areas of assessment are important? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Maternal blood pressure and symptoms"
+        },
+        {
+          "id": "B",
+          "text": "Renal and liver function as ordered"
+        },
+        {
+          "id": "C",
+          "text": "Platelet count and other relevant blood tests"
+        },
+        {
+          "id": "D",
+          "text": "Fetal growth and wellbeing assessment"
+        },
+        {
+          "id": "E",
+          "text": "Urine protein assessment when clinically indicated"
+        },
+        {
+          "id": "F",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "G",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "H",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "rationale": [
+        "Assess only the fetal heart rate and omit maternal assessment"
+      ],
+      "sources": [
+        "NICE recommends maternal clinical assessment, blood pressure monitoring, relevant blood tests and fetal assessment. Frequency depends on severity and clinical circumstances."
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-012",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Maternal warning signs",
+      "objective": "Recognise urgent postpartum warning signs",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which postpartum symptoms should prompt urgent medical assessment? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Heavy vaginal bleeding"
+        },
+        {
+          "id": "B",
+          "text": "Chest pain or difficulty breathing"
+        },
+        {
+          "id": "C",
+          "text": "Severe headache with visual changes"
+        },
+        {
+          "id": "D",
+          "text": "One-sided leg swelling, redness or pain"
+        },
+        {
+          "id": "E",
+          "text": "Thoughts of harming oneself or the baby"
+        },
+        {
+          "id": "F",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "G",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "H",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "rationale": [
+        "Mild tiredness after an interrupted night of sleep"
+      ],
+      "sources": [
+        "CDC lists heavy bleeding, breathing difficulty, severe headache or visual changes, unilateral limb symptoms and thoughts of self-harm or harm to the baby among urgent maternal warning signs."
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-013",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Fetal wellbeing",
+      "objective": "Respond to reduced fetal movement",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A pregnant patient at 34 weeks says the baby's movements are noticeably less than usual today. What should the nurse advise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Contact the maternity service immediately for assessment; do not wait until the next day."
+        },
+        {
+          "id": "B",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "A change or reduction in the baby's usual movement pattern requires prompt maternity assessment. There is no single movement count that is normal for every pregnancy.",
+      "sources": [
+        "SRC-CDC-MAT"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-014",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Maternal warning signs",
+      "objective": "Recognise postpartum infection warning signs",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A postpartum patient reports a temperature of 38°C and foul-smelling vaginal discharge. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arrange prompt clinical assessment for possible postpartum infection."
+        },
+        {
+          "id": "B",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Fever at or above 38°C and foul-smelling vaginal discharge are urgent maternal warning signs. Infection can deteriorate and requires assessment.",
+      "sources": [
+        "SRC-CDC-MAT"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-015",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Postpartum haemorrhage",
+      "objective": "Sequence initial haemorrhage response",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "ordered_response",
+      "stem": "A patient has postpartum haemorrhage. Arrange these immediate response actions in a reasonable sequence, recognising that team actions may occur in parallel.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Call for help and activate the local postpartum haemorrhage response."
+        },
+        {
+          "id": "B",
+          "text": "Assess the woman, quantify blood loss and identify the likely source."
+        },
+        {
+          "id": "C",
+          "text": "Begin immediate protocol-led measures such as uterine massage, prescribed uterotonics and IV fluids as indicated."
+        },
+        {
+          "id": "D",
+          "text": "Continue frequent reassessment and escalate ongoing bleeding or deterioration."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": null,
+      "sources": [
+        "The response starts with calling for help and activating the local emergency pathway, followed by immediate clinical measures and continuous reassessment. Team members may perform tasks in parallel."
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment",
+      "answer_order": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "OB007-016",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Pre-eclampsia",
+      "objective": "Calculate blood pressure pulse pressure?",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A pregnant patient's blood pressure is 168/114 mmHg. Which classification is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Severe hypertension in pregnancy."
+        },
+        {
+          "id": "B",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "NICE defines severe hypertension as systolic pressure over 160 mmHg or diastolic pressure over 110 mmHg. This requires urgent maternity management.",
+      "sources": [
+        "SRC-NICE-HTN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-017",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Pre-eclampsia",
+      "objective": "Recognise impending eclampsia cues",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which findings in a patient with pre-eclampsia may indicate severe disease or impending eclampsia? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Persistent or recurring severe headache"
+        },
+        {
+          "id": "B",
+          "text": "Visual scotomata or flashing lights"
+        },
+        {
+          "id": "C",
+          "text": "Epigastric or right upper quadrant pain"
+        },
+        {
+          "id": "D",
+          "text": "Oliguria with severe hypertension"
+        },
+        {
+          "id": "E",
+          "text": "Progressive deterioration in platelet, liver or renal tests"
+        },
+        {
+          "id": "F",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "G",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "H",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "rationale": [
+        "Mild ankle swelling alone without other symptoms"
+      ],
+      "sources": [
+        "NICE lists severe headache, visual symptoms, nausea/vomiting, epigastric pain, oliguria with severe hypertension and worsening laboratory results as concerning features."
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-018",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Maternal warning signs",
+      "objective": "Recognise postpartum thromboembolism cues",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A woman two weeks postpartum reports unilateral calf pain, redness and swelling. What should the nurse advise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seek urgent same-day medical assessment for possible venous thromboembolism."
+        },
+        {
+          "id": "B",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Unilateral limb pain, redness, warmth and swelling are maternal warning signs of possible thrombosis and require urgent assessment.",
+      "sources": [
+        "SRC-CDC-MAT"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-019",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Postpartum haemorrhage",
+      "objective": "Understand uterotonic and cause-directed care",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient continues bleeding after birth. Why must the team assess the likely source of bleeding rather than assuming uterine atony in every case?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Postpartum bleeding can have different causes, so management must be guided by assessment of the source and the patient's condition."
+        },
+        {
+          "id": "B",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "NICE advises identifying the source of bleeding during ongoing assessment. Uterine atony is important but not the only possible cause.",
+      "sources": [
+        "SRC-NICE-PPH"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "OB007-020",
+      "version": 1,
+      "course": "Maternal and Newborn Nursing",
+      "subject": "Maternal Nursing",
+      "topic": "Maternal care",
+      "objective": "Recognise mental health emergency warning sign",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A postpartum patient tells the nurse she is having thoughts of harming herself. What is the priority response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Take the disclosure seriously, ensure immediate safety and arrange urgent mental health and medical assessment."
+        },
+        {
+          "id": "B",
+          "text": "Delay escalation until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Provide reassurance without assessment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Thoughts of harming oneself or the baby are urgent maternal warning signs. The patient needs prompt, supportive assessment and safety planning.",
+      "sources": [
+        "SRC-CDC-MAT"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    }
+  ]
+}

@@ -73,6 +73,14 @@
       "revised": "2023-03-30",
       "accessed": "2026-12-06",
       "use": "Resolve incomplete or concerning medication orders before administration."
+    },
+    {
+      "source_id": "SRC-ADA-HYPO-2026",
+      "title": "Standards of Care in Diabetes—2026, Section 6: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises",
+      "url": "https://doi.org/10.2337/dc26-s006",
+      "publisher": "American Diabetes Association",
+      "accessed": "2026-12-06",
+      "use": "2026 hypoglycemia definitions, clinically important glucose threshold below 70 mg/dL (3.9 mmol/L), symptoms, and treatment principles."
     }
   ],
   "items": [
@@ -852,7 +860,8 @@
       },
       "sources": [
         "SRC-ADA-HOSPITAL-2026",
-        "SRC-ISMP-HIGH-2024"
+        "SRC-ISMP-HIGH-2024",
+        "SRC-ADA-HYPO-2026"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Moderate",
@@ -905,7 +914,8 @@
       },
       "sources": [
         "SRC-ADA-HOSPITAL-2026",
-        "SRC-ISMP-HIGH-2024"
+        "SRC-ISMP-HIGH-2024",
+        "SRC-ADA-HYPO-2026"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "High—high-alert medication",
@@ -963,7 +973,8 @@
       },
       "sources": [
         "SRC-ADA-HOSPITAL-2026",
-        "SRC-ISMP-HIGH-2024"
+        "SRC-ISMP-HIGH-2024",
+        "SRC-ADA-HYPO-2026"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Moderate",
@@ -1074,7 +1085,8 @@
       },
       "sources": [
         "SRC-ADA-HOSPITAL-2026",
-        "SRC-ISMP-HIGH-2024"
+        "SRC-ISMP-HIGH-2024",
+        "SRC-ADA-HYPO-2026"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "High—high-alert medication",

@@ -42,7 +42,7 @@ function collect(q){
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 function grade(q,u){
  const f=q.format;
- if(f==="numeric_fill_in")return typeof u==="number"&&Math.abs(u-Number(q.answer_numeric))<=Number(q.tolerance??0.001);
+ if(f==="numeric_fill_in")return typeof u==="number"&&Math.abs(u-Number(q.answer_numeric))<=Number(q.tolerance??q.accepted_tolerance??0.001);
  if(["single_best_answer","case_study_single_best_answer"].includes(f))return same(u,(q.answer||[])[0]||q.answer);
  if(["multiple_response","case_study_multiple_response","case_study_extended_multiple_response"].includes(f))return same(u,(q.answer||[]).slice().sort());
  if(f==="cloze_dropdown")return same(u,q.answer||[]);

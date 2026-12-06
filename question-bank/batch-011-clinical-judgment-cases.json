@@ -942,7 +942,7 @@
       "format": "case_study_multiple_response",
       "case_id": "PH011-CASE-01",
       "case_sequence": 4,
-      "stem": "Which actions should be included in the immediate plan? Select all that apply.",
+      "stem": "Given the current glucose of 68 mg/dL and the delayed meal, which actions should the nurse plan before considering any mealtime insulin administration? Select all that apply.",
       "options": [
         {
           "id": "A",

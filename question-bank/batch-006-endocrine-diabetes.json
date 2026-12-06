@@ -1,0 +1,1044 @@
+{
+  "bank_id": "NCLEXA-EN-006",
+  "title": "Endocrine Nursing — Diabetes, Hypoglycaemia and Hyperglycaemic Emergencies — Batch 006",
+  "version": 1,
+  "created_date": "2026-12-06",
+  "content_scope": "Hypoglycaemia, insulin safety, sick-day management, DKA, euglycaemic DKA, HHS and diabetes foot-care safety",
+  "provenance": "Original questions written for NCLEX Academy; not copied from commercial question banks or recalled examination content.",
+  "status_note": "Source-checked draft. Qualified human clinical review is required before approval or publication.",
+  "source_registry": [
+    {
+      "source_id": "SRC-ADA-2026-HYPO",
+      "title": "6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026",
+      "url": "https://doi.org/10.2337/dc26-s006",
+      "publisher": "American Diabetes Association",
+      "page_date": "2026",
+      "accessed": "2026-12-06",
+      "use": "Hypoglycaemia recognition, treatment principles, sick-day safety and hyperglycaemic crisis recognition."
+    },
+    {
+      "source_id": "SRC-ADA-2026-HOSP",
+      "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2026",
+      "url": "https://doi.org/10.2337/dc26-s016",
+      "publisher": "American Diabetes Association",
+      "page_date": "2026",
+      "accessed": "2026-12-06",
+      "use": "Inpatient hypoglycaemia protocols and DKA/HHS principles."
+    },
+    {
+      "source_id": "SRC-NHS-HYPO",
+      "title": "Low blood sugar (hypoglycaemia)",
+      "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+      "publisher": "NHS",
+      "accessed": "2026-12-06",
+      "use": "UK hypoglycaemia threshold, symptoms and immediate management principles."
+    },
+    {
+      "source_id": "SRC-NHS-DKA",
+      "title": "Diabetic ketoacidosis",
+      "url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/",
+      "publisher": "NHS",
+      "accessed": "2026-12-06",
+      "use": "DKA symptoms, urgency and hospital treatment."
+    },
+    {
+      "source_id": "SRC-NICE-DIABETES",
+      "title": "Type 1 diabetes in adults: diagnosis and management (NG17)",
+      "url": "https://www.nice.org.uk/guidance/ng17",
+      "publisher": "NICE",
+      "accessed": "2026-12-06",
+      "use": "Adult type 1 diabetes care and education; individualised clinical management."
+    }
+  ],
+  "items": [
+    {
+      "id": "EN006-001",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Hypoglycaemia",
+      "objective": "Recognise hypoglycaemia",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient taking insulin becomes sweaty, shaky and confused. Capillary glucose is 3.2 mmol/L. Which interpretation is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The patient is hypoglycaemic and needs prompt treatment using the local protocol."
+        },
+        {
+          "id": "B",
+          "text": "Delay assessment until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Change treatment independently without checking the prescription or protocol."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "A glucose below 4 mmol/L is commonly used as the UK alert threshold. Sweating, tremor and confusion are compatible symptoms; act promptly and reassess.",
+      "sources": [
+        "SRC-NHS-HYPO"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "EN006-002",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Hypoglycaemia",
+      "objective": "Select safe treatment for a conscious patient",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A conscious adult with diabetes has a glucose of 3.4 mmol/L and can swallow safely. Which action is appropriate first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Give fast-acting glucose or carbohydrate according to the local hypoglycaemia protocol, then recheck glucose after the protocol interval."
+        },
+        {
+          "id": "B",
+          "text": "Delay assessment until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Change treatment independently without checking the prescription or protocol."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "For a conscious person able to swallow, fast-acting glucose is preferred. The ADA recommends reassessment after 15 minutes; UK local protocols commonly use 10–15 minutes.",
+      "sources": [
+        "SRC-ADA-2026-HYPO"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "EN006-003",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Hypoglycaemia",
+      "objective": "Prevent aspiration in severe hypoglycaemia",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with diabetes is unconscious and suspected to have severe hypoglycaemia. Which action should the nurse avoid?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giving food, drink or oral glucose gel by mouth."
+        },
+        {
+          "id": "B",
+          "text": "Delay assessment until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Change treatment independently without checking the prescription or protocol."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "An unconscious patient cannot swallow safely. Oral intake risks aspiration; call for emergency assistance and follow the severe hypoglycaemia protocol, including prescribed or authorised glucagon or IV glucose as appropriate.",
+      "sources": [
+        "SRC-NHS-HYPO"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "EN006-004",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Hypoglycaemia",
+      "objective": "Recognise need for reassessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient treated for hypoglycaemia reports feeling better. What is the next nursing priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Recheck blood glucose at the interval specified by the protocol and continue assessment for recurrence."
+        },
+        {
+          "id": "B",
+          "text": "Delay assessment until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Change treatment independently without checking the prescription or protocol."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Symptom improvement alone does not confirm correction. Repeat glucose measurement and ongoing monitoring are needed.",
+      "sources": [
+        "SRC-ADA-2026-HYPO"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "EN006-005",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Diabetic ketoacidosis",
+      "objective": "Recognise DKA cues",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with type 1 diabetes has vomiting, abdominal pain, deep rapid breathing and dehydration. Which complication should the nurse suspect?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diabetic ketoacidosis."
+        },
+        {
+          "id": "B",
+          "text": "Delay assessment until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Change treatment independently without checking the prescription or protocol."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "DKA may present with nausea, vomiting, abdominal pain, dehydration and Kussmaul-type respiration. It is a medical emergency requiring urgent assessment.",
+      "sources": [
+        "SRC-NHS-DKA"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "EN006-006",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Diabetic ketoacidosis",
+      "objective": "Understand euglycaemic DKA",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient taking an SGLT2 inhibitor is unwell, has nausea and raised ketones, but the glucose is not markedly elevated. Which statement is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DKA can occur without marked hyperglycaemia; the patient requires urgent clinical assessment."
+        },
+        {
+          "id": "B",
+          "text": "Delay assessment until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Change treatment independently without checking the prescription or protocol."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Euglycaemic DKA is recognised, including in association with SGLT2 inhibitor use. A reassuring glucose value does not rule it out when symptoms and ketones suggest DKA.",
+      "sources": [
+        "SRC-ADA-2026-HOSP"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "EN006-007",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Diabetic ketoacidosis",
+      "objective": "Identify treatment monitoring priorities",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "A patient is receiving hospital treatment for DKA. Which monitoring is especially important during treatment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Frequent assessment of glucose, ketones, electrolytes, acid–base status, fluid balance and clinical condition as directed by the treatment protocol."
+        },
+        {
+          "id": "B",
+          "text": "Delay assessment until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Change treatment independently without checking the prescription or protocol."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "DKA treatment involves fluids, insulin and electrolyte management with close monitoring. Potassium shifts and changes in glucose and ketones require protocol-led surveillance.",
+      "sources": [
+        "SRC-ADA-2026-HOSP"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "EN006-008",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Diabetic ketoacidosis",
+      "objective": "Avoid unsafe sick-day advice",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with type 1 diabetes says, 'I have a stomach bug, so I stopped all my insulin because I am not eating.' Which response is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Explain that basal insulin should not be stopped without individual clinical advice and arrange prompt diabetes-team guidance."
+        },
+        {
+          "id": "B",
+          "text": "Delay assessment until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Change treatment independently without checking the prescription or protocol."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The ADA advises people using intensive insulin therapy not to stop basal insulin during illness, even when not eating; an individual sick-day plan is essential.",
+      "sources": [
+        "SRC-ADA-2026-HYPO"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "EN006-009",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Hyperglycaemic hyperosmolar state",
+      "objective": "Recognise HHS presentation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "An older adult with type 2 diabetes presents after several days of marked thirst, frequent urination, dehydration and increasing confusion. Which emergency should be considered?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hyperglycaemic hyperosmolar state (HHS)."
+        },
+        {
+          "id": "B",
+          "text": "Delay assessment until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Change treatment independently without checking the prescription or protocol."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "HHS often develops over days with profound dehydration and altered cognition. Suspected HHS needs immediate hospital assessment and treatment.",
+      "sources": [
+        "SRC-ADA-2026-HOSP"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "EN006-010",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Insulin safety",
+      "objective": "Verify insulin administration",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Before administering rapid-acting insulin, the nurse notices the patient's meal tray has not arrived. What is the safest action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pause and verify the timing and administration plan against the prescription, meal status and local insulin policy before giving the dose."
+        },
+        {
+          "id": "B",
+          "text": "Delay assessment until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Change treatment independently without checking the prescription or protocol."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Rapid-acting insulin timing is linked to food intake and the prescribed regimen. Avoid administration without confirming the plan; escalate uncertainty rather than improvising.",
+      "sources": [
+        "SRC-ADA-2026-HOSP"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—medication safety"
+    },
+    {
+      "id": "EN006-011",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Insulin safety",
+      "objective": "Respond to a medication discrepancy",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "The insulin pen label does not match the insulin name on the medication administration record. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Withhold the dose until the discrepancy is resolved through the appropriate medication-safety process."
+        },
+        {
+          "id": "B",
+          "text": "Delay assessment until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Change treatment independently without checking the prescription or protocol."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Insulin is a high-alert medication. Product and prescription discrepancies must be resolved before administration.",
+      "sources": [
+        "SRC-ADA-2026-HOSP"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—medication safety"
+    },
+    {
+      "id": "EN006-012",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Diabetes education",
+      "objective": "Recognise foot-care red flags",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with diabetes reports a new foot blister and reduced sensation. Which advice is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arrange prompt assessment and advise the patient not to ignore or self-treat the lesion."
+        },
+        {
+          "id": "B",
+          "text": "Delay assessment until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Change treatment independently without checking the prescription or protocol."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Peripheral neuropathy can reduce protective sensation, so minor injuries may progress. New foot lesions require timely assessment and individualised foot-care advice.",
+      "sources": [
+        "SRC-NICE-DIABETES"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "EN006-013",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Diabetes and illness",
+      "objective": "Recognise dehydration risk",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with diabetes has fever, vomiting and poor oral intake. Which nursing assessment is a priority alongside glucose monitoring?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assess hydration, vital signs, urine output and symptoms of ketosis or clinical deterioration."
+        },
+        {
+          "id": "B",
+          "text": "Delay assessment until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Assume the finding is expected and requires no action."
+        },
+        {
+          "id": "D",
+          "text": "Change treatment independently without checking the prescription or protocol."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Intercurrent illness can precipitate both hypo- and hyperglycaemia and hyperglycaemic crisis. Assess the whole patient and follow an individual sick-day and escalation plan.",
+      "sources": [
+        "SRC-ADA-2026-HYPO"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "EN006-014",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Hypoglycaemia",
+      "objective": "Identify symptoms",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which findings are consistent with hypoglycaemia? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sweating"
+        },
+        {
+          "id": "B",
+          "text": "Tremor"
+        },
+        {
+          "id": "C",
+          "text": "Palpitations"
+        },
+        {
+          "id": "D",
+          "text": "Confusion"
+        },
+        {
+          "id": "E",
+          "text": "Hunger"
+        },
+        {
+          "id": "F",
+          "text": "Absence of thirst"
+        },
+        {
+          "id": "G",
+          "text": "A chronic, unchanged skin mark"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "rationale": "Autonomic symptoms include sweating, tremor, palpitations and hunger; neuroglycopenic symptoms can include confusion. Presentation varies.",
+      "sources": [
+        "SRC-NHS-HYPO"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "EN006-015",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Diabetic ketoacidosis",
+      "objective": "Identify warning signs",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which findings in a patient with diabetes should raise concern for DKA? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vomiting"
+        },
+        {
+          "id": "B",
+          "text": "Abdominal pain"
+        },
+        {
+          "id": "C",
+          "text": "Deep or rapid breathing"
+        },
+        {
+          "id": "D",
+          "text": "Ketones above the person's action threshold"
+        },
+        {
+          "id": "E",
+          "text": "Increasing drowsiness"
+        },
+        {
+          "id": "F",
+          "text": "A stable, unchanged appetite"
+        },
+        {
+          "id": "G",
+          "text": "A longstanding, unchanged mole"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "rationale": "These findings may accompany DKA. Symptoms plus raised ketones or deterioration require urgent clinical advice or emergency assessment according to severity.",
+      "sources": [
+        "SRC-NHS-DKA"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "EN006-016",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Insulin safety",
+      "objective": "Recognise administration risks",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which actions support safer insulin administration? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Check the insulin product and prescription"
+        },
+        {
+          "id": "B",
+          "text": "Confirm dose and timing"
+        },
+        {
+          "id": "C",
+          "text": "Check glucose and meal plan as required"
+        },
+        {
+          "id": "D",
+          "text": "Follow local independent-check policy where applicable"
+        },
+        {
+          "id": "E",
+          "text": "Document administration and relevant response"
+        },
+        {
+          "id": "F",
+          "text": "Use a pen because its label is similar"
+        },
+        {
+          "id": "G",
+          "text": "Estimate an unclear dose"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "rationale": "Insulin errors can cause serious harm. Follow the prescribed regimen, local high-alert medication procedures and patient-specific monitoring plan.",
+      "sources": [
+        "SRC-ADA-2026-HOSP"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "EN006-017",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Diabetes and illness",
+      "objective": "Recognise sick-day escalation signs",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which findings in a person with diabetes who is unwell require urgent medical assessment? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Persistent vomiting"
+        },
+        {
+          "id": "B",
+          "text": "Inability to keep fluids down"
+        },
+        {
+          "id": "C",
+          "text": "Altered mental state"
+        },
+        {
+          "id": "D",
+          "text": "Ketones remain elevated or rise despite the agreed plan"
+        },
+        {
+          "id": "E",
+          "text": "Mild hunger before a meal"
+        },
+        {
+          "id": "F",
+          "text": "A usual reading within the person's agreed target"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": "The ADA identifies inability to tolerate oral hydration, ongoing emesis, altered mental status and worsening illness as reasons for immediate medical attention in people at risk of DKA.",
+      "sources": [
+        "SRC-ADA-2026-HYPO"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "EN006-018",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Hypoglycaemia",
+      "objective": "Sequence immediate care for a conscious patient",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Generate solutions",
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "ordered_response",
+      "stem": "A conscious adult with diabetes has a low glucose reading and can swallow safely. Place the actions in a safe sequence, following the local hypoglycaemia protocol.",
+      "steps": [
+        "Give fast-acting glucose/carbohydrate according to the protocol.",
+        "Wait the protocol-specified interval (commonly 10–15 minutes).",
+        "Recheck blood glucose and reassess symptoms.",
+        "Repeat treatment if still below the threshold, as directed by protocol.",
+        "Once corrected, consider longer-acting carbohydrate/meal if appropriate to the person's plan."
+      ],
+      "answer_order": [
+        "Give fast-acting glucose/carbohydrate according to the protocol.",
+        "Wait the protocol-specified interval (commonly 10–15 minutes).",
+        "Recheck blood glucose and reassess symptoms.",
+        "Repeat treatment if still below the threshold, as directed by protocol.",
+        "Once corrected, consider longer-acting carbohydrate/meal if appropriate to the person's plan."
+      ],
+      "rationale": "Treat promptly with fast-acting glucose, reassess after the protocol interval, repeat if needed and plan to prevent recurrence. Exact timing and follow-on food should follow the applicable local protocol and patient plan.",
+      "sources": [
+        "SRC-NHS-HYPO",
+        "SRC-ADA-2026-HYPO"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "EN006-019",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Diabetic ketoacidosis",
+      "objective": "Classify DKA warning cues",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "matrix",
+      "stem": "For a patient with diabetes who is unwell, classify each finding as a DKA warning cue or not a specific DKA warning cue.",
+      "rows": [
+        {
+          "action": "Vomiting with raised ketones",
+          "classification": "DKA warning cue"
+        },
+        {
+          "action": "Deep, rapid breathing with abdominal pain",
+          "classification": "DKA warning cue"
+        },
+        {
+          "action": "New drowsiness or confusion",
+          "classification": "DKA warning cue"
+        },
+        {
+          "action": "Feeling well with no symptoms and ketones within the person's normal range",
+          "classification": "Not a specific DKA warning cue"
+        },
+        {
+          "action": "Persistent inability to keep fluids down",
+          "classification": "DKA warning cue"
+        }
+      ],
+      "answer_rows": [
+        [
+          "Vomiting with raised ketones",
+          "DKA warning cue"
+        ],
+        [
+          "Deep, rapid breathing with abdominal pain",
+          "DKA warning cue"
+        ],
+        [
+          "New drowsiness or confusion",
+          "DKA warning cue"
+        ],
+        [
+          "Feeling well with no symptoms and ketones within the person's normal range",
+          "Not a specific DKA warning cue"
+        ],
+        [
+          "Persistent inability to keep fluids down",
+          "DKA warning cue"
+        ]
+      ],
+      "rationale": "Vomiting, abdominal pain, deep breathing, altered mental state, dehydration and raised ketones are concerning for DKA or deterioration and need prompt assessment. Individual ketone action thresholds and care plans apply.",
+      "sources": [
+        "SRC-ADA-2026-HYPO",
+        "SRC-NHS-DKA"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "EN006-020",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Endocrine Nursing",
+      "topic": "Diabetes education",
+      "objective": "Complete sick-day safety advice",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "cloze_dropdown",
+      "stem": "During illness, a person with type 1 diabetes should follow their individual [sick-day / routine-only] plan, monitor glucose more frequently and check [ketones / blood pressure only] when advised by their plan. They should seek urgent help if they cannot keep fluids down or develop [altered mental status / mild hunger].",
+      "blanks": [
+        {
+          "id": "blank1",
+          "options": [
+            "sick-day",
+            "routine-only"
+          ],
+          "answer": "sick-day"
+        },
+        {
+          "id": "blank2",
+          "options": [
+            "ketones",
+            "blood pressure only"
+          ],
+          "answer": "ketones"
+        },
+        {
+          "id": "blank3",
+          "options": [
+            "altered mental status",
+            "mild hunger"
+          ],
+          "answer": "altered mental status"
+        }
+      ],
+      "answer": [
+        "sick-day",
+        "ketones",
+        "altered mental status"
+      ],
+      "rationale": "Sick-day plans are individualised. More frequent glucose monitoring and ketone testing may be needed, and persistent vomiting, inability to hydrate, altered mental state or worsening illness require urgent assessment.",
+      "sources": [
+        "SRC-ADA-2026-HYPO",
+        "SRC-NHS-DKA"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    }
+  ]
+}

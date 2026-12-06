@@ -10,9 +10,10 @@
 | NCLEXA-MS-004 | Respiratory assessment and clinical judgement | 20 | Source checked; clinical review pending |
 | NCLEXA-MS-005 | Cardiovascular and cerebrovascular care | 20 | Source checked; clinical review pending |
 | NCLEXA-EN-006 | Diabetes and hyperglycaemic emergencies | 20 | Source checked; clinical review pending |
-| **Total authored** | | **120** | **0 clinically approved** |
+| NCLEXA-OB-007 | Obstetric emergencies and maternal warning signs | 20 | Source checked; clinical review pending |
+| **Total authored** | | **140** | **0 clinically approved** |
 
-The 120-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
+The 140-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
 
 ## Content safeguards
 
@@ -41,6 +42,7 @@ The question bank is available in the app's **Question bank** tab. Learners can 
 - `batch-004-respiratory-care.json` — fourth content batch.
 - `batch-005-cardiovascular-cerebrovascular.json` — fifth content batch.
 - `batch-006-endocrine-diabetes.json` — sixth content batch.
+- `batch-007-maternal-obstetric-emergencies.json` — seventh content batch.
 - `../question-bank.js` — app-side rendering and scoring engine.
 
 ## Development target and next steps

@@ -1,0 +1,98 @@
+(()=>{
+"use strict";
+const $=id=>document.getElementById(id);
+let items=[],sources={},submitted=false;
+const state={shown:[]};
+function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=String(text);return n}
+function field(parent,id,key){const n=el("select");n.dataset.item=id;n.dataset.key=key;const first=el("option","","Choose…");first.value="";n.appendChild(first);n.addEventListener("change",()=>{submitted=false;$("bankResult").replaceChildren()});parent.appendChild(n);return n}
+function label(parent,input,text){const n=el("label","bank-option");n.append(input,document.createTextNode(" "+text));parent.appendChild(n)}
+function render(q,index,cases){
+ const card=el("article","question bank-question");card.dataset.question=q.id;
+ card.appendChild(el("h3","",(index+1)+". "+(q.topic||"Practice question")));
+ card.appendChild(el("p","muted",(q.format||"").replaceAll("_"," ")+" · "+(q.difficulty||"")+" · "+(q.client_needs||"")));
+ const exhibit=q.case_exhibit||(q.case_id?cases[q.case_id]:null);
+ if(exhibit){const box=el("div","notice");box.appendChild(el("b","","Clinical case"));box.appendChild(el("p","",exhibit));card.appendChild(box)}
+ card.appendChild(el("p","",q.stem||""));const area=el("div","bank-answer-area");const f=q.format||"";
+ if(["single_best_answer","case_study_single_best_answer","multiple_response","case_study_multiple_response","case_study_extended_multiple_response"].includes(f)){
+  (q.options||[]).forEach(o=>{const input=document.createElement("input");input.type=f.includes("multiple")?"checkbox":"radio";input.name="ans-"+q.id;input.value=o.id;input.dataset.item=q.id;input.dataset.key=o.id;label(area,input,o.id+". "+o.text)});
+ }else if(f==="numeric_fill_in"){
+  const input=document.createElement("input");input.type="number";input.step="any";input.placeholder="Enter answer";input.dataset.item=q.id;input.dataset.key="numeric";area.appendChild(input);if(q.unit)area.appendChild(el("span","muted"," "+q.unit));
+ }else if(f==="cloze_dropdown"){
+  (q.blanks||[]).forEach((b,i)=>{area.appendChild(el("label","bank-field-label","Blank "+(i+1)));const s=field(area,q.id,b.id);b.options.forEach(v=>{const o=el("option","",v);o.value=v;s.appendChild(o)})});
+ }else if(f==="matching"){
+  (q.pairs||[]).forEach(p=>{area.appendChild(el("label","bank-field-label",p.left));const s=field(area,q.id,p.left);q.pairs.forEach(v=>{const o=el("option","",v.right);o.value=v.right;s.appendChild(o)})});
+ }else if(f==="ordered_response"||f==="case_study_ordered_response"){
+  (q.options||[]).forEach(o=>{const line=el("div","bank-order-row");line.appendChild(el("span","",o.text));const s=field(line,q.id,o.id);for(let i=1;i<=q.options.length;i++){const opt=el("option","",String(i));opt.value=String(i);s.appendChild(opt)}area.appendChild(line)});
+ }else if(f==="matrix"||f==="case_study_matrix"){
+  (q.rows||[]).forEach((r,i)=>{area.appendChild(el("label","bank-field-label",r.action||r.finding||("Row "+(i+1))));const s=field(area,q.id,String(i));[...new Set((q.answer_rows||[]).map(x=>x[1]))].forEach(v=>{const o=el("option","",v);o.value=v;s.appendChild(o)})});
+ }else area.appendChild(el("p","muted","This item format is not yet supported."));
+ card.appendChild(area);return card
+}
+function collect(q){
+ const ns=[...document.querySelectorAll('[data-item="'+q.id+'"]')],f=q.format;
+ if(["single_best_answer","case_study_single_best_answer"].includes(f)){const n=ns.find(x=>x.type==="radio"&&x.checked);return n?n.value:null}
+ if(["multiple_response","case_study_multiple_response","case_study_extended_multiple_response"].includes(f))return ns.filter(x=>x.type==="checkbox"&&x.checked).map(x=>x.value).sort();
+ if(f==="numeric_fill_in"){const n=ns.find(x=>x.dataset.key==="numeric");return n&&n.value!==""?Number(n.value):null}
+ if(f==="cloze_dropdown")return q.blanks.map(b=>{const n=ns.find(x=>x.dataset.key===b.id);return n?n.value:""});
+ if(f==="matching")return q.pairs.map(p=>{const n=ns.find(x=>x.dataset.key===p.left);return [p.left,n?n.value:""]});
+ if(f==="ordered_response"||f==="case_study_ordered_response")return ns.filter(x=>x.dataset.key).map(x=>[x.dataset.key,x.value]);
+ if(f==="matrix"||f==="case_study_matrix")return q.rows.map((r,i)=>{const n=ns.find(x=>x.dataset.key===String(i));return [r.action||r.finding||("Row "+(i+1)),n?n.value:""]});
+ return null
+}
+const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+function grade(q,u){
+ const f=q.format;
+ if(f==="numeric_fill_in")return typeof u==="number"&&Math.abs(u-Number(q.answer_numeric))<=Number(q.tolerance??0.001);
+ if(["single_best_answer","case_study_single_best_answer"].includes(f))return same(u,(q.answer||[])[0]||q.answer);
+ if(["multiple_response","case_study_multiple_response","case_study_extended_multiple_response"].includes(f))return same(u,(q.answer||[]).slice().sort());
+ if(f==="cloze_dropdown")return same(u,q.answer||[]);
+ if(f==="matching")return same(u,q.answer_pairs||q.pairs.map(p=>[p.left,p.right]));
+ if(f==="ordered_response"||f==="case_study_ordered_response"){const order=(q.answer_order||[]),got=(u||[]).slice().sort((a,b)=>Number(a[1])-Number(b[1])).map(x=>x[0]);return same(got,order)}
+ if(f==="matrix"||f==="case_study_matrix")return same(u,q.answer_rows||[]);
+ return false
+}
+function answerText(q){
+ const f=q.format;
+ if(f==="numeric_fill_in")return String(q.answer_numeric)+" "+(q.unit||"");
+ if(["single_best_answer","case_study_single_best_answer"].includes(f)){const id=(q.answer||[])[0]||q.answer,o=(q.options||[]).find(x=>x.id===id);return o?id+". "+o.text:String(id)}
+ if(["multiple_response","case_study_multiple_response","case_study_extended_multiple_response"].includes(f))return (q.answer||[]).map(id=>{const o=(q.options||[]).find(x=>x.id===id);return o?id+". "+o.text:id}).join("; ");
+ if(f==="cloze_dropdown")return (q.blanks||[]).map((b,i)=>"Blank "+(i+1)+": "+((q.answer||[])[i]||b.answer)).join(" · ");
+ if(f==="matching")return (q.answer_pairs||q.pairs.map(p=>[p.left,p.right])).map(p=>p[0]+" → "+p[1]).join("; ");
+ if(f==="ordered_response"||f==="case_study_ordered_response")return (q.answer_order||[]).map((id,i)=>(i+1)+". "+((q.options||[]).find(o=>o.id===id)?.text||id)).join("; ");
+ if(f==="matrix"||f==="case_study_matrix")return (q.answer_rows||[]).map(p=>p[0]+" → "+p[1]).join("; ");
+ return "See rationale"
+}
+function feedback(q,correct){
+ const box=el("div","feedback");box.appendChild(el("b","",correct?"Correct":"Review this answer"));box.appendChild(el("p","","Correct response: "+answerText(q)));box.appendChild(el("p","",q.rationale||"Review the relevant lesson."));
+ if(q.distractor_rationales)Object.entries(q.distractor_rationales).forEach(([k,v])=>box.appendChild(el("p","muted",k+": "+v)));
+ const refs=el("div","bank-sources");refs.appendChild(el("b","","References: "));
+ (q.sources||[]).forEach(id=>{const s=sources[id];if(s){const a=el("a","",s.title);a.href=s.url;a.target="_blank";a.rel="noopener noreferrer";refs.appendChild(a);refs.appendChild(document.createTextNode(" · "))}});
+ box.appendChild(refs);return box
+}
+function submit(){
+ if(submitted)return;
+ const missing=state.shown.filter(q=>{const a=collect(q);return a===null||a===""||(Array.isArray(a)&&a.some(v=>v===""||v===null))});
+ if(missing.length){$("bankResult").textContent="Please answer every question before submitting. "+missing.length+" remain unanswered.";return}
+ submitted=true;let score=0;const details=[];
+ state.shown.forEach(q=>{const ok=grade(q,collect(q));if(ok)score++;details.push({id:q.id,correct:ok})});
+ const pct=Math.round(score/state.shown.length*100),result={date:new Date().toISOString(),score,total:state.shown.length,percentage:pct,details};
+ try{localStorage.setItem("nclexQuestionBankLatest",JSON.stringify(result));const h=JSON.parse(localStorage.getItem("nclexQuestionBankHistory")||"[]");h.push(result);localStorage.setItem("nclexQuestionBankHistory",JSON.stringify(h.slice(-50)))}catch(e){}
+ const summary=el("div","feedback");summary.appendChild(el("h3","", "Your result: "+score+" / "+state.shown.length+" ("+pct+"%)"));summary.appendChild(el("p","","This is a practice-learning score, not a validated NCLEX pass prediction."));$("bankResult").replaceChildren(summary);
+ state.shown.forEach(q=>{const card=document.querySelector('[data-question="'+q.id+'"]');const d=details.find(x=>x.id===q.id);if(card)card.appendChild(feedback(q,d.correct))});
+}
+async function init(){
+ const status=$("bankStatus"),area=$("bankArea");if(!status||!area)return;
+ try{
+  const mr=await fetch("./question-bank/index.json");if(!mr.ok)throw Error("manifest unavailable");const manifest=await mr.json();
+  const batches=await Promise.all(manifest.batches.map(async b=>{const r=await fetch(b.path);if(!r.ok)throw Error(b.id);return r.json()}));
+  items=[];sources={};batches.forEach(b=>{(b.source_registry||[]).forEach(s=>sources[s.source_id]=s);items.push(...(b.items||[]))});
+  if(new Set(items.map(q=>q.id)).size!==items.length)throw Error("duplicate question IDs");
+  const cases={};items.forEach(q=>{if(q.case_id&&q.case_exhibit)cases[q.case_id]=q.case_exhibit});
+  const selector=$("bankSetSize");selector.replaceChildren();[10,20,items.length].forEach(n=>{const o=el("option","",n===items.length?"All "+n+" questions":String(n));o.value=String(n);selector.appendChild(o)});selector.value="20";
+  function draw(){const n=Number(selector.value);state.shown=items.slice(0,n);submitted=false;$("bankResult").replaceChildren();area.replaceChildren();state.shown.forEach((q,i)=>area.appendChild(render(q,i,cases)));status.textContent=items.length+" original draft questions available across "+batches.length+" batches. "+state.shown.length+" selected. All await qualified human clinical review."}
+  selector.addEventListener("change",draw);draw();$("submitBank").addEventListener("click",submit);$("resetBank").addEventListener("click",draw);
+  const latest=JSON.parse(localStorage.getItem("nclexQuestionBankLatest")||"null");if(latest)$("bankHistory").textContent="Previous practice set: "+latest.score+"/"+latest.total+" ("+latest.percentage+"%) on "+new Date(latest.date).toLocaleDateString()+".";
+ }catch(e){status.textContent="The practice bank could not be loaded. Please refresh while online."}
+}
+window.addEventListener("DOMContentLoaded",init);
+})();

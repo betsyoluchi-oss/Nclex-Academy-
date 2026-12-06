@@ -60,3 +60,16 @@ The minimum development target is **4,000 original questions**, with scope to gr
 3. Automated schema, answer-key and near-duplicate checks.
 4. Browser testing for every item format and accessibility.
 5. Build baseline, course-level and four-weekly assessments only when enough distinct reviewed items exist for meaningful alternate forms.
+
+
+## Jurisdiction and clinical-source framework
+
+- **US / NCLEX is the primary examination frame.** The current NCSBN RN Test Plan governs exam categories and clinical-judgment alignment. US clinical guidance is used for US entry-level nursing decisions where applicable.
+- **Nigeria is a separately labelled practice context.** Use Nigerian Ministry of Health policies, NMCN professional requirements and locally adopted protocols where verified. A Nigerian policy reference must not be presented as a US NCLEX rule.
+- **International guidance is labelled as such.** WHO/IMCI material may support globally relevant child-health content and Nigerian context where adopted, but is not automatically a Nigerian facility protocol or a US standard.
+- **No UK guidance is to be used as the primary clinical standard for this project.** UK-specific sources in earlier batches remain subject to a separate source and item audit; batches 001–008 have not yet been fully jurisdiction-audited.
+- **Source limitations are explicit.** Where no current Nigerian condition-specific guideline can be confirmed, the item must say so and must not imply that a general policy establishes a detailed treatment threshold.
+
+### Paediatric batch revisions
+
+Batches 009 and 010 were revised to remove NICE, NHS and Resuscitation Council UK as primary references. Batch 009 now uses US AAP/CDC sources alongside WHO/IMCI and Nigeria's Child Survival Action Plan. Batch 010 now uses the 2026 paediatric Surviving Sepsis Campaign, 2025 AHA/AAP PALS guidance, AAAAI/ACAAI anaphylaxis practice parameter, American Epilepsy Society guidance, NHLBI asthma resources, CDC meningococcal information and Nigerian policy/professional context. Both batches remain draft pending qualified clinical review.

@@ -68,7 +68,7 @@
       "use": "Risk groups for neonatal hypoglycaemia and need for risk-based screening; local neonatal protocols determine testing and treatment."
     },
     {
-      "source_id": "SRC-CDC-MAT",
+      "source_id": "SRC-HRSA-SCREEN",
       "title": "Newborn screening process",
       "url": "https://newbornscreening.hrsa.gov/newborn-screening-process",
       "publisher": "Health Resources and Services Administration",
@@ -670,7 +670,7 @@
       ],
       "rationale": "HRSA describes three parts of US newborn screening: blood spot screening, pulse oximetry screening for certain critical congenital heart defects, and hearing screening.",
       "sources": [
-        "SRC-CDC-MAT"
+        "SRC-HRSA-SCREEN"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"

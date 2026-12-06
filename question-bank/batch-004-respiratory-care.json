@@ -1,7 +1,7 @@
 {
   "bank_id": "NCLEXA-MS-004",
   "title": "Medical-Surgical Nursing — Respiratory Assessment and Clinical Judgement — Batch 004",
-  "version": 2,
+  "version": 3,
   "created_date": "2026-12-06",
   "content_scope": "Respiratory assessment, acute deterioration, pulse oximetry, oxygen safety, ABG pattern recognition and clinical judgement",
   "provenance": "Original questions written for NCLEX Academy; not copied from commercial question banks or recalled examination content.",
@@ -184,7 +184,8 @@
       ],
       "rationale": "Acute confusion with breathlessness may signal life-threatening deterioration. Summon urgent assistance, assess airway and breathing immediately, and continue a structured assessment while treating immediate threats within competence and local policy.",
       "sources": [
-        "SRC-AHA-ADULT-BLS-2025"
+        "SRC-OPENRN-RESP",
+        "SRC-MERCK-PULM"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -459,8 +460,7 @@
       ],
       "rationale": "Check the prescription, device and target range; monitor the patient's response; secure equipment; and prevent smoking, flames, sparks and oil-based products near oxygen. Escalate deterioration rather than simply increasing oxygen without reassessment.",
       "sources": [
-        "SRC-AARC-OXYGEN",
-        "SRC-AHA-ADULT-BLS-2025"
+        "SRC-AARC-OXYGEN"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "High—oxygen safety"
@@ -509,7 +509,8 @@
       ],
       "rationale": "Address immediate airway and breathing threats and summon help. Continue a structured assessment, including circulation and neurological status, and reassess after interventions. Team actions may occur in parallel.",
       "sources": [
-        "SRC-AHA-ADULT-BLS-2025"
+        "SRC-OPENRN-RESP",
+        "SRC-MERCK-PULM"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment",
@@ -765,7 +766,8 @@
       ],
       "rationale": "A reduced level of consciousness in a deteriorating breathless patient is an emergency cue. Call for urgent help and assess airway and breathing immediately using the local emergency response system.",
       "sources": [
-        "SRC-AHA-ADULT-BLS-2025"
+        "SRC-OPENRN-RESP",
+        "SRC-MERCK-PULM"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -988,7 +990,7 @@
       "rationale": "A persistent value outside the patient's prescribed target requires prompt assessment of the patient, probe and oxygen delivery system, followed by escalation and treatment adjustment by an appropriately authorised clinician in line with local protocol.",
       "sources": [
         "SRC-AARC-OXYGEN",
-        "SRC-AHA-ADULT-BLS-2025"
+        "SRC-OPENRN-RESP"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "High—oxygen safety"
@@ -1040,8 +1042,8 @@
       ],
       "rationale": "A concise structured handover includes current observations and trends, baseline and change, key assessment findings, current oxygen therapy and response to interventions. Communicate urgent concerns clearly and confirm the receiving clinician understands the escalation.",
       "sources": [
-        "SRC-AHA-ADULT-BLS-2025",
-        "SRC-OPENRN-RESP"
+        "SRC-OPENRN-RESP",
+        "SRC-MERCK-PULM"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"

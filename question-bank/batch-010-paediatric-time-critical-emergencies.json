@@ -514,35 +514,44 @@
       ],
       "cognitive_level": "Apply",
       "difficulty": "Moderate",
-      "format": "single_best_answer",
+      "format": "ordered_response",
       "stem": "A child is suspected of having anaphylaxis in a clinical setting. Which action is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Call for help, remove the trigger if possible, position appropriately and give intramuscular adrenaline according to the paediatric emergency algorithm."
+          "text": "Call for emergency help and activate the local response."
         },
         {
           "id": "B",
-          "text": "Wait for antihistamines to work before treating airway symptoms."
+          "text": "Remove the trigger if this can be done immediately."
         },
         {
           "id": "C",
-          "text": "Ask the child to stand and walk to improve circulation."
+          "text": "Position the child appropriately and administer IM adrenaline according to the paediatric algorithm."
         },
         {
           "id": "D",
-          "text": "Give oral fluids and observe for an hour."
+          "text": "Continue airway, breathing and circulation support with monitoring and reassessment."
         }
       ],
       "answer": [
-        "A"
+        "A",
+        "B",
+        "C",
+        "D"
       ],
-      "rationale": "The RCUK algorithm directs staff to call for help, remove the trigger if possible, position the patient (lying flat unless breathing is easier sitting), and administer IM adrenaline into the anterolateral thigh. Do not delay adrenaline while waiting for other medicines.",
+      "rationale": "The sequence is a learning framework: summon help and activate the response, remove the trigger if possible, promptly give IM adrenaline with appropriate positioning, and continue ABC support, monitoring and reassessment. Do not delay adrenaline while performing non-essential tasks.",
       "sources": [
         "SRC-RCUK-PAEDS2025"
       ],
       "review_status": "Source checked; clinical review pending",
-      "risk_level": "Time-critical clinical assessment"
+      "risk_level": "Time-critical clinical assessment",
+      "answer_order": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
     },
     {
       "id": "PE010-012",
@@ -560,35 +569,52 @@
       ],
       "cognitive_level": "Apply",
       "difficulty": "Moderate",
-      "format": "single_best_answer",
+      "format": "matching",
       "stem": "According to the Resuscitation Council UK paediatric anaphylaxis algorithm, where should intramuscular adrenaline be injected?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Anterolateral aspect of the middle third of the thigh."
-        },
-        {
-          "id": "B",
-          "text": "Upper outer buttock."
-        },
-        {
-          "id": "C",
-          "text": "Deltoid muscle as the routine preferred site."
-        },
-        {
-          "id": "D",
-          "text": "Subcutaneous tissue of the abdomen."
-        }
-      ],
-      "answer": [
-        "A"
-      ],
-      "rationale": "The RCUK algorithm specifies intramuscular adrenaline at the anterolateral aspect of the middle third of the thigh. The correct concentration, age/weight dose and route must be checked against the current emergency chart.",
+      "options": [],
+      "answer": [],
+      "rationale": "The RCUK anaphylaxis algorithm describes airway, breathing and circulation features of life-threatening reactions and specifies the anterolateral middle third of the thigh as the IM adrenaline injection site.",
       "sources": [
         "SRC-RCUK-PAEDS2025"
       ],
       "review_status": "Source checked; clinical review pending",
-      "risk_level": "Time-critical clinical assessment"
+      "risk_level": "Time-critical clinical assessment",
+      "pairs": [
+        {
+          "left": "Hoarse voice or stridor",
+          "right": "Airway involvement"
+        },
+        {
+          "left": "Wheeze, fatigue or cyanosis",
+          "right": "Breathing involvement"
+        },
+        {
+          "left": "Hypotension or signs of shock",
+          "right": "Circulatory involvement"
+        },
+        {
+          "left": "Anterolateral middle third of thigh",
+          "right": "Recommended IM adrenaline injection site"
+        }
+      ],
+      "answer_pairs": [
+        [
+          "Hoarse voice or stridor",
+          "Airway involvement"
+        ],
+        [
+          "Wheeze, fatigue or cyanosis",
+          "Breathing involvement"
+        ],
+        [
+          "Hypotension or signs of shock",
+          "Circulatory involvement"
+        ],
+        [
+          "Anterolateral middle third of thigh",
+          "Recommended IM adrenaline injection site"
+        ]
+      ]
     },
     {
       "id": "PE010-013",

@@ -1,7 +1,7 @@
 {
   "bank_id": "NCLEXA-MS-005",
   "title": "Medical-Surgical Nursing — Cardiovascular and Cerebrovascular Care — Batch 005",
-  "version": 2,
+  "version": 3,
   "created_date": "2026-12-06",
   "content_scope": "Acute coronary syndrome, heart failure, stroke recognition, cardiac assessment, peripheral ischaemia, anticoagulant safety and clinical judgement",
   "provenance": "Original questions written for NCLEX Academy; not copied from commercial question banks or recalled examination content.",
@@ -14,7 +14,7 @@
       "publisher": "American Heart Association / American College of Cardiology",
       "page_date": "2025-04-01",
       "accessed": "2026-12-06",
-      "use": "Initial suspected ACS assessment, ECG timing, serial ECGs and troponin interpretation."
+      "use": "Initial suspected ACS assessment, ECG timing, serial ECGs, troponin interpretation and oxygen therapy (avoid routine oxygen when SpO₂ is ≥90% without another indication)."
     },
     {
       "source_id": "SRC-AHA-STROKE-2026",
@@ -104,20 +104,16 @@
       "stem": "A patient reports new central chest pressure, nausea and diaphoresis. Which action is a priority in the initial assessment?",
       "options": [
         {
-          "id": "A",
-          "text": "Obtain and arrange interpretation of a 12-lead ECG promptly, aiming for completion within 10 minutes of presentation."
-        },
-        {
           "id": "B",
-          "text": "Delay assessment until all laboratory results are available."
+          "text": "Obtain a chest radiograph before performing any cardiac assessment."
         },
         {
           "id": "C",
-          "text": "Document the finding and wait for the next routine observation."
+          "text": "Wait for the first troponin result before obtaining an ECG."
         },
         {
           "id": "D",
-          "text": "Assume the symptom is expected because of the patient's history."
+          "text": "Administer supplemental oxygen routinely even when oxygen saturation is normal."
         }
       ],
       "answer": [
@@ -149,20 +145,16 @@
       "stem": "A patient has ongoing chest discomfort but the first 12-lead ECG is nondiagnostic. Which interpretation is safest?",
       "options": [
         {
-          "id": "A",
-          "text": "A nondiagnostic initial ECG does not exclude acute coronary syndrome; reassessment and serial ECGs may be required."
-        },
-        {
           "id": "B",
-          "text": "Delay assessment until all laboratory results are available."
+          "text": "Repeat the ECG if symptoms persist or change, while continuing clinical reassessment."
         },
         {
           "id": "C",
-          "text": "Document the finding and wait for the next routine observation."
+          "text": "A normal first ECG confirms that the pain is non-cardiac."
         },
         {
           "id": "D",
-          "text": "Assume the symptom is expected because of the patient's history."
+          "text": "Stop monitoring because the initial tracing has no diagnostic changes."
         }
       ],
       "answer": [
@@ -194,20 +186,16 @@
       "stem": "A patient with suspected myocardial infarction has a first troponin result within the laboratory reference range shortly after symptom onset. What should the nurse understand?",
       "options": [
         {
-          "id": "A",
-          "text": "A single early result may be nondiagnostic; interpret it within the clinical pathway and prescribed serial testing."
-        },
-        {
           "id": "B",
-          "text": "Delay assessment until all laboratory results are available."
+          "text": "A single early normal troponin result excludes myocardial injury."
         },
         {
           "id": "C",
-          "text": "Document the finding and wait for the next routine observation."
+          "text": "Creatine kinase-MB should replace the high-sensitivity troponin pathway in every patient."
         },
         {
           "id": "D",
-          "text": "Assume the symptom is expected because of the patient's history."
+          "text": "Repeat testing should be delayed until the following day regardless of the assay pathway."
         }
       ],
       "answer": [
@@ -300,20 +288,16 @@
       "stem": "A patient has an ECG interpreted by the treating team as showing STEMI. The troponin result is not yet available. Which principle is correct?",
       "options": [
         {
-          "id": "A",
-          "text": "Do not delay the reperfusion pathway solely to await the troponin result."
-        },
-        {
           "id": "B",
-          "text": "Delay assessment until all laboratory results are available."
+          "text": "Wait for troponin confirmation before activating the STEMI pathway."
         },
         {
           "id": "C",
-          "text": "Document the finding and wait for the next routine observation."
+          "text": "Obtain a second troponin before notifying the reperfusion team."
         },
         {
           "id": "D",
-          "text": "Assume the symptom is expected because of the patient's history."
+          "text": "Arrange routine outpatient cardiology review if the patient is currently pain-free."
         }
       ],
       "answer": [
@@ -401,20 +385,16 @@
       "stem": "A patient with heart failure is suddenly severely breathless, cannot speak in full sentences and has falling oxygen saturation. What is the priority?",
       "options": [
         {
-          "id": "A",
-          "text": "Urgently assess airway and breathing, summon appropriate emergency support and initiate actions within the local deterioration pathway."
-        },
-        {
           "id": "B",
-          "text": "Delay assessment until all laboratory results are available."
+          "text": "Encourage the patient to walk to improve ventilation."
         },
         {
           "id": "C",
-          "text": "Document the finding and wait for the next routine observation."
+          "text": "Place the patient flat and defer escalation until the next observation round."
         },
         {
           "id": "D",
-          "text": "Assume the symptom is expected because of the patient's history."
+          "text": "Wait for a chest radiograph before assessing airway and breathing."
         }
       ],
       "answer": [
@@ -446,20 +426,16 @@
       "stem": "Why is a consistent daily weight useful for a patient with heart failure?",
       "options": [
         {
-          "id": "A",
-          "text": "A trend can help identify fluid retention when measured consistently under comparable conditions."
-        },
-        {
           "id": "B",
-          "text": "Delay assessment until all laboratory results are available."
+          "text": "Measure weight at varying times and on different scales to capture daily variation."
         },
         {
           "id": "C",
-          "text": "Document the finding and wait for the next routine observation."
+          "text": "Use weight alone to determine whether heart failure is compensated."
         },
         {
           "id": "D",
-          "text": "Assume the symptom is expected because of the patient's history."
+          "text": "Stop daily weights once peripheral oedema is no longer visible."
         }
       ],
       "answer": [
@@ -491,20 +467,16 @@
       "stem": "A patient suddenly develops facial droop, unilateral arm weakness and slurred speech. What is the priority response?",
       "options": [
         {
-          "id": "A",
-          "text": "Activate the emergency stroke response immediately and establish the time the patient was last known well."
-        },
-        {
           "id": "B",
-          "text": "Delay assessment until all laboratory results are available."
+          "text": "Arrange a routine neurological review later in the shift if symptoms persist."
         },
         {
           "id": "C",
-          "text": "Document the finding and wait for the next routine observation."
+          "text": "Give oral fluids and food before activating the stroke response."
         },
         {
           "id": "D",
-          "text": "Assume the symptom is expected because of the patient's history."
+          "text": "Wait to see whether the weakness resolves before recording the time information."
         }
       ],
       "answer": [
@@ -537,20 +509,16 @@
       "stem": "A patient's unilateral weakness and speech difficulty resolve after several minutes. What should the nurse advise?",
       "options": [
         {
-          "id": "A",
-          "text": "The patient still requires immediate emergency assessment because transient symptoms may represent a TIA."
-        },
-        {
           "id": "B",
-          "text": "Delay assessment until all laboratory results are available."
+          "text": "Arrange a routine appointment because the neurological symptoms have resolved."
         },
         {
           "id": "C",
-          "text": "Document the finding and wait for the next routine observation."
+          "text": "Advise the patient to return only if symptoms last longer next time."
         },
         {
           "id": "D",
-          "text": "Assume the symptom is expected because of the patient's history."
+          "text": "Assume the episode was caused by fatigue without urgent assessment."
         }
       ],
       "answer": [
@@ -644,20 +612,16 @@
       "stem": "A patient is found with new neurological deficits. Which time-related information should the nurse establish and communicate?",
       "options": [
         {
-          "id": "A",
-          "text": "The last time the patient was known to be at their neurological baseline."
-        },
-        {
           "id": "B",
-          "text": "Delay assessment until all laboratory results are available."
+          "text": "The time the patient was discovered, even if they were last seen well earlier."
         },
         {
           "id": "C",
-          "text": "Document the finding and wait for the next routine observation."
+          "text": "The time the nurse completed the first assessment, without checking earlier observations."
         },
         {
           "id": "D",
-          "text": "Assume the symptom is expected because of the patient's history."
+          "text": "The time symptoms were first reported by a relative, regardless of when the patient was last at baseline."
         }
       ],
       "answer": [
@@ -718,20 +682,16 @@
       "stem": "A patient on cardiac monitoring reports palpitations and becomes dizzy. The monitor displays a new rapid rhythm. What should the nurse do first?",
       "options": [
         {
-          "id": "A",
-          "text": "Assess the patient immediately, including responsiveness, pulse and haemodynamic status, while activating help according to local protocol."
-        },
-        {
           "id": "B",
-          "text": "Delay assessment until all laboratory results are available."
+          "text": "Check the monitor leads and waveform while another team member assesses the symptomatic patient."
         },
         {
           "id": "C",
-          "text": "Document the finding and wait for the next routine observation."
+          "text": "Obtain a 12-lead ECG before checking whether the patient has a pulse."
         },
         {
           "id": "D",
-          "text": "Assume the symptom is expected because of the patient's history."
+          "text": "Give an antiarrhythmic medication based only on the displayed rhythm, without assessing stability."
         }
       ],
       "answer": [
@@ -829,20 +789,16 @@
       "stem": "A patient with a history of hypertension reports sudden severe chest pain and breathlessness. Which response is most appropriate?",
       "options": [
         {
-          "id": "A",
-          "text": "Treat the new symptoms as a potential acute emergency and arrange immediate assessment rather than attributing them to chronic hypertension."
-        },
-        {
           "id": "B",
-          "text": "Delay assessment until all laboratory results are available."
+          "text": "Repeat the blood pressure after a period of quiet rest and defer further action if it falls."
         },
         {
           "id": "C",
-          "text": "Document the finding and wait for the next routine observation."
+          "text": "Attribute the symptoms to chronic hypertension and arrange routine follow-up."
         },
         {
           "id": "D",
-          "text": "Assume the symptom is expected because of the patient's history."
+          "text": "Treat the blood pressure number alone rather than assessing the acute chest pain and breathlessness."
         }
       ],
       "answer": [
@@ -930,20 +886,16 @@
       "stem": "Which statement about cardiac troponin is most accurate?",
       "options": [
         {
-          "id": "A",
-          "text": "An elevated troponin indicates myocardial injury, but the cause must be determined using the clinical context and other findings."
-        },
-        {
           "id": "B",
-          "text": "Delay assessment until all laboratory results are available."
+          "text": "An elevated troponin by itself confirms a type 1 myocardial infarction in every clinical setting."
         },
         {
           "id": "C",
-          "text": "Document the finding and wait for the next routine observation."
+          "text": "Any troponin elevation must be caused by coronary artery plaque rupture."
         },
         {
           "id": "D",
-          "text": "Assume the symptom is expected because of the patient's history."
+          "text": "A single troponin result within the reference range always excludes acute myocardial infarction."
         }
       ],
       "answer": [
@@ -961,8 +913,8 @@
       "version": 1,
       "course": "Medical-Surgical Nursing",
       "subject": "Cardiovascular and Cerebrovascular Nursing",
-      "topic": "Clinical judgement",
-      "objective": "Prioritise competing cardiovascular cues",
+      "topic": "Acute coronary syndrome",
+      "objective": "Apply evidence-based oxygen therapy in suspected ACS",
       "client_needs": "Physiological Integrity",
       "subcategory": "Reduction of Risk Potential",
       "cjmm": [
@@ -974,29 +926,29 @@
       "cognitive_level": "Apply",
       "difficulty": "Hard",
       "format": "single_best_answer",
-      "stem": "Four patients are awaiting review. Which patient should the nurse assess first?",
+      "stem": "A patient with suspected acute coronary syndrome has an oxygen saturation of 96% on room air and is not in respiratory distress. Which action is most appropriate regarding oxygen?",
       "options": [
         {
           "id": "A",
-          "text": "A patient with new chest pressure, diaphoresis and acute shortness of breath."
+          "text": "Do not administer routine supplemental oxygen solely for ACS; continue assessment and monitor for hypoxaemia."
         },
         {
           "id": "B",
-          "text": "Delay assessment until all laboratory results are available."
+          "text": "Give supplemental oxygen routinely because the patient has suspected ACS, even though oxygen saturation is 96% on room air."
         },
         {
           "id": "C",
-          "text": "Document the finding and wait for the next routine observation."
+          "text": "Delay the ECG until the patient has received oxygen."
         },
         {
           "id": "D",
-          "text": "Assume the symptom is expected because of the patient's history."
+          "text": "Withhold assessment until a troponin result confirms myocardial injury."
         }
       ],
       "answer": [
         "A"
       ],
-      "rationale": "New symptoms suggest possible acute coronary syndrome with respiratory compromise. Immediate assessment takes priority over stable or chronic findings.",
+      "rationale": "The 2025 ACC/AHA acute coronary syndrome guideline recommends supplemental oxygen for confirmed hypoxia (oxygen saturation below 90%) but does not recommend routine oxygen when saturation is 90% or higher because it does not improve cardiovascular outcomes. Treat the patient’s overall condition and any separate indication for oxygen.",
       "sources": [
         "SRC-ACS-2025"
       ],

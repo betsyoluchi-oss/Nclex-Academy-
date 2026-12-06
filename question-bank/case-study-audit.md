@@ -78,3 +78,13 @@ A source-led review of Batch 011 identified and corrected four issues before wid
 These are editorial/source-alignment corrections, not human clinical approval. All 18 items remain `not_approved`.
 
 A further answer-key check clarified `FU011-001`: the glove contact with wound drainage is now an explicitly worded relevant cue and is included in the correct multi-response key. Static answer-key checks were rerun after this correction.
+
+
+## Source-attribution follow-up — 6 December 2026
+
+- Reviewed all 18 Batch 011 stems, answer keys, rationales, distractor rationales and source-ID links in a source-led editorial pass.
+- Added the AHRQ Patient Safety Network rapid-response systems primer to the Batch 011 source registry and linked it to `FE011-005`. The source identifies acute mental-status change and staff concern among common rapid-response activation criteria. The question appropriately leaves the precise pathway to local facility protocol; the AHRQ examples are not presented as universal thresholds.
+- Rechecked `PH011-001` through `PH011-006` against ADA 2026 hospital-care and hypoglycaemia standards. The 68 mg/dL and 58 mg/dL values are below the ADA <70 mg/dL threshold; the rationales direct learners to the facility hypoglycaemia protocol and a 15-minute reassessment cycle where protocol specifies it. ADA guidance also supports coordination of point-of-care glucose, meal delivery and nutritional insulin coverage.
+- Rechecked the shared-cuff items against CDC guidance: blood-pressure cuffs are noncritical equipment, and when common use is unavoidable they must be cleaned and disinfected before use on another patient. Hand hygiene and glove removal remain separate required actions.
+- Rechecked the heart-failure monitoring items against the 2022 AHA/ACC/HFSA guideline, including assessment of congestion and perfusion and monitoring intake/output, vital signs, weight, symptoms and laboratory values during treatment adjustment.
+- No additional answer-key or wording changes were made in this pass. This is source-attribution and editorial checking, not independent clinical approval. All 18 items remain `not_approved`; browser, accessibility and human educational testing remain outstanding.

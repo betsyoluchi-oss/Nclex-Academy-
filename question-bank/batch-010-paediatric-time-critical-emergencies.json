@@ -1,47 +1,82 @@
 {
   "bank_id": "NCLEXA-PE-010",
   "title": "Paediatric Nursing — Time-Critical Emergencies: Sepsis, Anaphylaxis, Seizures and Acute Asthma",
-  "version": 1,
+  "version": 2,
   "created_date": "2026-12-06",
   "content_scope": "Recognition and escalation of paediatric sepsis and septic shock, meningitis warning signs, anaphylaxis, convulsive status epilepticus, and acute asthma severity.",
   "provenance": "Original NCLEX Academy practice items. Not copied from commercial question banks or recalled examination content.",
-  "status_note": "Source-checked draft. Requires qualified paediatric clinical review before approval or publication. Emergency management examples are UK-guideline based and do not replace local protocols, prescribing references or an individual child's emergency plan.",
+  "status_note": "Source-checked draft with current US/NCLEX and international paediatric emergency references plus separately identified Nigerian policy/professional context. Qualified human clinical review is required before approval or publication.",
   "source_registry": [
     {
-      "source_id": "SRC-NICE-SEPSIS254",
-      "title": "NICE NG254: Suspected sepsis in under 16s — recognition, diagnosis and early management",
-      "url": "https://www.nice.org.uk/guidance/ng254",
-      "publisher": "NICE",
-      "published": "2025-11-19",
-      "last_reviewed": "2026-03-05",
+      "source_id": "SRC-SSC-PEDS-2026",
+      "title": "Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026",
+      "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-the-management-of-sepsis-and-septic-shock-in",
+      "publisher": "Society of Critical Care Medicine and international guideline panel",
+      "published": "2026-03-23",
       "accessed": "2026-12-06",
-      "use": "Current under-16 sepsis recognition, risk stratification, investigation, antibiotics, monitoring and escalation. Replaces NG51."
+      "use": "Current international paediatric sepsis guidance, including recognition, antimicrobial timing, fluid resuscitation and reassessment; recommendations vary by shock status and availability of intensive care."
     },
     {
-      "source_id": "SRC-RCUK-PAEDS2025",
-      "title": "Resuscitation Council UK: Paediatric emergency algorithms and resources, Guidelines 2025 (version 6, February 2026)",
-      "url": "https://www.resus.org.uk/sites/default/files/2026-02/RCUK%20Paediatric%20emergency%20algorithms%20and%20resources%20Feb%2026%20V6.pdf",
-      "publisher": "Resuscitation Council UK",
-      "updated": "2026-02",
+      "source_id": "SRC-AHA-PALS-2025",
+      "title": "2025 AHA/AAP Guidelines: Pediatric Advanced Life Support",
+      "url": "https://publications.aap.org/pediatrics/article/157/1/e2025074351/205236/Part-8-Pediatric-Advanced-Life-Support-2025",
+      "publisher": "American Heart Association and American Academy of Pediatrics",
+      "published": "2025",
       "accessed": "2026-12-06",
-      "use": "Paediatric anaphylaxis, acute asthma, convulsive status epilepticus and septic shock emergency algorithms."
+      "use": "US paediatric life-support and shock management reference, including reassessment after fluid boluses and 10- or 20-mL/kg aliquots for septic shock."
     },
     {
-      "source_id": "SRC-NICE-EPILEPSY217",
-      "title": "NICE NG217: Epilepsies in children, young people and adults — treating status epilepticus",
-      "url": "https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures",
-      "publisher": "NICE",
-      "last_updated": "2025-01-30",
+      "source_id": "SRC-CDC-MENINGOCOCCAL",
+      "title": "Meningococcal Disease: Symptoms and Complications",
+      "url": "https://www.cdc.gov/meningococcal/symptoms/",
+      "publisher": "Centers for Disease Control and Prevention",
+      "updated": "2026-03-06",
       "accessed": "2026-12-06",
-      "use": "Definition and emergency treatment principles for convulsive status epilepticus, including individualised emergency plans."
+      "use": "US public-health reference for meningitis and meningococcal bloodstream infection symptoms, including infant presentations and the fact that a rash is not required."
     },
     {
-      "source_id": "SRC-NHS-MENINGITIS",
-      "title": "NHS: Meningitis",
-      "url": "https://www.nhs.uk/conditions/meningitis/",
-      "publisher": "NHS",
+      "source_id": "SRC-AAAAI-ANAPHYLAXIS-2023",
+      "title": "Anaphylaxis: A 2023 practice parameter update",
+      "url": "https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist-Resources/Statements-and-Practice-Parameters/Anaphylaxis-Practice-Paramaters-2023.pdf",
+      "publisher": "AAAAI and ACAAI",
+      "published": "2023",
       "accessed": "2026-12-06",
-      "use": "Meningitis symptoms, age-specific warning signs and urgent help-seeking advice."
+      "use": "US professional practice parameter supporting prompt epinephrine as first-line treatment and emergency escalation for persistent or worsening respiratory/circulatory symptoms."
+    },
+    {
+      "source_id": "SRC-AES-STATUS",
+      "title": "Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults",
+      "url": "https://www.neurology.org/doi/10.1212/WNL.0000000000001487",
+      "publisher": "American Epilepsy Society",
+      "published": "2016",
+      "accessed": "2026-12-06",
+      "use": "US evidence-based treatment algorithm; operational treatment begins at 5 minutes of continuous convulsive seizure activity. Confirm any newer institutional protocol at clinical review."
+    },
+    {
+      "source_id": "SRC-NHLBI-ASTHMA",
+      "title": "2020 Focused Updates to the Asthma Management Guidelines",
+      "url": "https://www.nhlbi.nih.gov/health-topics/asthma-management-guidelines-2020-updates",
+      "publisher": "National Heart, Lung, and Blood Institute",
+      "published": "2020-12",
+      "accessed": "2026-12-06",
+      "use": "US asthma management reference; these focused updates do not replace emergency department or local acute-exacerbation pathways. Severe clinical features require emergency escalation."
+    },
+    {
+      "source_id": "SRC-FMOH-CHILD-SURVIVAL",
+      "title": "Nigeria Child Survival Action Plan 2025–2029",
+      "url": "https://www.health.gov.ng/wp-content/uploads/2025/07/Nigeria-Child-Survival-Action-Plan.pdf",
+      "publisher": "Federal Ministry of Health and Social Welfare, Nigeria",
+      "published": "2025",
+      "accessed": "2026-12-06",
+      "use": "Nigerian child-survival policy context and integrated community case management; does not establish all hospital emergency algorithms."
+    },
+    {
+      "source_id": "SRC-NMCN-CODE",
+      "title": "Code of Professional Conduct",
+      "url": "https://nmcn.gov.ng/codec.html",
+      "publisher": "Nursing and Midwifery Council of Nigeria",
+      "accessed": "2026-12-06",
+      "use": "Nigerian professional accountability and scope context; clinical management must also follow current Nigerian facility protocols."
     }
   ],
   "items": [
@@ -84,10 +119,10 @@
       "answer": [
         "A"
       ],
-      "rationale": "Altered mental state and impaired peripheral perfusion in a child with suspected infection are concerning for sepsis-associated organ dysfunction. Escalate urgently and follow the current paediatric sepsis pathway.",
+      "rationale": "Altered mental status and impaired peripheral perfusion in a child with suspected infection are concerning for sepsis-associated organ dysfunction. Escalate immediately, obtain urgent senior/critical-care assessment and follow the local paediatric sepsis pathway.",
       "sources": [
-        "SRC-NICE-SEPSIS254",
-        "SRC-RCUK-PAEDS2025"
+        "SRC-SSC-PEDS-2026",
+        "SRC-AHA-PALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -109,31 +144,31 @@
       "cognitive_level": "Apply",
       "difficulty": "Moderate",
       "format": "single_best_answer",
-      "stem": "Which NICE guideline is the current guideline for recognition, diagnosis and early management of suspected sepsis in people under 16?",
+      "stem": "Which current guideline provides international evidence-based recommendations for managing sepsis and septic shock in children?",
       "options": [
         {
           "id": "A",
-          "text": "NG254, published in November 2025."
+          "text": "The 2026 Surviving Sepsis Campaign paediatric guidelines."
         },
         {
           "id": "B",
-          "text": "NG51, unchanged since 2016."
+          "text": "The 2016 NICE sepsis guideline for adults only."
         },
         {
           "id": "C",
-          "text": "NG143, the fever guideline, which replaced all sepsis guidance."
+          "text": "The 2020 adult-only asthma guideline."
         },
         {
           "id": "D",
-          "text": "NG217, the epilepsy guideline."
+          "text": "A routine immunisation schedule."
         }
       ],
       "answer": [
         "A"
       ],
-      "rationale": "NICE NG254 was published on 19 November 2025 and partially updates and replaces NG51 for suspected sepsis in under-16s. It should be used alongside relevant condition-specific guidance.",
+      "rationale": "The 2026 Surviving Sepsis Campaign guideline is the current international paediatric sepsis guideline. For NCLEX preparation, use it as an evidence-based clinical reference while keeping local US and Nigerian protocols distinct.",
       "sources": [
-        "SRC-NICE-SEPSIS254"
+        "SRC-SSC-PEDS-2026"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -184,10 +219,10 @@
         "C",
         "D"
       ],
-      "rationale": "NICE and Resuscitation Council UK describe altered mental state, reduced perfusion, temperature abnormalities and new or increasing respiratory support as features that can occur with sepsis. Assess the whole child and use the relevant risk-stratification pathway.",
+      "rationale": "New or increasing oxygen need, altered mental status, reduced peripheral perfusion and temperature abnormalities may occur in paediatric sepsis. Assess the whole child, trend observations and use the relevant local sepsis pathway; no single finding confirms or excludes sepsis.",
       "sources": [
-        "SRC-NICE-SEPSIS254",
-        "SRC-RCUK-PAEDS2025"
+        "SRC-SSC-PEDS-2026",
+        "SRC-AHA-PALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -209,7 +244,7 @@
       "cognitive_level": "Apply",
       "difficulty": "Moderate",
       "format": "single_best_answer",
-      "stem": "A child with suspected sepsis meets at least one NICE high-risk criterion. Which action is consistent with NG254?",
+      "stem": "A child has suspected septic shock with signs of poor perfusion and altered mental status. Which action is most appropriate?",
       "options": [
         {
           "id": "A",
@@ -231,9 +266,9 @@
       "answer": [
         "A"
       ],
-      "rationale": "For under-16s with suspected sepsis and one or more high-risk criteria, NICE recommends urgent senior review, specified investigations and broad-spectrum antimicrobial treatment without delay (within 1 hour), if not already given for the episode. A single test does not replace clinical assessment.",
+      "rationale": "For children with suspected septic shock, the 2026 Surviving Sepsis Campaign recommends starting antimicrobial therapy as soon as possible, ideally within 1 hour of recognition. Obtain cultures first only when this does not substantially delay treatment; urgent resuscitation and senior escalation proceed in parallel.",
       "sources": [
-        "SRC-NICE-SEPSIS254"
+        "SRC-SSC-PEDS-2026"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -255,7 +290,7 @@
       "cognitive_level": "Apply",
       "difficulty": "Moderate",
       "format": "single_best_answer",
-      "stem": "A child with suspected sepsis meets high-risk criteria. Which monitoring approach is recommended by NICE NG254?",
+      "stem": "A child is being treated for suspected septic shock. Which monitoring approach is most appropriate during initial resuscitation?",
       "options": [
         {
           "id": "A",
@@ -277,9 +312,9 @@
       "answer": [
         "A"
       ],
-      "rationale": "NICE recommends continuous monitoring, or a minimum of once every 30 minutes depending on the setting, for under-16s meeting high-risk criteria. Mental state should also be monitored, for example using AVPU or GCS.",
+      "rationale": "Monitor continuously where available and reassess frequently, including heart rate, blood pressure, capillary refill, extremity temperature, pulse quality, level of consciousness, urine output and lactate as indicated. The 2026 guideline emphasises clinical reassessment rather than a universal fixed observation interval for every setting.",
       "sources": [
-        "SRC-NICE-SEPSIS254"
+        "SRC-SSC-PEDS-2026"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -301,12 +336,14 @@
       "cognitive_level": "Apply",
       "difficulty": "Moderate",
       "format": "numeric_fill_in",
-      "stem": "A child weighing 18 kg is prescribed an initial 10 mL/kg balanced crystalloid bolus under the Resuscitation Council UK paediatric septic shock algorithm. What volume is prescribed for this bolus?",
+      "stem": "A child weighing 18 kg is prescribed an initial 10 mL/kg isotonic crystalloid aliquot for septic shock under a paediatric resuscitation plan. What volume is prescribed for this aliquot?",
       "options": [],
-      "answer": [],
-      "rationale": "10 mL/kg × 18 kg = 180 mL. This is a worked calculation based on the cited UK algorithm, not an instruction to administer fluid without clinical assessment. The algorithm requires reassessment after each bolus and monitoring for fluid overload.",
+      "answer": [
+        180
+      ],
+      "rationale": "10 mL/kg × 18 kg = 180 mL. The 2025 AHA/AAP PALS guideline considers 10- or 20-mL/kg aliquots reasonable in paediatric septic shock, with frequent reassessment after each bolus. This is a calculation exercise, not an instruction to give fluid without an authorised plan and reassessment.",
       "sources": [
-        "SRC-RCUK-PAEDS2025"
+        "SRC-AHA-PALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment",
@@ -353,9 +390,9 @@
       "answer": [
         "A"
       ],
-      "rationale": "The Resuscitation Council UK algorithm specifies 10 mL/kg balanced crystalloid boluses with reassessment after each bolus, watching for fluid overload. Escalation and further treatment depend on the child's response and specialist pathway.",
+      "rationale": "Reassess after every fluid bolus for response and signs of volume overload. Further fluid is guided by perfusion and the child's clinical setting; stop boluses if shock resolves or fluid overload develops.",
       "sources": [
-        "SRC-RCUK-PAEDS2025"
+        "SRC-AHA-PALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -399,9 +436,9 @@
       "answer": [
         "A"
       ],
-      "rationale": "The NHS lists poor responsiveness, floppiness, difficulty waking and a weak or high-pitched cry among urgent warning signs in babies and children under 5. A rash is not required for meningitis to be present.",
+      "rationale": "Reduced responsiveness, unusual floppiness and a weak or high-pitched cry in a febrile young child are concerning for serious illness, including meningitis or sepsis. Seek immediate emergency assessment; do not wait for a rash.",
       "sources": [
-        "SRC-NHS-MENINGITIS"
+        "SRC-CDC-MENINGOCOCCAL"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -445,9 +482,9 @@
       "answer": [
         "A"
       ],
-      "rationale": "The NHS states that not everyone with meningitis develops spots or a rash. The combination of concerning symptoms requires immediate medical help; do not wait for a rash.",
+      "rationale": "Fever, headache, neck stiffness and photophobia are concerning for meningitis. A rash is not required; altered mental status, vomiting and other systemic features may also occur. Arrange immediate emergency assessment.",
       "sources": [
-        "SRC-NHS-MENINGITIS"
+        "SRC-CDC-MENINGOCOCCAL"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -491,9 +528,9 @@
       "answer": [
         "A"
       ],
-      "rationale": "Sudden airway or breathing or circulation problems after a likely trigger are consistent with anaphylaxis. Skin changes are common but not required. Call for emergency help and follow the anaphylaxis algorithm.",
+      "rationale": "Sudden airway or breathing compromise after exposure to a likely allergen is consistent with anaphylaxis. Skin findings may be absent. Activate emergency help and administer intramuscular epinephrine promptly according to the paediatric protocol.",
       "sources": [
-        "SRC-RCUK-PAEDS2025"
+        "SRC-AHA-PALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -515,7 +552,7 @@
       "cognitive_level": "Apply",
       "difficulty": "Moderate",
       "format": "ordered_response",
-      "stem": "A child is suspected of having anaphylaxis in a clinical setting. Which action is most appropriate?",
+      "stem": "A child is suspected of having anaphylaxis in a clinical setting. Which actions are appropriate? Select all that apply.",
       "options": [
         {
           "id": "A",
@@ -540,9 +577,9 @@
         "C",
         "D"
       ],
-      "rationale": "The sequence is a learning framework: summon help and activate the response, remove the trigger if possible, promptly give IM adrenaline with appropriate positioning, and continue ABC support, monitoring and reassessment. Do not delay adrenaline while performing non-essential tasks.",
+      "rationale": "Promptly activate emergency help, stop/remove the trigger if possible, administer intramuscular epinephrine without delay and support airway, breathing and circulation. Position appropriately, monitor continuously and reassess; do not delay epinephrine for antihistamines or non-essential tasks.",
       "sources": [
-        "SRC-RCUK-PAEDS2025"
+        "SRC-AHA-PALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment",
@@ -570,12 +607,31 @@
       "cognitive_level": "Apply",
       "difficulty": "Moderate",
       "format": "matching",
-      "stem": "According to the Resuscitation Council UK paediatric anaphylaxis algorithm, where should intramuscular adrenaline be injected?",
-      "options": [],
-      "answer": [],
-      "rationale": "The RCUK anaphylaxis algorithm describes airway, breathing and circulation features of life-threatening reactions and specifies the anterolateral middle third of the thigh as the IM adrenaline injection site.",
+      "stem": "Where is intramuscular epinephrine administered for anaphylaxis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Into the anterolateral aspect of the middle thigh."
+        },
+        {
+          "id": "B",
+          "text": "Subcutaneously into the abdomen."
+        },
+        {
+          "id": "C",
+          "text": "Intramuscularly into the deltoid as the preferred site."
+        },
+        {
+          "id": "D",
+          "text": "Intravenously as the routine first-line route."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Intramuscular epinephrine into the anterolateral thigh is the preferred first-line route and site for anaphylaxis. IV epinephrine is not routine first-line treatment and requires experienced clinicians in a closely monitored setting.",
       "sources": [
-        "SRC-RCUK-PAEDS2025"
+        "SRC-AHA-PALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment",
@@ -633,7 +689,7 @@
       "cognitive_level": "Apply",
       "difficulty": "Moderate",
       "format": "single_best_answer",
-      "stem": "A child with anaphylaxis has ongoing airway or breathing compromise after the first IM adrenaline dose. What does the RCUK algorithm advise?",
+      "stem": "A child with anaphylaxis continues to have airway or breathing symptoms after the first intramuscular epinephrine dose. What should the nurse anticipate?",
       "options": [
         {
           "id": "A",
@@ -655,9 +711,9 @@
       "answer": [
         "A"
       ],
-      "rationale": "The RCUK algorithm advises repeating IM adrenaline after 5 minutes if there is no response. IV adrenaline for anaphylaxis is reserved for experienced specialists in an appropriate setting.",
+      "rationale": "If serious symptoms persist or worsen, activate emergency medical support and administer a further intramuscular epinephrine dose according to the prescribed/local protocol; repeat dosing is commonly considered at 5–15-minute intervals. Continue ABC support and monitoring.",
       "sources": [
-        "SRC-RCUK-PAEDS2025"
+        "SRC-AHA-PALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -701,9 +757,9 @@
       "answer": [
         "A"
       ],
-      "rationale": "The RCUK algorithm states that persistent breathing or circulation problems despite two IM adrenaline doses require the refractory anaphylaxis pathway and resuscitation-team involvement.",
+      "rationale": "Persistent respiratory or circulatory compromise despite repeated IM epinephrine indicates refractory anaphylaxis. Continue emergency resuscitation and obtain immediate expert/critical-care support for advanced management; antihistamines are not a substitute for epinephrine.",
       "sources": [
-        "SRC-RCUK-PAEDS2025"
+        "SRC-AHA-PALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -747,10 +803,10 @@
       "answer": [
         "A"
       ],
-      "rationale": "NICE defines convulsive status epilepticus as a seizure lasting 5 minutes or more and recommends immediate emergency treatment. An individualised emergency plan should be followed if immediately available.",
+      "rationale": "The American Epilepsy Society treatment algorithm operationalises convulsive status epilepticus treatment at 5 minutes of continuous seizure activity because seizures are less likely to stop spontaneously. Begin emergency treatment and follow the child's individualised plan when available.",
       "sources": [
-        "SRC-NICE-EPILEPSY217",
-        "SRC-RCUK-PAEDS2025"
+        "SRC-AES-STATUS",
+        "SRC-AHA-PALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -794,9 +850,9 @@
       "answer": [
         "A"
       ],
-      "rationale": "The RCUK paediatric status epilepticus algorithm begins with ABC assessment, oxygen, monitoring, IV/IO access and blood glucose assessment, alongside treatment of the underlying cause. Never put objects in the child's mouth or restrain convulsive movements.",
+      "rationale": "Initial management follows paediatric resuscitation priorities: protect the airway, assess breathing and circulation, provide oxygen when indicated, monitor, obtain IV/IO access, check blood glucose and prepare time-critical antiseizure treatment. Do not restrain the child or place anything in the mouth.",
       "sources": [
-        "SRC-RCUK-PAEDS2025"
+        "SRC-AHA-PALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -847,10 +903,10 @@
         "C",
         "D"
       ],
-      "rationale": "Protect from injury, time the seizure, avoid restraint and keep objects out of the mouth. Do not give oral fluids or medication to a child who is convulsing or unable to swallow safely.",
+      "rationale": "Protect the child from injury, time the seizure, loosen restrictive clothing if safe, and do not restrain movements or put anything in the mouth. Do not give oral fluids or medicines during active convulsions or when swallowing is unsafe.",
       "sources": [
-        "SRC-NICE-EPILEPSY217",
-        "SRC-RCUK-PAEDS2025"
+        "SRC-AES-STATUS",
+        "SRC-AHA-PALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -872,7 +928,7 @@
       "cognitive_level": "Apply",
       "difficulty": "Moderate",
       "format": "single_best_answer",
-      "stem": "A 9-year-old with acute asthma is exhausted, confused, cyanosed and has very poor air entry with oxygen saturation of 89% in air. How should this episode be classified?",
+      "stem": "A 9-year-old with acute asthma is exhausted, confused, cyanosed and has very poor air entry with an oxygen saturation of 89% on room air. What is the priority interpretation?",
       "options": [
         {
           "id": "A",
@@ -894,9 +950,9 @@
       "answer": [
         "A"
       ],
-      "rationale": "The RCUK paediatric acute asthma algorithm identifies oxygen saturation below 92% with features such as silent chest, cyanosis, poor respiratory effort, exhaustion or confusion as life-threatening asthma. Escalate urgently.",
+      "rationale": "Exhaustion, confusion, cyanosis, markedly reduced air entry and hypoxaemia indicate a life-threatening asthma exacerbation. Initiate emergency escalation and support airway, breathing and oxygenation under the local paediatric acute-asthma pathway; do not wait for further deterioration.",
       "sources": [
-        "SRC-RCUK-PAEDS2025"
+        "SRC-AHA-PALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -940,9 +996,9 @@
       "answer": [
         "A"
       ],
-      "rationale": "In a severely obstructed child, markedly reduced air movement may produce a silent chest. With exhaustion and poor respiratory effort this is a life-threatening feature requiring immediate escalation.",
+      "rationale": "A silent chest with poor respiratory effort and exhaustion can indicate critically reduced airflow, not resolution of bronchospasm. Treat this as life-threatening deterioration and escalate immediately.",
       "sources": [
-        "SRC-RCUK-PAEDS2025"
+        "SRC-AHA-PALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"
@@ -986,10 +1042,10 @@
       "answer": [
         "A"
       ],
-      "rationale": "New altered mental state and impaired perfusion in a child with suspected infection are high-concern features for sepsis-associated organ dysfunction. Prioritise immediate assessment and escalation using the paediatric emergency pathway.",
+      "rationale": "New altered mental status and impaired perfusion in a child with suspected infection are high-concern signs of sepsis-associated organ dysfunction. Prioritise immediate assessment, escalation and resuscitation.",
       "sources": [
-        "SRC-NICE-SEPSIS254",
-        "SRC-RCUK-PAEDS2025"
+        "SRC-SSC-PEDS-2026",
+        "SRC-AHA-PALS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Time-critical clinical assessment"

@@ -16,7 +16,7 @@ function render(q,index,cases){
  if(["single_best_answer","case_study_single_best_answer","multiple_response","case_study_multiple_response","case_study_extended_multiple_response"].includes(f)){
   (q.options||[]).forEach(o=>{const input=document.createElement("input");input.type=f.includes("multiple")?"checkbox":"radio";input.name="ans-"+q.id;input.value=o.id;input.dataset.item=q.id;input.dataset.key=o.id;label(area,input,o.id+". "+o.text)});
  }else if(f==="numeric_fill_in"){
-  const input=document.createElement("input");input.type="number";input.step="any";input.placeholder="Enter answer";input.dataset.item=q.id;input.dataset.key="numeric";area.appendChild(input);if(q.unit)area.appendChild(el("span","muted"," "+q.unit));
+  const input=document.createElement("input");input.type="number";input.step="any";input.placeholder="Enter answer";input.dataset.item=q.id;input.dataset.key="numeric";input.addEventListener("input",()=>{submitted=false;$("bankResult").replaceChildren()});area.appendChild(input);if(q.unit)area.appendChild(el("span","muted"," "+q.unit));
  }else if(f==="cloze_dropdown"){
   (q.blanks||[]).forEach((b,i)=>{area.appendChild(el("label","bank-field-label","Blank "+(i+1)));const s=field(area,q.id,b.id);b.options.forEach(v=>{const o=el("option","",v);o.value=v;s.appendChild(o)})});
  }else if(f==="matching"){
@@ -71,7 +71,7 @@ function feedback(q,correct){
 }
 function submit(){
  if(submitted)return;
- const missing=state.shown.filter(q=>{const a=collect(q);return a===null||a===""||(Array.isArray(a)&&a.some(v=>v===""||v===null))});
+ const missing=state.shown.filter(q=>{const a=collect(q);return a===null||a===""||(Array.isArray(a)&&(a.length===0||a.some(v=>v===""||v===null)))});
  if(missing.length){$("bankResult").textContent="Please answer every question before submitting. "+missing.length+" remain unanswered.";return}
  submitted=true;let score=0;const details=[];
  state.shown.forEach(q=>{const ok=grade(q,collect(q));if(ok)score++;details.push({id:q.id,correct:ok})});

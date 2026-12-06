@@ -1,11 +1,11 @@
 {
   "bank_id": "NCLEXA-MS-004",
   "title": "Medical-Surgical Nursing — Respiratory Assessment and Clinical Judgement — Batch 004",
-  "version": 1,
+  "version": 2,
   "created_date": "2026-12-06",
   "content_scope": "Respiratory assessment, acute deterioration, pulse oximetry, oxygen safety, ABG pattern recognition and clinical judgement",
   "provenance": "Original questions written for NCLEX Academy; not copied from commercial question banks or recalled examination content.",
-  "status_note": "Source-checked draft. Qualified human clinical review is required before approval or publication.",
+  "status_note": "Source-checked draft using US adult respiratory and oxygen guidance. No Nigeria-specific oxygen target is asserted; nurses should follow current Nigerian facility protocols and NMCN professional requirements. Qualified human clinical review is required.",
   "source_registry": [
     {
       "source_id": "SRC-OPENRN-RESP",
@@ -25,21 +25,30 @@
       "use": "Clinical respiratory assessment and diagnostic evaluation."
     },
     {
-      "source_id": "SRC-RCUK-ABCDE",
-      "title": "The ABCDE Approach",
-      "url": "https://www.resus.org.uk/library/abcde-approach",
-      "publisher": "Resuscitation Council UK",
+      "source_id": "SRC-AARC-OXYGEN",
+      "title": "AARC Clinical Practice Guideline: Management of Adult Patients With Oxygen in the Acute Care Setting",
+      "url": "https://doi.org/10.4187/respcare.09294",
+      "publisher": "American Association for Respiratory Care",
+      "published": "2022-01",
       "accessed": "2026-12-06",
-      "use": "Structured recognition and immediate response to acute deterioration."
+      "use": "Adult acute-care oxygen titration and monitoring; suggests SpO₂ 94–98% for most patients and 88–92% for patients with COPD requiring oxygen. Individual prescriptions and clinical context remain essential."
     },
     {
-      "source_id": "SRC-BTS-O2",
-      "title": "BTS Guideline for oxygen use in adults in healthcare and emergency settings",
-      "url": "https://doi.org/10.1136/thoraxjnl-2016-209729",
-      "publisher": "British Thoracic Society",
-      "page_date": "2017",
+      "source_id": "SRC-AHA-ADULT-BLS-2025",
+      "title": "2025 AHA Guidelines: Adult Basic Life Support",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+      "publisher": "American Heart Association",
+      "published": "2025-10",
       "accessed": "2026-12-06",
-      "use": "Prescribed oxygen target ranges, monitoring and safe oxygen administration."
+      "use": "US recognition and emergency response for adult respiratory arrest, cardiac arrest and foreign-body airway obstruction; not a general ABCDE assessment guideline."
+    },
+    {
+      "source_id": "SRC-NMCN-CODE",
+      "title": "Code of Professional Conduct",
+      "url": "https://nmcn.gov.ng/codec.html",
+      "publisher": "Nursing and Midwifery Council of Nigeria",
+      "accessed": "2026-12-06",
+      "use": "Nigerian professional accountability, scope and escalation context; clinical decisions must follow current facility protocols."
     }
   ],
   "items": [
@@ -173,9 +182,9 @@
       "answer": [
         "B"
       ],
-      "rationale": "Acute confusion with breathlessness may signal life-threatening deterioration. A structured ABCDE assessment supports prioritisation while urgent assistance is summoned and immediate threats are managed within competence and local policy.",
+      "rationale": "Acute confusion with breathlessness may signal life-threatening deterioration. Summon urgent assistance, assess airway and breathing immediately, and continue a structured assessment while treating immediate threats within competence and local policy.",
       "sources": [
-        "SRC-RCUK-ABCDE"
+        "SRC-AHA-ADULT-BLS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -218,9 +227,9 @@
       "answer": [
         "B"
       ],
-      "rationale": "Oxygen should be prescribed and titrated to an appropriate target range for the individual, with monitoring and escalation for deterioration. Avoid assuming that one target is appropriate for every patient.",
+      "rationale": "Use the patient's prescribed target range and titrate oxygen to achieve it, with reassessment of the patient and delivery system. AARC guidance suggests 94–98% for most adults requiring oxygen and 88–92% for adults with COPD requiring oxygen; individual targets may differ.",
       "sources": [
-        "SRC-BTS-O2"
+        "SRC-AARC-OXYGEN"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "High—oxygen safety"
@@ -448,10 +457,10 @@
         "C",
         "E"
       ],
-      "rationale": "Safe oxygen care includes checking the prescription and device, monitoring response, preventing ignition hazards and escalating deterioration. Use products compatible with oxygen equipment and local fire-safety guidance.",
+      "rationale": "Check the prescription, device and target range; monitor the patient's response; secure equipment; and prevent smoking, flames, sparks and oil-based products near oxygen. Escalate deterioration rather than simply increasing oxygen without reassessment.",
       "sources": [
-        "SRC-BTS-O2",
-        "SRC-RCUK-ABCDE"
+        "SRC-AARC-OXYGEN",
+        "SRC-AHA-ADULT-BLS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "High—oxygen safety"
@@ -498,9 +507,9 @@
         "C",
         "D"
       ],
-      "rationale": "Identify and address immediate airway and breathing threats while summoning help. Continue the structured ABCDE assessment and reassess after interventions. In practice, actions may occur in parallel within a team.",
+      "rationale": "Address immediate airway and breathing threats and summon help. Continue a structured assessment, including circulation and neurological status, and reassess after interventions. Team actions may occur in parallel.",
       "sources": [
-        "SRC-RCUK-ABCDE"
+        "SRC-AHA-ADULT-BLS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment",
@@ -710,7 +719,7 @@
       ],
       "rationale": "Trend and change from baseline matter. Restlessness may accompany hypoxaemia or other deterioration; rising respiratory rate and accessory muscle use indicate increased respiratory effort. Communicate the complete picture and escalate promptly.",
       "sources": [
-        "SRC-RCUK-ABCDE",
+        "SRC-AHA-ADULT-BLS-2025",
         "SRC-OPENRN-RESP"
       ],
       "review_status": "Source checked; clinical review pending",
@@ -754,9 +763,9 @@
       "answer": [
         "B"
       ],
-      "rationale": "A reduced level of consciousness in a deteriorating breathless patient is an emergency cue. Call for urgent help and assess airway and breathing immediately using the local emergency response system and ABCDE approach.",
+      "rationale": "A reduced level of consciousness in a deteriorating breathless patient is an emergency cue. Call for urgent help and assess airway and breathing immediately using the local emergency response system.",
       "sources": [
-        "SRC-RCUK-ABCDE"
+        "SRC-AHA-ADULT-BLS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -800,7 +809,7 @@
       ],
       "rationale": "Improvement should be evaluated objectively and documented. Continue monitoring and follow the treatment and escalation plan; an initial response does not prove that the underlying problem has resolved.",
       "sources": [
-        "SRC-RCUK-ABCDE",
+        "SRC-AHA-ADULT-BLS-2025",
         "SRC-OPENRN-RESP"
       ],
       "review_status": "Source checked; clinical review pending",
@@ -978,8 +987,8 @@
       ],
       "rationale": "A persistent value outside the patient's prescribed target requires prompt assessment of the patient, probe and oxygen delivery system, followed by escalation and treatment adjustment by an appropriately authorised clinician in line with local protocol.",
       "sources": [
-        "SRC-BTS-O2",
-        "SRC-RCUK-ABCDE"
+        "SRC-AARC-OXYGEN",
+        "SRC-AHA-ADULT-BLS-2025"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "High—oxygen safety"
@@ -1029,9 +1038,9 @@
         "C",
         "D"
       ],
-      "rationale": "A concise structured handover includes current observations and trends, baseline and change, key assessment findings, current oxygen therapy and response to interventions. Bed number alone is not clinically sufficient.",
+      "rationale": "A concise structured handover includes current observations and trends, baseline and change, key assessment findings, current oxygen therapy and response to interventions. Communicate urgent concerns clearly and confirm the receiving clinician understands the escalation.",
       "sources": [
-        "SRC-RCUK-ABCDE",
+        "SRC-AHA-ADULT-BLS-2025",
         "SRC-OPENRN-RESP"
       ],
       "review_status": "Source checked; clinical review pending",

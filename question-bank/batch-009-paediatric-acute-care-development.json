@@ -1,7 +1,7 @@
 {
   "bank_id": "NCLEXA-PA-009",
   "title": "Paediatric Nursing — Acute Illness, Hydration, Respiratory Care and Development — Batch 009",
-  "version": 2,
+  "version": 3,
   "created_date": "2026-12-06",
   "content_scope": "Paediatric respiratory distress and bronchiolitis, fever risk stratification, gastroenteritis and dehydration, oral rehydration, developmental surveillance and caregiver safety-netting",
   "provenance": "Original questions written for NCLEX Academy; not copied from commercial question banks or recalled examination content.",
@@ -59,6 +59,15 @@
       "updated": "2026-05-15",
       "accessed": "2026-12-06",
       "use": "US developmental surveillance examples; milestone checklists are not diagnostic or substitutes for validated developmental screening."
+    },
+    {
+      "source_id": "SRC-CDC-MENINGOCOCCAL",
+      "title": "Meningococcal Disease: Symptoms and Complications",
+      "url": "https://www.cdc.gov/meningococcal/symptoms/",
+      "publisher": "Centers for Disease Control and Prevention",
+      "updated": "2026-03-06",
+      "accessed": "2026-12-06",
+      "use": "US public-health reference for meningitis and meningococcal bloodstream infection symptoms; a rash is not required."
     }
   ],
   "items": [
@@ -333,7 +342,8 @@
       ],
       "rationale": "Cool extremities, weak pulses and prolonged capillary refill suggest impaired perfusion and possible shock. Escalate urgently and assess airway, breathing, circulation, mental status and hydration; do not attribute these findings to uncomplicated fever.",
       "sources": [
-        "SRC-AAP-FEBRILE-INFANT"
+        "SRC-WHO-IMCI",
+        "SRC-FMOH-CHILD-SURVIVAL"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -378,8 +388,7 @@
       ],
       "rationale": "A non-blanching purpuric rash with fever is a medical emergency because invasive infection, including meningococcal disease, is possible. Escalate immediately; absence of a rash would not exclude meningitis or sepsis.",
       "sources": [
-        "SRC-AAP-FEBRILE-INFANT",
-        "SRC-WHO-IMCI"
+        "SRC-CDC-MENINGOCOCCAL"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -431,7 +440,9 @@
       ],
       "rationale": "Young infants, children with frequent vomiting or diarrhoea, and children unable to maintain fluid intake are at increased risk. Assess age, intake, ongoing losses, urine output, mental status and perfusion together rather than relying on one stool-count threshold.",
       "sources": [
-        "SRC-CDC-GASTRO"
+        "SRC-CDC-GASTRO",
+        "SRC-WHO-IMCI",
+        "SRC-FMOH-CHILD-SURVIVAL"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -476,7 +487,9 @@
       ],
       "rationale": "Lethargy, dry mucous membranes and reduced urine output are concerning for dehydration. Assess circulation and mental status, classify dehydration using the applicable pathway and initiate appropriate oral, enteral or IV rehydration with reassessment.",
       "sources": [
-        "SRC-CDC-GASTRO"
+        "SRC-CDC-GASTRO",
+        "SRC-WHO-IMCI",
+        "SRC-FMOH-CHILD-SURVIVAL"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -521,7 +534,9 @@
       ],
       "rationale": "A reduced-osmolarity oral rehydration solution (ORS) replaces water and electrolytes. Avoid using juice or carbonated drinks as the rehydration solution. Follow the locally adopted protocol for the volume and reassessment schedule.",
       "sources": [
-        "SRC-CDC-GASTRO"
+        "SRC-CDC-GASTRO",
+        "SRC-WHO-IMCI",
+        "SRC-FMOH-CHILD-SURVIVAL"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -532,7 +547,7 @@
       "course": "Paediatric Nursing",
       "subject": "Paediatric Nursing",
       "topic": "Oral rehydration",
-      "objective": "Calculate the fluid-deficit replacement component",
+      "objective": "Calculate replacement of an ongoing diarrhoeal loss",
       "client_needs": "Physiological Integrity",
       "subcategory": "Basic Care and Comfort",
       "cjmm": [
@@ -544,18 +559,18 @@
       "format": "numeric_fill_in",
       "stem": "A 12-kg child with gastroenteritis is prescribed an additional 10 mL/kg of ORS after each watery stool to replace ongoing losses. What volume should be offered after one watery stool?",
       "options": [],
-      "answer": [
-        null
-      ],
       "rationale": "10 mL/kg × 12 kg = 120 mL ORS after one watery stool. This is replacement of an ongoing loss, not a complete dehydration-deficit prescription. Follow the child's clinical plan and reassess tolerance and hydration.",
       "sources": [
-        "SRC-CDC-GASTRO"
+        "SRC-CDC-GASTRO",
+        "SRC-WHO-IMCI",
+        "SRC-FMOH-CHILD-SURVIVAL"
       ],
-      "review_status": "Source checked; clinical review pending",
+      "review_status": "Calculation independently recomputed; clinical review pending",
       "risk_level": "Clinical assessment",
-      "answer_numeric": 600,
+      "answer_numeric": 120,
       "unit": "mL",
-      "tolerance": 0.1
+      "tolerance": 0.1,
+      "calculation_check": "10 mL/kg × 12 kg = 120 mL after one watery stool."
     },
     {
       "id": "PA009-012",
@@ -597,7 +612,9 @@
       ],
       "rationale": "Give ORS in frequent small amounts and reassess the child's response. Continue breastfeeding. If vomiting persists or the child cannot drink enough, reassess and escalate for an alternative rehydration route.",
       "sources": [
-        "SRC-CDC-GASTRO"
+        "SRC-CDC-GASTRO",
+        "SRC-WHO-IMCI",
+        "SRC-FMOH-CHILD-SURVIVAL"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -642,7 +659,9 @@
       ],
       "rationale": "Shock requires emergency escalation and prompt resuscitation under the paediatric shock protocol. Oral rehydration alone is not adequate treatment for shock; IV or intraosseous access and isotonic fluid resuscitation may be required with close reassessment.",
       "sources": [
-        "SRC-CDC-GASTRO"
+        "SRC-CDC-GASTRO",
+        "SRC-WHO-IMCI",
+        "SRC-FMOH-CHILD-SURVIVAL"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -687,7 +706,9 @@
       ],
       "rationale": "Breastfeeding should continue during diarrhoeal illness and rehydration when the infant can feed safely. Continue age-appropriate nutrition and use ORS to replace fluid and electrolyte losses.",
       "sources": [
-        "SRC-CDC-GASTRO"
+        "SRC-CDC-GASTRO",
+        "SRC-WHO-IMCI",
+        "SRC-FMOH-CHILD-SURVIVAL"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -868,7 +889,8 @@
       "rationale": "Caregivers should receive clear safety-net advice: seek urgent reassessment if the child becomes difficult to wake, cannot drink, has worsening breathing, markedly reduced urine output, signs of poor perfusion or other deterioration. Explain exactly how to access emergency care locally.",
       "sources": [
         "SRC-CDC-GASTRO",
-        "SRC-WHO-IMCI"
+        "SRC-WHO-IMCI",
+        "SRC-FMOH-CHILD-SURVIVAL"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment"
@@ -947,7 +969,8 @@
       ],
       "rationale": "In IMCI assessment, lethargy or unconsciousness, sunken eyes, inability to drink or drinking poorly, and a very slow skin pinch are key signs used to classify severe dehydration. Interpret the combination using the complete IMCI chart and local referral pathway.",
       "sources": [
-        "SRC-CDC-GASTRO"
+        "SRC-WHO-IMCI",
+        "SRC-FMOH-CHILD-SURVIVAL"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "Clinical assessment",

@@ -928,8 +928,8 @@
       "format": "case_study_multiple_response",
       "case_id": "PH003-CASE-01",
       "case_sequence": 1,
-      "case_exhibit": "A patient with diabetes is prescribed insulin. The nurse reviews the medication record and sees an insulin order with an unclear dose notation. The patient's meal tray has not yet arrived. The latest capillary glucose result is available in the record, but the nurse has not yet reviewed it.",
-      "stem": "Which cues require the nurse to pause and assess or clarify before administration? Select all that apply.",
+      "case_exhibit": "A patient with diabetes has an order for rapid-acting insulin to be administered with a meal. The dose notation on the order is unclear. The meal tray has not arrived. A current capillary glucose result is available in the record, but the nurse has not reviewed it.",
+      "stem": "Which factors must the nurse address as part of safe preparation before administering the prescribed insulin? Select all that apply.",
       "options": [
         {
           "id": "A",
@@ -945,11 +945,11 @@
         },
         {
           "id": "D",
-          "text": "Insulin is a high-alert medication."
+          "text": "Insulin is a high-alert medication and requires the prescribed safety safeguards."
         },
         {
           "id": "E",
-          "text": "The patient has a diabetes diagnosis."
+          "text": "The patient has a documented diagnosis of diabetes."
         }
       ],
       "answer": [
@@ -958,7 +958,7 @@
         "C",
         "D"
       ],
-      "rationale": "An unclear dose must be clarified. The nurse should review the current glucose result and consider the prescribed insulin type, timing, nutrition status and relevant protocol. Insulin is a high-alert medication, so safeguards are important. A diagnosis of diabetes alone is not a reason to withhold an otherwise clear and appropriate order.",
+      "rationale": "The unclear dose must be clarified before administration. Because this is rapid-acting mealtime insulin, the nurse must consider meal availability and timing. The current glucose result must be reviewed and interpreted with the prescribed regimen and patient condition. Insulin is a high-alert medication, so required safeguards must be used. A diabetes diagnosis alone does not establish that a particular dose is safe or due.",
       "sources": [
         "SRC-ISMP-HIGH",
         "SRC-OPENRN-MEDSAFE"

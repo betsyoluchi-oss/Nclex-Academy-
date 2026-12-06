@@ -228,7 +228,25 @@ function updateProgress(){const done=localStorage.getItem("nclexDay1Complete")==
 function showTab(id){document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("hidden",p.id!==id));document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));window.scrollTo(0,0)}
 document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
 document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>showTab(b.dataset.go));
-updateProgress();
+const getNum=k=>Number(localStorage.getItem(k)||0);
+let sessionSeconds=0,sessionStart=null,timerTick=null;
+function formatTime(s){const h=Math.floor(s/3600),m=Math.floor(s%3600/60),sec=s%60;return [h,m,sec].map(v=>String(v).padStart(2,"0")).join(":")}
+function refreshClock(){const elapsed=sessionSeconds+(sessionStart?Math.floor((Date.now()-sessionStart)/1000):0);document.getElementById("studyClock").textContent=formatTime(elapsed)}
+function updateStudentDashboard(){
+ const total=getNum("nclexStudySeconds"), mins=Math.floor(total/60), quiz=JSON.parse(localStorage.getItem("nclexLatestQuiz")||"null");
+ document.getElementById("studyHours").textContent=mins>=60?Math.floor(mins/60)+"h "+mins%60+"m":mins+"m";
+ document.getElementById("starCount").textContent=(getNum("nclexQuizStars")+getNum("nclexSessionStars"))+" ⭐";
+ document.getElementById("quizScore").textContent=quiz?quiz.score+"/"+quiz.total:"—";
+ document.getElementById("dayStatus").textContent=localStorage.getItem("nclexDay1Complete")==="yes"?"Completed":"In progress";
+ document.getElementById("studentName").value=localStorage.getItem("nclexDisplayName")||"";
+ const history=JSON.parse(localStorage.getItem("nclexStudyHistory")||"[]");
+ document.getElementById("studyHistory").innerHTML=history.length?history.slice().reverse().map(x=>"<p>"+new Date(x.date).toLocaleString()+" · "+Math.floor(x.seconds/60)+" minutes · "+x.stars+" stars</p>").join(""):"Your saved study sessions will appear here.";
+}
+document.getElementById("studentName").addEventListener("change",e=>localStorage.setItem("nclexDisplayName",e.target.value.trim()));
+document.getElementById("timerStart").onclick=()=>{if(!sessionStart){sessionStart=Date.now();document.getElementById("timerMessage").textContent="Session running. Pause when you stop studying.";timerTick=setInterval(refreshClock,1000)}};
+document.getElementById("timerPause").onclick=()=>{if(sessionStart){sessionSeconds+=Math.floor((Date.now()-sessionStart)/1000);sessionStart=null;clearInterval(timerTick);refreshClock();document.getElementById("timerMessage").textContent="Session paused."}};
+document.getElementById("timerSave").onclick=()=>{if(sessionStart){sessionSeconds+=Math.floor((Date.now()-sessionStart)/1000);sessionStart=null;clearInterval(timerTick)}if(sessionSeconds<60){document.getElementById("timerMessage").textContent="Study for at least one minute before saving.";refreshClock();return}const stars=Math.min(4,Math.floor(sessionSeconds/1800));localStorage.setItem("nclexStudySeconds",String(getNum("nclexStudySeconds")+sessionSeconds));localStorage.setItem("nclexSessionStars",String(getNum("nclexSessionStars")+stars));const history=JSON.parse(localStorage.getItem("nclexStudyHistory")||"[]");history.push({date:new Date().toISOString(),seconds:sessionSeconds,stars});localStorage.setItem("nclexStudyHistory",JSON.stringify(history));sessionSeconds=0;refreshClock();document.getElementById("timerMessage").textContent="Session saved. You earned "+stars+" stars.";updateStudentDashboard()};
+updateProgress();updateStudentDashboard();refreshClock();
 if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(()=>{}))}
 </script>
 </body>

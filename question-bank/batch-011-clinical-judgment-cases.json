@@ -379,41 +379,36 @@
       ],
       "cognitive_level": "Analyse",
       "difficulty": "Moderate",
-      "format": "case_study_multiple_response",
+      "format": "case_study_single_best_answer",
       "case_id": "FE011-CASE-01",
       "case_sequence": 6,
-      "stem": "After escalation and implementation of the documented plan, which findings would support improvement in perfusion while still requiring continued monitoring? Select all that apply.",
+      "stem": "Two hours after the clinician-directed plan and escalation, the client reports less dizziness when sitting upright. Urine output has increased from the earlier low trend. Heart rate is now 92/min and blood pressure is 116/70 mmHg. The client has no new crackles or breathlessness. Which interpretation best evaluates the response?",
       "options": [
         {
           "id": "A",
-          "text": "The client reports less dizziness when changing position."
+          "text": "The observed trend supports improving perfusion without current new signs of pulmonary congestion; continue the prescribed monitoring plan."
         },
         {
           "id": "B",
-          "text": "Urine output trend improves from the previously documented low level."
+          "text": "The client is fully recovered, so further observations and intake/output monitoring can stop."
         },
         {
           "id": "C",
-          "text": "Heart rate and blood pressure move toward the client's baseline."
+          "text": "The client is developing worsening fluid overload because urine output has increased."
         },
         {
           "id": "D",
-          "text": "New crackles and increasing breathlessness develop."
-        },
-        {
-          "id": "E",
-          "text": "The client becomes more confused and less responsive."
+          "text": "The plan has failed because the heart rate and blood pressure have not returned exactly to baseline."
         }
       ],
       "answer": [
-        "A",
-        "B",
-        "C"
+        "A"
       ],
-      "rationale": "Improvement in symptoms, urine-output trend and vital signs toward baseline may support improved perfusion. New crackles/breathlessness or worsening mental status would instead signal deterioration or possible treatment-related complications and require reassessment/escalation.",
+      "rationale": "The client has improving symptoms, urine-output trend and vital signs, without new respiratory or congestion findings. These observations support improvement, but do not prove full recovery; continue monitoring and reassess against the individualised plan.",
       "distractor_rationales": {
-        "D": "New respiratory symptoms and crackles may indicate worsening congestion and are not evidence of uncomplicated improvement.",
-        "E": "Worsening mental status is a concerning deterioration cue."
+        "B": "Improvement does not establish complete recovery or justify stopping the monitoring plan.",
+        "C": "An improving urine-output trend alone does not establish fluid overload; assess the full clinical picture for congestion.",
+        "D": "A trend toward baseline can be clinically meaningful; exact return to baseline is not required to recognise improvement."
       },
       "sources": [
         "SRC-AHA-HF-2022"
@@ -439,7 +434,7 @@
       "format": "case_study_extended_multiple_response",
       "case_id": "FU011-CASE-01",
       "case_sequence": 1,
-      "case_exhibit": "A nurse has completed a dressing change for Client A, whose wound has moderate drainage. The nurse wore gloves and used a reusable manual blood-pressure cuff during the care episode. The nurse removes the gloves and plans to enter the next room to measure Client B's blood pressure using that same cuff. Client B has no known infection. The cuff is shared equipment and has not yet been cleaned or disinfected since use on Client A.",
+      "case_exhibit": "A nurse has completed a dressing change for Client A, whose wound has moderate drainage. During the task, the nurse's gloves contacted wound drainage. Before removing those gloves, the nurse handled the outer surface of a reusable manual blood-pressure cuff while moving the equipment aside. The nurse then removes the gloves and plans to enter the next room to measure Client B's blood pressure using the same cuff. Client B has no known infection. The cuff is shared equipment and has not been cleaned or disinfected since use on Client A.",
       "stem": "Which details in the exhibit are relevant to preventing transmission between clients? Select all that apply.",
       "options": [
         {
@@ -498,33 +493,33 @@
       "format": "case_study_single_best_answer",
       "case_id": "FU011-CASE-01",
       "case_sequence": 2,
-      "stem": "The nurse confirms that the cuff's outer surface was handled while wearing gloves used during the wound-care episode. Which interpretation is most accurate?",
+      "stem": "The nurse identifies the cuff as noncritical equipment because it contacts intact skin. Which interpretation is correct when the cuff will be shared between clients?",
       "options": [
         {
           "id": "A",
-          "text": "The cuff may act as a vehicle for transmission if reused without appropriate cleaning and disinfection; glove removal and hand hygiene are also required."
+          "text": "Noncritical equipment can still transmit organisms; shared equipment must be cleaned and disinfected before use on another patient, following applicable instructions."
         },
         {
           "id": "B",
-          "text": "The cuff is safe because it does not enter the body."
+          "text": "Only equipment that enters sterile tissue requires cleaning between patients."
         },
         {
           "id": "C",
-          "text": "The second client is protected because no infection is documented."
+          "text": "The cuff does not require cleaning if no visible soil is present."
         },
         {
           "id": "D",
-          "text": "Wiping the cuff with a dry tissue is sufficient before reuse."
+          "text": "A fresh pair of gloves makes reuse of the uncleaned cuff safe."
         }
       ],
       "answer": [
         "A"
       ],
-      "rationale": "Reusable noncritical equipment can transmit organisms between patients. CDC guidance states that shared equipment such as blood-pressure cuffs must be cleaned and disinfected before use on another patient when common use is unavoidable. Hand hygiene is also required at the appropriate moments.",
+      "rationale": "Noncritical devices such as blood-pressure cuffs contact intact skin, but they can still act as vehicles for transmission. CDC recommends cleaning and disinfection of shared noncritical equipment before use on another patient, using the manufacturer's reprocessing instructions.",
       "distractor_rationales": {
-        "B": "Noncritical equipment can still contribute to transmission through contact with the patient or environment.",
-        "C": "Standard precautions apply regardless of known infection status.",
-        "D": "Dry wiping is not equivalent to the required cleaning and disinfection process."
+        "B": "Noncritical equipment also requires appropriate cleaning and disinfection; the level of reprocessing depends on device classification and use.",
+        "C": "Absence of visible soil does not remove the requirement to reprocess shared equipment between patients.",
+        "D": "Gloves do not decontaminate equipment and do not replace hand hygiene or device reprocessing."
       },
       "sources": [
         "SRC-CDC-STANDARD-2024",
@@ -888,7 +883,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Risk of worsening hypoglycaemia if insulin is administered despite the current low glucose and unresolved order"
+          "text": "Current hypoglycaemia, with risk of progression if rapid-acting insulin is administered before the low glucose is addressed and the order is clarified."
         },
         {
           "id": "B",
@@ -906,11 +901,11 @@
       "answer": [
         "A"
       ],
-      "rationale": "The current low glucose result, delayed meal and illegible order make inadvertent insulin administration a high-priority immediate safety risk. The nurse must address the low glucose and clarify the order rather than prioritise long-term or unsupported concerns.",
+      "rationale": "The client already has a glucose result below 70 mg/dL, so current hypoglycaemia is the immediate concern. The delayed meal and illegible rapid-acting insulin order add risk of worsening hypoglycaemia if the dose is administered without treatment, reassessment and clarification.",
       "distractor_rationales": {
-        "B": "The order cannot safely be administered as written; the immediate low glucose risk takes priority over giving an unverified dose.",
+        "B": "A short delay to resolve an unsafe order is not the priority over the documented low glucose and protocol-based treatment.",
         "C": "No injection has been given and no infection cues are provided.",
-        "D": "Long-term complications are not the immediate issue in this unfolding event."
+        "D": "Long-term complications are not the immediate concern in this event."
       },
       "sources": [
         "SRC-ADA-HOSPITAL-2026",

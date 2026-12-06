@@ -81,6 +81,14 @@
       "publisher": "American Diabetes Association",
       "accessed": "2026-12-06",
       "use": "2026 hypoglycemia definitions, clinically important glucose threshold below 70 mg/dL (3.9 mmol/L), symptoms, and treatment principles."
+    },
+    {
+      "source_id": "SRC-AHRQ-RAPID-RESPONSE",
+      "title": "Rapid Response Systems",
+      "url": "https://psnet.ahrq.gov/primer/rapid-response-systems",
+      "publisher": "Agency for Healthcare Research and Quality, Patient Safety Network",
+      "accessed": "2026-12-06",
+      "use": "Examples of rapid-response activation criteria, including acute change in mental status and staff concern; local hospital escalation criteria remain controlling."
     }
   ],
   "items": [
@@ -359,7 +367,8 @@
         "D": "An unauthorised additional diuretic dose could worsen the situation and is outside the nurse's prescribing authority."
       },
       "sources": [
-        "SRC-AHA-HF-2022"
+        "SRC-AHA-HF-2022",
+        "SRC-AHRQ-RAPID-RESPONSE"
       ],
       "review_status": "Source checked; clinical review pending",
       "risk_level": "High—clinical deterioration",

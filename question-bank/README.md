@@ -79,4 +79,5 @@ Batches 004–010 have been revised to remove UK-specific sources as primary ref
 
 - Batches 001–003: checked item counts, unique IDs, source links, rationale presence and source-registry references. No missing source references or UK-specific primary sources were found. Spot-checked representative fluid/electrolyte, fundamentals, infection-prevention and medication-safety items against cited sources.
 - Batch 003: clarified the insulin case so the exhibit explicitly identifies rapid-acting mealtime insulin; added Nigeria-specific NMCN Code context to the patient-refusal item while keeping the US NCLEX principle separately identified.
+- Question engine: corrected numeric scoring to respect either `tolerance` or `accepted_tolerance`, matching the field variants present in the authored items; service-worker cache advanced to v17.
 - These are development corrections and source checks only. All 200 questions remain unapproved pending qualified human clinical review. Full item-by-item review, conceptual duplicate analysis and browser testing are still required.

@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 7,
+  "version": 8,
   "last_updated": "2026-12-06",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -52,9 +52,16 @@
       "title": "Maternal Nursing: Obstetric Emergencies and Maternal Warning Signs",
       "item_count": 20,
       "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-NB-008",
+      "path": "./question-bank/batch-008-newborn-transition-screening.json",
+      "title": "Newborn Nursing: Transition, Assessment and Preventive Care",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
     }
   ],
-  "actual_item_count": 140,
+  "actual_item_count": 160,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

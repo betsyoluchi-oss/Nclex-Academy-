@@ -88,3 +88,11 @@ A further answer-key check clarified `FU011-001`: the glove contact with wound d
 - Rechecked the shared-cuff items against CDC guidance: blood-pressure cuffs are noncritical equipment, and when common use is unavoidable they must be cleaned and disinfected before use on another patient. Hand hygiene and glove removal remain separate required actions.
 - Rechecked the heart-failure monitoring items against the 2022 AHA/ACC/HFSA guideline, including assessment of congestion and perfusion and monitoring intake/output, vital signs, weight, symptoms and laboratory values during treatment adjustment.
 - No additional answer-key or wording changes were made in this pass. This is source-attribution and editorial checking, not independent clinical approval. All 18 items remain `not_approved`; browser, accessibility and human educational testing remain outstanding.
+
+
+## Cross-bank stem similarity screen — 6 December 2026
+
+- Ran a static comparison across all 218 authored items: 218 unique IDs, no exact duplicate stems, and one high-similarity stem pair flagged for manual inspection.
+- The flagged pair was `FE001-019` and `PH011-004`. Their underlying objectives, clinical situations, options and keyed actions are materially different (general fluid/perfusion deterioration versus current hypoglycaemia and an unresolved mealtime insulin order), so this was not a content duplicate. However, the generic wording was unnecessarily similar.
+- Revised `PH011-004` to explicitly refer to the current glucose of 68 mg/dL, delayed meal and mealtime insulin decision. This improves item specificity and reduces superficial template repetition.
+- This is a lexical screen, not semantic proof that the entire bank is free of near-duplicates. A broader expert content-overlap review remains necessary. All questions remain draft content.

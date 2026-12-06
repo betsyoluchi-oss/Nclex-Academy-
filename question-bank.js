@@ -69,6 +69,18 @@ function feedback(q,correct){
  (q.sources||[]).forEach(id=>{const s=sources[id];if(s){const a=el("a","",s.title);a.href=s.url;a.target="_blank";a.rel="noopener noreferrer";refs.appendChild(a);refs.appendChild(document.createTextNode(" · "))}});
  box.appendChild(refs);return box
 }
+function refreshHistory(){
+ const target=$("bankHistory");if(!target)return;
+ try{
+  const rawLatest=localStorage.getItem("nclexQuestionBankLatest"),latest=rawLatest?JSON.parse(rawLatest):null;
+  const rawHistory=localStorage.getItem("nclexQuestionBankHistory"),history=rawHistory?JSON.parse(rawHistory):[];
+  if(!Array.isArray(history))throw Error("invalid history");
+  if(latest&&Number.isFinite(latest.score)&&Number.isFinite(latest.total)&&latest.total>0&&latest.date){
+   target.textContent="Last saved practice result: "+latest.score+"/"+latest.total+" ("+latest.percentage+"%) on "+new Date(latest.date).toLocaleDateString()+". "+history.length+" saved attempt"+(history.length===1?"":"s")+". Saved on this device only.";
+  }else target.textContent=history.length+" saved practice attempt"+(history.length===1?"":"s")+" on this device. No valid latest result is available.";
+  return true;
+ }catch(e){target.textContent="Saved practice history could not be read on this device. Your current score can still be calculated.";return false}
+}
 function submit(){
  if(submitted)return;
  const incomplete=value=>value===null||value===""||(Array.isArray(value)&&(value.length===0||value.some(incomplete)));const missing=state.shown.filter(q=>incomplete(collect(q)));
@@ -76,8 +88,18 @@ function submit(){
  submitted=true;let score=0;const details=[];
  state.shown.forEach(q=>{const ok=grade(q,collect(q));if(ok)score++;details.push({id:q.id,correct:ok})});
  const pct=Math.round(score/state.shown.length*100),result={date:new Date().toISOString(),score,total:state.shown.length,percentage:pct,details};
- try{localStorage.setItem("nclexQuestionBankLatest",JSON.stringify(result));const h=JSON.parse(localStorage.getItem("nclexQuestionBankHistory")||"[]");h.push(result);localStorage.setItem("nclexQuestionBankHistory",JSON.stringify(h.slice(-50)))}catch(e){}
- const summary=el("div","feedback");summary.appendChild(el("h3","", "Your result: "+score+" / "+state.shown.length+" ("+pct+"%)"));summary.appendChild(el("p","","This is a practice-learning score, not a validated NCLEX pass prediction."));$("bankResult").replaceChildren(summary);
+ let saved=false;
+ try{
+  const raw=localStorage.getItem("nclexQuestionBankHistory"),history=raw?JSON.parse(raw):[];
+  if(!Array.isArray(history))throw Error("Saved history is not a list");
+  const next=history.concat(result).slice(-50);
+  localStorage.setItem("nclexQuestionBankHistory",JSON.stringify(next));
+  localStorage.setItem("nclexQuestionBankLatest",JSON.stringify(result));
+  saved=true;
+ }catch(e){}
+ const summary=el("div","feedback");summary.appendChild(el("h3","", "Your result: "+score+" / "+state.shown.length+" ("+pct+"%)"));summary.appendChild(el("p","","This is a practice-learning score, not a validated NCLEX pass prediction."));
+ summary.appendChild(el("p","muted",saved?"Result saved on this device.":"Score calculated, but it could not be saved on this device. Check browser storage settings or available space; this score may be lost when you leave."));
+ $("bankResult").replaceChildren(summary);refreshHistory();
  state.shown.forEach(q=>{const card=document.querySelector('[data-question="'+q.id+'"]');const d=details.find(x=>x.id===q.id);if(card){card.appendChild(feedback(q,d.correct));card.querySelectorAll("input,select").forEach(control=>{control.disabled=true})}});
 }
 function resetAnswers(){
@@ -101,7 +123,7 @@ async function init(){
   const selector=$("bankSetSize");selector.replaceChildren();[10,20,items.length].forEach(n=>{const o=el("option","",n===items.length?"All "+n+" questions":String(n));o.value=String(n);selector.appendChild(o)});selector.value="20";
   function draw(){const n=Number(selector.value);const shuffled=items.slice();for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]]}state.shown=shuffled.slice(0,n);submitted=false;$("bankResult").replaceChildren();area.replaceChildren();state.shown.forEach((q,i)=>area.appendChild(render(q,i,cases)));status.textContent=items.length+" original draft questions available across "+batches.length+" batches. "+state.shown.length+" randomly selected without repeats in this set. All await qualified human clinical review."}
   selector.addEventListener("change",draw);draw();$("submitBank").addEventListener("click",submit);$("resetBank").addEventListener("click",resetAnswers);
-  const latest=JSON.parse(localStorage.getItem("nclexQuestionBankLatest")||"null");if(latest)$("bankHistory").textContent="Previous practice set: "+latest.score+"/"+latest.total+" ("+latest.percentage+"%) on "+new Date(latest.date).toLocaleDateString()+".";
+  refreshHistory();
  }catch(e){status.textContent="The practice bank could not be loaded. Please refresh while online."}
 }
 window.addEventListener("DOMContentLoaded",init);

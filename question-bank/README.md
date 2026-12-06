@@ -135,3 +135,5 @@ The dashboard is a read-only summary. It does not authenticate reviewers, save a
 
 
 - **Batch 011 case authoring — 6 December 2026:** Added 18 original questions as three six-item unfolding case studies. Each case maps in sequence to the six NCSBN clinical-judgment functions. Added the batch to the manifest and item-level review register; all 18 records are `not_approved`, with human verification and review pending. Added the batch to the service-worker precache and advanced the cache to v30. Static structure/answer-key checks passed; no browser or assistive-technology test has been performed.
+
+- **Batch 011 audit refinements:** Updated the fluid/perfusion evaluation item to use actual follow-up observations, clarified the glove-to-cuff contamination route, strengthened the CDC noncritical-equipment item, and made the insulin priority item address current hypoglycaemia. All 18 questions remain drafts awaiting human review.

@@ -277,7 +277,7 @@
       "options": [
         {
           "id": "A",
-          "text": "The infant is in a high-risk group for serious illness and needs urgent clinical assessment."
+          "text": "The infant needs prompt, age-specific clinical evaluation; a well appearance does not remove the need to assess for serious bacterial infection."
         },
         {
           "id": "B",
@@ -295,7 +295,7 @@
       "answer": [
         "A"
       ],
-      "rationale": "Seven weeks is 49 days, within the AAP guideline's 29–60-day group. A documented temperature of at least 38.0°C warrants an age-specific evaluation pathway even when the infant appears well. The guideline does not apply to ill-appearing infants; clinical appearance and risk assessment determine immediate management.",
+      "rationale": "Seven weeks is 49 days, within the AAP guideline's 29–60-day group. The guideline applies to well-appearing, term infants aged 8–60 days with a documented rectal temperature of at least 38.0°C. It recommends age-specific assessment using urine testing, blood culture and inflammatory markers; further management depends on results and clinical judgement. This does not mean every infant in this age group automatically requires admission or is categorically high risk.",
       "sources": [
         "SRC-AAP-FEBRILE-INFANT"
       ],
@@ -409,27 +409,27 @@
       "cognitive_level": "Apply",
       "difficulty": "Moderate",
       "format": "multiple_response",
-      "stem": "Which child with acute gastroenteritis is at increased risk of dehydration? Select all that apply.",
+      "stem": "Which child with acute gastroenteritis has factors that increase concern for dehydration? Select all that apply.",
       "options": [
         {
           "id": "A",
-          "text": "A 4-month-old infant."
+          "text": "A 4-month-old infant, because young infants have less reserve when fluid losses occur."
         },
         {
           "id": "B",
-          "text": "A child who has passed more than five diarrhoeal stools in 24 hours."
+          "text": "A child with frequent watery stools and ongoing fluid losses."
         },
         {
           "id": "C",
-          "text": "A child who has vomited more than twice in 24 hours."
+          "text": "A child with repeated vomiting that limits fluid intake."
         },
         {
           "id": "D",
-          "text": "An infant who has stopped breastfeeding during the illness."
+          "text": "An infant who has stopped breastfeeding and is taking very little fluid during the illness."
         },
         {
           "id": "E",
-          "text": "A healthy 9-year-old with one loose stool and normal fluid intake."
+          "text": "A healthy 9-year-old with one loose stool who is drinking normally and has no concerning symptoms."
         }
       ],
       "answer": [
@@ -438,9 +438,8 @@
         "C",
         "D"
       ],
-      "rationale": "Young infants, children with frequent vomiting or diarrhoea, and children unable to maintain fluid intake are at increased risk. Assess age, intake, ongoing losses, urine output, mental status and perfusion together rather than relying on one stool-count threshold.",
+      "rationale": "Young age, ongoing diarrhoeal losses, repeated vomiting and reduced fluid intake increase concern for dehydration. Assess the child's overall condition, intake, output, mental status and perfusion; do not use a single stool-count threshold as a universal rule. Apply the relevant clinical pathway and local Nigerian protocol where appropriate.",
       "sources": [
-        "SRC-CDC-GASTRO",
         "SRC-WHO-IMCI",
         "SRC-FMOH-CHILD-SURVIVAL"
       ],

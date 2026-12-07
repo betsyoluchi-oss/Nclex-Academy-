@@ -158,3 +158,6 @@ The dashboard is a read-only summary. It does not authenticate reviewers, save a
 
 
 - **Batch 015 integumentary system — 7 December 2026:** Added 20 original draft questions on skin layers, epidermal cells, dermis, hypodermis, accessory structures, thermoregulation, vitamin D synthesis and ageing. OpenStax *Anatomy and Physiology 2e*, Chapter 5, is mapped as the source. All 20 items remain `not_approved`; source verification and qualified human clinical/educational review are pending. Static structural checks only; no browser or assistive-technology test has been performed.
+
+
+- **Batch 016 skeletal and muscular systems — 7 December 2026:** Added 20 original draft items covering skeletal functions and divisions, bone classification and remodelling, joint structure and movement, muscle tissue types, skeletal muscle organisation, neuromuscular transmission and contraction. OpenStax *Anatomy and Physiology 2e*, Chapters 6, 7, 9 and 10, are mapped in the batch source registry. All 20 items remain `not_approved`; human source verification and qualified clinical/independent educational review are pending. Static structure and answer-key checks only; no browser or assistive-technology test has been performed.

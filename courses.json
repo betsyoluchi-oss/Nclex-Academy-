@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -114,6 +114,12 @@
               "day": 14,
               "title": "Homeostasis and feedback",
               "path": "./lessons/day-14-homeostasis-and-feedback.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 15,
+              "title": "Cellular adaptation and injury",
+              "path": "./lessons/day-15-cellular-adaptation-and-injury.html",
               "status": "draft-teaching-module"
             }
           ]

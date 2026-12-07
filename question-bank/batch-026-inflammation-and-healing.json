@@ -65,7 +65,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Inflammation only occurs when bacteria are present"
+          "text": "A response that occurs only when bacteria invade tissue"
         },
         {
           "id": "B",
@@ -73,11 +73,11 @@
         },
         {
           "id": "C",
-          "text": "Inflammation only occurs when bacteria are present"
+          "text": "A process that always damages healthy tissue"
         },
         {
           "id": "D",
-          "text": "Inflammation only occurs when bacteria are present"
+          "text": "A synonym for sepsis"
         }
       ],
       "answer": [
@@ -116,15 +116,15 @@
         },
         {
           "id": "B",
-          "text": "Reduced vascular permeability prevents plasma from leaving vessels"
+          "text": "Reduced capillary blood flow"
         },
         {
           "id": "C",
-          "text": "Reduced vascular permeability prevents plasma from leaving vessels"
+          "text": "Increased venous pressure alone"
         },
         {
           "id": "D",
-          "text": "Reduced vascular permeability prevents plasma from leaving vessels"
+          "text": "Platelet aggregation without a vascular response"
         }
       ],
       "answer": [
@@ -159,11 +159,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Reduced capillary permeability traps fluid inside vessels"
+          "text": "Increased lymphatic drainage"
         },
         {
           "id": "B",
-          "text": "Reduced capillary permeability traps fluid inside vessels"
+          "text": "Reduced hydrostatic pressure in all capillaries"
         },
         {
           "id": "C",
@@ -171,7 +171,7 @@
         },
         {
           "id": "D",
-          "text": "Reduced capillary permeability traps fluid inside vessels"
+          "text": "Vasoconstriction that prevents fluid movement"
         }
       ],
       "answer": [
@@ -206,15 +206,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Chemotaxis, rolling, phagocytosis, then vasoconstriction"
+          "text": "Firm adhesion, rolling, chemotaxis, transmigration"
         },
         {
           "id": "B",
-          "text": "Chemotaxis, rolling, phagocytosis, then vasoconstriction"
+          "text": "Rolling, phagocytosis, adhesion, transmigration"
         },
         {
           "id": "C",
-          "text": "Chemotaxis, rolling, phagocytosis, then vasoconstriction"
+          "text": "Margination, platelet aggregation, vasoconstriction, chemotaxis"
         },
         {
           "id": "D",
@@ -253,7 +253,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Fibroblasts"
+          "text": "Eosinophils"
         },
         {
           "id": "B",
@@ -265,7 +265,7 @@
         },
         {
           "id": "D",
-          "text": "Fibroblasts"
+          "text": "Mature erythrocytes"
         }
       ],
       "answer": [
@@ -304,15 +304,15 @@
         },
         {
           "id": "B",
-          "text": "They form the fibrin clot as the only source of haemostasis"
+          "text": "They produce antibodies as their only function"
         },
         {
           "id": "C",
-          "text": "They form the fibrin clot as the only source of haemostasis"
+          "text": "They form collagen as their main role in every wound"
         },
         {
           "id": "D",
-          "text": "They form the fibrin clot as the only source of haemostasis"
+          "text": "They prevent all scar formation"
         }
       ],
       "answer": [
@@ -347,11 +347,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Reduced blood flow and decreased endothelial permeability"
+          "text": "Reduced vascular permeability and vasoconstriction"
         },
         {
           "id": "B",
-          "text": "Reduced blood flow and decreased endothelial permeability"
+          "text": "Inhibition of all leukocyte recruitment"
         },
         {
           "id": "C",
@@ -359,7 +359,7 @@
         },
         {
           "id": "D",
-          "text": "Reduced blood flow and decreased endothelial permeability"
+          "text": "Direct formation of mature collagen scar"
         }
       ],
       "answer": [
@@ -394,15 +394,15 @@
       "options": [
         {
           "id": "A",
-          "text": "A brief response involving only platelet aggregation"
+          "text": "A brief response dominated by platelets"
         },
         {
           "id": "B",
-          "text": "A brief response involving only platelet aggregation"
+          "text": "An immediate process involving only red blood cells"
         },
         {
           "id": "C",
-          "text": "A brief response involving only platelet aggregation"
+          "text": "A response without tissue repair activity"
         },
         {
           "id": "D",
@@ -441,7 +441,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Mandatory progression to chronic inflammation"
+          "text": "Obligatory abscess formation"
         },
         {
           "id": "B",
@@ -449,11 +449,11 @@
         },
         {
           "id": "C",
-          "text": "Mandatory progression to chronic inflammation"
+          "text": "Immediate replacement by scar in every tissue"
         },
         {
           "id": "D",
-          "text": "Mandatory progression to chronic inflammation"
+          "text": "Permanent persistence of neutrophils"
         }
       ],
       "answer": [
@@ -492,15 +492,15 @@
         },
         {
           "id": "B",
-          "text": "A collection consisting only of platelets and fibrin"
+          "text": "A diffuse collection of red blood cells"
         },
         {
           "id": "C",
-          "text": "A collection consisting only of platelets and fibrin"
+          "text": "A fibrin clot without immune cells"
         },
         {
           "id": "D",
-          "text": "A collection consisting only of platelets and fibrin"
+          "text": "A group of fibroblasts that always indicates malignancy"
         }
       ],
       "answer": [
@@ -535,11 +535,11 @@
       "options": [
         {
           "id": "A",
-          "text": "A normal result always excludes infection"
+          "text": "It identifies the organism responsible for inflammation"
         },
         {
           "id": "B",
-          "text": "A normal result always excludes infection"
+          "text": "It independently confirms sepsis"
         },
         {
           "id": "C",
@@ -547,7 +547,7 @@
         },
         {
           "id": "D",
-          "text": "A normal result always excludes infection"
+          "text": "It measures tissue oxygenation directly"
         }
       ],
       "answer": [
@@ -582,15 +582,15 @@
       "options": [
         {
           "id": "A",
-          "text": "To produce mature scar tissue"
+          "text": "To initiate epithelialisation without clot formation"
         },
         {
           "id": "B",
-          "text": "To produce mature scar tissue"
+          "text": "To replace all damaged tissue with mature collagen immediately"
         },
         {
           "id": "C",
-          "text": "To produce mature scar tissue"
+          "text": "To recruit only lymphocytes and suppress platelet activity"
         },
         {
           "id": "D",
@@ -633,15 +633,15 @@
         },
         {
           "id": "B",
-          "text": "Inflammation, remodelling, haemostasis, proliferation"
+          "text": "Proliferation, haemostasis, inflammation, remodelling"
         },
         {
           "id": "C",
-          "text": "Inflammation, remodelling, haemostasis, proliferation"
+          "text": "Haemostasis, proliferation, remodelling, inflammation"
         },
         {
           "id": "D",
-          "text": "Inflammation, remodelling, haemostasis, proliferation"
+          "text": "Remodelling, inflammation, haemostasis, proliferation"
         }
       ],
       "answer": [
@@ -676,7 +676,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Neutrophil"
+          "text": "Platelet"
         },
         {
           "id": "B",
@@ -684,11 +684,11 @@
         },
         {
           "id": "C",
-          "text": "Neutrophil"
+          "text": "Keratinocyte"
         },
         {
           "id": "D",
-          "text": "Neutrophil"
+          "text": "Mature erythrocyte"
         }
       ],
       "answer": [
@@ -723,11 +723,11 @@
       "options": [
         {
           "id": "A",
-          "text": "This appearance always proves invasive infection"
+          "text": "This is always slough and should be removed"
         },
         {
           "id": "B",
-          "text": "This appearance always proves invasive infection"
+          "text": "This proves the wound is colonised by resistant bacteria"
         },
         {
           "id": "C",
@@ -735,7 +735,7 @@
         },
         {
           "id": "D",
-          "text": "This appearance always proves invasive infection"
+          "text": "This is a sign of wound dehiscence"
         }
       ],
       "answer": [
@@ -770,15 +770,15 @@
       "options": [
         {
           "id": "A",
-          "text": "The wound immediately regains the exact structure and strength of uninjured skin"
+          "text": "Neutrophils continue to dominate and no matrix changes occur"
         },
         {
           "id": "B",
-          "text": "The wound immediately regains the exact structure and strength of uninjured skin"
+          "text": "The wound becomes identical to uninjured skin"
         },
         {
           "id": "C",
-          "text": "The wound immediately regains the exact structure and strength of uninjured skin"
+          "text": "All collagen is removed and not replaced"
         },
         {
           "id": "D",
@@ -825,11 +825,11 @@
         },
         {
           "id": "C",
-          "text": "Primary intention"
+          "text": "Delayed primary closure"
         },
         {
           "id": "D",
-          "text": "Primary intention"
+          "text": "Regeneration without scar formation in every tissue"
         }
       ],
       "answer": [
@@ -864,7 +864,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Adequate tissue perfusion"
+          "text": "Adequate hydration"
         },
         {
           "id": "B",
@@ -872,11 +872,11 @@
         },
         {
           "id": "C",
-          "text": "Adequate tissue perfusion"
+          "text": "A clean dressing alone"
         },
         {
           "id": "D",
-          "text": "Adequate tissue perfusion"
+          "text": "Normal immune function"
         }
       ],
       "answer": [
@@ -913,11 +913,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Document the findings and wait until the next routine dressing change"
+          "text": "This is an expected finding that requires no reassessment"
         },
         {
           "id": "B",
-          "text": "Document the findings and wait until the next routine dressing change"
+          "text": "Apply a topical antimicrobial and delay review"
         },
         {
           "id": "C",
@@ -925,7 +925,7 @@
         },
         {
           "id": "D",
-          "text": "Document the findings and wait until the next routine dressing change"
+          "text": "Record only the drainage and ignore the pain"
         }
       ],
       "answer": [
@@ -962,15 +962,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Focus first on selecting a different dressing"
+          "text": "Complete routine documentation before responding"
         },
         {
           "id": "B",
-          "text": "Focus first on selecting a different dressing"
+          "text": "Arrange a routine outpatient review"
         },
         {
           "id": "C",
-          "text": "Focus first on selecting a different dressing"
+          "text": "Wait for a fever before escalating"
         },
         {
           "id": "D",

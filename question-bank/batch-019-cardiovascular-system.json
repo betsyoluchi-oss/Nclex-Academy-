@@ -1,0 +1,1023 @@
+{
+  "bank_id": "NCLEXA-AP-019",
+  "title": "Anatomy and Physiology: Cardiovascular System",
+  "version": 1,
+  "created_date": "2026-12-07",
+  "content_scope": "Twenty original foundational questions on heart anatomy, circulation, conduction, ECG basics, cardiac cycle, cardiac output, blood vessels, venous return, blood pressure and capillary exchange.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft only. Source verification and qualified human clinical and independent educational review are pending. These items are not approved for high-stakes use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-19-1",
+      "title": "19.1 Heart Anatomy",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Heart location, chambers, valves, great vessels and blood-flow pathway."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-19-2",
+      "title": "19.2 Cardiac Muscle and Electrical Activity",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Cardiac muscle, conduction system and ECG foundations."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-19-3",
+      "title": "19.3 Cardiac Cycle",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Systole, diastole, valve movements, heart sounds and ECG relationships."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-19-4",
+      "title": "19.4 Cardiac Physiology",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Cardiac output, stroke volume and factors influencing cardiac function."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-20-1",
+      "title": "20.1 Structure and Function of Blood Vessels",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Arteries, arterioles, capillaries, venules, veins and vessel wall structure."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-20-2",
+      "title": "20.2 Blood Flow, Blood Pressure, and Resistance",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Pressure gradients, resistance, flow and blood-pressure concepts."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-20-3",
+      "title": "20.3 Venous Return and Regulation of Blood Flow",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-3-venous-return-and-regulation-of-blood-flow",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Venous return and mechanisms regulating regional blood flow."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-20-4",
+      "title": "20.4 Capillary Exchange",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-4-capillary-exchange",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Capillary exchange and movement between blood and interstitial fluid."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-19-REVIEW",
+      "title": "Chapter 19 Chapter Review",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-chapter-review",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Review of heart anatomy and physiology."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-20-REVIEW",
+      "title": "Chapter 20 Chapter Review",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-chapter-review",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Review of blood vessel anatomy, flow and pressure."
+    }
+  ],
+  "items": [
+    {
+      "id": "CV019-001",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "Blood-flow pathway",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which sequence correctly traces blood leaving the right ventricle and returning to the left atrium?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Right ventricle → aorta → systemic capillaries → vena cava → left atrium"
+        },
+        {
+          "id": "B",
+          "text": "Right ventricle → pulmonary trunk → pulmonary arteries → lung capillaries → pulmonary veins → left atrium"
+        },
+        {
+          "id": "C",
+          "text": "Right ventricle → pulmonary veins → lung capillaries → pulmonary trunk → left atrium"
+        },
+        {
+          "id": "D",
+          "text": "Right ventricle → vena cava → systemic arteries → pulmonary veins → left atrium"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The right ventricle ejects blood into the pulmonary trunk and pulmonary arteries. Gas exchange occurs in pulmonary capillaries, and pulmonary veins return oxygenated blood to the left atrium.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-19-1"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-002",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "Heart chambers",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which chamber normally generates the pressure required to propel blood through the systemic circulation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Right atrium"
+        },
+        {
+          "id": "B",
+          "text": "Right ventricle"
+        },
+        {
+          "id": "C",
+          "text": "Left atrium"
+        },
+        {
+          "id": "D",
+          "text": "Left ventricle"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "rationale": "The left ventricle pumps blood into the aorta and systemic circulation. Its myocardium is thicker than the right ventricular wall because systemic vascular resistance is greater than pulmonary resistance.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-19-1"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-003",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "Heart valves",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which valve lies between the left atrium and left ventricle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tricuspid valve"
+        },
+        {
+          "id": "B",
+          "text": "Pulmonary valve"
+        },
+        {
+          "id": "C",
+          "text": "Mitral (bicuspid) valve"
+        },
+        {
+          "id": "D",
+          "text": "Aortic valve"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The mitral or bicuspid valve is the left atrioventricular valve. The tricuspid valve is on the right side; the aortic and pulmonary valves are semilunar valves.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-19-1"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-004",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "Coronary circulation",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "What is the primary function of the coronary arteries?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supply oxygenated blood to the myocardium"
+        },
+        {
+          "id": "B",
+          "text": "Return deoxygenated blood from the body to the right atrium"
+        },
+        {
+          "id": "C",
+          "text": "Carry blood from the right ventricle to the lungs"
+        },
+        {
+          "id": "D",
+          "text": "Drain lymph from the pericardium"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Coronary arteries branch from the aorta and supply the myocardium with oxygenated blood and nutrients needed for continuous cardiac work.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-19-1"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-005",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "Cardiac wall",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which heart-wall layer contains the cardiac muscle responsible for contraction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Endocardium"
+        },
+        {
+          "id": "B",
+          "text": "Myocardium"
+        },
+        {
+          "id": "C",
+          "text": "Epicardial cavity"
+        },
+        {
+          "id": "D",
+          "text": "Fibrous pericardium"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The myocardium is the muscular middle layer of the heart wall. It generates the force for pumping.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-19-1"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-006",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "Conduction system",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which structure normally initiates the electrical impulse that sets the heart's rhythm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Atrioventricular node"
+        },
+        {
+          "id": "B",
+          "text": "Sinoatrial node"
+        },
+        {
+          "id": "C",
+          "text": "Bundle branches"
+        },
+        {
+          "id": "D",
+          "text": "Purkinje fibres"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The sinoatrial (SA) node is the normal pacemaker. Its spontaneous depolarisation initiates each normal cardiac cycle.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-19-2"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-007",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "AV node delay",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "What is the main functional importance of the delay at the atrioventricular node?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It prevents atrial depolarisation"
+        },
+        {
+          "id": "B",
+          "text": "It allows time for ventricular filling after atrial contraction"
+        },
+        {
+          "id": "C",
+          "text": "It closes the semilunar valves permanently"
+        },
+        {
+          "id": "D",
+          "text": "It initiates coronary artery flow"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The AV nodal delay allows atrial contraction to contribute to ventricular filling before the impulse travels through the AV bundle and ventricular conduction network.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-19-2"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-008",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "ECG P wave",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "What electrical event is represented by the P wave on a normal ECG?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ventricular depolarisation"
+        },
+        {
+          "id": "B",
+          "text": "Atrial depolarisation"
+        },
+        {
+          "id": "C",
+          "text": "Ventricular repolarisation"
+        },
+        {
+          "id": "D",
+          "text": "Atrial repolarisation only"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The P wave represents atrial depolarisation. Atrial contraction follows this electrical event.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-19-2"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-009",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "ECG QRS",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "What does the QRS complex primarily represent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Atrial depolarisation"
+        },
+        {
+          "id": "B",
+          "text": "Ventricular depolarisation"
+        },
+        {
+          "id": "C",
+          "text": "Ventricular repolarisation"
+        },
+        {
+          "id": "D",
+          "text": "Closure of the AV valves"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The QRS complex represents ventricular depolarisation. Atrial repolarisation occurs around this time but is obscured by the larger ventricular signal.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-19-2"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-010",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "Heart sounds",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "The first heart sound (S1) is primarily associated with closure of which valves?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aortic and pulmonary valves"
+        },
+        {
+          "id": "B",
+          "text": "Mitral and tricuspid valves"
+        },
+        {
+          "id": "C",
+          "text": "Coronary ostia"
+        },
+        {
+          "id": "D",
+          "text": "Vena caval openings"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "S1 ('lub') is associated with closure of the atrioventricular valves at the beginning of ventricular systole. S2 is associated with closure of the semilunar valves.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-19-3"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-011",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "Cardiac cycle",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "During ventricular systole, which valve state is expected during the ejection phase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "AV valves open and semilunar valves closed"
+        },
+        {
+          "id": "B",
+          "text": "AV valves closed and semilunar valves open"
+        },
+        {
+          "id": "C",
+          "text": "All four valves open"
+        },
+        {
+          "id": "D",
+          "text": "All four valves closed throughout ejection"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "As ventricular pressure exceeds pressure in the aorta and pulmonary trunk, the semilunar valves open. AV valves remain closed to prevent backflow into the atria.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-19-3"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-012",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "Cardiac output",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A heart rate is 70 beats/min and stroke volume is 70 mL/beat. What is the cardiac output?",
+      "options": [
+        {
+          "id": "A",
+          "text": "490 mL/min"
+        },
+        {
+          "id": "B",
+          "text": "1,000 mL/min"
+        },
+        {
+          "id": "C",
+          "text": "4,900 mL/min (4.9 L/min)"
+        },
+        {
+          "id": "D",
+          "text": "9,800 mL/min"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Cardiac output = heart rate × stroke volume = 70 beats/min × 70 mL/beat = 4,900 mL/min, or 4.9 L/min.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-19-4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-013",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "Stroke volume",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which change would generally increase stroke volume, all else being equal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reduced ventricular filling"
+        },
+        {
+          "id": "B",
+          "text": "Increased venous return and preload within physiological limits"
+        },
+        {
+          "id": "C",
+          "text": "Markedly increased afterload"
+        },
+        {
+          "id": "D",
+          "text": "Loss of myocardial contractility"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Within physiological limits, greater ventricular filling increases end-diastolic volume and myocardial stretch, which can increase force of contraction and stroke volume through the Frank–Starling mechanism.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-19-4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-014",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "Artery definition",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement correctly defines an artery?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A vessel that always carries oxygenated blood"
+        },
+        {
+          "id": "B",
+          "text": "A vessel that carries blood away from the heart"
+        },
+        {
+          "id": "C",
+          "text": "A vessel that carries blood towards the heart"
+        },
+        {
+          "id": "D",
+          "text": "A vessel where all gas exchange occurs"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Arteries are defined by direction: they carry blood away from the heart. Pulmonary arteries carry relatively deoxygenated blood; systemic arteries usually carry oxygenated blood.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-20-1"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-015",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "Capillaries",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which feature makes capillaries well suited to exchange substances with tissues?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thick multilayered smooth-muscle walls"
+        },
+        {
+          "id": "B",
+          "text": "A very thin wall, generally one endothelial cell layer"
+        },
+        {
+          "id": "C",
+          "text": "High-pressure elastic walls"
+        },
+        {
+          "id": "D",
+          "text": "Numerous valves along their length"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Capillary walls are very thin, consisting primarily of endothelium and a basement membrane, allowing exchange of gases, nutrients and wastes.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-20-1"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-016",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "Venous return",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which mechanism helps return venous blood from the lower limbs towards the heart?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Skeletal-muscle pump and one-way venous valves"
+        },
+        {
+          "id": "B",
+          "text": "Arterial recoil alone"
+        },
+        {
+          "id": "C",
+          "text": "Pulmonary surfactant"
+        },
+        {
+          "id": "D",
+          "text": "Contraction of the atrial septum"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Skeletal-muscle contractions compress veins and, with one-way valves, help move blood centrally. Respiratory pressure changes also support venous return.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-20-3"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-017",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "Vascular resistance",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which change generally increases resistance to blood flow in a vessel, all else being equal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increased vessel radius"
+        },
+        {
+          "id": "B",
+          "text": "Decreased blood viscosity"
+        },
+        {
+          "id": "C",
+          "text": "Decreased vessel radius"
+        },
+        {
+          "id": "D",
+          "text": "Shorter vessel length"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "A reduction in vessel radius substantially increases resistance. Arteriolar smooth-muscle tone is an important regulator of systemic vascular resistance.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-20-2"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-018",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "Blood pressure",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which statement best describes systolic blood pressure?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The lowest arterial pressure during ventricular relaxation"
+        },
+        {
+          "id": "B",
+          "text": "The peak arterial pressure during ventricular contraction"
+        },
+        {
+          "id": "C",
+          "text": "The pressure in the right atrium only"
+        },
+        {
+          "id": "D",
+          "text": "The pressure measured only in capillaries"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Systolic pressure is the peak arterial pressure associated with ventricular ejection. Diastolic pressure is the lower arterial pressure during ventricular relaxation.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-20-2"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-019",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "Capillary exchange",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which statement best describes the main direction of net fluid movement at the arterial end of many systemic capillaries in the classic model?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Net filtration of fluid out of capillaries"
+        },
+        {
+          "id": "B",
+          "text": "Net absorption of all tissue fluid into capillaries"
+        },
+        {
+          "id": "C",
+          "text": "No movement of fluid or solutes"
+        },
+        {
+          "id": "D",
+          "text": "Movement of red blood cells into the interstitial space"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "In the classic Starling model, capillary hydrostatic pressure favours filtration near the arterial end. Actual exchange depends on hydrostatic and oncotic pressures, permeability and the revised glycocalyx model; lymphatics return excess interstitial fluid.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-20-4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CV019-020",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Cardiovascular System",
+      "topic": "Baroreceptors",
+      "objective": "Explain cardiovascular anatomy, circulation, cardiac electrical activity, cardiac output, vessel function and blood-pressure regulation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Where are the major arterial baroreceptors that detect stretch related to blood pressure located?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Carotid sinus and aortic arch"
+        },
+        {
+          "id": "B",
+          "text": "Pulmonary alveoli and pleura"
+        },
+        {
+          "id": "C",
+          "text": "Renal pelvis and ureters"
+        },
+        {
+          "id": "D",
+          "text": "Coronary sinus and vena cava"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Stretch-sensitive baroreceptors in the carotid sinus and aortic arch send signals to brainstem cardiovascular centres, contributing to short-term blood-pressure regulation.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-20-2"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

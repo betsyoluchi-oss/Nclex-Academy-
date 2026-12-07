@@ -65,6 +65,7 @@ input,select{font:inherit;padding:10px;border:1px solid #cbd6ce;border-radius:10
   <nav class="tabs" aria-label="Main navigation">
     <button class="active" data-tab="home">Overview</button>
     <button data-tab="lesson">Day 1 lesson</button>
+    <button data-tab="lesson-day2">Day 2 lesson</button>
     <button data-tab="quiz">Knowledge check</button>
     <button data-tab="bank">Question bank</button>
     <button data-tab="plan">Study plan</button>
@@ -143,6 +144,16 @@ input,select{font:inherit;padding:10px;border:1px solid #cbd6ce;border-radius:10
         <p>Example: a patient reports new shortness of breath. Do not jump straight to a diagnosis. Assess the patient promptly, including work of breathing, oxygen saturation, respiratory rate, vital signs and relevant history; escalate according to the patient’s condition and local policy.</p>
       </div>
       <div class="actions"><button class="primary" data-go="quiz">Take Day 1 knowledge check</button></div>
+    </div>
+  </section>
+
+  <section id="lesson-day2" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 1 · Day 2 · 2 hours</span>
+      <h2>Cells and membrane transport</h2>
+      <p class="muted">A full foundational lesson covering cell structure, organelles, the plasma membrane, passive and active transport, osmosis, tonicity and clinical connections.</p>
+      <div id="day2LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Learning note: this lesson teaches foundational physiology. Clinical examples are for examination preparation and do not replace current protocols or supervised practice.</p>
     </div>
   </section>
 
@@ -265,12 +276,26 @@ async function loadCourseCatalogue(){
   target.innerHTML=data.months.map(month=>`<div class="course-month"><h3>Month ${month.month} — ${month.title}</h3>${month.courses.map(course=>{
    const active=course.status==="active-sample";
    const label=active?"Sample lesson available":"Planned";
-   return `<details class="course-item"><summary>${course.title}<span class="status-pill ${active?"active":""}">${label}</span></summary><ul>${course.topics.map(topic=>`<li>${topic}</li>`).join("")}</ul>${active?'<p><button class="secondary" data-go="lesson">Open Day 1 sample lesson</button></p>':""}</details>`;
+   const lessonTarget=course.id==="anatomy-physiology"?"lesson-day2":"lesson";
+   const lessonLabel=course.id==="anatomy-physiology"?"Open Day 2 lesson":"Open Day 1 sample lesson";
+   return `<details class="course-item"><summary>${course.title}<span class="status-pill ${active?"active":""}">${label}</span></summary><ul>${course.topics.map(topic=>`<li>${topic}</li>`).join("")}</ul>${active?`<p><button class="secondary" data-go="${lessonTarget}">${lessonLabel}</button></p>`:""}</details>`;
   }).join("")}</div>`).join("");
   target.addEventListener("click",event=>{const button=event.target.closest("[data-go]");if(button)showTab(button.dataset.go)});
  }catch(error){target.innerHTML='<p class="muted">The course catalogue could not be loaded. Please refresh when you are online.</p>'}
 }
 loadCourseCatalogue();
+async function loadDay2Lesson(){
+ const target=document.getElementById("day2LessonContent");
+ try{
+  const response=await fetch("./lessons/day-02-cells-membrane-transport.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.innerHTML='<p class="muted">The Day 2 lesson could not be loaded. Please refresh when online.</p>';
+ }
+}
+loadDay2Lesson();
+
 function updateProgress(){const done=localStorage.getItem("nclexDay1Complete")==="yes";document.getElementById("progressBar").style.width=done?"16.66%":"0%";document.getElementById("progressText").textContent=done?"Day 1 knowledge check completed":"Day 1 not yet completed"}
 function showTab(id){document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("hidden",p.id!==id));document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));window.scrollTo(0,0)}
 document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));

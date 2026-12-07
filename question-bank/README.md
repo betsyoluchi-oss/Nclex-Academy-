@@ -205,3 +205,9 @@ Batch 024 uses the NCBI Bookshelf StatPearls chapter on homeostasis for control-
 
 ### Cellular adaptation and injury batch source note
 Batch 025 uses NCBI Bookshelf StatPearls chapters on cell histology and cell death for cellular adaptations, mechanisms of injury, necrosis and apoptosis, with the NCSBN 2026 RN Test Plan for exam-framework alignment. References are not independent approval; all 20 items remain pending qualified human clinical and educational review.
+
+
+| NCLEXA-PH-026 | Introductory pathophysiology: inflammation and healing | 20 | Draft; source verification and qualified clinical/educational review pending |
+
+### Inflammation and healing batch source note
+Batch 026 uses NCBI Bookshelf material on acute inflammation and wound healing for inflammatory mechanisms, cellular recruitment, resolution, repair phases and healing factors, with the NCSBN 2026 RN Test Plan for exam-framework alignment. References do not constitute independent approval; all 20 items remain pending qualified human clinical and educational review.

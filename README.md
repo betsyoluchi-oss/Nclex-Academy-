@@ -11,6 +11,20 @@ Independent six-month NCLEX-RN study aid. Open `index.html` through GitHub Pages
 
 This is an independent study resource, not an official NCSBN product. Check the current NCSBN NCLEX-RN Test Plan when planning final exam preparation.
 
+## Beta testing
+
+The development build is intended for controlled beta testing, not as a clinically approved NCLEX preparation product.
+
+- The question bank currently contains 218 original draft questions; **0 are clinically approved**.
+- Qualified US RN clinical review and independent nurse-educator/NCLEX-educator review are still required before questions can be labelled approved.
+- Course catalogue entries marked planned are outlines, not completed lessons.
+- This is not an official NCSBN product, a validated NCLEX pass predictor, or a tool for clinical decision-making.
+- Testers can report bugs, unclear wording and content concerns through [GitHub beta feedback](https://github.com/betsyoluchi-oss/Nclex-Academy-/issues/new).
+- Never include patient-identifiable information, confidential workplace information, passwords or personal data in feedback.
+- Progress and study history are stored locally in the browser/device; there are no student accounts or cloud sync.
+
+Suggested feedback: device/browser, app section, steps to reproduce, expected result, actual result, and (for content concerns) the question ID plus a source or explanation. Do not post personal or patient information.
+
 ## Development branch
 
 The current development work is on `academy-expansion`. The default `main` branch is kept separate until the changes are reviewed and approved.

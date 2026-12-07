@@ -1,7 +1,7 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 22,
-  "last_updated": "2026-12-06",
+  "version": 23,
+  "last_updated": "2026-12-07",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
     {
@@ -80,9 +80,16 @@
       "title": "Clinical Judgment: Three Six-Item Unfolding Case Studies",
       "item_count": 18,
       "review_status": "Draft; source checking and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-RN-012",
+      "path": "./question-bank/batch-012-renal-urinary-nursing.json",
+      "title": "Renal and Urinary Nursing: Kidney Function, Dialysis and Urinary Care",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
     }
   ],
-  "actual_item_count": 218,
+  "actual_item_count": 238,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

@@ -17,9 +17,9 @@
 | NCLEXA-CASE-011 | Three six-item clinical-judgment unfolding cases: fluid/perfusion, infection prevention and mealtime insulin safety | 18 | Draft; human clinical and educational review pending |
 | NCLEXA-RN-012 | Renal and urinary nursing: CKD, AKI risk, dialysis access, PD and urinary care | 20 | Draft; source verification and human review pending |
 | NCLEXA-MS-013 | Medication mathematics: conversions, dose calculations and safe notation | 20 | Draft; source verification and human review pending |
-| **Total authored** | | **278** | **0 clinically approved** |
+| **Total authored** | | **298** | **0 clinically approved** |
 
-The 278-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
+The 298-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
 
 ## Content safeguards
 
@@ -153,3 +153,6 @@ The dashboard is a read-only summary. It does not authenticate reviewers, save a
 
 
 - **Batch 014 tissue foundations — 7 December 2026:** Added 20 original draft questions on the four primary tissue types, epithelial classification, connective tissue, muscle, nervous tissue, tissue membranes and tissue repair. OpenStax *Anatomy and Physiology 2e*, Chapter 4, is mapped as the source. All 20 items remain `not_approved`; source verification and qualified human clinical/educational review are pending. Static structural checks only; no browser or assistive-technology test has been performed.
+
+
+- **Batch 015 integumentary system — 7 December 2026:** Added 20 original draft questions on skin layers, epidermal cells, dermis, hypodermis, accessory structures, thermoregulation, vitamin D synthesis and ageing. OpenStax *Anatomy and Physiology 2e*, Chapter 5, is mapped as the source. All 20 items remain `not_approved`; source verification and qualified human clinical/educational review are pending. Static structural checks only; no browser or assistive-technology test has been performed.

@@ -1,0 +1,994 @@
+{
+  "bank_id": "NCLEXA-AP-021",
+  "title": "Anatomy and Physiology: Digestive System",
+  "version": 1,
+  "created_date": "2026-12-07",
+  "content_scope": "Twenty original foundational questions on alimentary canal anatomy, gut-wall layers, enteric nervous system, swallowing, motility, gastric secretions, intestinal absorption, portal circulation, bile, pancreatic secretions, lipid transport and defecation.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft only. Source verification and qualified human clinical and independent educational review are pending. These items are not approved for high-stakes use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-23-1",
+      "title": "23.1 Overview of the Digestive System",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Alimentary canal, accessory organs, gut-wall layers, enteric nervous system and portal circulation."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-23-2",
+      "title": "23.2 Digestive System Processes and Regulation",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Digestive processes, motility and neural/hormonal regulation."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-23-3",
+      "title": "23.3 The Mouth, Pharynx, and Esophagus",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Oral digestion, swallowing and oesophageal propulsion."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-23-4",
+      "title": "23.4 The Stomach",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Gastric anatomy, secretory cells, acid, intrinsic factor and protein digestion."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-23-5",
+      "title": "23.5 The Small and Large Intestines",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Intestinal regions, surface area, motility, absorption and faeces formation."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-23-6",
+      "title": "23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Bile, pancreatic secretions, bicarbonate and accessory organ roles."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-23-7",
+      "title": "23.7 Chemical Digestion and Absorption: A Closer Look",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Macronutrient digestion, micelles, chylomicrons, portal and lymphatic transport."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-23-REVIEW",
+      "title": "Chapter 23 Review",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-chapter-review",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Integrated digestive-system review."
+    },
+    {
+      "source_id": "SRC-NCSBN-2026-RN",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/public-files/2026_rn_test-plan.pdf",
+      "publisher": "National Council of State Boards of Nursing",
+      "published": "2026",
+      "accessed": "2026-12-07",
+      "use": "Exam framework and clinical judgement context only; not a digestive physiology source."
+    }
+  ],
+  "items": [
+    {
+      "id": "DS021-001",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Alimentary canal sequence",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "format": "single_best_answer",
+      "stem": "Which sequence correctly traces the alimentary canal from entry to exit?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mouth → pharynx → oesophagus → stomach → small intestine → large intestine → rectum/anal canal → anus"
+        },
+        {
+          "id": "B",
+          "text": "Mouth → trachea → stomach → colon → liver → anus"
+        },
+        {
+          "id": "C",
+          "text": "Mouth → oesophagus → larynx → stomach → pancreas → anus"
+        },
+        {
+          "id": "D",
+          "text": "Pharynx → mouth → stomach → small intestine → gallbladder → anus"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The alimentary canal is a continuous tube from mouth to anus. The liver, pancreas and gallbladder are accessory organs; food does not pass through them.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-1"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-002",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Accessory organs",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "format": "single_best_answer",
+      "stem": "Which statement correctly describes the accessory digestive organs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Food passes through the liver before entering the stomach."
+        },
+        {
+          "id": "B",
+          "text": "The pancreas stores bile until a meal is eaten."
+        },
+        {
+          "id": "C",
+          "text": "The liver produces bile, while the gallbladder stores and concentrates it."
+        },
+        {
+          "id": "D",
+          "text": "The gallbladder secretes pancreatic amylase into the stomach."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The liver produces bile. The gallbladder stores and concentrates bile and releases it into the small intestine. The pancreas produces digestive enzymes and bicarbonate.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-6"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-003",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Gut wall layers",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "format": "single_best_answer",
+      "stem": "Which sequence lists the general layers of the alimentary canal from the lumen outward?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Serosa, muscularis, submucosa, mucosa"
+        },
+        {
+          "id": "B",
+          "text": "Mucosa, submucosa, muscularis externa, serosa/adventitia"
+        },
+        {
+          "id": "C",
+          "text": "Mucosa, muscularis mucosae, serosa, submucosa"
+        },
+        {
+          "id": "D",
+          "text": "Epithelium, cartilage, skeletal muscle, pleura"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The general order from the lumen outward is mucosa, submucosa, muscularis externa and serosa or adventitia, depending on region.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-1"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-004",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Enteric nervous system",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "format": "single_best_answer",
+      "stem": "Which enteric plexus is most closely associated with gastrointestinal motility?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Submucosal (Meissner) plexus"
+        },
+        {
+          "id": "B",
+          "text": "Celiac plexus only"
+        },
+        {
+          "id": "C",
+          "text": "Myenteric (Auerbach) plexus"
+        },
+        {
+          "id": "D",
+          "text": "Cardiac plexus"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The myenteric plexus lies between the muscle layers of the muscularis externa and is strongly associated with motility. The submucosal plexus is more closely involved in secretion and local mucosal regulation.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-1"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-005",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Digestive processes",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "format": "single_best_answer",
+      "stem": "Which process is the physical breakdown of food without changing its chemical composition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Absorption"
+        },
+        {
+          "id": "B",
+          "text": "Mechanical digestion"
+        },
+        {
+          "id": "C",
+          "text": "Chemical digestion"
+        },
+        {
+          "id": "D",
+          "text": "Defecation"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Mechanical digestion physically reduces and mixes food, increasing surface area. Chemical digestion uses enzymes and other substances to break chemical bonds.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-2"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-006",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Salivary digestion",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "format": "single_best_answer",
+      "stem": "Which enzyme in saliva begins the chemical digestion of starch?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pepsin"
+        },
+        {
+          "id": "B",
+          "text": "Trypsin"
+        },
+        {
+          "id": "C",
+          "text": "Salivary amylase"
+        },
+        {
+          "id": "D",
+          "text": "Pancreatic lipase"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Salivary amylase begins starch digestion in the mouth. Pepsin is a gastric protease; trypsin and pancreatic lipase act in the small intestine.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-3"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-007",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Swallowing",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "format": "single_best_answer",
+      "stem": "During swallowing, which structure elevates to help close the nasopharynx?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Soft palate"
+        },
+        {
+          "id": "B",
+          "text": "Pyloric sphincter"
+        },
+        {
+          "id": "C",
+          "text": "Ileocecal valve"
+        },
+        {
+          "id": "D",
+          "text": "Lower oesophageal sphincter"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The soft palate rises during the pharyngeal phase to help prevent food or liquid from entering the nasopharynx. Other airway-protection mechanisms also coordinate during swallowing.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-3"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-008",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Peristalsis",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "format": "single_best_answer",
+      "stem": "A bolus is moved from the oesophagus towards the stomach by coordinated waves of contraction and relaxation. What is this movement called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Segmentation"
+        },
+        {
+          "id": "B",
+          "text": "Haustral churning"
+        },
+        {
+          "id": "C",
+          "text": "Peristalsis"
+        },
+        {
+          "id": "D",
+          "text": "Emulsification"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Peristalsis is a propulsive wave of coordinated smooth-muscle activity that moves contents along the alimentary canal. Segmentation primarily mixes small-intestinal contents.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-2"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-009",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Parietal cells",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "format": "single_best_answer",
+      "stem": "Which gastric secretion is produced by parietal cells and is essential for vitamin B12 absorption later in the digestive tract?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pepsinogen"
+        },
+        {
+          "id": "B",
+          "text": "Intrinsic factor"
+        },
+        {
+          "id": "C",
+          "text": "Gastrin"
+        },
+        {
+          "id": "D",
+          "text": "Bile salts"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Parietal cells secrete intrinsic factor and hydrochloric acid. Intrinsic factor binds vitamin B12 and enables its absorption in the terminal ileum.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-010",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Chief cells",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "format": "single_best_answer",
+      "stem": "Which statement best describes the role of chief cells in the stomach?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They secrete pepsinogen, which can be activated to pepsin in an acidic environment."
+        },
+        {
+          "id": "B",
+          "text": "They secrete bile into the duodenum."
+        },
+        {
+          "id": "C",
+          "text": "They absorb vitamin B12 in the terminal ileum."
+        },
+        {
+          "id": "D",
+          "text": "They secrete bicarbonate-rich pancreatic juice."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Chief cells release pepsinogen, an inactive precursor. Gastric acid supports its conversion to pepsin, which begins protein digestion.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-011",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Stomach and chyme",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "format": "single_best_answer",
+      "stem": "What is chyme?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A bolus of chewed food before swallowing"
+        },
+        {
+          "id": "B",
+          "text": "A mixture of gastric contents and partially digested food formed in the stomach"
+        },
+        {
+          "id": "C",
+          "text": "Bile stored in the gallbladder"
+        },
+        {
+          "id": "D",
+          "text": "Faeces stored in the rectum"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The stomach mixes food with gastric secretions to produce chyme, which is released gradually through the pyloric sphincter into the duodenum.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-012",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Small intestine regions",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "format": "single_best_answer",
+      "stem": "Which sequence correctly lists the regions of the small intestine from proximal to distal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ileum → jejunum → duodenum"
+        },
+        {
+          "id": "B",
+          "text": "Duodenum → jejunum → ileum"
+        },
+        {
+          "id": "C",
+          "text": "Caecum → colon → rectum"
+        },
+        {
+          "id": "D",
+          "text": "Fundus → body → pylorus"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The small intestine begins with the duodenum, continues through the jejunum and ends at the ileum before the large intestine.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-013",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Vitamin B12 absorption",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "format": "single_best_answer",
+      "stem": "Where is the vitamin B12–intrinsic factor complex absorbed?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stomach"
+        },
+        {
+          "id": "B",
+          "text": "Duodenum"
+        },
+        {
+          "id": "C",
+          "text": "Terminal ileum"
+        },
+        {
+          "id": "D",
+          "text": "Ascending colon"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The intrinsic factor–B12 complex is absorbed in the terminal ileum. Parietal cells in the stomach produce intrinsic factor, but the stomach is not the principal site of B12 absorption.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-014",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Segmentation",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "format": "single_best_answer",
+      "stem": "What is the principal function of segmentation in the small intestine?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To propel faeces through the anal canal"
+        },
+        {
+          "id": "B",
+          "text": "To mix chyme and increase contact with the intestinal mucosa"
+        },
+        {
+          "id": "C",
+          "text": "To prevent bile from entering the duodenum"
+        },
+        {
+          "id": "D",
+          "text": "To initiate swallowing"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Segmentation consists of localised contractions that mix chyme and expose it to digestive secretions and the absorptive surface. Peristalsis is more directly propulsive.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-015",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Portal circulation",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "format": "single_best_answer",
+      "stem": "Most absorbed monosaccharides and amino acids enter which route immediately after passing through intestinal villus capillaries?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hepatic portal vein to the liver"
+        },
+        {
+          "id": "B",
+          "text": "Thoracic duct directly to the right atrium"
+        },
+        {
+          "id": "C",
+          "text": "Pulmonary artery to the lungs"
+        },
+        {
+          "id": "D",
+          "text": "Inferior vena cava without passing the liver"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Water-soluble nutrient products are carried from intestinal capillaries through the hepatic portal vein to the liver for processing before entering systemic circulation.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-1"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-016",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Bile function",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "format": "single_best_answer",
+      "stem": "Which statement about bile is physiologically accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bile is a protease that hydrolyses proteins."
+        },
+        {
+          "id": "B",
+          "text": "Bile is produced by the pancreas and stored in the stomach."
+        },
+        {
+          "id": "C",
+          "text": "Bile salts help emulsify fats and support micelle formation; bile is not a digestive enzyme."
+        },
+        {
+          "id": "D",
+          "text": "Bile converts glucose into glycogen inside the intestinal lumen."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Bile salts emulsify lipid droplets and help form micelles that deliver lipid digestion products to enterocytes. Pancreatic lipase performs chemical hydrolysis of triglycerides.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-6"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-017",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Pancreatic bicarbonate",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "format": "single_best_answer",
+      "stem": "Acidic chyme enters the duodenum from the stomach. What is the principal digestive role of bicarbonate in pancreatic juice?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To activate salivary amylase in the mouth"
+        },
+        {
+          "id": "B",
+          "text": "To neutralise acid and provide a more suitable pH for intestinal enzymes"
+        },
+        {
+          "id": "C",
+          "text": "To emulsify fats into micelles"
+        },
+        {
+          "id": "D",
+          "text": "To bind vitamin B12 for ileal absorption"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Pancreatic bicarbonate helps neutralise acidic gastric contents in the duodenum. Bile salts emulsify fats, and intrinsic factor binds vitamin B12.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-6"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-018",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Lipid transport",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "format": "single_best_answer",
+      "stem": "After long-chain dietary lipids are absorbed into enterocytes and packaged as chylomicrons, where do they initially enter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Villus blood capillaries"
+        },
+        {
+          "id": "B",
+          "text": "Hepatic portal vein directly"
+        },
+        {
+          "id": "C",
+          "text": "Lacteals in the intestinal villi"
+        },
+        {
+          "id": "D",
+          "text": "Gastric venules"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Chylomicrons enter intestinal lacteals and travel through lymph before reaching the bloodstream. Most monosaccharides and amino acids enter blood capillaries and portal circulation.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-7"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-019",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Large intestine",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "format": "single_best_answer",
+      "stem": "Which is a major function of the large intestine?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Completing most enzymatic digestion of proteins"
+        },
+        {
+          "id": "B",
+          "text": "Absorbing residual water and electrolytes and forming faeces"
+        },
+        {
+          "id": "C",
+          "text": "Producing intrinsic factor"
+        },
+        {
+          "id": "D",
+          "text": "Making all bile salts from dietary fat"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The large intestine reabsorbs residual water and electrolytes, supports bacterial fermentation of some residues and forms/stores faeces. Most nutrient digestion and absorption occur in the small intestine.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "DS021-020",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Digestive System",
+      "topic": "Digestive hormones",
+      "objective": "Explain digestive anatomy, motility, secretion, chemical digestion, absorption and elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "format": "single_best_answer",
+      "stem": "Acidic chyme enters the duodenum. Which hormone is released in response and promotes pancreatic bicarbonate secretion?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gastrin"
+        },
+        {
+          "id": "B",
+          "text": "Secretin"
+        },
+        {
+          "id": "C",
+          "text": "Erythropoietin"
+        },
+        {
+          "id": "D",
+          "text": "Aldosterone"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Secretin is released by duodenal S cells in response to acidic chyme and stimulates bicarbonate-rich pancreatic secretion. CCK responds particularly to fats and amino acids and promotes pancreatic enzyme secretion and gallbladder contraction.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-23-2"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

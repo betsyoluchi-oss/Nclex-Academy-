@@ -25,9 +25,9 @@
 | NCLEXA-AP-019 | Cardiovascular system | 20 | Draft; source verification and human review pending |
 | NCLEXA-AP-020 | Respiratory system | 20 | Draft; source verification and human review pending |
 | NCLEXA-AP-021 | Digestive system | 20 | Draft; source verification and human review pending |
-| **Total authored** | | **418** | **0 clinically approved** |
+| NCLEXA-AP-022 | Renal and urinary system | 20 | Draft; source verification and human review pending |\n| **Total authored** | | **438** | **0 clinically approved** |
 
-The 418-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
+The 438-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
 
 ## Content safeguards
 
@@ -70,7 +70,7 @@ The question bank is available in the app's **Question bank** tab. Learners can 
 - `batch-018-endocrine-system.json` — 20 original endocrine system draft questions.
 - `batch-019-cardiovascular-system.json` — 20 original cardiovascular system draft questions.
 - `batch-020-respiratory-system.json` — 20 original respiratory system draft questions.
-- `batch-021-digestive-system.json` — 20 original digestive system draft questions.
+- `batch-021-digestive-system.json` — 20 original digestive system draft questions.\n- `batch-022-renal-urinary-system.json` — 20 original renal and urinary system draft questions.
 - `../question-bank.js` — app-side rendering and scoring engine.
 
 ## Development target and next steps
@@ -182,3 +182,4 @@ The dashboard is a read-only summary. It does not authenticate reviewers, save a
 - **Batch 019 cardiovascular system — 7 December 2026:** Added 20 original draft items on heart anatomy and blood flow, coronary circulation, cardiac conduction and ECG basics, cardiac cycle, cardiac output, vessel structure, vascular resistance, blood pressure, venous return and capillary exchange. OpenStax *Anatomy and Physiology 2e*, Chapters 19 and 20, are mapped in the batch source registry. All 20 items remain `not_approved`; qualified human clinical and independent educational review are pending. Static structure and answer-key checks only; no browser or assistive-technology test has been performed.
 
 - **Batch 020 respiratory system — 7 December 2026:** Added 20 original draft items covering airway anatomy, alveolar cells and surfactant, ventilation mechanics, minute and alveolar ventilation, gas exchange, ventilation-perfusion matching, haemoglobin, carbon-dioxide transport, chemoreceptors, hyperventilation and altitude acclimatisation. OpenStax *Anatomy and Physiology 2e*, Chapter 22, is mapped in the batch source registry. All 20 items remain `not_approved`; qualified human clinical and independent educational review are pending. Static structure and answer-key checks only; no browser or assistive-technology test has been performed.
+\n\n### Renal and urinary batch source note\nBatch 022 uses NCBI Bookshelf StatPearls renal physiology and GFR chapters, NIDDK kidney education material, and the NCSBN 2026 RN Test Plan for exam-framework alignment. These sources are reference material, not independent approval of the authored items.\n

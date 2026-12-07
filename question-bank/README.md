@@ -15,7 +15,7 @@
 | NCLEXA-PA-009 | Paediatric acute illness, hydration, respiratory care and development | 20 | Source checked; clinical review pending |
 | NCLEXA-PE-010 | Paediatric time-critical emergencies: sepsis, anaphylaxis, seizures and acute asthma | 20 | Source checked; clinical review pending |
 | NCLEXA-CASE-011 | Three six-item clinical-judgment unfolding cases: fluid/perfusion, infection prevention and mealtime insulin safety | 18 | Draft; human clinical and educational review pending |
-| **Total authored** | | **218** | **0 clinically approved** |
+| **Total authored** | | **238** | **0 clinically approved** |
 
 The 218-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
 
@@ -51,6 +51,7 @@ The question bank is available in the app's **Question bank** tab. Learners can 
 - `batch-009-paediatric-acute-care-development.json` — ninth content batch.
 - `batch-010-paediatric-time-critical-emergencies.json` — tenth content batch.
 - `batch-011-clinical-judgment-cases.json` — three six-item unfolding clinical-judgment cases (18 draft items).
+- `batch-012-renal-urinary-nursing.json` — 20 original renal and urinary nursing draft questions.
 - `../question-bank.js` — app-side rendering and scoring engine.
 
 ## Development target and next steps
@@ -140,3 +141,6 @@ The dashboard is a read-only summary. It does not authenticate reviewers, save a
 
 
 - **Batch 011 source-attribution follow-up — 6 December 2026:** Added the AHRQ Patient Safety Network rapid-response systems primer to the source registry and linked it to `FE011-005`, whose acute-confusion deterioration scenario tests escalation. The AHRQ source lists acute mental-status change and staff concern among common activation criteria; local facility policy remains controlling. This corrects the source mismatch without treating a general heart-failure guideline as the sole evidence for rapid-response activation. All Batch 011 items remain unapproved.
+
+
+- **Batch 012 renal and urinary nursing — 7 December 2026:** Added 20 original draft items across CKD evaluation, medication stewardship, acute kidney injury risk, hyperkalaemia escalation, anaemia in CKD, haemodialysis access, dialysis infection prevention, peritoneal dialysis, urinary catheter safety, renal calculi and kidney infection. Ten source records are linked. Source verification and qualified human clinical/educational review remain pending; all 20 records are `not_approved`. Added the batch to the manifest, item-level review register and service-worker precache. Static schema and reference checks are being performed; no browser or assistive-technology test has been performed.

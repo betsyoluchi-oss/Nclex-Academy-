@@ -1,0 +1,978 @@
+{
+  "bank_id": "NCLEXA-AP-023",
+  "title": "Anatomy and Physiology: Reproductive System",
+  "version": 1,
+  "created_date": "2026-12-07",
+  "content_scope": "Twenty original foundational questions on male and female reproductive anatomy, gametogenesis, HPG-axis hormones, menstrual and ovarian cycles, ovulation, fertilisation, implantation, hCG, lactation and person-centred reproductive health assessment.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft only. Source verification and qualified human clinical and independent educational review are pending. These items are not approved for high-stakes use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCBI-MALE-2023",
+      "title": "Physiology, Male Reproductive System",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538429/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "2023",
+      "accessed": "2026-12-07",
+      "use": "Male reproductive anatomy, spermatogenesis, HPG axis, testosterone, Sertoli and Leydig cell functions."
+    },
+    {
+      "source_id": "SRC-NCBI-FEMALE-2024",
+      "title": "Physiology, Female Reproduction",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537132/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "2024-03-20",
+      "accessed": "2026-12-07",
+      "use": "Female reproductive physiology, ovarian cycle, hormones, oogenesis and menstrual cycle."
+    },
+    {
+      "source_id": "SRC-NCBI-OVULATION-2023",
+      "title": "Physiology, Ovulation",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK441996/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "2023-05-01",
+      "accessed": "2026-12-07",
+      "use": "Follicular development, ovulation and hormonal control."
+    },
+    {
+      "source_id": "SRC-NCBI-FERTILIZATION",
+      "title": "Embryology, Fertilization",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK542186/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "n.d.",
+      "accessed": "2026-12-07",
+      "use": "Capacitation, acrosome reaction and fertilisation process."
+    },
+    {
+      "source_id": "SRC-NCSBN-2026-RN",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/public-files/2026_rn_test-plan.pdf",
+      "publisher": "National Council of State Boards of Nursing",
+      "published": "2026",
+      "accessed": "2026-12-07",
+      "use": "Exam framework and clinical judgment context; not a reproductive physiology reference."
+    }
+  ],
+  "items": [
+    {
+      "id": "RS023-001",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "Male anatomy",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Where does spermatogenesis occur?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Epididymis"
+        },
+        {
+          "id": "B",
+          "text": "Seminiferous tubules"
+        },
+        {
+          "id": "C",
+          "text": "Prostate gland"
+        },
+        {
+          "id": "D",
+          "text": "Ductus deferens"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Spermatogenesis occurs in the seminiferous tubules within the testes. Sperm subsequently pass to the epididymis for maturation.",
+      "sources": [
+        "SRC-NCBI-MALE-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-002",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "Leydig cells",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which cells in the testes produce testosterone in response to luteinising hormone (LH)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sertoli cells"
+        },
+        {
+          "id": "B",
+          "text": "Leydig cells"
+        },
+        {
+          "id": "C",
+          "text": "Spermatids"
+        },
+        {
+          "id": "D",
+          "text": "Epididymal epithelial cells"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "LH acts on interstitial Leydig cells, stimulating testosterone production. Sertoli cells support developing germ cells and respond to FSH.",
+      "sources": [
+        "SRC-NCBI-MALE-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-003",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "Sertoli cells",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which function is most closely associated with Sertoli cells?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Producing most circulating testosterone"
+        },
+        {
+          "id": "B",
+          "text": "Supporting developing germ cells and contributing to the blood–testis barrier"
+        },
+        {
+          "id": "C",
+          "text": "Storing mature sperm in the vas deferens"
+        },
+        {
+          "id": "D",
+          "text": "Producing seminal fluid in the prostate"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Sertoli cells support spermatogenesis, form tight junctions that contribute to the blood–testis barrier and release inhibin B.",
+      "sources": [
+        "SRC-NCBI-MALE-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-004",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "Sperm pathway",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which structure is the usual site of sperm maturation after they leave the testes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seminal vesicle"
+        },
+        {
+          "id": "B",
+          "text": "Epididymis"
+        },
+        {
+          "id": "C",
+          "text": "Prostate"
+        },
+        {
+          "id": "D",
+          "text": "Urethra"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Sperm leave the testis and enter the epididymis, where they mature and are stored before transport through the ductus deferens.",
+      "sources": [
+        "SRC-NCBI-MALE-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-005",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "Spermatogenesis",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A primary spermatocyte completes meiosis I and then meiosis II. What is the expected result?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two diploid spermatozoa"
+        },
+        {
+          "id": "B",
+          "text": "Four haploid spermatids"
+        },
+        {
+          "id": "C",
+          "text": "One haploid oocyte and three polar bodies"
+        },
+        {
+          "id": "D",
+          "text": "Four diploid spermatogonia"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Meiosis I produces two haploid secondary spermatocytes; meiosis II produces four haploid spermatids from the primary spermatocyte.",
+      "sources": [
+        "SRC-NCBI-MALE-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-006",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "Female anatomy",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which structure is the usual site of fertilisation in the human reproductive tract?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cervix"
+        },
+        {
+          "id": "B",
+          "text": "Ampulla of the uterine tube"
+        },
+        {
+          "id": "C",
+          "text": "Endometrium"
+        },
+        {
+          "id": "D",
+          "text": "Vagina"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Fertilisation most often occurs in the ampullary region of the uterine tube before the early conceptus travels toward the uterus.",
+      "sources": [
+        "SRC-NCBI-FERTILIZATION"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-007",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "Oogenesis",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement about the cell released at ovulation is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It is normally a secondary oocyte arrested in metaphase II"
+        },
+        {
+          "id": "B",
+          "text": "It is a fully mature diploid ovum"
+        },
+        {
+          "id": "C",
+          "text": "It is a primary oocyte arrested in prophase I in every cycle"
+        },
+        {
+          "id": "D",
+          "text": "It is a zygote formed before fertilisation"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The cell released at ovulation is generally a secondary oocyte arrested in metaphase II. Meiosis II is completed if fertilisation occurs.",
+      "sources": [
+        "SRC-NCBI-FEMALE-2024"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-008",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "HPG axis",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which sequence correctly represents the basic hypothalamic–pituitary–gonadal pathway?",
+      "options": [
+        {
+          "id": "A",
+          "text": "FSH → GnRH → gonadal hormones"
+        },
+        {
+          "id": "B",
+          "text": "GnRH → anterior pituitary FSH/LH → gonadal response"
+        },
+        {
+          "id": "C",
+          "text": "LH → hypothalamus → inhibin"
+        },
+        {
+          "id": "D",
+          "text": "Progesterone → GnRH → FSH"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Pulsatile hypothalamic GnRH stimulates anterior pituitary release of FSH and LH, which act on the gonads.",
+      "sources": [
+        "SRC-NCBI-FEMALE-2024"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-009",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "LH function",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A person with a typical ovulatory cycle has sustained high oestradiol from the dominant follicle. Which event is triggered by the positive-feedback response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A surge in LH"
+        },
+        {
+          "id": "B",
+          "text": "Immediate regression of the corpus luteum before ovulation"
+        },
+        {
+          "id": "C",
+          "text": "A sudden cessation of FSH and LH secretion"
+        },
+        {
+          "id": "D",
+          "text": "Menstrual shedding begins immediately"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Sustained high oestradiol can switch feedback to positive and trigger the LH surge that leads to ovulation.",
+      "sources": [
+        "SRC-NCBI-OVULATION-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-010",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "Progesterone",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which effect is most closely associated with progesterone during the luteal phase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stimulating endometrial secretory changes that support possible implantation"
+        },
+        {
+          "id": "B",
+          "text": "Triggering the initial growth of all ovarian follicles"
+        },
+        {
+          "id": "C",
+          "text": "Causing the LH surge in every cycle"
+        },
+        {
+          "id": "D",
+          "text": "Directly producing sperm in the testes"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The corpus luteum secretes progesterone after ovulation. Progesterone supports secretory endometrial changes and provides negative feedback to the hypothalamus and pituitary.",
+      "sources": [
+        "SRC-NCBI-FEMALE-2024"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-011",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "Menstrual cycle",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A learner is asked to define cycle day 1. Which answer is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The day bleeding ends"
+        },
+        {
+          "id": "B",
+          "text": "The first day of menstrual bleeding"
+        },
+        {
+          "id": "C",
+          "text": "The day after ovulation"
+        },
+        {
+          "id": "D",
+          "text": "The day the corpus luteum regresses"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Cycle day 1 is counted as the first day of menstrual bleeding. This convention is used when recording cycle length.",
+      "sources": [
+        "SRC-NCBI-FEMALE-2024"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-012",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "Cycle variability",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A patient asks whether ovulation always occurs on day 14. Which response is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes, ovulation is fixed on day 14 in every cycle"
+        },
+        {
+          "id": "B",
+          "text": "No, day 14 is an illustration for a 28-day cycle; ovulation timing varies"
+        },
+        {
+          "id": "C",
+          "text": "Ovulation always occurs on the last day of bleeding"
+        },
+        {
+          "id": "D",
+          "text": "Ovulation occurs only during the luteal phase"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The 28-day cycle is a teaching model. Follicular-phase duration and ovulation timing can vary between people and cycles.",
+      "sources": [
+        "SRC-NCBI-FEMALE-2024"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-013",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "Ovarian versus uterine cycle",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which statement correctly distinguishes the ovarian and uterine cycles?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The ovarian cycle describes follicle changes; the uterine cycle describes endometrial changes"
+        },
+        {
+          "id": "B",
+          "text": "Both terms refer only to menstrual bleeding"
+        },
+        {
+          "id": "C",
+          "text": "The uterine cycle occurs in the ovary"
+        },
+        {
+          "id": "D",
+          "text": "The ovarian cycle describes changes in the cervix only"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The ovarian cycle follows follicular development and corpus luteum activity; the uterine cycle describes menstrual, proliferative and secretory changes in the endometrium.",
+      "sources": [
+        "SRC-NCBI-FEMALE-2024"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-014",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "Fertilisation",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which process enables sperm to acquire the functional capacity to fertilise an oocyte while travelling through the female reproductive tract?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Capacitation"
+        },
+        {
+          "id": "B",
+          "text": "Menstruation"
+        },
+        {
+          "id": "C",
+          "text": "Implantation"
+        },
+        {
+          "id": "D",
+          "text": "Spermiogenesis"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Capacitation involves functional and membrane changes that prepare sperm for the acrosome reaction and fertilisation.",
+      "sources": [
+        "SRC-NCBI-FERTILIZATION"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-015",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "Implantation",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement best describes implantation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fusion of sperm and oocyte in the uterine tube"
+        },
+        {
+          "id": "B",
+          "text": "Attachment and embedding of the early embryo into the endometrium"
+        },
+        {
+          "id": "C",
+          "text": "Release of the oocyte from the dominant follicle"
+        },
+        {
+          "id": "D",
+          "text": "Shedding of the endometrial functional layer"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Implantation is the attachment and embedding of the early embryo, usually at the blastocyst stage, into the endometrium. It occurs after fertilisation.",
+      "sources": [
+        "SRC-NCBI-FERTILIZATION"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-016",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "hCG",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "What is the important role of human chorionic gonadotropin (hCG) in early pregnancy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It maintains the corpus luteum so progesterone production continues"
+        },
+        {
+          "id": "B",
+          "text": "It causes the initial LH surge before ovulation"
+        },
+        {
+          "id": "C",
+          "text": "It stimulates sperm production in the testes"
+        },
+        {
+          "id": "D",
+          "text": "It causes menstruation to begin"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Trophoblastic tissue produces hCG after implantation. It supports the corpus luteum and progesterone production during early pregnancy.",
+      "sources": [
+        "SRC-NCBI-FEMALE-2024"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-017",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "Lactation",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which hormone primarily stimulates milk synthesis in the mammary glands?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oxytocin"
+        },
+        {
+          "id": "B",
+          "text": "Prolactin"
+        },
+        {
+          "id": "C",
+          "text": "LH"
+        },
+        {
+          "id": "D",
+          "text": "Inhibin"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Prolactin stimulates milk synthesis. Oxytocin has a different role: it causes milk ejection by contracting myoepithelial cells.",
+      "sources": [
+        "SRC-NCBI-FEMALE-2024"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-018",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "Lactation",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A breastfeeding parent experiences milk let-down after infant suckling. Which hormone mediates milk ejection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "FSH"
+        },
+        {
+          "id": "B",
+          "text": "Progesterone"
+        },
+        {
+          "id": "C",
+          "text": "Oxytocin"
+        },
+        {
+          "id": "D",
+          "text": "Testosterone"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Nipple stimulation promotes oxytocin release, which contracts myoepithelial cells around mammary alveoli and ejects milk.",
+      "sources": [
+        "SRC-NCBI-FEMALE-2024"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-019",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "Person-centred assessment",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A nurse is preparing a reproductive health history. Which approach is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume reproductive anatomy from the patient’s gender presentation"
+        },
+        {
+          "id": "B",
+          "text": "Ask respectful, relevant questions about anatomy, symptoms and reproductive goals without assumptions"
+        },
+        {
+          "id": "C",
+          "text": "Avoid asking about pregnancy possibility in all patients"
+        },
+        {
+          "id": "D",
+          "text": "Use the same examination for every patient regardless of history"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Reproductive anatomy and goals vary. A respectful history asks what is clinically relevant and avoids assumptions based on identity or appearance.",
+      "sources": [
+        "SRC-NCSBN-2026-RN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS023-020",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Reproductive System",
+      "topic": "Clinical reasoning",
+      "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
+      "client_needs": "Health Promotion and Maintenance",
+      "subcategory": "Physiological Integrity",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A patient reports new severe pelvic pain and unexpected vaginal bleeding. What is the nurse’s best initial approach?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume this is a normal menstrual variation"
+        },
+        {
+          "id": "B",
+          "text": "Assess severity, associated symptoms, pregnancy possibility and vital signs, then escalate concerning findings under local pathways"
+        },
+        {
+          "id": "C",
+          "text": "Advise the patient to wait until the next cycle"
+        },
+        {
+          "id": "D",
+          "text": "Conclude that ovulation is occurring"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Severe pain with unexpected bleeding requires assessment in context, including observations and pregnancy possibility, and prompt escalation for red flags rather than premature diagnosis.",
+      "sources": [
+        "SRC-NCSBN-2026-RN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

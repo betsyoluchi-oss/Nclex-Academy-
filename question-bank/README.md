@@ -194,3 +194,9 @@ Batch 022 uses NCBI Bookshelf StatPearls renal physiology and GFR chapters, NIDD
 
 ### Reproductive system batch source note
 Batch 023 uses NCBI Bookshelf StatPearls physiology chapters on male reproduction, female reproduction and ovulation, plus NCBI Bookshelf embryology material on fertilisation. The NCSBN 2026 RN Test Plan informs exam-framework alignment. Sources are references, not independent approval of the authored items.
+
+| NCLEXA-PH-024 | Introductory pathophysiology: homeostasis and feedback | 20 | Draft; source verification and qualified clinical/educational review pending |
+
+
+### Homeostasis and feedback batch source note
+Batch 024 uses the NCBI Bookshelf StatPearls chapter on homeostasis for control-system and feedback principles, NIDDK kidney education material for renal regulation context, and the NCSBN 2026 RN Test Plan for exam-framework alignment. References do not constitute independent approval; all 20 items remain pending qualified human clinical and educational review.

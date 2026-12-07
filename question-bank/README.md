@@ -21,9 +21,10 @@
 | NCLEXA-AP-015 | Integumentary system | 20 | Draft; source verification and human review pending |
 | NCLEXA-AP-016 | Skeletal and muscular systems | 20 | Draft; source verification and human review pending |
 | NCLEXA-AP-017 | Nervous system and special senses | 20 | Draft; source verification and human review pending |
-| **Total authored** | | **338** | **0 clinically approved** |
+| NCLEXA-AP-018 | Endocrine system | 20 | Draft; source verification and human review pending |
+| **Total authored** | | **358** | **0 clinically approved** |
 
-The 338-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
+The 358-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
 
 ## Content safeguards
 
@@ -63,6 +64,7 @@ The question bank is available in the app's **Question bank** tab. Learners can 
 - `batch-015-integumentary-system.json` — 20 original integumentary-system draft questions.
 - `batch-016-skeletal-muscular-system.json` — 20 original skeletal and muscular system draft questions.
 - `batch-017-nervous-system-special-senses.json` — 20 original nervous system and special senses draft questions.
+- `batch-018-endocrine-system.json` — 20 original endocrine system draft questions.
 - `../question-bank.js` — app-side rendering and scoring engine.
 
 ## Development target and next steps

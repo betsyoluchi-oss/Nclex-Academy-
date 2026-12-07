@@ -26,7 +26,8 @@
 | NCLEXA-AP-020 | Respiratory system | 20 | Draft; source verification and human review pending |
 | NCLEXA-AP-021 | Digestive system | 20 | Draft; source verification and human review pending |
 | NCLEXA-AP-022 | Renal and urinary system | 20 | Draft; source verification and human review pending |
-| **Total authored** | | **438** | **0 clinically approved** |
+| NCLEXA-AP-023 | Reproductive system | 20 | Draft; source verification and human review pending |
+| **Total authored** | | **458** | **0 clinically approved** |
 
 The 458-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
 

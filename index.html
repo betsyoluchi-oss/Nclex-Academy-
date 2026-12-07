@@ -61,7 +61,7 @@ input,select{font:inherit;padding:10px;border:1px solid #cbd6ce;border-radius:10
   <p>Build your knowledge from the foundations, one focused study session at a time.</p>
 </header>
 <main>
-  <aside class="beta-banner" id="betaNotice" aria-label="Beta release notice"><strong>Beta version — independent testing in progress.</strong> Some lessons and features are still being developed. The question bank contains 438 original draft questions; none has completed qualified human clinical and independent educational approval. This app is not an official NCSBN product, a validated predictor of NCLEX success, or a source for clinical decision-making. Please report errors or usability issues through <a href="https://github.com/betsyoluchi-oss/Nclex-Academy-/issues/new" target="_blank" rel="noopener noreferrer">beta feedback</a>. Do not include patient-identifiable or other confidential information.</aside>
+  <aside class="beta-banner" id="betaNotice" aria-label="Beta release notice"><strong>Beta version — independent testing in progress.</strong> Some lessons and features are still being developed. The question bank contains 458 original draft questions; none has completed qualified human clinical and independent educational approval. This app is not an official NCSBN product, a validated predictor of NCLEX success, or a source for clinical decision-making. Please report errors or usability issues through <a href="https://github.com/betsyoluchi-oss/Nclex-Academy-/issues/new" target="_blank" rel="noopener noreferrer">beta feedback</a>. Do not include patient-identifiable or other confidential information.</aside>
   <nav class="tabs" aria-label="Main navigation">
     <button class="active" data-tab="home">Overview</button>
     <button data-tab="lesson">Day 1 lesson</button>
@@ -76,6 +76,7 @@ input,select{font:inherit;padding:10px;border:1px solid #cbd6ce;border-radius:10
     <button data-tab="lesson-day10">Day 10 lesson</button>
     <button data-tab="lesson-day11">Day 11 lesson</button>
     <button data-tab="lesson-day12">Day 12 lesson</button>
+    <button data-tab="lesson-day13">Day 13 lesson</button>
     <button data-tab="quiz">Knowledge check</button>
     <button data-tab="bank">Question bank</button>
     <button data-tab="plan">Study plan</button>
@@ -238,6 +239,17 @@ input,select{font:inherit;padding:10px;border:1px solid #cbd6ce;border-radius:10
   </section>
 
 
+
+
+  <section id="lesson-day13" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 1 · Day 13 · 150–180 minutes</span>
+      <h2>Reproductive system</h2>
+      <p class="muted">Study male and female reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and implantation.</p>
+      <div id="day13LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; independent nurse educator review is pending.</p>
+    </div>
+  </section>
 
   <section id="lesson-day12" class="panel hidden">
     <div class="card">
@@ -526,6 +538,19 @@ async function loadDay12Lesson(){
  }
 }
 loadDay12Lesson();
+
+
+async function loadDay13Lesson(){
+ const target=document.getElementById("day13LessonContent");
+ try{
+  const response=await fetch("./lessons/day-13-reproductive-system.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.textContent="The Day 13 lesson could not be loaded. Please refresh when online.";
+ }
+}
+loadDay13Lesson();
 
 function updateProgress(){const done=localStorage.getItem("nclexDay1Complete")==="yes";document.getElementById("progressBar").style.width=done?"16.66%":"0%";document.getElementById("progressText").textContent=done?"Day 1 knowledge check completed":"Day 1 not yet completed"}
 function showTab(id){document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("hidden",p.id!==id));document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));window.scrollTo(0,0)}

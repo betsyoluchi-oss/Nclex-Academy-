@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 37,
+  "version": 38,
   "last_updated": "2026-12-07",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -185,9 +185,16 @@
       "title": "Introductory Pathophysiology: Inflammation and Healing",
       "item_count": 20,
       "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-FE-027",
+      "path": "./question-bank/batch-027-advanced-fluid-electrolyte-acid-base.json",
+      "title": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
     }
   ],
-  "actual_item_count": 518,
+  "actual_item_count": 538,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

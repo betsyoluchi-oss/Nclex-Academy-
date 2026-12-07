@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -46,6 +46,12 @@
               "day": 5,
               "title": "The integumentary system",
               "path": "./lessons/day-05-integumentary-system.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 6,
+              "title": "Skeletal and muscular systems",
+              "path": "./lessons/day-06-skeletal-and-muscular-systems.html",
               "status": "draft-teaching-module"
             }
           ]

@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -28,6 +28,12 @@
               "day": 2,
               "title": "Cells and membrane transport",
               "path": "./lessons/day-02-cells-membrane-transport.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 3,
+              "title": "Anatomical terminology and body organisation",
+              "path": "./lessons/day-03-anatomical-terminology-and-body-organisation.html",
               "status": "draft-teaching-module"
             }
           ]

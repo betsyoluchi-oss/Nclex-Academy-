@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -34,6 +34,12 @@
               "day": 3,
               "title": "Anatomical terminology and body organisation",
               "path": "./lessons/day-03-anatomical-terminology-and-body-organisation.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 4,
+              "title": "Tissues and histology",
+              "path": "./lessons/day-04-tissues-and-histology.html",
               "status": "draft-teaching-module"
             }
           ]

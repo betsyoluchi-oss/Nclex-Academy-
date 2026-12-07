@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -82,6 +82,12 @@
               "day": 11,
               "title": "Digestive system",
               "path": "./lessons/day-11-digestive-system.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 12,
+              "title": "Renal and urinary system",
+              "path": "./lessons/day-12-renal-and-urinary-system.html",
               "status": "draft-teaching-module"
             }
           ]

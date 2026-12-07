@@ -19,9 +19,10 @@
 | NCLEXA-MS-013 | Medication mathematics: conversions, dose calculations and safe notation | 20 | Draft; source verification and human review pending |
 | NCLEXA-AP-014 | Tissue level of organization | 20 | Draft; source verification and human review pending |
 | NCLEXA-AP-015 | Integumentary system | 20 | Draft; source verification and human review pending |
-| **Total authored** | | **298** | **0 clinically approved** |
+| NCLEXA-AP-016 | Skeletal and muscular systems | 20 | Draft; source verification and human review pending |
+| **Total authored** | | **318** | **0 clinically approved** |
 
-The 298-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
+The 318-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
 
 ## Content safeguards
 
@@ -57,6 +58,9 @@ The question bank is available in the app's **Question bank** tab. Learners can 
 - `batch-011-clinical-judgment-cases.json` — three six-item unfolding clinical-judgment cases (18 draft items).
 - `batch-012-renal-urinary-nursing.json` — 20 original renal and urinary nursing draft questions.
 - `batch-013-medication-mathematics.json` — 20 original medication mathematics draft questions.
+- `batch-014-tissues-histology.json` — 20 original tissue and histology draft questions.
+- `batch-015-integumentary-system.json` — 20 original integumentary-system draft questions.
+- `batch-016-skeletal-muscular-system.json` — 20 original skeletal and muscular system draft questions.
 - `../question-bank.js` — app-side rendering and scoring engine.
 
 ## Development target and next steps
@@ -155,6 +159,9 @@ The dashboard is a read-only summary. It does not authenticate reviewers, save a
 
 
 - **Batch 014 tissue foundations — 7 December 2026:** Added 20 original draft questions on the four primary tissue types, epithelial classification, connective tissue, muscle, nervous tissue, tissue membranes and tissue repair. OpenStax *Anatomy and Physiology 2e*, Chapter 4, is mapped as the source. All 20 items remain `not_approved`; source verification and qualified human clinical/educational review are pending. Static structural checks only; no browser or assistive-technology test has been performed.
+
+
+- **Batch 016 skeletal and muscular systems — 7 December 2026:** Added 20 original draft items covering skeletal functions and divisions, bone classification and remodelling, joint structure and movement, muscle tissue types, skeletal muscle organisation, neuromuscular transmission and contraction. OpenStax *Anatomy and Physiology 2e*, Chapters 6, 7, 9 and 10, are mapped in the batch source registry. All 20 items remain `not_approved`; human source verification and qualified clinical/independent educational review are pending. Static structure and answer-key checks only; no browser or assistive-technology test has been performed.
 
 
 - **Batch 015 integumentary system — 7 December 2026:** Added 20 original draft questions on skin layers, epidermal cells, dermis, hypodermis, accessory structures, thermoregulation, vitamin D synthesis and ageing. OpenStax *Anatomy and Physiology 2e*, Chapter 5, is mapped as the source. All 20 items remain `not_approved`; source verification and qualified human clinical/educational review are pending. Static structural checks only; no browser or assistive-technology test has been performed.

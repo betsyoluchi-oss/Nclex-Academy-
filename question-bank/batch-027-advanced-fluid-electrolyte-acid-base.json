@@ -1,0 +1,1134 @@
+{
+  "bank_id": "NCLEXA-FE-027",
+  "title": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning — Batch 027",
+  "version": 1,
+  "created_date": "2026-12-07",
+  "content_scope": "Advanced adult nursing clinical reasoning: effective circulating volume, third spacing, crystalloid tonicity, fluid monitoring, acid-base interpretation and compensation, anion gap, electrolyte safety and escalation.",
+  "provenance": "All items are newly authored for NCLEX Academy. They are not copied from commercial question banks or recalled examination content.",
+  "status_note": "Draft batch. Source mapping and static structure checks do not constitute independent clinical or educational approval. All items require qualified human review before approval or publication.",
+  "source_registry": [
+    {
+      "source_id": "SRC-OPENRN-FE",
+      "title": "Open RN, Nursing Fundamentals, Chapter 15: Fluids and Electrolytes",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK591820/",
+      "publisher": "National Library of Medicine Bookshelf",
+      "accessed": "2026-12-07",
+      "use": "Fluid assessment, IV fluids, electrolyte disturbances and nursing care."
+    },
+    {
+      "source_id": "SRC-STATPEARLS-AB",
+      "title": "StatPearls: Physiology, Acid Base Balance",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK507807/",
+      "publisher": "NCBI Bookshelf",
+      "accessed": "2026-12-07",
+      "use": "Acid-base physiology, ABG interpretation, compensation and anion gap concepts."
+    },
+    {
+      "source_id": "SRC-MERCK-AB",
+      "title": "Merck Manual Professional Edition: Acid-Base Disorders",
+      "url": "https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders",
+      "publisher": "Merck Manual Professional Edition",
+      "accessed": "2026-12-07",
+      "use": "Clinical causes and interpretation of acid-base disorders."
+    },
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/public-files/2026_rn_test-plan.pdf",
+      "publisher": "National Council of State Boards of Nursing",
+      "accessed": "2026-12-07",
+      "use": "Client Needs and clinical judgement framework; not validation of individual items."
+    }
+  ],
+  "items": [
+    {
+      "id": "FE027-001",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "Effective circulating volume",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "A patient with advanced heart failure has marked dependent oedema, increasing body weight and cool extremities. Which interpretation is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A patient with oedema must have adequate circulating volume."
+        },
+        {
+          "id": "B",
+          "text": "Total-body fluid excess can coexist with reduced effective arterial circulating volume."
+        },
+        {
+          "id": "C",
+          "text": "Oedema proves that the kidneys are excreting excess water normally."
+        },
+        {
+          "id": "D",
+          "text": "Peripheral oedema excludes impaired tissue perfusion."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Oedema reflects interstitial fluid accumulation and does not establish adequate effective arterial volume. Heart failure can produce total-body fluid excess while effective perfusion is reduced. Assess perfusion and respiratory status and escalate deterioration.",
+      "distractor_rationales": {
+        "General": "A: Oedema does not prove adequate perfusion. C: Renal excretion may be impaired. D: Oedema does not exclude poor perfusion."
+      },
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-002",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "Third spacing",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "A patient with acute pancreatitis develops increasing abdominal distension, peripheral oedema, tachycardia and reduced urine output. Which mechanism best explains why perfusion may be compromised despite visible fluid accumulation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fluid has shifted from the effective circulation into interstitial or other spaces."
+        },
+        {
+          "id": "B",
+          "text": "All body water has moved into the intracellular compartment."
+        },
+        {
+          "id": "C",
+          "text": "The patient has necessarily developed primary diabetes insipidus."
+        },
+        {
+          "id": "D",
+          "text": "Peripheral oedema directly increases plasma oncotic pressure."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Inflammation and increased capillary permeability can promote fluid sequestration outside the effective circulating space. Visible swelling can coexist with intravascular depletion and impaired organ perfusion.",
+      "distractor_rationales": {
+        "General": "B: The findings do not establish a universal intracellular shift. C: Diabetes insipidus is not inferred from these cues. D: Oedema does not increase plasma oncotic pressure."
+      },
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-003",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "Crystalloid tonicity",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "Which statement best describes the expected effect of a hypotonic crystalloid relative to plasma?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It draws water from cells into the extracellular space."
+        },
+        {
+          "id": "B",
+          "text": "It has no potential effect on cell volume."
+        },
+        {
+          "id": "C",
+          "text": "It tends to lower extracellular effective osmolality, allowing water to move into cells."
+        },
+        {
+          "id": "D",
+          "text": "It causes an obligatory increase in serum sodium."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "A hypotonic solution lowers extracellular effective osmolality relative to cells, so water tends to move into cells. The clinical effect depends on the actual solution and patient context.",
+      "distractor_rationales": {
+        "General": "A: This describes the general direction of hypertonic solutions. B: Tonicity predicts cell-volume effects. D: A hypotonic solution does not obligately raise serum sodium."
+      },
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-004",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "Hypertonic saline safety",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "A patient with severe symptomatic hyponatraemia is prescribed hypertonic saline by the treating team. Which nursing approach is safest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer it rapidly without monitoring because sodium is low."
+        },
+        {
+          "id": "B",
+          "text": "Use the prescribed infusion and monitoring protocol, reassessing neurological status and relevant laboratory results."
+        },
+        {
+          "id": "C",
+          "text": "Add extra free water to prevent sodium from rising."
+        },
+        {
+          "id": "D",
+          "text": "Stop neurological observations once the infusion begins."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Hypertonic saline has significant neurological and volume-related risks. It requires a specific prescription, controlled administration and close monitoring in accordance with institutional protocol.",
+      "distractor_rationales": {
+        "General": "A: Uncontrolled administration is unsafe. C: Additional free water may worsen hyponatraemia. D: Neurological reassessment remains essential."
+      },
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-005",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "Fluid overload during treatment",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "A patient receiving prescribed IV fluids develops new crackles, increasing work of breathing and a falling oxygen saturation. What should the nurse do first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue the infusion unchanged and reassess in four hours."
+        },
+        {
+          "id": "B",
+          "text": "Encourage the patient to drink additional fluids."
+        },
+        {
+          "id": "C",
+          "text": "Promptly assess respiratory status and escalate the deterioration, following local policy for the infusion."
+        },
+        {
+          "id": "D",
+          "text": "Document the findings without notifying the team."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "New respiratory compromise during fluid administration may indicate worsening pulmonary congestion or another acute problem. Immediate assessment and escalation are required; follow local policy regarding the infusion while urgent review is obtained.",
+      "distractor_rationales": {
+        "General": "A: Delayed reassessment risks harm. B: Additional fluid may worsen the problem. D: Documentation does not replace escalation."
+      },
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-006",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "ABG primary respiratory acidosis",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "An arterial blood gas shows pH 7.29, PaCO₂ 60 mmHg and HCO₃⁻ 25 mmol/L. Which primary pattern is present?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Metabolic acidosis"
+        },
+        {
+          "id": "B",
+          "text": "Respiratory acidosis"
+        },
+        {
+          "id": "C",
+          "text": "Metabolic alkalosis"
+        },
+        {
+          "id": "D",
+          "text": "Respiratory alkalosis"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The pH indicates acidemia. PaCO₂ is elevated and moves in the acidifying direction, while bicarbonate is within the stated teaching interval. This supports a primary respiratory acidosis pattern.",
+      "distractor_rationales": {
+        "General": "A: Bicarbonate is not reduced. C: The pH is not alkalemic. D: PaCO₂ is elevated, not reduced."
+      },
+      "sources": [
+        "SRC-STATPEARLS-AB",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-007",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "ABG metabolic acidosis",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "A patient with profuse diarrhoea has pH 7.30, PaCO₂ 31 mmHg and HCO₃⁻ 15 mmol/L. Which interpretation is most consistent with these results?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Metabolic acidosis with a respiratory compensatory response"
+        },
+        {
+          "id": "B",
+          "text": "Respiratory acidosis with renal compensation"
+        },
+        {
+          "id": "C",
+          "text": "Metabolic alkalosis with respiratory compensation"
+        },
+        {
+          "id": "D",
+          "text": "Respiratory alkalosis without a metabolic process"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The pH indicates acidemia and the bicarbonate is low, identifying a primary metabolic acidosis pattern. The reduced PaCO₂ is in the compensatory direction. Diarrhoeal bicarbonate loss is a possible cause.",
+      "distractor_rationales": {
+        "General": "B: PaCO₂ is low rather than high. C: Bicarbonate is reduced, not elevated. D: The pH is acidemic and bicarbonate is low."
+      },
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-008",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "ABG mixed disorder consideration",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "A patient has pH 7.40, PaCO₂ 20 mmHg and HCO₃⁻ 12 mmol/L. What is the safest interpretation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The normal pH proves there is no acid–base disorder."
+        },
+        {
+          "id": "B",
+          "text": "This is automatically fully compensated metabolic acidosis."
+        },
+        {
+          "id": "C",
+          "text": "The markedly abnormal PaCO₂ and bicarbonate require assessment for a mixed acid–base disorder; the normal pH does not exclude one."
+        },
+        {
+          "id": "D",
+          "text": "The patient has isolated respiratory acidosis."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "A pH within the reference interval does not exclude a mixed disorder. Both PaCO₂ and bicarbonate are markedly reduced; the pattern cannot be safely dismissed as normal or assumed to represent simple compensation without further analysis.",
+      "distractor_rationales": {
+        "General": "A: Abnormal components remain. B: Full compensation cannot be assumed from pH alone. D: PaCO₂ is low, not high."
+      },
+      "sources": [
+        "SRC-STATPEARLS-AB",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-009",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "Compensation principle",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "Which statement about physiological compensation is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Compensation always returns the underlying disease to normal."
+        },
+        {
+          "id": "B",
+          "text": "Compensation may reduce the pH disturbance but does not prove that the cause has resolved."
+        },
+        {
+          "id": "C",
+          "text": "Respiratory compensation is slower than renal compensation."
+        },
+        {
+          "id": "D",
+          "text": "A compensated result never requires clinical assessment."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Compensation is an adaptive response that may reduce the pH change. It does not remove the underlying cause or replace assessment of the patient.",
+      "distractor_rationales": {
+        "General": "A: Compensation does not cure the cause. C: Respiratory responses are generally faster than renal responses. D: Clinical assessment remains necessary."
+      },
+      "sources": [
+        "SRC-STATPEARLS-AB",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-010",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "Anion gap calculation",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "A chemistry panel reports sodium 140 mmol/L, chloride 104 mmol/L and bicarbonate 18 mmol/L. Using the formula sodium − (chloride + bicarbonate), what is the anion gap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18 mmol/L"
+        },
+        {
+          "id": "B",
+          "text": "22 mmol/L"
+        },
+        {
+          "id": "C",
+          "text": "36 mmol/L"
+        },
+        {
+          "id": "D",
+          "text": "42 mmol/L"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "140 − (104 + 18) = 140 − 122 = 18 mmol/L. Interpret the result using the laboratory's own formula and reference interval; albumin affects the measured gap.",
+      "distractor_rationales": {
+        "General": "A: This omits the subtraction correctly. C: This adds chloride and bicarbonate to sodium. D: This is not the stated calculation."
+      },
+      "sources": [
+        "SRC-STATPEARLS-AB",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-011",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "Anion gap interpretation",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "A patient with metabolic acidosis has an increased anion gap. Which statement is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The result identifies diabetic ketoacidosis as the only possible cause."
+        },
+        {
+          "id": "B",
+          "text": "The gap can support the presence of unmeasured anions but does not identify the cause by itself."
+        },
+        {
+          "id": "C",
+          "text": "A low albumin concentration always increases the measured anion gap."
+        },
+        {
+          "id": "D",
+          "text": "The result excludes lactic acidosis."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "An increased gap may occur with lactate, ketoacids, retained acids in renal dysfunction and selected toxic exposures. It narrows the differential but is not diagnostic of one cause. Low albumin can lower the measured gap.",
+      "distractor_rationales": {
+        "General": "A: Multiple causes are possible. C: Low albumin can reduce the measured gap. D: Lactic acidosis can increase it."
+      },
+      "sources": [
+        "SRC-STATPEARLS-AB",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-012",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "Metabolic alkalosis mechanism",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "A patient has persistent vomiting and gastric suction. Which acid–base disturbance is a recognised consequence of gastric hydrogen-ion loss?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Metabolic alkalosis"
+        },
+        {
+          "id": "B",
+          "text": "Respiratory acidosis"
+        },
+        {
+          "id": "C",
+          "text": "Respiratory alkalosis"
+        },
+        {
+          "id": "D",
+          "text": "Metabolic acidosis due to bicarbonate loss"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Loss of gastric hydrochloric acid can contribute to metabolic alkalosis. Volume and chloride depletion and potassium abnormalities may help maintain the disturbance.",
+      "distractor_rationales": {
+        "General": "B: This is not the primary expected consequence of gastric acid loss. C: Hyperventilation is not the defining mechanism. D: Diarrhoeal bicarbonate loss is a different mechanism."
+      },
+      "sources": [
+        "SRC-MERCK-AB",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-013",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "Potassium replacement safety",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "A patient is prescribed IV potassium replacement. Which action is unsafe and must not be performed?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Verify the prescription, concentration and pump settings according to policy."
+        },
+        {
+          "id": "B",
+          "text": "Use the approved dilution and infusion protocol."
+        },
+        {
+          "id": "C",
+          "text": "Administer potassium by direct IV push."
+        },
+        {
+          "id": "D",
+          "text": "Monitor the patient and relevant laboratory results as required."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Potassium must never be administered by direct IV push because rapid administration can cause fatal dysrhythmias. Use only the prescribed preparation, route, rate and monitoring under local policy.",
+      "distractor_rationales": {
+        "General": "A, B and D describe safety checks that are required according to the local protocol."
+      },
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-014",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "Haemolysed potassium sample",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "A laboratory reports a high potassium result from a visibly haemolysed specimen. The patient is stable and has no reported ECG change. What is the best nursing response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ignore the result because haemolysis always explains it."
+        },
+        {
+          "id": "B",
+          "text": "Promptly notify the responsible clinician and follow directions for urgent clinical assessment and repeat sampling; do not dismiss a potentially dangerous result."
+        },
+        {
+          "id": "C",
+          "text": "Wait until the next routine blood draw."
+        },
+        {
+          "id": "D",
+          "text": "Give potassium replacement to prevent a rapid fall."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Haemolysis can falsely elevate potassium, but a potentially dangerous result requires prompt review and repeat sampling when indicated. The patient's condition and ECG findings remain important; do not dismiss the result or delay escalation in an unstable patient.",
+      "distractor_rationales": {
+        "General": "A: Haemolysis is a possible explanation, not proof. C: Routine delay may be unsafe. D: Replacement is inappropriate without a verified indication and order."
+      },
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-015",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "Hypomagnesaemia and potassium",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "A patient has persistent hypokalaemia despite prescribed replacement. Magnesium is also below the laboratory reference interval. Which explanation is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Low magnesium can contribute to renal potassium wasting and make hypokalaemia difficult to correct."
+        },
+        {
+          "id": "B",
+          "text": "Low magnesium always causes hyperkalaemia."
+        },
+        {
+          "id": "C",
+          "text": "Magnesium has no relationship to potassium balance."
+        },
+        {
+          "id": "D",
+          "text": "The potassium result must be inaccurate."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Magnesium deficiency can promote renal potassium loss and make hypokalaemia refractory until the magnesium problem is addressed. The care team should review both results and the authorised treatment plan.",
+      "distractor_rationales": {
+        "General": "B: This is not the usual relationship. C: Magnesium and potassium homeostasis are linked. D: No evidence establishes an inaccurate potassium result."
+      },
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-016",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "SATA fluid status assessment",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "Moderate",
+      "scoring": "one_point",
+      "stem": "A nurse is assessing a patient with possible fluid-volume excess. Which findings should be included as relevant cues? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rapid increase in body weight compared with baseline"
+        },
+        {
+          "id": "B",
+          "text": "New orthopnoea"
+        },
+        {
+          "id": "C",
+          "text": "New crackles on lung auscultation"
+        },
+        {
+          "id": "D",
+          "text": "Reduced oxygen saturation compared with baseline"
+        }
+      ],
+      "answer": [
+        "A single normal blood pressure that rules out fluid overload"
+      ],
+      "rationale": "A,B,C,D",
+      "distractor_rationales": {
+        "General": "Rapid weight gain, orthopnoea, crackles and falling oxygen saturation can support concern for fluid excess and pulmonary congestion. Interpret these cues together with history, trends and examination; a normal blood pressure does not exclude overload."
+      },
+      "sources": [
+        "E: A single normal blood pressure does not rule out fluid-volume excess.",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "SRC-OPENRN-FE",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-017",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "SATA metabolic acidosis cues",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "Moderate",
+      "scoring": "one_point",
+      "stem": "A patient has metabolic acidosis. Which clinical information may help identify the underlying cause? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Recent severe diarrhoea"
+        },
+        {
+          "id": "B",
+          "text": "Blood glucose and ketone results when indicated"
+        },
+        {
+          "id": "C",
+          "text": "Perfusion assessment and lactate result when ordered"
+        },
+        {
+          "id": "D",
+          "text": "Renal function and medication history"
+        }
+      ],
+      "answer": [
+        "Assuming anxiety is the cause without assessing the patient"
+      ],
+      "rationale": "A,B,C,D",
+      "distractor_rationales": {
+        "General": "Diarrhoea may cause bicarbonate loss; ketoacidosis, lactic acidosis and renal dysfunction are other important possibilities. Clinical perfusion, glucose/ketones, renal function and medicines help identify the cause."
+      },
+      "sources": [
+        "E: Anxiety should not be assumed to explain an acid–base disturbance; assess physiological causes and the whole presentation.",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "SRC-STATPEARLS-AB",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-018",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "Clinical prioritisation",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "A patient with an abnormal blood gas becomes increasingly drowsy, has shallow respirations and a falling oxygen saturation. Which nursing response has the highest priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Complete a detailed acid–base worksheet before reassessing the patient."
+        },
+        {
+          "id": "B",
+          "text": "Promptly assess airway and breathing and activate the appropriate urgent escalation response."
+        },
+        {
+          "id": "C",
+          "text": "Wait for the next scheduled blood gas."
+        },
+        {
+          "id": "D",
+          "text": "Ask the patient to walk to improve ventilation."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Drowsiness, shallow breathing and falling oxygen saturation may indicate respiratory failure or deterioration. Immediate airway/breathing assessment and urgent escalation take priority over detailed interpretation or routine testing.",
+      "distractor_rationales": {
+        "General": "A: Paperwork must not delay urgent care. C: Waiting is unsafe. D: Ambulation is inappropriate in an unstable patient."
+      },
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-019",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "Clinical judgement fluid intervention",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "A patient with suspected intravascular depletion has a history of severe heart failure and chronic kidney disease. Which nursing approach is most appropriate before and during any prescribed fluid intervention?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume a standard large fluid bolus is safe because the patient is hypotensive."
+        },
+        {
+          "id": "B",
+          "text": "Assess perfusion and respiratory status, review the history and trends, clarify the prescribed goal, and closely monitor for response and overload."
+        },
+        {
+          "id": "C",
+          "text": "Avoid all fluid administration regardless of the clinical assessment."
+        },
+        {
+          "id": "D",
+          "text": "Use oedema alone to decide that no further assessment is needed."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Heart failure and kidney disease increase the complexity and potential risk of fluid administration. The nurse should assess the whole clinical picture, clarify the plan with the responsible clinician when needed and monitor closely for both perfusion response and overload.",
+      "distractor_rationales": {
+        "General": "A: A standard bolus cannot be assumed safe. C: A blanket refusal is not an assessment-based plan. D: Oedema alone is insufficient to determine effective circulating volume."
+      },
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-020",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "Clinical judgement sodium correction",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "A patient being treated for a significant sodium abnormality develops a new headache and confusion. What is the best nursing action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume the symptoms are expected and continue without review."
+        },
+        {
+          "id": "B",
+          "text": "Promptly reassess neurological status and escalate the change for urgent clinical review."
+        },
+        {
+          "id": "C",
+          "text": "Independently alter the prescribed correction rate."
+        },
+        {
+          "id": "D",
+          "text": "Encourage unrestricted oral water intake."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "New neurological symptoms during treatment of a sodium disorder require prompt assessment and escalation. Sodium correction must be prescribed and monitored; the nurse should not independently change the correction regimen.",
+      "distractor_rationales": {
+        "General": "A: New symptoms must not be dismissed. C: Changing the rate independently is unsafe. D: Unrestricted water may worsen some sodium disorders."
+      },
+      "sources": [
+        "SRC-OPENRN-FE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE027-021",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "topic": "ABG with respiratory compensation",
+      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "scoring": "one_point",
+      "stem": "A patient with metabolic acidosis has a reduced PaCO₂. Which interpretation best explains this finding?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The lungs may be increasing ventilation to lower carbon dioxide as compensation for the metabolic disturbance."
+        },
+        {
+          "id": "B",
+          "text": "The patient must have primary respiratory acidosis."
+        },
+        {
+          "id": "C",
+          "text": "A reduced PaCO₂ proves oxygenation is adequate."
+        },
+        {
+          "id": "D",
+          "text": "The metabolic acidosis has resolved."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "In metabolic acidosis, increased ventilation can lower PaCO₂ and partially compensate for the fall in pH. This does not mean the cause has resolved; assess respiratory effort, oxygenation and the underlying illness.",
+      "distractor_rationales": {
+        "General": "B: Respiratory acidosis is associated with raised PaCO₂. C: PaCO₂ does not establish oxygenation. D: Compensation does not resolve the primary disorder."
+      },
+      "sources": [
+        "SRC-STATPEARLS-AB",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ],
+  "batch_quality_checks": {
+    "expected_item_count": 20,
+    "unique_ids": true,
+    "four_options_each": true,
+    "answer_keys_valid": true,
+    "original_authorship": true,
+    "review_status": "pending qualified human clinical and independent educational review"
+  }
+}

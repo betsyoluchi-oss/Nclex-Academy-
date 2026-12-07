@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -64,6 +64,12 @@
               "day": 8,
               "title": "Endocrine system",
               "path": "./lessons/day-08-endocrine-system.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 9,
+              "title": "Cardiovascular system",
+              "path": "./lessons/day-09-cardiovascular-system.html",
               "status": "draft-teaching-module"
             }
           ]

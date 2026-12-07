@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 30,
+  "version": 31,
   "last_updated": "2026-12-07",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -136,9 +136,16 @@
       "title": "Anatomy and Physiology: Cardiovascular System",
       "item_count": 20,
       "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-AP-020",
+      "path": "./question-bank/batch-020-respiratory-system.json",
+      "title": "Anatomy and Physiology: Respiratory System",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
     }
   ],
-  "actual_item_count": 378,
+  "actual_item_count": 398,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

@@ -300,7 +300,7 @@ async function loadCourseCatalogue(){
    const label=active?"Sample lesson available":"Planned";
    const lessonTarget=course.id==="anatomy-physiology"?"lesson-day2":"lesson";
    const lessonLabel=course.id==="anatomy-physiology"?"Open Day 2 lesson":"Open Day 1 sample lesson";
-   return `<details class="course-item"><summary>${course.title}<span class="status-pill ${active?"active":""}">${label}</span></summary><ul>${course.topics.map(topic=>`<li>${topic}</li>`).join("")}</ul>${course.available_lessons?.length?course.available_lessons.map(lesson=>`<p><button class="secondary" data-go="${lesson.day===2?"lesson-day2":"lesson-day3"}">Open Day ${lesson.day}: ${lesson.title}</button></p>`).join(""):(active?`<p><button class="secondary" data-go="lesson">Open Day 1 sample lesson</button></p>`:"")}</details>`;
+   return `<details class="course-item"><summary>${course.title}<span class="status-pill ${active?"active":""}">${label}</span></summary><ul>${course.topics.map(topic=>`<li>${topic}</li>`).join("")}</ul>${course.available_lessons?.length?course.available_lessons.map(lesson=>`<p><button class="secondary" data-go="${lesson.day===2?"lesson-day2":lesson.day===3?"lesson-day3":"lesson-day4"}">Open Day ${lesson.day}: ${lesson.title}</button></p>`).join(""):(active?`<p><button class="secondary" data-go="lesson">Open Day 1 sample lesson</button></p>`:"")}</details>`;
   }).join("")}</div>`).join("");
   target.addEventListener("click",event=>{const button=event.target.closest("[data-go]");if(button)showTab(button.dataset.go)});
  }catch(error){target.innerHTML='<p class="muted">The course catalogue could not be loaded. Please refresh when you are online.</p>'}

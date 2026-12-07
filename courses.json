@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -52,6 +52,12 @@
               "day": 6,
               "title": "Skeletal and muscular systems",
               "path": "./lessons/day-06-skeletal-and-muscular-systems.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 7,
+              "title": "Nervous system and special senses",
+              "path": "./lessons/day-07-nervous-system-and-special-senses.html",
               "status": "draft-teaching-module"
             }
           ]

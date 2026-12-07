@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -101,13 +101,21 @@
         {
           "id": "pathophysiology",
           "title": "Introductory pathophysiology",
-          "status": "planned",
+          "status": "active-sample",
           "topics": [
             "Homeostasis and feedback",
             "Cellular adaptation and injury",
             "Inflammation and healing",
             "Fluid, electrolyte and acid-base principles",
             "Immunity and hypersensitivity"
+          ],
+          "available_lessons": [
+            {
+              "day": 14,
+              "title": "Homeostasis and feedback",
+              "path": "./lessons/day-14-homeostasis-and-feedback.html",
+              "status": "draft-teaching-module"
+            }
           ]
         },
         {

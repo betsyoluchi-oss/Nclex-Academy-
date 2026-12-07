@@ -62,7 +62,7 @@
       "topic": "Male anatomy",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -108,7 +108,7 @@
       "topic": "Leydig cells",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -154,7 +154,7 @@
       "topic": "Sertoli cells",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -200,7 +200,7 @@
       "topic": "Sperm pathway",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -246,7 +246,7 @@
       "topic": "Spermatogenesis",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -292,7 +292,7 @@
       "topic": "Female anatomy",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -338,7 +338,7 @@
       "topic": "Oogenesis",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -384,7 +384,7 @@
       "topic": "HPG axis",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -430,7 +430,7 @@
       "topic": "LH function",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -476,7 +476,7 @@
       "topic": "Progesterone",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -522,7 +522,7 @@
       "topic": "Menstrual cycle",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -568,7 +568,7 @@
       "topic": "Cycle variability",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -614,7 +614,7 @@
       "topic": "Ovarian versus uterine cycle",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -660,7 +660,7 @@
       "topic": "Fertilisation",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -706,7 +706,7 @@
       "topic": "Implantation",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -752,7 +752,7 @@
       "topic": "hCG",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -798,7 +798,7 @@
       "topic": "Lactation",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -844,7 +844,7 @@
       "topic": "Lactation",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -890,7 +890,7 @@
       "topic": "Person-centred assessment",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"
@@ -936,7 +936,7 @@
       "topic": "Clinical reasoning",
       "objective": "Explain reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and person-centred reproductive health assessment.",
       "client_needs": "Health Promotion and Maintenance",
-      "subcategory": "Physiological Integrity",
+      "subcategory": null,
       "cjmm": [
         "Recognise cues",
         "Analyse cues"

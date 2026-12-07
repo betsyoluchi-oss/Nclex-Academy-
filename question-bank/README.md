@@ -24,9 +24,10 @@
 | NCLEXA-AP-018 | Endocrine system | 20 | Draft; source verification and human review pending |
 | NCLEXA-AP-019 | Cardiovascular system | 20 | Draft; source verification and human review pending |
 | NCLEXA-AP-020 | Respiratory system | 20 | Draft; source verification and human review pending |
-| **Total authored** | | **398** | **0 clinically approved** |
+| NCLEXA-AP-021 | Digestive system | 20 | Draft; source verification and human review pending |
+| **Total authored** | | **418** | **0 clinically approved** |
 
-The 398-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
+The 418-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
 
 ## Content safeguards
 
@@ -69,6 +70,7 @@ The question bank is available in the app's **Question bank** tab. Learners can 
 - `batch-018-endocrine-system.json` — 20 original endocrine system draft questions.
 - `batch-019-cardiovascular-system.json` — 20 original cardiovascular system draft questions.
 - `batch-020-respiratory-system.json` — 20 original respiratory system draft questions.
+- `batch-021-digestive-system.json` — 20 original digestive system draft questions.
 - `../question-bank.js` — app-side rendering and scoring engine.
 
 ## Development target and next steps

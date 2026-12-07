@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -40,6 +40,12 @@
               "day": 4,
               "title": "Tissues and histology",
               "path": "./lessons/day-04-tissues-and-histology.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 5,
+              "title": "The integumentary system",
+              "path": "./lessons/day-05-integumentary-system.html",
               "status": "draft-teaching-module"
             }
           ]

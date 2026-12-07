@@ -770,8 +770,8 @@
       ],
       "cognitive_level": "Apply",
       "difficulty": "Moderate",
-      "format": "Moderate",
-      "scoring": "one_point",
+      "format": "multiple_response",
+      "scoring": "all_or_nothing",
       "stem": "A nurse is assessing a patient with possible fluid-volume excess. Which findings should be included as relevant cues? Select all that apply.",
       "options": [
         {
@@ -789,21 +789,28 @@
         {
           "id": "D",
           "text": "Reduced oxygen saturation compared with baseline"
+        },
+        {
+          "id": "E",
+          "text": "A single normal blood pressure that rules out fluid overload"
         }
       ],
       "answer": [
-        "A single normal blood pressure that rules out fluid overload"
+        "A",
+        "B",
+        "C",
+        "D"
       ],
-      "rationale": "A,B,C,D",
+      "rationale": "Rapid weight gain, orthopnoea, crackles and falling oxygen saturation can support concern for fluid excess and pulmonary congestion. Interpret these cues together with history, trends and examination; a normal blood pressure does not rule out overload.",
       "distractor_rationales": {
-        "General": "Rapid weight gain, orthopnoea, crackles and falling oxygen saturation can support concern for fluid excess and pulmonary congestion. Interpret these cues together with history, trends and examination; a normal blood pressure does not exclude overload."
+        "E": "A single normal blood pressure does not rule out fluid-volume excess."
       },
       "sources": [
-        "E: A single normal blood pressure does not rule out fluid-volume excess.",
+        "SRC-OPENRN-FE",
         "SRC-NCSBN-RN-2026"
       ],
       "review_status": "Draft; source verification and qualified human clinical/educational review pending",
-      "risk_level": "SRC-OPENRN-FE",
+      "risk_level": "Moderate",
       "provenance": "Original NCLEX Academy item"
     },
     {
@@ -823,8 +830,8 @@
       ],
       "cognitive_level": "Apply",
       "difficulty": "Moderate",
-      "format": "Moderate",
-      "scoring": "one_point",
+      "format": "multiple_response",
+      "scoring": "all_or_nothing",
       "stem": "A patient has metabolic acidosis. Which clinical information may help identify the underlying cause? Select all that apply.",
       "options": [
         {
@@ -842,21 +849,28 @@
         {
           "id": "D",
           "text": "Renal function and medication history"
+        },
+        {
+          "id": "E",
+          "text": "Assuming anxiety is the cause without assessing the patient"
         }
       ],
       "answer": [
-        "Assuming anxiety is the cause without assessing the patient"
+        "A",
+        "B",
+        "C",
+        "D"
       ],
-      "rationale": "A,B,C,D",
+      "rationale": "Diarrhoea may cause bicarbonate loss; ketoacidosis, lactic acidosis and renal dysfunction are other important possibilities. Clinical perfusion, glucose/ketones, renal function and medicines help identify the cause.",
       "distractor_rationales": {
-        "General": "Diarrhoea may cause bicarbonate loss; ketoacidosis, lactic acidosis and renal dysfunction are other important possibilities. Clinical perfusion, glucose/ketones, renal function and medicines help identify the cause."
+        "E": "Anxiety should not be assumed to explain an acid–base disturbance; assess physiological causes and the whole presentation."
       },
       "sources": [
-        "E: Anxiety should not be assumed to explain an acid–base disturbance; assess physiological causes and the whole presentation.",
+        "SRC-STATPEARLS-AB",
         "SRC-NCSBN-RN-2026"
       ],
       "review_status": "Draft; source verification and qualified human clinical/educational review pending",
-      "risk_level": "SRC-STATPEARLS-AB",
+      "risk_level": "Moderate",
       "provenance": "Original NCLEX Academy item"
     },
     {

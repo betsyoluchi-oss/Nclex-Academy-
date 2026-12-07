@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 25,
+  "version": 26,
   "last_updated": "2026-12-07",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -101,9 +101,16 @@
       "title": "Anatomy and Physiology: Tissue Level of Organization",
       "item_count": 20,
       "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-AP-015",
+      "path": "./question-bank/batch-015-integumentary-system.json",
+      "title": "Anatomy and Physiology: Integumentary System",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
     }
   ],
-  "actual_item_count": 278,
+  "actual_item_count": 298,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

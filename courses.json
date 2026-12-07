@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -126,6 +126,12 @@
               "day": 16,
               "title": "Inflammation and healing",
               "path": "./lessons/day-16-inflammation-and-healing.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 17,
+              "title": "Advanced fluid, electrolyte and acid–base clinical reasoning",
+              "path": "./lessons/day-17-advanced-fluid-electrolyte-acid-base.html",
               "status": "draft-teaching-module"
             }
           ]

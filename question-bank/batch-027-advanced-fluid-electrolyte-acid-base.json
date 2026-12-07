@@ -486,11 +486,13 @@
         }
       ],
       "answer": [
-        "A"
+        "B"
       ],
-      "rationale": "Using the stated formula: 140 − (104 + 18) = 140 − 122 = 18 mmol/L. Interpret the result using the laboratory's own formula and reference interval; albumin affects the measured gap.",
+      "rationale": "Compensation is an adaptive response that may reduce the pH change. It does not remove the underlying cause or replace assessment of the patient.",
       "distractor_rationales": {
-        "General": "A: Compensation does not cure the cause. C: Respiratory responses are generally faster than renal responses. D: Clinical assessment remains necessary."
+        "A": "Compensation does not cure the cause.",
+        "C": "Respiratory responses are generally faster than renal responses.",
+        "D": "Clinical assessment remains necessary."
       },
       "sources": [
         "SRC-STATPEARLS-AB",
@@ -537,11 +539,13 @@
         }
       ],
       "answer": [
-        "B"
+        "A"
       ],
-      "rationale": "140 − (104 + 18) = 140 − 122 = 18 mmol/L. Interpret the result using the laboratory's own formula and reference interval; albumin affects the measured gap.",
+      "rationale": "Using the stated formula: 140 − (104 + 18) = 140 − 122 = 18 mmol/L. Interpret the result using the laboratory's own formula and reference interval; albumin affects the measured gap.",
       "distractor_rationales": {
-        "General": "A: This omits the subtraction correctly. C: This adds chloride and bicarbonate to sodium. D: This is not the stated calculation."
+        "B": "This does not follow the stated subtraction.",
+        "C": "This adds rather than subtracts the chloride and bicarbonate terms.",
+        "D": "This is not the result of the stated formula."
       },
       "sources": [
         "SRC-STATPEARLS-AB",

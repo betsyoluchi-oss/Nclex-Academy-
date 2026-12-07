@@ -17,6 +17,8 @@
 | NCLEXA-CASE-011 | Three six-item clinical-judgment unfolding cases: fluid/perfusion, infection prevention and mealtime insulin safety | 18 | Draft; human clinical and educational review pending |
 | NCLEXA-RN-012 | Renal and urinary nursing: CKD, AKI risk, dialysis access, PD and urinary care | 20 | Draft; source verification and human review pending |
 | NCLEXA-MS-013 | Medication mathematics: conversions, dose calculations and safe notation | 20 | Draft; source verification and human review pending |
+| NCLEXA-AP-014 | Tissue level of organization | 20 | Draft; source verification and human review pending |
+| NCLEXA-AP-015 | Integumentary system | 20 | Draft; source verification and human review pending |
 | **Total authored** | | **298** | **0 clinically approved** |
 
 The 298-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.

@@ -1,0 +1,942 @@
+{
+  "bank_id": "NCLEXA-AP-015",
+  "title": "Anatomy and Physiology: Integumentary System",
+  "version": 1,
+  "created_date": "2026-12-07",
+  "content_scope": "Twenty original foundational questions on skin layers, epidermal cells, dermis, hypodermis, hair, nails, sweat and sebaceous glands, thermoregulation, vitamin D synthesis and ageing.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft only. Source verification and qualified human clinical and independent educational review are pending. These items are not approved for high-stakes use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-CH5",
+      "title": "Anatomy and Physiology 2e, Chapter 5: The Integumentary System",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-introduction",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Skin layers, epidermal cells, accessory structures, skin functions, thermoregulation, vitamin D synthesis and age-related integumentary changes."
+    }
+  ],
+  "items": [
+    {
+      "id": "IN015-001",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Skin organisation",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which structures together make up the integumentary system?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Skin and its accessory structures"
+        },
+        {
+          "id": "B",
+          "text": "Epidermis and skeletal muscle only"
+        },
+        {
+          "id": "C",
+          "text": "Dermis and bones"
+        },
+        {
+          "id": "D",
+          "text": "Hair and nails only"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The integumentary system includes skin plus accessory structures such as hair, nails, sweat glands and sebaceous glands.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-002",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Skin organisation",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement about the hypodermis is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It is the most superficial epidermal layer"
+        },
+        {
+          "id": "B",
+          "text": "It lies beneath the dermis and is closely associated with, but not technically one of, the two skin layers"
+        },
+        {
+          "id": "C",
+          "text": "It is made only of keratinised epithelial cells"
+        },
+        {
+          "id": "D",
+          "text": "It contains no blood vessels or adipose tissue"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The hypodermis or subcutaneous tissue anchors skin to deeper structures and commonly contains loose connective and adipose tissue.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-003",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Epidermis",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which tissue type forms the epidermis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Simple squamous epithelium"
+        },
+        {
+          "id": "B",
+          "text": "Keratinised stratified squamous epithelium"
+        },
+        {
+          "id": "C",
+          "text": "Dense regular connective tissue"
+        },
+        {
+          "id": "D",
+          "text": "Smooth muscle"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The epidermis is keratinised stratified squamous epithelium, providing a protective surface.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-004",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Epidermis",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Why is the epidermis described as avascular?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It has no blood vessels and receives nutrients by diffusion from the dermis"
+        },
+        {
+          "id": "B",
+          "text": "It has no cells"
+        },
+        {
+          "id": "C",
+          "text": "It contains only adipose tissue"
+        },
+        {
+          "id": "D",
+          "text": "It receives all nutrients from sweat glands"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The epidermis contains no blood vessels; nutrients diffuse from the vascular dermis beneath it.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-005",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Epidermis",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which epidermal layer contains actively dividing cells that replace keratinocytes lost at the surface?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stratum corneum"
+        },
+        {
+          "id": "B",
+          "text": "Stratum lucidum"
+        },
+        {
+          "id": "C",
+          "text": "Stratum basale"
+        },
+        {
+          "id": "D",
+          "text": "Stratum granulosum"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The stratum basale is the deepest epidermal layer and contains mitotically active cells.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-006",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Epidermis",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "In which location is the stratum lucidum normally present?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thin skin on the scalp"
+        },
+        {
+          "id": "B",
+          "text": "Thick skin on the palms and soles"
+        },
+        {
+          "id": "C",
+          "text": "All skin covering the trunk"
+        },
+        {
+          "id": "D",
+          "text": "Only skin over joints"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The stratum lucidum is a translucent layer found in thick skin, especially the palms and soles.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-007",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Epidermis",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which sequence lists the epidermal strata from deep to superficial in thick skin?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Corneum, lucidum, granulosum, spinosum, basale"
+        },
+        {
+          "id": "B",
+          "text": "Basale, spinosum, granulosum, lucidum, corneum"
+        },
+        {
+          "id": "C",
+          "text": "Basale, granulosum, spinosum, corneum, lucidum"
+        },
+        {
+          "id": "D",
+          "text": "Spinosum, basale, lucidum, granulosum, corneum"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The order from deepest to most superficial is basale, spinosum, granulosum, lucidum and corneum.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-008",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Epidermis",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which cell produces melanin?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keratinocyte"
+        },
+        {
+          "id": "B",
+          "text": "Fibroblast"
+        },
+        {
+          "id": "C",
+          "text": "Melanocyte"
+        },
+        {
+          "id": "D",
+          "text": "Adipocyte"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Melanocytes produce melanin and transfer it to keratinocytes.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-009",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Epidermis",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "What is a key function of keratin in the epidermis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It carries oxygen to epidermal cells"
+        },
+        {
+          "id": "B",
+          "text": "It produces sweat"
+        },
+        {
+          "id": "C",
+          "text": "It contributes to a tough, water-resistant protective barrier"
+        },
+        {
+          "id": "D",
+          "text": "It contracts arrector pili muscles"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Keratin is a structural protein that contributes to the durability and water resistance of the epidermal surface.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-010",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Dermis",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement best describes the papillary layer of the dermis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A superficial layer of loose areolar connective tissue"
+        },
+        {
+          "id": "B",
+          "text": "A layer of keratinised dead cells"
+        },
+        {
+          "id": "C",
+          "text": "The deepest epidermal layer"
+        },
+        {
+          "id": "D",
+          "text": "A layer composed only of adipocytes"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The papillary dermis is the superficial dermal region and is mainly loose areolar connective tissue.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-011",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Dermis",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which dermal component contributes most directly to tensile strength?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Melanin granules"
+        },
+        {
+          "id": "B",
+          "text": "Collagen fibres"
+        },
+        {
+          "id": "C",
+          "text": "Sweat ducts"
+        },
+        {
+          "id": "D",
+          "text": "Keratinocytes"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Collagen fibres provide structural strength and help the dermis resist tensile forces.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-012",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Hypodermis",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which is a major function of adipose tissue in the hypodermis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Production of melanin"
+        },
+        {
+          "id": "B",
+          "text": "Formation of the epidermal barrier"
+        },
+        {
+          "id": "C",
+          "text": "Energy storage, insulation and cushioning"
+        },
+        {
+          "id": "D",
+          "text": "Secretion of sebum"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Subcutaneous adipose tissue stores energy, cushions underlying structures and provides insulation.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-013",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Accessory structures",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which gland is most directly involved in evaporative cooling?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sebaceous gland"
+        },
+        {
+          "id": "B",
+          "text": "Eccrine sweat gland"
+        },
+        {
+          "id": "C",
+          "text": "Apocrine gland"
+        },
+        {
+          "id": "D",
+          "text": "Mammary gland only"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Eccrine glands release watery sweat onto the surface; evaporation helps remove heat.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-014",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Accessory structures",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "What is the primary secretion of sebaceous glands?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sweat"
+        },
+        {
+          "id": "B",
+          "text": "Melanin"
+        },
+        {
+          "id": "C",
+          "text": "Sebum"
+        },
+        {
+          "id": "D",
+          "text": "Keratin"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Sebaceous glands produce sebum, an oily secretion that lubricates skin and hair.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-015",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Accessory structures",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement correctly describes apocrine sweat glands?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They are the main glands for whole-body evaporative cooling"
+        },
+        {
+          "id": "B",
+          "text": "They are concentrated in certain regions and commonly empty into hair follicles"
+        },
+        {
+          "id": "C",
+          "text": "They produce sebum rather than sweat"
+        },
+        {
+          "id": "D",
+          "text": "They are found only on the palms and soles"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Apocrine glands are concentrated in areas such as the axillae and anogenital region and commonly empty into hair follicles.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-016",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Accessory structures",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which part of a hair is above the skin surface?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hair bulb"
+        },
+        {
+          "id": "B",
+          "text": "Hair root"
+        },
+        {
+          "id": "C",
+          "text": "Hair shaft"
+        },
+        {
+          "id": "D",
+          "text": "Hair papilla"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The hair shaft projects above the skin surface; the root remains within the follicle.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-017",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Accessory structures",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which structure produces most of the nail plate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nail matrix"
+        },
+        {
+          "id": "B",
+          "text": "Nail bed only"
+        },
+        {
+          "id": "C",
+          "text": "Cuticle"
+        },
+        {
+          "id": "D",
+          "text": "Hyponychium"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The nail matrix contains cells that divide and keratinise to form the nail plate.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-018",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Skin functions",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which response helps reduce heat loss in a cold environment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cutaneous vasodilation"
+        },
+        {
+          "id": "B",
+          "text": "Increased eccrine sweating"
+        },
+        {
+          "id": "C",
+          "text": "Cutaneous vasoconstriction"
+        },
+        {
+          "id": "D",
+          "text": "Increased sebum production"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Vasoconstriction reduces blood flow near the skin surface and helps limit heat transfer to the environment.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-019",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Skin functions",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement about vitamin D synthesis is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The skin completes all vitamin D activation without other organs"
+        },
+        {
+          "id": "B",
+          "text": "UVB initiates a skin process, followed by further processing in the liver and kidneys"
+        },
+        {
+          "id": "C",
+          "text": "Sebaceous glands produce active vitamin D"
+        },
+        {
+          "id": "D",
+          "text": "Sweat glands convert calcium into vitamin D"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "UVB radiation initiates vitamin D synthesis in the skin; subsequent hydroxylation steps occur in the liver and kidneys.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IN015-020",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Integumentary System",
+      "topic": "Ageing and assessment",
+      "objective": "Explain integumentary structure and function and relate it to foundational nursing assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which age-related skin change may increase vulnerability to injury?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increased epidermal thickness in every person"
+        },
+        {
+          "id": "B",
+          "text": "Reduced dermal thickness and elasticity can make skin more fragile"
+        },
+        {
+          "id": "C",
+          "text": "Complete loss of all sensory receptors"
+        },
+        {
+          "id": "D",
+          "text": "Universal absence of sweat glands from birth"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Ageing can involve thinner, less elastic skin and reduced protective padding, although changes vary between individuals.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

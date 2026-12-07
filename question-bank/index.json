@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 36,
+  "version": 37,
   "last_updated": "2026-12-07",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -178,9 +178,16 @@
       "title": "Introductory Pathophysiology: Cellular Adaptation and Injury",
       "item_count": 20,
       "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-PH-026",
+      "path": "./question-bank/batch-026-inflammation-and-healing.json",
+      "title": "Introductory Pathophysiology: Inflammation and Healing",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
     }
   ],
-  "actual_item_count": 498,
+  "actual_item_count": 518,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

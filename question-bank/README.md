@@ -211,3 +211,6 @@ Batch 025 uses NCBI Bookshelf StatPearls chapters on cell histology and cell dea
 
 ### Inflammation and healing batch source note
 Batch 026 uses NCBI Bookshelf material on acute inflammation and wound healing for inflammatory mechanisms, cellular recruitment, resolution, repair phases and healing factors, with the NCSBN 2026 RN Test Plan for exam-framework alignment. References do not constitute independent approval; all 20 items remain pending qualified human clinical and educational review.
+
+
+- **Batch 027 advanced fluid, electrolyte and acid–base clinical reasoning — 7 December 2026:** Added 20 original draft items on effective circulating volume and third spacing, crystalloid tonicity, monitoring for fluid-related harm, ABG interpretation and compensation, mixed-disorder recognition, anion-gap calculation, electrolyte safety and clinical escalation. Sources: Open RN Chapter 15, NCBI Bookshelf StatPearls *Physiology, Acid Base Balance*, Merck Manual Professional Edition acid–base material, and the NCSBN 2026 RN Test Plan. All 20 items remain not approved; source verification and qualified human clinical and independent educational review are pending. Static checks do not constitute clinical approval.

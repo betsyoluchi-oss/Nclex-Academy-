@@ -1,0 +1,969 @@
+{
+  "bank_id": "NCLEXA-AP-016",
+  "title": "Anatomy and Physiology: Skeletal and Muscular Systems",
+  "version": 1,
+  "created_date": "2026-12-07",
+  "content_scope": "Twenty original foundational questions on skeletal functions and divisions, bone classification and cells, bone remodelling, joints, muscle tissue types, skeletal muscle organisation, neuromuscular transmission and contraction.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft only. Source verification and qualified human clinical and independent educational review are pending. These items are not approved for high-stakes use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-CH6",
+      "title": "Anatomy and Physiology 2e, Chapter 6: Bone Tissue and the Skeletal System",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-introduction",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Skeletal functions, bone classification, structure, cells, remodelling, marrow and mineral homeostasis."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-CH7",
+      "title": "Anatomy and Physiology 2e, Chapter 7: Axial Skeleton",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Axial and appendicular divisions of the skeleton."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-CH9",
+      "title": "Anatomy and Physiology 2e, Chapter 9: Joints",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Joint classification, synovial joint structures and body movements."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-CH10",
+      "title": "Anatomy and Physiology 2e, Chapter 10: Muscle Tissue",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-introduction",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Muscle types, skeletal muscle organisation, neuromuscular junction, contraction, relaxation and energy metabolism."
+    }
+  ],
+  "items": [
+    {
+      "id": "SM016-001",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Skeletal functions",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which option lists the major functions of the skeletal system most completely?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Support, protection, movement, mineral and fat storage, and blood-cell production"
+        },
+        {
+          "id": "B",
+          "text": "Digestion, hormone secretion, gas exchange and filtration"
+        },
+        {
+          "id": "C",
+          "text": "Voluntary movement and heat production only"
+        },
+        {
+          "id": "D",
+          "text": "Oxygen transport and immune-cell destruction"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The skeleton supports and protects the body, works with muscles to produce movement, stores minerals and fat, and contains red marrow for haematopoiesis.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH6"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-002",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Axial and appendicular skeleton",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which structure belongs to the axial skeleton?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Femur"
+        },
+        {
+          "id": "B",
+          "text": "Scapula"
+        },
+        {
+          "id": "C",
+          "text": "Vertebral column"
+        },
+        {
+          "id": "D",
+          "text": "Humerus"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The axial skeleton forms the central axis and includes the skull, vertebral column and thoracic cage. The limbs and their girdles are appendicular.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH7"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-003",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Bone classification",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "The patella is classified by shape as which type of bone?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Long"
+        },
+        {
+          "id": "B",
+          "text": "Sesamoid"
+        },
+        {
+          "id": "C",
+          "text": "Flat"
+        },
+        {
+          "id": "D",
+          "text": "Irregular"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The patella develops within the tendon of the quadriceps femoris and is a classic sesamoid bone.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH6"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-004",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Long bone anatomy",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which term describes the shaft of a long bone?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Epiphysis"
+        },
+        {
+          "id": "B",
+          "text": "Metaphysis"
+        },
+        {
+          "id": "C",
+          "text": "Diaphysis"
+        },
+        {
+          "id": "D",
+          "text": "Periosteum"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The diaphysis is the shaft; epiphyses are the expanded ends, and the metaphysis is the transition region.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH6"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-005",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Bone tissue",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which bone cell is primarily responsible for producing new bone matrix?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Osteoclast"
+        },
+        {
+          "id": "B",
+          "text": "Osteoblast"
+        },
+        {
+          "id": "C",
+          "text": "Osteocyte"
+        },
+        {
+          "id": "D",
+          "text": "Chondrocyte"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Osteoblasts synthesise and secrete bone matrix and support its mineralisation. Osteoclasts resorb bone; osteocytes maintain mature tissue.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH6"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-006",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Bone remodelling",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement best describes normal bone remodelling?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bone is formed only during childhood"
+        },
+        {
+          "id": "B",
+          "text": "Osteoclasts form bone while osteoblasts dissolve it"
+        },
+        {
+          "id": "C",
+          "text": "Old bone is resorbed and new bone is formed in a coordinated process"
+        },
+        {
+          "id": "D",
+          "text": "Bone mineral content remains fixed throughout life"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Remodelling is continuous. Osteoclasts resorb existing tissue and osteoblasts replace it, helping renew bone and respond to mechanical demands.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH6"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-007",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Bone matrix",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which component contributes most directly to the hardness of mineralised bone?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hydroxyapatite mineral crystals"
+        },
+        {
+          "id": "B",
+          "text": "Elastin fibres"
+        },
+        {
+          "id": "C",
+          "text": "Synovial fluid"
+        },
+        {
+          "id": "D",
+          "text": "Myosin filaments"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Calcium-phosphate-rich hydroxyapatite contributes hardness and compressive strength; collagen contributes tensile strength and flexibility.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH6"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-008",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Bone marrow",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which function is associated with red bone marrow?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Storage of synovial fluid"
+        },
+        {
+          "id": "B",
+          "text": "Haematopoiesis"
+        },
+        {
+          "id": "C",
+          "text": "Production of bile"
+        },
+        {
+          "id": "D",
+          "text": "Formation of skeletal muscle fibres"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Red marrow is the site of blood-cell production, including erythrocytes, leukocytes and platelets.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH6"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-009",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Joint classification",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A joint whose bones are connected by dense fibrous connective tissue is structurally classified as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Synovial"
+        },
+        {
+          "id": "B",
+          "text": "Cartilaginous"
+        },
+        {
+          "id": "C",
+          "text": "Fibrous"
+        },
+        {
+          "id": "D",
+          "text": "Ball-and-socket"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Fibrous joints are connected by dense fibrous connective tissue. Synovial joints have a cavity; cartilaginous joints are connected by cartilage.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH9"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-010",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Synovial joints",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which structure produces synovial fluid?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Articular cartilage"
+        },
+        {
+          "id": "B",
+          "text": "Synovial membrane"
+        },
+        {
+          "id": "C",
+          "text": "Periosteum"
+        },
+        {
+          "id": "D",
+          "text": "Tendon"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The synovial membrane lines the inner surface of the capsule (except over articular cartilage) and secretes synovial fluid.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH6"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-011",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Tendons and ligaments",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement correctly distinguishes a tendon from a ligament?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A tendon connects bone to bone; a ligament connects muscle to bone"
+        },
+        {
+          "id": "B",
+          "text": "A tendon connects muscle to bone; a ligament connects bone to bone"
+        },
+        {
+          "id": "C",
+          "text": "Both connect cartilage to muscle"
+        },
+        {
+          "id": "D",
+          "text": "Both are types of synovial membrane"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Tendons transmit force from muscle to bone. Ligaments connect bones and help stabilise or guide joints.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH9"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-012",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Joint movements",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Moving an arm laterally away from the body's midline is called:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Adduction"
+        },
+        {
+          "id": "B",
+          "text": "Flexion"
+        },
+        {
+          "id": "C",
+          "text": "Abduction"
+        },
+        {
+          "id": "D",
+          "text": "Circumduction"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Abduction is movement away from the midline; adduction is movement toward it.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH9"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-013",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Muscle tissue types",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which muscle tissue is striated, involuntary and found in the myocardium?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Skeletal"
+        },
+        {
+          "id": "B",
+          "text": "Smooth"
+        },
+        {
+          "id": "C",
+          "text": "Cardiac"
+        },
+        {
+          "id": "D",
+          "text": "Tendinous"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Cardiac muscle forms the myocardium. It is striated but involuntary, with specialised cell connections including intercalated discs.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH10"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-014",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Muscle tissue types",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which description best matches smooth muscle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Striated, multinucleated fibres attached to bones"
+        },
+        {
+          "id": "B",
+          "text": "Non-striated, involuntary cells in walls of many hollow organs"
+        },
+        {
+          "id": "C",
+          "text": "Striated, branched cells found only in the heart"
+        },
+        {
+          "id": "D",
+          "text": "Voluntary fibres with sarcomeres and peripheral nuclei"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Smooth muscle is non-striated and involuntary. It occurs in the walls of hollow organs and blood vessels, among other sites.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH10"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-015",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Muscle organisation",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which connective-tissue layer surrounds an individual skeletal muscle fibre?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Epimysium"
+        },
+        {
+          "id": "B",
+          "text": "Perimysium"
+        },
+        {
+          "id": "C",
+          "text": "Endomysium"
+        },
+        {
+          "id": "D",
+          "text": "Periosteum"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Endomysium surrounds an individual muscle fibre; perimysium surrounds a fascicle; epimysium surrounds the whole muscle.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH10"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-016",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Sarcomere",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "The sarcomere is best defined as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The connective tissue around an entire muscle"
+        },
+        {
+          "id": "B",
+          "text": "The functional contractile unit between two Z discs"
+        },
+        {
+          "id": "C",
+          "text": "The space between a neuron and a muscle fibre"
+        },
+        {
+          "id": "D",
+          "text": "The membrane surrounding the muscle cell"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "A sarcomere extends from one Z disc to the next and contains the organised actin and myosin filaments responsible for striated muscle contraction.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH10"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-017",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Neuromuscular junction",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which neurotransmitter is released by the motor neuron at the skeletal neuromuscular junction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dopamine"
+        },
+        {
+          "id": "B",
+          "text": "Acetylcholine"
+        },
+        {
+          "id": "C",
+          "text": "Serotonin"
+        },
+        {
+          "id": "D",
+          "text": "Norepinephrine"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Acetylcholine is released from the motor-neuron terminal and binds receptors on the muscle motor end plate.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH10"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-018",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Muscle contraction",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "What is the immediate effect of calcium binding to troponin in skeletal muscle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It breaks down ATP in the synaptic cleft"
+        },
+        {
+          "id": "B",
+          "text": "It moves tropomyosin and exposes myosin-binding sites on actin"
+        },
+        {
+          "id": "C",
+          "text": "It detaches the tendon from bone"
+        },
+        {
+          "id": "D",
+          "text": "It prevents the muscle action potential"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Calcium binding changes troponin's configuration, shifting tropomyosin away from actin's myosin-binding sites and permitting cross-bridge cycling.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH10"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-019",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "ATP and cross-bridge cycling",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Why is ATP required during the actin–myosin cross-bridge cycle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "ATP binding allows myosin to detach from actin, and hydrolysis re-energises the myosin head"
+        },
+        {
+          "id": "B",
+          "text": "ATP permanently binds actin and prevents contraction"
+        },
+        {
+          "id": "C",
+          "text": "ATP replaces calcium in troponin"
+        },
+        {
+          "id": "D",
+          "text": "ATP is used only by the motor neuron, not muscle"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "ATP binding detaches myosin from actin; hydrolysis energises the myosin head for another cycle. ATP also supports calcium reuptake during relaxation.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH10"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "SM016-020",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Skeletal and Muscular Systems",
+      "topic": "Musculoskeletal conditions",
+      "objective": "Explain foundational musculoskeletal anatomy and physiology and relate it to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement correctly distinguishes osteoporosis from osteoarthritis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Osteoporosis primarily affects articular cartilage; osteoarthritis primarily reduces bone density"
+        },
+        {
+          "id": "B",
+          "text": "Osteoporosis reduces bone strength; osteoarthritis is a disorder of joint tissues including articular cartilage"
+        },
+        {
+          "id": "C",
+          "text": "Both terms describe the same disease"
+        },
+        {
+          "id": "D",
+          "text": "Osteoarthritis is a normal synonym for a fracture"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Osteoporosis is a skeletal disorder associated with reduced bone strength and increased fracture risk. Osteoarthritis affects joints and includes changes to articular cartilage and other joint structures.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH6"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

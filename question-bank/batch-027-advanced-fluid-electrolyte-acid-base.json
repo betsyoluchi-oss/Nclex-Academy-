@@ -607,57 +607,6 @@
       "version": 1,
       "course": "Introductory Pathophysiology",
       "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
-      "topic": "Metabolic alkalosis mechanism",
-      "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
-      "client_needs": "Physiological Integrity",
-      "subcategory": "Reduction of Risk Potential",
-      "cjmm": [
-        "Recognise cues",
-        "Analyse cues"
-      ],
-      "cognitive_level": "Apply",
-      "difficulty": "Moderate",
-      "format": "single_best_answer",
-      "scoring": "one_point",
-      "stem": "A patient has persistent vomiting and gastric suction. Which acid–base disturbance is a recognised consequence of gastric hydrogen-ion loss?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Metabolic alkalosis"
-        },
-        {
-          "id": "B",
-          "text": "Respiratory acidosis"
-        },
-        {
-          "id": "C",
-          "text": "Respiratory alkalosis"
-        },
-        {
-          "id": "D",
-          "text": "Metabolic acidosis due to bicarbonate loss"
-        }
-      ],
-      "answer": [
-        "A"
-      ],
-      "rationale": "Loss of gastric hydrochloric acid can contribute to metabolic alkalosis. Volume and chloride depletion and potassium abnormalities may help maintain the disturbance.",
-      "distractor_rationales": {
-        "General": "B: This is not the primary expected consequence of gastric acid loss. C: Hyperventilation is not the defining mechanism. D: Diarrhoeal bicarbonate loss is a different mechanism."
-      },
-      "sources": [
-        "SRC-MERCK-AB",
-        "SRC-NCSBN-RN-2026"
-      ],
-      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
-      "risk_level": "Moderate",
-      "provenance": "Original NCLEX Academy item"
-    },
-    {
-      "id": "FE027-013",
-      "version": 1,
-      "course": "Introductory Pathophysiology",
-      "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
       "topic": "Potassium replacement safety",
       "objective": "Interpret fluid distribution, acid–base patterns and electrolyte risks; prioritise assessment, monitoring and escalation within nursing scope.",
       "client_needs": "Physiological Integrity",
@@ -705,7 +654,7 @@
       "provenance": "Original NCLEX Academy item"
     },
     {
-      "id": "FE027-014",
+      "id": "FE027-013",
       "version": 1,
       "course": "Introductory Pathophysiology",
       "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
@@ -756,7 +705,7 @@
       "provenance": "Original NCLEX Academy item"
     },
     {
-      "id": "FE027-015",
+      "id": "FE027-014",
       "version": 1,
       "course": "Introductory Pathophysiology",
       "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
@@ -807,7 +756,7 @@
       "provenance": "Original NCLEX Academy item"
     },
     {
-      "id": "FE027-016",
+      "id": "FE027-015",
       "version": 1,
       "course": "Introductory Pathophysiology",
       "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
@@ -858,7 +807,7 @@
       "provenance": "Original NCLEX Academy item"
     },
     {
-      "id": "FE027-017",
+      "id": "FE027-016",
       "version": 1,
       "course": "Introductory Pathophysiology",
       "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
@@ -911,7 +860,7 @@
       "provenance": "Original NCLEX Academy item"
     },
     {
-      "id": "FE027-018",
+      "id": "FE027-017",
       "version": 1,
       "course": "Introductory Pathophysiology",
       "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
@@ -964,7 +913,7 @@
       "provenance": "Original NCLEX Academy item"
     },
     {
-      "id": "FE027-019",
+      "id": "FE027-018",
       "version": 1,
       "course": "Introductory Pathophysiology",
       "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
@@ -1017,7 +966,7 @@
       "provenance": "Original NCLEX Academy item"
     },
     {
-      "id": "FE027-020",
+      "id": "FE027-019",
       "version": 1,
       "course": "Introductory Pathophysiology",
       "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
@@ -1070,7 +1019,7 @@
       "provenance": "Original NCLEX Academy item"
     },
     {
-      "id": "FE027-021",
+      "id": "FE027-020",
       "version": 1,
       "course": "Introductory Pathophysiology",
       "subject": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",

@@ -1,0 +1,1000 @@
+{
+  "bank_id": "NCLEXA-PH-025",
+  "title": "Introductory Pathophysiology: Cellular Adaptation and Injury",
+  "version": 1,
+  "created_date": "2026-12-07",
+  "content_scope": "Twenty original foundational questions on hypertrophy, hyperplasia, atrophy, metaplasia, dysplasia, causes and mechanisms of cell injury, reversible and irreversible injury, necrosis, apoptosis, ischaemia, infarction, reperfusion injury and nursing assessment.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft only. Source verification and qualified human clinical and independent educational review are pending. These items are not approved for high-stakes use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCBI-CELL-DEATH",
+      "title": "Histology, Cell Death",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK526045/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "2023",
+      "accessed": "2026-12-07",
+      "use": "Cell adaptation, reversible and irreversible injury, necrosis and apoptosis."
+    },
+    {
+      "source_id": "SRC-NCBI-CELL",
+      "title": "Histology, Cell",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554382/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "2024",
+      "accessed": "2026-12-07",
+      "use": "Cellular adaptation categories including hypertrophy, hyperplasia, atrophy, metaplasia and dysplasia."
+    },
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/public-files/2026_rn_test-plan.pdf",
+      "publisher": "National Council of State Boards of Nursing",
+      "published": "2026",
+      "accessed": "2026-12-07",
+      "use": "Exam framework, biological sciences integration and clinical judgement."
+    }
+  ],
+  "items": [
+    {
+      "id": "CI025-001",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Adaptation overview",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A cell exposed to a persistent but non-lethal increase in workload may initially respond by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Immediately undergoing necrosis"
+        },
+        {
+          "id": "B",
+          "text": "Adapting its size, number, phenotype or activity"
+        },
+        {
+          "id": "C",
+          "text": "Losing all membrane function"
+        },
+        {
+          "id": "D",
+          "text": "Always developing malignancy"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Cells may adapt to stress when it remains within their adaptive capacity. If the stress is excessive or prolonged, injury and cell death may follow.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-002",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Hypertrophy",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which statement defines hypertrophy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An increase in cell number"
+        },
+        {
+          "id": "B",
+          "text": "A decrease in cell size"
+        },
+        {
+          "id": "C",
+          "text": "An increase in individual cell size"
+        },
+        {
+          "id": "D",
+          "text": "Replacement of one mature cell type by another"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Hypertrophy is an increase in the size of individual cells, often due to increased synthesis of proteins and organelles.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-003",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Hyperplasia",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which change is most directly described as hyperplasia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An increase in the number of cells through proliferation"
+        },
+        {
+          "id": "B",
+          "text": "An increase in cell size without cell division"
+        },
+        {
+          "id": "C",
+          "text": "A decrease in cell size from disuse"
+        },
+        {
+          "id": "D",
+          "text": "Cell death with membrane rupture"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Hyperplasia is an increase in cell number and occurs in tissues with cells capable of division.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-004",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Atrophy",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient has reduced muscle mass after prolonged immobilisation. Which cellular adaptation best explains this finding?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Metaplasia"
+        },
+        {
+          "id": "B",
+          "text": "Hypertrophy"
+        },
+        {
+          "id": "C",
+          "text": "Atrophy"
+        },
+        {
+          "id": "D",
+          "text": "Dysplasia"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Disuse can cause atrophy, involving reduced cell size and tissue mass as protein synthesis falls and protein breakdown increases.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-005",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Metaplasia",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A person with chronic gastro-oesophageal reflux develops Barrett oesophagus. Which cellular change is involved?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hypertrophy of cardiac muscle"
+        },
+        {
+          "id": "B",
+          "text": "Metaplasia of the oesophageal epithelium"
+        },
+        {
+          "id": "C",
+          "text": "Necrosis of all oesophageal cells"
+        },
+        {
+          "id": "D",
+          "text": "Physiological hyperplasia of skeletal muscle"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Barrett oesophagus involves replacement of the usual lower oesophageal squamous epithelium by intestinal-type columnar epithelium in response to chronic reflux injury.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-006",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Dysplasia",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which statement about dysplasia is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It is always invasive cancer."
+        },
+        {
+          "id": "B",
+          "text": "It describes disordered cellular growth and maturation and may represent a precancerous change."
+        },
+        {
+          "id": "C",
+          "text": "It is identical to physiological hypertrophy."
+        },
+        {
+          "id": "D",
+          "text": "It is a normal increase in cell size during pregnancy."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Dysplasia involves abnormal cellular organisation and maturation. Depending on tissue and grade, it can be associated with increased risk of malignancy, but it is not itself synonymous with invasive cancer.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-007",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Causes of injury",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which situation most directly causes ischaemic cell injury?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A temporary increase in muscle workload with adequate perfusion"
+        },
+        {
+          "id": "B",
+          "text": "Reduced blood flow that limits oxygen and nutrient delivery"
+        },
+        {
+          "id": "C",
+          "text": "Normal cell turnover through apoptosis"
+        },
+        {
+          "id": "D",
+          "text": "A controlled increase in cell number during tissue repair"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Ischaemia is reduced blood flow to tissue. It limits oxygen and nutrient delivery and impairs waste removal, which can injure cells.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-008",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Reversible injury",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A transient reduction in cellular ATP causes failure of sodium-potassium pumps. Which early change is expected?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cellular swelling due to sodium and water accumulation"
+        },
+        {
+          "id": "B",
+          "text": "Immediate calcification of all mitochondria"
+        },
+        {
+          "id": "C",
+          "text": "Increased membrane integrity and reduced cell volume"
+        },
+        {
+          "id": "D",
+          "text": "Formation of a mature scar within minutes"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "ATP-dependent ion pumps fail when energy is depleted. Sodium accumulates inside cells and water follows, producing cellular swelling.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-009",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "ATP depletion",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which mechanism best links severe hypoxia to cellular injury?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increased oxidative phosphorylation and ATP production"
+        },
+        {
+          "id": "B",
+          "text": "Reduced mitochondrial ATP generation and failure of energy-dependent processes"
+        },
+        {
+          "id": "C",
+          "text": "Permanent increase in membrane pump activity"
+        },
+        {
+          "id": "D",
+          "text": "Immediate conversion of all cells into adipocytes"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Hypoxia can reduce oxidative phosphorylation and ATP generation. Energy-dependent ion pumps and other cellular processes then fail.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-010",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Calcium overload",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Excess intracellular calcium can worsen cell injury because it:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inhibits all destructive enzymes"
+        },
+        {
+          "id": "B",
+          "text": "Activates enzymes that damage membranes, proteins and DNA"
+        },
+        {
+          "id": "C",
+          "text": "Prevents mitochondrial dysfunction"
+        },
+        {
+          "id": "D",
+          "text": "Always triggers physiological hyperplasia"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Raised cytosolic calcium activates phospholipases, proteases, endonucleases and ATPases, contributing to membrane, protein and DNA damage.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-011",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Oxidative stress",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Reactive oxygen species can injure cells primarily by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Improving DNA repair in every circumstance"
+        },
+        {
+          "id": "B",
+          "text": "Damaging lipids, proteins and DNA when antioxidant defences are overwhelmed"
+        },
+        {
+          "id": "C",
+          "text": "Increasing ATP production without limit"
+        },
+        {
+          "id": "D",
+          "text": "Preventing all inflammatory responses"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Excess reactive oxygen species cause oxidative damage to membrane lipids, proteins and DNA when cellular antioxidant defences are insufficient.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-012",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Irreversible injury",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which finding is most closely associated with progression to irreversible cell injury?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Brief reversible cellular swelling only"
+        },
+        {
+          "id": "B",
+          "text": "Persistent severe mitochondrial dysfunction and loss of membrane integrity"
+        },
+        {
+          "id": "C",
+          "text": "Temporary increase in enzyme activity after exercise"
+        },
+        {
+          "id": "D",
+          "text": "Normal cellular adaptation to increased workload"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Persistent mitochondrial dysfunction and severe membrane damage are central features of irreversible injury and cell death.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-013",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Necrosis",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which feature is typical of necrosis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cell shrinkage with membrane-bound fragments and minimal inflammation"
+        },
+        {
+          "id": "B",
+          "text": "Cell swelling, membrane breakdown and leakage of intracellular contents"
+        },
+        {
+          "id": "C",
+          "text": "A completely intact membrane throughout the process"
+        },
+        {
+          "id": "D",
+          "text": "A normal physiological response with no tissue injury"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Necrosis is associated with loss of membrane integrity, cellular swelling and leakage of intracellular contents, often provoking inflammation.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-014",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Apoptosis",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which statement best describes apoptosis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unregulated cell rupture caused only by trauma"
+        },
+        {
+          "id": "B",
+          "text": "Regulated cell death that helps remove unneeded or damaged cells"
+        },
+        {
+          "id": "C",
+          "text": "A form of hyperplasia"
+        },
+        {
+          "id": "D",
+          "text": "A synonym for tissue infarction"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Apoptosis is a regulated cell-death process important in development and tissue maintenance. Apoptotic bodies are usually cleared with little surrounding inflammation.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-015",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Necrosis versus apoptosis",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which feature most clearly distinguishes typical apoptosis from typical necrosis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Apoptosis usually preserves membrane integrity during much of the process and causes less inflammation."
+        },
+        {
+          "id": "B",
+          "text": "Apoptosis always causes widespread tissue inflammation."
+        },
+        {
+          "id": "C",
+          "text": "Necrosis is always a normal developmental process."
+        },
+        {
+          "id": "D",
+          "text": "Necrosis requires caspase-mediated programmed cell removal in every case."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "During apoptosis, membrane integrity is sufficiently preserved as the cell fragments into membrane-bound bodies, limiting leakage and inflammation compared with typical necrosis.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-016",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Infarction",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "An infarction is best defined as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "An increase in cell size from workload"
+        },
+        {
+          "id": "B",
+          "text": "An area of tissue necrosis caused by ischaemia"
+        },
+        {
+          "id": "C",
+          "text": "A reversible increase in cell number"
+        },
+        {
+          "id": "D",
+          "text": "A normal process of programmed cell removal"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "An infarction is tissue necrosis resulting from inadequate blood supply. The consequences depend on tissue, collateral circulation and duration of ischaemia.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-017",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Reperfusion injury",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Why can tissue injury sometimes increase after blood flow is restored to previously ischaemic tissue?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Restored blood flow always causes immediate apoptosis of every cell."
+        },
+        {
+          "id": "B",
+          "text": "Reactive oxygen species, inflammation and calcium-related mechanisms can contribute to reperfusion injury."
+        },
+        {
+          "id": "C",
+          "text": "Reperfusion prevents oxygen from reaching the tissue."
+        },
+        {
+          "id": "D",
+          "text": "The process is proof that reperfusion should be avoided."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Reperfusion is essential to rescue viable tissue, but reactive oxygen species, inflammatory responses, calcium overload and mitochondrial dysfunction can contribute to additional injury.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-018",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Autophagy",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "What is the principal role of autophagy in normal cellular maintenance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To recycle cellular components and damaged organelles through lysosomal breakdown"
+        },
+        {
+          "id": "B",
+          "text": "To convert all healthy cells into cancer cells"
+        },
+        {
+          "id": "C",
+          "text": "To cause immediate membrane rupture"
+        },
+        {
+          "id": "D",
+          "text": "To increase extracellular fluid osmolality"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Autophagy delivers cellular components and damaged organelles to lysosomes for breakdown and recycling, supporting cellular quality control and survival during stress.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-019",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Clinical application",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient develops new chest discomfort, diaphoresis and shortness of breath. Which nursing action best reflects the significance of possible acute myocardial injury?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume the symptoms represent benign cellular adaptation and reassess next week."
+        },
+        {
+          "id": "B",
+          "text": "Promptly assess the patient, obtain observations and follow the emergency chest-pain/escalation pathway."
+        },
+        {
+          "id": "C",
+          "text": "Wait for a single biomarker result before escalating."
+        },
+        {
+          "id": "D",
+          "text": "Document the symptoms without notifying the responsible team."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "New chest discomfort with associated symptoms may represent a time-critical emergency. Immediate assessment and escalation according to local policy should not be delayed for a biomarker result.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "CI025-020",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Cellular Adaptation and Injury",
+      "topic": "Clinical reasoning",
+      "objective": "Explain cellular adaptations, mechanisms of cell injury, cell death and nursing assessment of impaired tissue integrity and perfusion.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with poor peripheral perfusion has cool mottled skin and reduced urine output. Which interpretation is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "These findings can indicate impaired tissue perfusion and require prompt assessment and escalation."
+        },
+        {
+          "id": "B",
+          "text": "They confirm a specific histological pattern of necrosis."
+        },
+        {
+          "id": "C",
+          "text": "They prove that all cells in the body are irreversibly injured."
+        },
+        {
+          "id": "D",
+          "text": "They are expected signs of physiological hypertrophy."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Cool mottled skin and reduced urine output can be concerning cues of impaired perfusion. The nurse should assess the whole patient, review trends and escalate promptly; these findings alone do not establish a histological diagnosis.",
+      "sources": [
+        "SRC-NCBI-CELL-DEATH",
+        "SRC-NCBI-CELL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

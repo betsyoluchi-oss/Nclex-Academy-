@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 23,
+  "version": 24,
   "last_updated": "2026-12-07",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -87,9 +87,16 @@
       "title": "Renal and Urinary Nursing: Kidney Function, Dialysis and Urinary Care",
       "item_count": 20,
       "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-MS-013",
+      "path": "./question-bank/batch-013-medication-mathematics.json",
+      "title": "Medication Mathematics: Metric Conversions, Dose Calculations and Safe Notation",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
     }
   ],
-  "actual_item_count": 238,
+  "actual_item_count": 258,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

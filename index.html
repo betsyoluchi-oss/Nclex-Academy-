@@ -321,7 +321,6 @@ async function loadDay3Lesson(){
  const target=document.getElementById("day3LessonContent");
  try{
   const response=await fetch("./lessons/day-03-anatomical-terminology-and-body-organisation.html");
-  const response=await fetch("./lessons/day-04-tissues-and-histology.html");
   if(!response.ok) throw new Error("Lesson unavailable");
   target.innerHTML=await response.text();
  }catch(error){
@@ -329,6 +328,17 @@ async function loadDay3Lesson(){
  }
 }
 loadDay3Lesson();
+async function loadDay4Lesson(){
+ const target=document.getElementById("day4LessonContent");
+ try{
+  const response=await fetch("./lessons/day-04-tissues-and-histology.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.innerHTML='<p class="muted">The Day 4 lesson could not be loaded. Please refresh when online.</p>';
+ }
+}
+loadDay4Lesson();
 
 
 function updateProgress(){const done=localStorage.getItem("nclexDay1Complete")==="yes";document.getElementById("progressBar").style.width=done?"16.66%":"0%";document.getElementById("progressText").textContent=done?"Day 1 knowledge check completed":"Day 1 not yet completed"}

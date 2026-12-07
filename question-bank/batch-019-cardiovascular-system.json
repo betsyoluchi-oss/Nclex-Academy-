@@ -63,21 +63,21 @@
     },
     {
       "source_id": "SRC-OPENSTAX-AP2E-20-3",
-      "title": "20.3 Venous Return and Regulation of Blood Flow",
-      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-3-venous-return-and-regulation-of-blood-flow",
+      "title": "20.3 Capillary Exchange",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-3-capillary-exchange",
       "publisher": "OpenStax, Rice University",
       "published": "2022",
       "accessed": "2026-12-07",
-      "use": "Venous return and mechanisms regulating regional blood flow."
+      "use": "Diffusion, filtration, reabsorption and lymphatic return."
     },
     {
       "source_id": "SRC-OPENSTAX-AP2E-20-4",
-      "title": "20.4 Capillary Exchange",
-      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-4-capillary-exchange",
+      "title": "20.4 Homeostatic Regulation of the Vascular System",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-4-homeostatic-regulation-of-the-vascular-system",
       "publisher": "OpenStax, Rice University",
       "published": "2022",
       "accessed": "2026-12-07",
-      "use": "Capillary exchange and movement between blood and interstitial fluid."
+      "use": "Baroreceptor reflexes and neural, endocrine and local vascular regulation."
     },
     {
       "source_id": "SRC-OPENSTAX-AP2E-19-REVIEW",
@@ -96,6 +96,15 @@
       "published": "2022",
       "accessed": "2026-12-07",
       "use": "Review of blood vessel anatomy, flow and pressure."
+    },
+    {
+      "source_id": "SRC-LEVICK-MICHEL-2010-STARLING",
+      "title": "Microvascular fluid exchange and the revised Starling principle",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20200043/",
+      "publisher": "Cardiovascular Research",
+      "published": "2010",
+      "accessed": "2026-12-07",
+      "use": "Evidence on the revised Starling principle, transient absorption and the role of lymphatic return."
     }
   ],
   "items": [
@@ -829,7 +838,7 @@
       ],
       "rationale": "Skeletal-muscle contractions compress veins and, with one-way valves, help move blood centrally. Respiratory pressure changes also support venous return.",
       "sources": [
-        "SRC-OPENSTAX-AP2E-20-3"
+        "SRC-OPENSTAX-AP2E-20-2"
       ],
       "review_status": "Draft; source verification and qualified human clinical/educational review pending",
       "risk_level": "Low",
@@ -967,7 +976,8 @@
       ],
       "rationale": "In the classic Starling model, capillary hydrostatic pressure favours filtration near the arterial end. Actual exchange depends on hydrostatic and oncotic pressures, permeability and the revised glycocalyx model; lymphatics return excess interstitial fluid.",
       "sources": [
-        "SRC-OPENSTAX-AP2E-20-4"
+        "SRC-OPENSTAX-AP2E-20-3",
+        "SRC-LEVICK-MICHEL-2010-STARLING"
       ],
       "review_status": "Draft; source verification and qualified human clinical/educational review pending",
       "risk_level": "Low",
@@ -1013,7 +1023,7 @@
       ],
       "rationale": "Stretch-sensitive baroreceptors in the carotid sinus and aortic arch send signals to brainstem cardiovascular centres, contributing to short-term blood-pressure regulation.",
       "sources": [
-        "SRC-OPENSTAX-AP2E-20-2"
+        "SRC-OPENSTAX-AP2E-20-4"
       ],
       "review_status": "Draft; source verification and qualified human clinical/educational review pending",
       "risk_level": "Low",

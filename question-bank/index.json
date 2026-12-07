@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 29,
+  "version": 30,
   "last_updated": "2026-12-07",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -129,9 +129,16 @@
       "title": "Anatomy and Physiology: Endocrine System",
       "item_count": 20,
       "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-AP-019",
+      "path": "./question-bank/batch-019-cardiovascular-system.json",
+      "title": "Anatomy and Physiology: Cardiovascular System",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
     }
   ],
-  "actual_item_count": 358,
+  "actual_item_count": 378,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

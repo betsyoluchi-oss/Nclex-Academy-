@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 24,
+  "version": 25,
   "last_updated": "2026-12-07",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -94,9 +94,16 @@
       "title": "Medication Mathematics: Metric Conversions, Dose Calculations and Safe Notation",
       "item_count": 20,
       "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-AP-014",
+      "path": "./question-bank/batch-014-tissues-histology.json",
+      "title": "Anatomy and Physiology: Tissue Level of Organization",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
     }
   ],
-  "actual_item_count": 258,
+  "actual_item_count": 278,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

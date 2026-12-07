@@ -1,0 +1,942 @@
+{
+  "bank_id": "NCLEXA-AP-014",
+  "title": "Anatomy and Physiology: Tissue Level of Organization",
+  "version": 1,
+  "created_date": "2026-12-07",
+  "content_scope": "Twenty original foundational questions on the four primary tissue types, epithelial classification, connective tissue matrix, muscle, nervous tissue, tissue membranes and tissue repair.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft only. Source verification and qualified human clinical and independent educational review are pending. These items are not approved for high-stakes use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-CH4",
+      "title": "Anatomy and Physiology 2e, Chapter 4: The Tissue Level of Organization",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-introduction",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Four primary tissue types, epithelial classification and functions, connective tissue and extracellular matrix, muscle and nervous tissue, tissue membranes, tissue injury and repair."
+    }
+  ],
+  "items": [
+    {
+      "id": "TI014-001",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Tissue classification",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which statement best defines a tissue?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A collection of organs that perform unrelated tasks"
+        },
+        {
+          "id": "B",
+          "text": "A group of cells and surrounding material organised to perform related functions"
+        },
+        {
+          "id": "C",
+          "text": "A single specialised cell with no supporting material"
+        },
+        {
+          "id": "D",
+          "text": "A cavity containing several organ systems"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "A tissue is an organised group of cells together with extracellular material that performs particular functions.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-002",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Tissue classification",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which list contains the four primary tissue types?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Epithelial, vascular, skeletal and glandular"
+        },
+        {
+          "id": "B",
+          "text": "Connective, endocrine, lymphatic and nervous"
+        },
+        {
+          "id": "C",
+          "text": "Epithelial, connective, muscle and nervous"
+        },
+        {
+          "id": "D",
+          "text": "Muscle, bone, blood and cartilage"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The four broad categories are epithelial, connective, muscle and nervous tissue.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-003",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Epithelial tissue",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which feature is most characteristic of epithelial tissue?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Widely separated cells in abundant matrix"
+        },
+        {
+          "id": "B",
+          "text": "Closely packed cells with very little extracellular matrix"
+        },
+        {
+          "id": "C",
+          "text": "Mineralised matrix with osteocytes"
+        },
+        {
+          "id": "D",
+          "text": "Long contractile fibres with sarcomeres"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Epithelia have closely packed cells and relatively little extracellular material between them.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-004",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Epithelial tissue",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A single layer of flattened cells specialised for diffusion is classified as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stratified squamous epithelium"
+        },
+        {
+          "id": "B",
+          "text": "Simple cuboidal epithelium"
+        },
+        {
+          "id": "C",
+          "text": "Simple squamous epithelium"
+        },
+        {
+          "id": "D",
+          "text": "Transitional epithelium"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Simple describes one layer; squamous describes flattened cells. This thin arrangement supports diffusion.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-005",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Epithelial tissue",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which epithelial type is specialised to stretch as the urinary bladder fills?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Simple columnar epithelium"
+        },
+        {
+          "id": "B",
+          "text": "Transitional epithelium"
+        },
+        {
+          "id": "C",
+          "text": "Stratified cuboidal epithelium"
+        },
+        {
+          "id": "D",
+          "text": "Pseudostratified ciliated columnar epithelium"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Transitional epithelium changes cell shape and accommodates stretching in parts of the urinary tract.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-006",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Epithelial tissue",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement about pseudostratified epithelium is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It always contains several complete cell layers"
+        },
+        {
+          "id": "B",
+          "text": "No cells contact the basement membrane"
+        },
+        {
+          "id": "C",
+          "text": "All cells contact the basement membrane, although not all reach the free surface"
+        },
+        {
+          "id": "D",
+          "text": "It is found only in the epidermis"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "It appears multilayered because nuclei lie at different levels, but all cells contact the basement membrane.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-007",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Epithelial tissue",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which is a principal function of simple columnar epithelium in much of the digestive tract?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mineral storage and blood-cell formation"
+        },
+        {
+          "id": "B",
+          "text": "Absorption and secretion"
+        },
+        {
+          "id": "C",
+          "text": "Voluntary movement"
+        },
+        {
+          "id": "D",
+          "text": "Rapid electrical conduction"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Simple columnar epithelium commonly supports absorption and secretion in the digestive tract.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-008",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Epithelial tissue",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement correctly compares exocrine and endocrine glands?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both always release products through ducts"
+        },
+        {
+          "id": "B",
+          "text": "Endocrine glands release products onto the skin surface"
+        },
+        {
+          "id": "C",
+          "text": "Exocrine glands use ducts; endocrine glands release hormones into interstitial fluid and blood"
+        },
+        {
+          "id": "D",
+          "text": "Neither is derived from epithelial tissue"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Exocrine glands release products through ducts; endocrine glands are ductless and secrete hormones into interstitial fluid and circulation.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-009",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Connective tissue",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "What is the extracellular matrix of connective tissue composed of?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only intracellular fluid"
+        },
+        {
+          "id": "B",
+          "text": "Ground substance and protein fibres"
+        },
+        {
+          "id": "C",
+          "text": "Keratinised cell layers"
+        },
+        {
+          "id": "D",
+          "text": "Myelin and axons"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The extracellular matrix includes ground substance and fibres such as collagen, elastic and reticular fibres.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-010",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Connective tissue",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which cell is a major producer of fibres and ground substance in many connective tissues?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Erythrocyte"
+        },
+        {
+          "id": "B",
+          "text": "Neuron"
+        },
+        {
+          "id": "C",
+          "text": "Fibroblast"
+        },
+        {
+          "id": "D",
+          "text": "Platelet"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Fibroblasts synthesise extracellular matrix components in many connective tissues.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-011",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Connective tissue",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement correctly distinguishes a tendon from a ligament?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tendons connect bone to bone; ligaments connect muscle to bone"
+        },
+        {
+          "id": "B",
+          "text": "Both connect muscle directly to skin"
+        },
+        {
+          "id": "C",
+          "text": "Tendons connect muscle to bone; ligaments connect bone to bone"
+        },
+        {
+          "id": "D",
+          "text": "Tendons are epithelial tissue; ligaments are nervous tissue"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Tendons attach muscle to bone; ligaments connect bones and help stabilise joints.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-012",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Connective tissue",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which tissue is classified as a fluid connective tissue?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Blood"
+        },
+        {
+          "id": "B",
+          "text": "Epidermis"
+        },
+        {
+          "id": "C",
+          "text": "Cardiac muscle"
+        },
+        {
+          "id": "D",
+          "text": "Nervous tissue"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Blood is connective tissue; plasma is its extracellular matrix and formed elements are suspended within it.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-013",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Connective tissue",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Why does cartilage generally have limited healing capacity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It contains no cells"
+        },
+        {
+          "id": "B",
+          "text": "It is avascular"
+        },
+        {
+          "id": "C",
+          "text": "It has a rich capillary network"
+        },
+        {
+          "id": "D",
+          "text": "It is made of epithelial cells"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Cartilage lacks blood vessels, limiting direct delivery of cells and nutrients involved in repair.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-014",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Muscle tissue",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which muscle type is striated and generally under voluntary control?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Smooth muscle"
+        },
+        {
+          "id": "B",
+          "text": "Cardiac muscle"
+        },
+        {
+          "id": "C",
+          "text": "Skeletal muscle"
+        },
+        {
+          "id": "D",
+          "text": "Visceral epithelium"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Skeletal muscle is striated and generally voluntarily controlled.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-015",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Muscle tissue",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which feature is characteristic of cardiac muscle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Intercalated discs between cells"
+        },
+        {
+          "id": "B",
+          "text": "Ducts carrying secretions"
+        },
+        {
+          "id": "C",
+          "text": "Avascular matrix with chondrocytes"
+        },
+        {
+          "id": "D",
+          "text": "Keratinised apical layers"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Cardiac muscle cells are connected by intercalated discs that support coordinated electrical and mechanical activity.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-016",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Muscle tissue",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Smooth muscle is typically found:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only attached to bones"
+        },
+        {
+          "id": "B",
+          "text": "In walls of hollow organs and blood vessels"
+        },
+        {
+          "id": "C",
+          "text": "Only in the myocardium"
+        },
+        {
+          "id": "D",
+          "text": "In the epidermis"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Smooth muscle is involuntary and commonly forms part of hollow-organ and blood-vessel walls.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-017",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Nervous tissue",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which part of a typical neuron primarily receives incoming signals?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Axon"
+        },
+        {
+          "id": "B",
+          "text": "Dendrites"
+        },
+        {
+          "id": "C",
+          "text": "Myelin sheath"
+        },
+        {
+          "id": "D",
+          "text": "Synaptic cleft"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Dendrites receive many incoming signals; the axon carries signals away from the cell body.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-018",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Nervous tissue",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "What is a major role of myelin around many axons?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To store calcium for muscle contraction"
+        },
+        {
+          "id": "B",
+          "text": "To produce red blood cells"
+        },
+        {
+          "id": "C",
+          "text": "To increase the speed of nerve impulse conduction"
+        },
+        {
+          "id": "D",
+          "text": "To form the extracellular matrix of cartilage"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Myelin insulates axons and allows faster conduction of electrical signals.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-019",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Tissue membranes",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which membrane lines a movable joint cavity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Serous membrane"
+        },
+        {
+          "id": "B",
+          "text": "Mucous membrane"
+        },
+        {
+          "id": "C",
+          "text": "Cutaneous membrane"
+        },
+        {
+          "id": "D",
+          "text": "Synovial membrane"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "rationale": "Synovial membranes line movable joint cavities and contribute to synovial fluid.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "TI014-020",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Tissue Level of Organization",
+      "topic": "Tissue injury and repair",
+      "objective": "Apply foundational knowledge of tissue structure and function",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which sequence best represents the broad phases of tissue repair?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inflammation, proliferation, haemostasis and remodelling"
+        },
+        {
+          "id": "B",
+          "text": "Haemostasis, inflammation, proliferation and remodelling"
+        },
+        {
+          "id": "C",
+          "text": "Remodelling, haemostasis, proliferation and inflammation"
+        },
+        {
+          "id": "D",
+          "text": "Proliferation, remodelling, haemostasis and inflammation"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "A common broad sequence is haemostasis, inflammation, proliferation and remodelling. The phases overlap.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

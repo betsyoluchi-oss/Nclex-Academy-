@@ -68,6 +68,7 @@ input,select{font:inherit;padding:10px;border:1px solid #cbd6ce;border-radius:10
     <button data-tab="lesson-day2">Day 2 lesson</button>
     <button data-tab="lesson-day3">Day 3 lesson</button>
     <button data-tab="lesson-day4">Day 4 lesson</button>
+    <button data-tab="lesson-day5">Day 5 lesson</button>
     <button data-tab="quiz">Knowledge check</button>
     <button data-tab="bank">Question bank</button>
     <button data-tab="plan">Study plan</button>
@@ -175,6 +176,16 @@ input,select{font:inherit;padding:10px;border:1px solid #cbd6ce;border-radius:10
       <h2>Tissues and histology</h2>
       <p class="muted">Explore the four primary tissue types, their structure and function, and the basics of tissue repair.</p>
       <div id="day4LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; independent nurse educator review is pending.</p>
+    </div>
+  </section>
+
+  <section id="lesson-day5" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 1 · Day 5 · 115 minutes</span>
+      <h2>The integumentary system</h2>
+      <p class="muted">Study skin layers, accessory structures, protective functions, thermoregulation and age-related changes.</p>
+      <div id="day5LessonContent"><p class="muted">Loading lesson…</p></div>
       <p class="muted">Draft learning resource; independent nurse educator review is pending.</p>
     </div>
   </section>
@@ -300,7 +311,7 @@ async function loadCourseCatalogue(){
    const label=active?"Sample lesson available":"Planned";
    const lessonTarget=course.id==="anatomy-physiology"?"lesson-day2":"lesson";
    const lessonLabel=course.id==="anatomy-physiology"?"Open Day 2 lesson":"Open Day 1 sample lesson";
-   return `<details class="course-item"><summary>${course.title}<span class="status-pill ${active?"active":""}">${label}</span></summary><ul>${course.topics.map(topic=>`<li>${topic}</li>`).join("")}</ul>${course.available_lessons?.length?course.available_lessons.map(lesson=>`<p><button class="secondary" data-go="${lesson.day===2?"lesson-day2":lesson.day===3?"lesson-day3":"lesson-day4"}">Open Day ${lesson.day}: ${lesson.title}</button></p>`).join(""):(active?`<p><button class="secondary" data-go="lesson">Open Day 1 sample lesson</button></p>`:"")}</details>`;
+   return `<details class="course-item"><summary>${course.title}<span class="status-pill ${active?"active":""}">${label}</span></summary><ul>${course.topics.map(topic=>`<li>${topic}</li>`).join("")}</ul>${course.available_lessons?.length?course.available_lessons.map(lesson=>`<p><button class="secondary" data-go="${lesson.day===2?"lesson-day2":lesson.day===3?"lesson-day3":lesson.day===4?"lesson-day4":"lesson-day5"}">Open Day ${lesson.day}: ${lesson.title}</button></p>`).join(""):(active?`<p><button class="secondary" data-go="lesson">Open Day 1 sample lesson</button></p>`:"")}</details>`;
   }).join("")}</div>`).join("");
   target.addEventListener("click",event=>{const button=event.target.closest("[data-go]");if(button)showTab(button.dataset.go)});
  }catch(error){target.innerHTML='<p class="muted">The course catalogue could not be loaded. Please refresh when you are online.</p>'}
@@ -339,6 +350,17 @@ async function loadDay4Lesson(){
  }
 }
 loadDay4Lesson();
+async function loadDay5Lesson(){
+ const target=document.getElementById("day5LessonContent");
+ try{
+  const response=await fetch("./lessons/day-05-integumentary-system.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.innerHTML='<p class="muted">The Day 5 lesson could not be loaded. Please refresh when online.</p>';
+ }
+}
+loadDay5Lesson();
 
 
 function updateProgress(){const done=localStorage.getItem("nclexDay1Complete")==="yes";document.getElementById("progressBar").style.width=done?"16.66%":"0%";document.getElementById("progressText").textContent=done?"Day 1 knowledge check completed":"Day 1 not yet completed"}

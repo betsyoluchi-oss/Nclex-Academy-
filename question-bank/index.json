@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 34,
+  "version": 35,
   "last_updated": "2026-12-07",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -164,9 +164,16 @@
       "title": "Anatomy and Physiology: Reproductive System",
       "item_count": 20,
       "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-PH-024",
+      "path": "./question-bank/batch-024-homeostasis-feedback.json",
+      "title": "Introductory Pathophysiology: Homeostasis and Feedback",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
     }
   ],
-  "actual_item_count": 458,
+  "actual_item_count": 478,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

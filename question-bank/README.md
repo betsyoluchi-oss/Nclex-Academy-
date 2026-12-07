@@ -23,9 +23,10 @@
 | NCLEXA-AP-017 | Nervous system and special senses | 20 | Draft; source verification and human review pending |
 | NCLEXA-AP-018 | Endocrine system | 20 | Draft; source verification and human review pending |
 | NCLEXA-AP-019 | Cardiovascular system | 20 | Draft; source verification and human review pending |
-| **Total authored** | | **378** | **0 clinically approved** |
+| NCLEXA-AP-020 | Respiratory system | 20 | Draft; source verification and human review pending |
+| **Total authored** | | **398** | **0 clinically approved** |
 
-The 378-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
+The 398-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
 
 ## Content safeguards
 
@@ -67,6 +68,7 @@ The question bank is available in the app's **Question bank** tab. Learners can 
 - `batch-017-nervous-system-special-senses.json` — 20 original nervous system and special senses draft questions.
 - `batch-018-endocrine-system.json` — 20 original endocrine system draft questions.
 - `batch-019-cardiovascular-system.json` — 20 original cardiovascular system draft questions.
+- `batch-020-respiratory-system.json` — 20 original respiratory system draft questions.
 - `../question-bank.js` — app-side rendering and scoring engine.
 
 ## Development target and next steps
@@ -176,3 +178,5 @@ The dashboard is a read-only summary. It does not authenticate reviewers, save a
 - **Batch 016 skeletal and muscular systems — 7 December 2026:** Added 20 original draft items covering skeletal functions and divisions, bone classification and remodelling, joint structure and movement, muscle tissue types, skeletal muscle organisation, neuromuscular transmission and contraction. OpenStax *Anatomy and Physiology 2e*, Chapters 6, 7, 9 and 10, are mapped in the batch source registry. All 20 items remain `not_approved`; human source verification and qualified clinical/independent educational review are pending. Static structure and answer-key checks only; no browser or assistive-technology test has been performed.
 
 - **Batch 019 cardiovascular system — 7 December 2026:** Added 20 original draft items on heart anatomy and blood flow, coronary circulation, cardiac conduction and ECG basics, cardiac cycle, cardiac output, vessel structure, vascular resistance, blood pressure, venous return and capillary exchange. OpenStax *Anatomy and Physiology 2e*, Chapters 19 and 20, are mapped in the batch source registry. All 20 items remain `not_approved`; qualified human clinical and independent educational review are pending. Static structure and answer-key checks only; no browser or assistive-technology test has been performed.
+
+- **Batch 020 respiratory system — 7 December 2026:** Added 20 original draft items covering airway anatomy, alveolar cells and surfactant, ventilation mechanics, minute and alveolar ventilation, gas exchange, ventilation-perfusion matching, haemoglobin, carbon-dioxide transport, chemoreceptors, hyperventilation and altitude acclimatisation. OpenStax *Anatomy and Physiology 2e*, Chapter 22, is mapped in the batch source registry. All 20 items remain `not_approved`; qualified human clinical and independent educational review are pending. Static structure and answer-key checks only; no browser or assistive-technology test has been performed.

@@ -15,9 +15,10 @@
 | NCLEXA-PA-009 | Paediatric acute illness, hydration, respiratory care and development | 20 | Source checked; clinical review pending |
 | NCLEXA-PE-010 | Paediatric time-critical emergencies: sepsis, anaphylaxis, seizures and acute asthma | 20 | Source checked; clinical review pending |
 | NCLEXA-CASE-011 | Three six-item clinical-judgment unfolding cases: fluid/perfusion, infection prevention and mealtime insulin safety | 18 | Draft; human clinical and educational review pending |
+| NCLEXA-RN-012 | Renal and urinary nursing: CKD, AKI risk, dialysis access, PD and urinary care | 20 | Draft; source verification and human review pending |
 | **Total authored** | | **238** | **0 clinically approved** |
 
-The 218-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
+The 238-item count is an inventory of original draft questions. It is not a claim that these questions have completed qualified human clinical review or are ready for publication.
 
 ## Content safeguards
 

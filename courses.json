@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -9,7 +9,7 @@
         {
           "id": "anatomy-physiology",
           "title": "Anatomy and physiology",
-          "status": "planned",
+          "status": "active-sample",
           "topics": [
             "Body organisation and anatomical terminology",
             "Cells, membranes and transport",
@@ -22,6 +22,14 @@
             "Digestive system",
             "Renal and urinary systems",
             "Reproductive system"
+          ],
+          "available_lessons": [
+            {
+              "day": 2,
+              "title": "Cells and membrane transport",
+              "path": "./lessons/day-02-cells-membrane-transport.html",
+              "status": "draft-teaching-module"
+            }
           ]
         },
         {

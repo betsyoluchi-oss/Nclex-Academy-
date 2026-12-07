@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -120,6 +120,12 @@
               "day": 15,
               "title": "Cellular adaptation and injury",
               "path": "./lessons/day-15-cellular-adaptation-and-injury.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 16,
+              "title": "Inflammation and healing",
+              "path": "./lessons/day-16-inflammation-and-healing.html",
               "status": "draft-teaching-module"
             }
           ]

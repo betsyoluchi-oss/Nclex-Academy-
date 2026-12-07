@@ -1,0 +1,1005 @@
+{
+  "bank_id": "NCLEXA-AP-020",
+  "title": "Anatomy and Physiology: Respiratory System",
+  "version": 1,
+  "created_date": "2026-12-07",
+  "content_scope": "Twenty original foundational questions on respiratory anatomy, conducting and respiratory zones, pleura, alveolar cells and surfactant, ventilation mechanics, lung volumes, gas exchange, ventilation-perfusion, haemoglobin, carbon-dioxide transport, chemoreceptors and altitude acclimatisation.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft only. Source verification and qualified human clinical and independent educational review are pending. These items are not approved for high-stakes use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-22-1",
+      "title": "22.1 Organs and Structures of the Respiratory System",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Upper and lower respiratory structures, conducting and respiratory zones, airway defence."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-22-2",
+      "title": "22.2 The Lungs",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Lung lobes, pleura, pulmonary circulation and airway innervation."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-22-3",
+      "title": "22.3 The Process of Breathing",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Ventilation mechanics, pressure, lung volumes, respiratory rate and control."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-22-4",
+      "title": "22.4 Gas Exchange",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Partial pressure gradients, diffusion, external and internal respiration, V/Q."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-22-5",
+      "title": "22.5 Transport of Gases",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Haemoglobin, oxygen dissociation, Bohr effect and carbon-dioxide transport."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-22-6",
+      "title": "22.6 Modifications in Respiratory Functions",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-6-modifications-in-respiratory-functions",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Exercise, hyperpnoea, hyperventilation, altitude and acclimatisation."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-22-REVIEW",
+      "title": "Chapter 22 Chapter Review",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-chapter-review",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Integrated review of respiratory anatomy, ventilation, gas exchange, transport and regulation."
+    },
+    {
+      "source_id": "SRC-NCSBN-2026-RN",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/public-files/2026_rn_test-plan.pdf",
+      "publisher": "National Council of State Boards of Nursing",
+      "published": "2026",
+      "accessed": "2026-12-07",
+      "use": "Exam framework and clinical judgement context; not a respiratory physiology reference."
+    }
+  ],
+  "items": [
+    {
+      "id": "RS020-001",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Airway sequence",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which sequence correctly traces air moving from the nose towards the site of gas exchange?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nasal cavity → pharynx → larynx → trachea → bronchi → bronchioles → alveolar region"
+        },
+        {
+          "id": "B",
+          "text": "Nasal cavity → larynx → oesophagus → bronchi → alveoli"
+        },
+        {
+          "id": "C",
+          "text": "Nasal cavity → trachea → pharynx → bronchioles → larynx"
+        },
+        {
+          "id": "D",
+          "text": "Nasal cavity → bronchioles → trachea → bronchi → alveoli"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Air passes through the nasal cavity, pharynx, larynx, trachea, bronchi and progressively smaller bronchioles before reaching the respiratory zone, including respiratory bronchioles and alveolar ducts and sacs.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-1"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-002",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Conducting zone",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "What is the principal function of the conducting zone?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Exchange oxygen and carbon dioxide with pulmonary capillary blood"
+        },
+        {
+          "id": "B",
+          "text": "Transport, warm, humidify and filter incoming air"
+        },
+        {
+          "id": "C",
+          "text": "Produce erythrocytes"
+        },
+        {
+          "id": "D",
+          "text": "Regulate systemic blood pressure"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The conducting zone provides an airway, conditions incoming air and helps remove particles. Gas exchange occurs in the respiratory zone.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-1"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-003",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Pleura",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement about the pleural membranes is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The visceral pleura lines the thoracic wall and the parietal pleura covers the lung"
+        },
+        {
+          "id": "B",
+          "text": "Both pleural layers are inside the alveolar wall"
+        },
+        {
+          "id": "C",
+          "text": "The visceral pleura covers the lung surface and the parietal pleura lines the thoracic cavity"
+        },
+        {
+          "id": "D",
+          "text": "Pleural fluid prevents the lungs from moving with the chest wall"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The visceral pleura adheres to the lung surface; the parietal pleura lines the thoracic wall. A thin film of pleural fluid reduces friction and helps couple lung movement to the thoracic wall.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-2"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-004",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Alveolar cells",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which alveolar cell type produces pulmonary surfactant?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Type I pneumocyte"
+        },
+        {
+          "id": "B",
+          "text": "Type II pneumocyte"
+        },
+        {
+          "id": "C",
+          "text": "Alveolar macrophage"
+        },
+        {
+          "id": "D",
+          "text": "Capillary endothelial cell"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Type II alveolar cells produce surfactant, which reduces surface tension and helps stabilise alveoli. Type I cells form most of the thin gas-exchange surface.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-2"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-005",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Surfactant",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "What is the principal physical effect of pulmonary surfactant?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increases alveolar surface tension"
+        },
+        {
+          "id": "B",
+          "text": "Reduces alveolar surface tension and helps prevent collapse"
+        },
+        {
+          "id": "C",
+          "text": "Stops oxygen diffusion"
+        },
+        {
+          "id": "D",
+          "text": "Increases pleural fluid viscosity"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Surfactant lowers surface tension at the air-liquid interface, reducing the tendency of alveoli to collapse and improving lung compliance.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-2"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-006",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Inspiration mechanics",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "During quiet inspiration, what happens when the diaphragm contracts and descends?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thoracic volume decreases and alveolar pressure rises above atmospheric pressure"
+        },
+        {
+          "id": "B",
+          "text": "Thoracic volume increases and alveolar pressure falls slightly below atmospheric pressure"
+        },
+        {
+          "id": "C",
+          "text": "Intrapleural pressure becomes positive in a healthy person"
+        },
+        {
+          "id": "D",
+          "text": "Air is pushed out of the lungs"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Diaphragm contraction increases thoracic volume. Alveolar pressure falls below atmospheric pressure, so air flows into the lungs down the pressure gradient.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-3"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-007",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Quiet expiration",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which mechanism primarily drives quiet expiration?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Active contraction of the diaphragm"
+        },
+        {
+          "id": "B",
+          "text": "Elastic recoil of the lungs and thoracic wall as inspiratory muscles relax"
+        },
+        {
+          "id": "C",
+          "text": "Contraction of the abdominal muscles in every breath"
+        },
+        {
+          "id": "D",
+          "text": "Active closure of the bronchioles"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Quiet expiration is generally passive. Relaxation of inspiratory muscles allows elastic recoil to reduce thoracic and lung volume, raising alveolar pressure above atmospheric pressure.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-3"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-008",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Pleural pressure",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement best describes intrapleural pressure during normal quiet breathing?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It is normally more negative than alveolar pressure"
+        },
+        {
+          "id": "B",
+          "text": "It is always greater than atmospheric pressure"
+        },
+        {
+          "id": "C",
+          "text": "It is identical to alveolar pressure throughout the cycle"
+        },
+        {
+          "id": "D",
+          "text": "It is unrelated to lung expansion"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Intrapleural pressure is normally subatmospheric and more negative than alveolar pressure. The pressure relationship helps keep the lungs expanded against the chest wall.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-3"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-009",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Minute ventilation",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A person breathes 12 times per minute with a tidal volume of 500 mL. What is the minute ventilation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "600 mL/min"
+        },
+        {
+          "id": "B",
+          "text": "2,400 mL/min"
+        },
+        {
+          "id": "C",
+          "text": "6,000 mL/min"
+        },
+        {
+          "id": "D",
+          "text": "12,000 mL/min"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Minute ventilation = respiratory rate × tidal volume = 12 breaths/min × 500 mL/breath = 6,000 mL/min (6 L/min). This is total air moved, not the same as alveolar ventilation.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-3"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-010",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Alveolar ventilation",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "If tidal volume is 500 mL, anatomical dead space is 150 mL and respiratory rate is 12/min, what is approximate alveolar ventilation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1.8 L/min"
+        },
+        {
+          "id": "B",
+          "text": "4.2 L/min"
+        },
+        {
+          "id": "C",
+          "text": "6.0 L/min"
+        },
+        {
+          "id": "D",
+          "text": "7.8 L/min"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Alveolar ventilation = (tidal volume − dead-space volume) × respiratory rate = (500 − 150) mL × 12/min = 4,200 mL/min (4.2 L/min).",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-3"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-011",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Gas diffusion",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "In the lungs, in which direction does oxygen normally diffuse across the respiratory membrane?",
+      "options": [
+        {
+          "id": "A",
+          "text": "From pulmonary capillary blood into alveoli"
+        },
+        {
+          "id": "B",
+          "text": "From alveoli into pulmonary capillary blood"
+        },
+        {
+          "id": "C",
+          "text": "From pleural cavity into pulmonary arteries"
+        },
+        {
+          "id": "D",
+          "text": "From pulmonary veins into the bronchi"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Alveolar oxygen partial pressure is normally higher than that in incoming pulmonary capillary blood, so oxygen diffuses into blood down its partial-pressure gradient.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-012",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "External respiration",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "What is external respiration?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gas exchange between systemic blood and body tissues"
+        },
+        {
+          "id": "B",
+          "text": "Cellular use of oxygen in mitochondria"
+        },
+        {
+          "id": "C",
+          "text": "Gas exchange between alveoli and pulmonary capillary blood"
+        },
+        {
+          "id": "D",
+          "text": "Movement of air into and out of the lungs"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "External respiration is gas exchange at the lungs between alveolar air and pulmonary capillary blood. Internal respiration describes gas exchange between systemic blood and tissues.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-013",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Ventilation-perfusion",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "What does the term ventilation-perfusion (V/Q) matching describe?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The relationship between air reaching alveoli and blood reaching pulmonary capillaries"
+        },
+        {
+          "id": "B",
+          "text": "The ratio of respiratory rate to heart rate"
+        },
+        {
+          "id": "C",
+          "text": "The amount of oxygen bound to each haemoglobin molecule"
+        },
+        {
+          "id": "D",
+          "text": "The relationship between tidal volume and residual volume"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Effective pulmonary gas exchange requires adequate ventilation of alveoli and perfusion of their surrounding capillaries. A mismatch can impair oxygen transfer.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-014",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Oxygen transport",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "How is most oxygen transported in the blood?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dissolved freely in plasma"
+        },
+        {
+          "id": "B",
+          "text": "Bound reversibly to haemoglobin in red blood cells"
+        },
+        {
+          "id": "C",
+          "text": "Converted to bicarbonate"
+        },
+        {
+          "id": "D",
+          "text": "Attached to albumin"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Most oxygen is carried reversibly bound to haemoglobin in erythrocytes. A small fraction is dissolved in plasma.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-015",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Bohr effect",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which change promotes oxygen unloading from haemoglobin in metabolically active tissues?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Higher pH and lower carbon dioxide"
+        },
+        {
+          "id": "B",
+          "text": "Lower temperature and lower carbon dioxide"
+        },
+        {
+          "id": "C",
+          "text": "Lower pH and higher carbon dioxide"
+        },
+        {
+          "id": "D",
+          "text": "Higher pH and lower hydrogen-ion concentration"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Increased carbon dioxide and hydrogen ions lower pH and reduce haemoglobin's oxygen affinity, promoting oxygen unloading. This is the Bohr effect.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-016",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Carbon dioxide transport",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "In which form is the largest proportion of carbon dioxide transported in blood?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dissolved as carbon dioxide in plasma"
+        },
+        {
+          "id": "B",
+          "text": "Bound to the iron in haemoglobin"
+        },
+        {
+          "id": "C",
+          "text": "As bicarbonate ions"
+        },
+        {
+          "id": "D",
+          "text": "As oxygenated haemoglobin"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Most carbon dioxide is transported as bicarbonate. Carbonic anhydrase in red blood cells catalyses conversion of carbon dioxide and water to carbonic acid, which dissociates into hydrogen and bicarbonate ions.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-017",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Chemoreceptors",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which change is a major stimulus detected by central chemoreceptor pathways to adjust ventilation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Changes in cerebrospinal-fluid pH associated with arterial carbon dioxide"
+        },
+        {
+          "id": "B",
+          "text": "Small changes in blood glucose"
+        },
+        {
+          "id": "C",
+          "text": "Changes in plasma sodium only"
+        },
+        {
+          "id": "D",
+          "text": "Stretch of the knee joint"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Central chemoreceptor pathways respond primarily to changes in cerebrospinal-fluid hydrogen ion concentration generated as carbon dioxide crosses the blood-brain barrier and forms carbonic acid.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-3"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-018",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Peripheral chemoreceptors",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Where are the major peripheral chemoreceptors that respond to arterial oxygen, carbon dioxide and pH located?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Carotid and aortic bodies"
+        },
+        {
+          "id": "B",
+          "text": "SA and AV nodes"
+        },
+        {
+          "id": "C",
+          "text": "Renal cortex and medulla"
+        },
+        {
+          "id": "D",
+          "text": "Pleural membranes"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Peripheral chemoreceptors are located in the carotid bodies and aortic bodies. They respond to arterial oxygen, carbon dioxide and hydrogen-ion changes; low arterial oxygen is an important stimulus.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-3"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-019",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Hyperventilation",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "What is the expected immediate acid-base effect of sustained hyperventilation in a person without a compensating metabolic disturbance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increased carbon dioxide and respiratory acidosis"
+        },
+        {
+          "id": "B",
+          "text": "Reduced carbon dioxide and respiratory alkalosis"
+        },
+        {
+          "id": "C",
+          "text": "Increased bicarbonate production causing metabolic alkalosis"
+        },
+        {
+          "id": "D",
+          "text": "No change in carbon dioxide or pH"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Hyperventilation increases carbon dioxide elimination, lowering arterial carbon dioxide and tending to raise pH, producing respiratory alkalosis.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-6"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RS020-020",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Respiratory System",
+      "topic": "Altitude",
+      "objective": "Explain respiratory anatomy, ventilation mechanics, pulmonary gas exchange, gas transport and control of breathing",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which physiological adaptation helps a person acclimatise to sustained exposure to high altitude?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reduced erythropoietin secretion and fewer red blood cells"
+        },
+        {
+          "id": "B",
+          "text": "Increased erythropoietin signalling and increased red-cell production over time"
+        },
+        {
+          "id": "C",
+          "text": "Permanent increase in atmospheric oxygen partial pressure"
+        },
+        {
+          "id": "D",
+          "text": "Immediate conversion of all haemoglobin to fetal haemoglobin"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Lower oxygen availability at altitude stimulates renal erythropoietin production, supporting increased erythrocyte production over time. This is one component of acclimatisation.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-22-6"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

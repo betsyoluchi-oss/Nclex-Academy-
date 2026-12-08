@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 40,
+  "version": 41,
   "last_updated": "2026-12-08",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -204,6 +204,13 @@
       "id": "NCLEXA-MI-029",
       "path": "./question-bank/batch-029-microbiology-infection.json",
       "title": "Microbiology and Infection Prevention",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-NF-030",
+      "path": "./question-bank/batch-030-nursing-foundations.json",
+      "title": "Nursing Foundations: Professional Role, Nursing Process and Communication",
       "item_count": 20,
       "review_status": "Draft; source verification and qualified clinical/educational review pending"
     }

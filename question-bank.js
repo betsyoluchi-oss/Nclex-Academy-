@@ -129,8 +129,8 @@ async function init(){
    const shuffle=list=>{for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]]}return list};
    shuffle(fresh);
    // Reuse prior questions only when the unused pool cannot fill this set.
-   previous.sort((a,b)=>Math.min(...a.items.map(q=>seen.get(q.id)??-1))-Math.min(...b.items.map(q=>seen.get(q.id)??-1)));
    shuffle(previous);
+   previous.sort((a,b)=>Math.min(...a.items.map(q=>seen.get(q.id)??-1))-Math.min(...b.items.map(q=>seen.get(q.id)??-1)));
    const chosen=[];let count=0;
    for(const unit of fresh.concat(previous)){if(count+unit.items.length<=n){chosen.push(unit);count+=unit.items.length}if(count>=n)break}
    state.shown=chosen.flatMap(unit=>unit.items);submitted=false;$("bankResult").replaceChildren();area.replaceChildren();

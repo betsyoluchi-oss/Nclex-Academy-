@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -168,12 +168,20 @@
         {
           "id": "nursing-foundations",
           "title": "Nursing foundations",
-          "status": "active-sample",
+          "status": "active-draft",
           "topics": [
             "Nursing role and person-centred care",
             "Nursing process and clinical reasoning",
             "Communication and documentation",
             "Evidence-informed practice"
+          ],
+          "available_lessons": [
+            {
+              "day": 20,
+              "title": "Nursing foundations: professional role and nursing process",
+              "path": "./lessons/day-20-nursing-foundations-professional-role-process.html",
+              "status": "draft-teaching-module"
+            }
           ]
         },
         {

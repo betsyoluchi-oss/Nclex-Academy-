@@ -1,7 +1,7 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 38,
-  "last_updated": "2026-12-07",
+  "version": 39,
+  "last_updated": "2026-12-08",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
     {
@@ -192,9 +192,16 @@
       "title": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
       "item_count": 20,
       "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-IM-028",
+      "path": "./question-bank/batch-028-immunity-hypersensitivity.json",
+      "title": "Introductory Pathophysiology: Immunity and Hypersensitivity",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified clinical/educational review pending"
     }
   ],
-  "actual_item_count": 538,
+  "actual_item_count": 558,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

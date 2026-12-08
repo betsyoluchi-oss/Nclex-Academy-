@@ -1,6 +1,6 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 39,
+  "version": 40,
   "last_updated": "2026-12-08",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
@@ -199,9 +199,16 @@
       "title": "Introductory Pathophysiology: Immunity and Hypersensitivity",
       "item_count": 20,
       "review_status": "Draft; source verification and qualified clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-MI-029",
+      "path": "./question-bank/batch-029-microbiology-infection.json",
+      "title": "Microbiology and Infection Prevention",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified clinical/educational review pending"
     }
   ],
-  "actual_item_count": 558,
+  "actual_item_count": 578,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

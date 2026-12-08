@@ -7,6 +7,30 @@
       "title": "Scientific foundations",
       "courses": [
         {
+          "id": "nursing-foundations",
+          "title": "Nursing foundations",
+          "status": "active-sample",
+          "topics": [
+            "Professional role, values and accountability",
+            "Person-centred care, dignity, equity and advocacy",
+            "Scope of practice, competence and safe decision-making",
+            "Ethics, consent, confidentiality and professional boundaries",
+            "Therapeutic communication and health literacy",
+            "The nursing process: assessment, analysis, planning, implementation and evaluation",
+            "Clinical reasoning, prioritisation and recognition of risk",
+            "SBAR, documentation, teamwork, delegation and escalation",
+            "Evidence-informed practice and patient safety"
+          ],
+          "available_lessons": [
+            {
+              "day": 1,
+              "title": "Nursing foundations: professional practice, safe care and clinical judgement",
+              "path": "./index.html#lesson",
+              "status": "draft-teaching-module"
+            }
+          ]
+        },
+        {
           "id": "anatomy-physiology",
           "title": "Anatomy and physiology",
           "status": "active-sample",
@@ -161,25 +185,6 @@
               "day": 19,
               "title": "Microbiology and infection prevention",
               "path": "./lessons/day-19-microbiology-and-infection.html",
-              "status": "draft-teaching-module"
-            }
-          ]
-        },
-        {
-          "id": "nursing-foundations",
-          "title": "Nursing foundations",
-          "status": "active-draft",
-          "topics": [
-            "Nursing role and person-centred care",
-            "Nursing process and clinical reasoning",
-            "Communication and documentation",
-            "Evidence-informed practice"
-          ],
-          "available_lessons": [
-            {
-              "day": 20,
-              "title": "Nursing foundations: professional role and nursing process",
-              "path": "./lessons/day-20-nursing-foundations-professional-role-process.html",
               "status": "draft-teaching-module"
             }
           ]

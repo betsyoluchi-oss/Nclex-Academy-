@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -132,6 +132,12 @@
               "day": 17,
               "title": "Advanced fluid, electrolyte and acid–base clinical reasoning",
               "path": "./lessons/day-17-advanced-fluid-electrolyte-acid-base.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 18,
+              "title": "Immunity and hypersensitivity",
+              "path": "./lessons/day-18-immunity-and-hypersensitivity.html",
               "status": "draft-teaching-module"
             }
           ]

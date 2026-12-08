@@ -1,0 +1,1027 @@
+{
+  "bank_id": "NCLEXA-NF-030",
+  "title": "Nursing Foundations: Professional Role, Nursing Process and Communication — Batch 030",
+  "version": 1,
+  "created_date": "2026-12-08",
+  "content_scope": "Twenty original questions on professional accountability, person-centred care, ADPIE, subjective and objective data, measurable outcomes, evaluation, clinical judgement, prioritisation, therapeutic communication, SBAR, handoff, documentation, confidentiality, delegation, scope and quality improvement.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft only. Sources are mapped but qualified human clinical and independent educational review remain pending. Not approved for high-stakes use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/files/2026_rn_test-plan.pdf",
+      "publisher": "National Council of State Boards of Nursing",
+      "published": "2026",
+      "accessed": "2026-12-08",
+      "use": "Nursing process, clinical judgement, communication and documentation, management of care and client needs."
+    },
+    {
+      "source_id": "SRC-NCSBN-DELEGATION",
+      "title": "Delegation",
+      "url": "https://www.ncsbn.org/nursing-regulation/practice/delegation.page",
+      "publisher": "National Council of State Boards of Nursing",
+      "published": "Current online guidance",
+      "accessed": "2026-12-08",
+      "use": "Delegation responsibilities, assignment versus delegation and jurisdictional variation."
+    },
+    {
+      "source_id": "SRC-NCSBN-SCOPE",
+      "title": "Scope of Practice Decision-Making Framework",
+      "url": "https://www.ncsbn.org/nursing-regulation/practice/decision-making-framework.page",
+      "publisher": "National Council of State Boards of Nursing",
+      "published": "Current online guidance",
+      "accessed": "2026-12-08",
+      "use": "Assessing whether activities are within education, licensure, competence and jurisdictional rules."
+    },
+    {
+      "source_id": "SRC-AHRQ-SBAR",
+      "title": "TeamSTEPPS Tool: SBAR",
+      "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html",
+      "publisher": "Agency for Healthcare Research and Quality",
+      "published": "Current online resource",
+      "accessed": "2026-12-08",
+      "use": "Structured communication: Situation, Background, Assessment and Recommendation/Request."
+    },
+    {
+      "source_id": "SRC-AHRQ-HANDOFF",
+      "title": "TeamSTEPPS: Communication and Handoff",
+      "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html",
+      "publisher": "Agency for Healthcare Research and Quality",
+      "published": "Current online resource",
+      "accessed": "2026-12-08",
+      "use": "Safe transfer of responsibility, clear information and receiver acknowledgement."
+    },
+    {
+      "source_id": "SRC-ANA-SCOPE-2025",
+      "title": "Nursing: Scope and Standards of Practice, 5th Edition",
+      "url": "https://www.nursingworld.org/nurses-books/NursingScopeandStandards/",
+      "publisher": "American Nurses Association",
+      "published": "2025",
+      "accessed": "2026-12-08",
+      "use": "Professional nursing scope and standards overview; full publication may require purchase."
+    }
+  ],
+  "items": [
+    {
+      "id": "NF030-001",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Professional accountability",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Management of Care",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A nurse is asked to perform a procedure that is unfamiliar and for which the nurse has not demonstrated competence. What is the best response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Proceed because the charge nurse requested it"
+        },
+        {
+          "id": "B",
+          "text": "Ask another nurse to watch while proceeding"
+        },
+        {
+          "id": "C",
+          "text": "Explain the limitation, seek appropriate support and do not perform it until competence and authorisation are established"
+        },
+        {
+          "id": "D",
+          "text": "Document the request and perform the procedure later"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "A nurse must practise within legal scope and demonstrated competence. A request or the presence of another person does not make an unsafe or unauthorised activity appropriate.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-ANA-SCOPE-2025"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-002",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Person-centred care",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Management of Care",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient declines a recommended treatment after receiving an explanation. Which action best supports person-centred care?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Respect the decision, explore concerns, assess understanding and notify the appropriate clinician as needed"
+        },
+        {
+          "id": "B",
+          "text": "Tell the patient the treatment is mandatory"
+        },
+        {
+          "id": "C",
+          "text": "Ask the family to override the patient's decision"
+        },
+        {
+          "id": "D",
+          "text": "Document refusal without further discussion"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "A capable person's informed choice should be respected. The nurse explores concerns, supports understanding, communicates the decision and follows applicable law and policy.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-ANA-SCOPE-2025"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-003",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Nursing process—assessment",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Management of Care",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient reports new chest discomfort. Which nursing-process action should occur first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Write a long-term outcome"
+        },
+        {
+          "id": "B",
+          "text": "Collect focused assessment data and assess immediate stability"
+        },
+        {
+          "id": "C",
+          "text": "Evaluate the effect of an intervention not yet given"
+        },
+        {
+          "id": "D",
+          "text": "Delegate the assessment to assistive personnel"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Assessment gathers current subjective and objective cues and determines immediate stability. Urgent emergency actions may be required based on findings.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-ANA-SCOPE-2025"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-004",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Subjective data",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Management of Care",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which finding is subjective data?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Blood pressure 88/54 mmHg"
+        },
+        {
+          "id": "B",
+          "text": "Skin cool to touch"
+        },
+        {
+          "id": "C",
+          "text": "Patient states, “I feel light-headed”"
+        },
+        {
+          "id": "D",
+          "text": "Respiratory rate 28/min"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "A symptom reported by the patient is subjective data. The other options are observable or measurable findings.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-ANA-SCOPE-2025"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-005",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Objective data",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Management of Care",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which finding is objective data?",
+      "options": [
+        {
+          "id": "A",
+          "text": "“My pain is sharp”"
+        },
+        {
+          "id": "B",
+          "text": "“I feel nauseated”"
+        },
+        {
+          "id": "C",
+          "text": "“I am worried”"
+        },
+        {
+          "id": "D",
+          "text": "Oxygen saturation 89% on the recorded device"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "rationale": "Oxygen saturation is a measurable observation. Pain, nausea and worry are patient-reported subjective experiences.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-ANA-SCOPE-2025"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-006",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Planning outcomes",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Management of Care",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which outcome is written most appropriately for a patient with impaired mobility?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Patient will improve soon"
+        },
+        {
+          "id": "B",
+          "text": "Patient will be better at walking"
+        },
+        {
+          "id": "C",
+          "text": "By 1600, patient will transfer from bed to chair with the agreed assistance and without loss of balance"
+        },
+        {
+          "id": "D",
+          "text": "Nurse will encourage mobility"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "A useful outcome is specific, measurable, time-bound and focused on the patient's response rather than the nurse's task.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-ANA-SCOPE-2025"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-007",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Evaluation",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Management of Care",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A nurse administers a prescribed analgesic. Which action represents evaluation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Checking the patient's pain and function after the expected onset period"
+        },
+        {
+          "id": "B",
+          "text": "Signing the medication administration record immediately"
+        },
+        {
+          "id": "C",
+          "text": "Preparing the next medication round"
+        },
+        {
+          "id": "D",
+          "text": "Writing the goal before administration"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Evaluation compares the patient's actual response with the expected outcome. Administration alone does not show whether the goal was achieved.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-ANA-SCOPE-2025"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-008",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Clinical judgement",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Management of Care",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Recognise cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient becomes suddenly confused compared with baseline. Which approach is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume this is normal ageing"
+        },
+        {
+          "id": "B",
+          "text": "Wait until the next routine observation round"
+        },
+        {
+          "id": "C",
+          "text": "Recognise the acute change, assess immediate safety and relevant cues, and escalate promptly"
+        },
+        {
+          "id": "D",
+          "text": "Ask a visitor to monitor the patient instead"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "A sudden change from baseline is a significant cue. The nurse should assess promptly, protect safety and escalate according to the local pathway.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-ANA-SCOPE-2025"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-009",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Prioritisation",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Management of Care",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Recognise cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which patient situation requires the most immediate nursing attention?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A stable patient requesting a routine blanket"
+        },
+        {
+          "id": "B",
+          "text": "A patient with sudden severe difficulty breathing"
+        },
+        {
+          "id": "C",
+          "text": "A patient asking when lunch will arrive"
+        },
+        {
+          "id": "D",
+          "text": "A patient awaiting routine discharge paperwork"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Sudden severe breathing difficulty may indicate an immediate threat to life and takes priority over routine comfort or administrative needs.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-ANA-SCOPE-2025"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-010",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Therapeutic communication",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Management of Care",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient says, “I am frightened about the procedure tomorrow.” Which response is most therapeutic?",
+      "options": [
+        {
+          "id": "A",
+          "text": "“There is nothing to worry about.”"
+        },
+        {
+          "id": "B",
+          "text": "“You should not think negatively.”"
+        },
+        {
+          "id": "C",
+          "text": "“What concerns you most about the procedure?”"
+        },
+        {
+          "id": "D",
+          "text": "“Everyone has this procedure, so it will be fine.”"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "An open question invites the patient to express concerns. False reassurance and minimising statements can shut down communication.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-ANA-SCOPE-2025"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-011",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "SBAR",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Management of Care",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "During an urgent call, what information belongs in the “A” component of SBAR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The nurse's assessment of the patient's current condition and relevant findings"
+        },
+        {
+          "id": "B",
+          "text": "The caller's name only"
+        },
+        {
+          "id": "C",
+          "text": "The patient's full remote medical history"
+        },
+        {
+          "id": "D",
+          "text": "The specific request for review only"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "A is Assessment: the nurse's interpretation of current findings and clinical concern. The request for action belongs in Recommendation/Request.",
+      "sources": [
+        "SRC-AHRQ-SBAR",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-012",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Handoff",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Management of Care",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "When is a handoff responsibility transfer complete?",
+      "options": [
+        {
+          "id": "A",
+          "text": "When the outgoing nurse sends an electronic message"
+        },
+        {
+          "id": "B",
+          "text": "When the outgoing nurse leaves the unit"
+        },
+        {
+          "id": "C",
+          "text": "When the receiving clinician has received, clarified and acknowledged acceptance of the handoff"
+        },
+        {
+          "id": "D",
+          "text": "When the written notes are printed"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "A safe handoff requires clear communication and receiver acknowledgement. Sending information alone does not confirm that responsibility has transferred.",
+      "sources": [
+        "SRC-AHRQ-HANDOFF",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-013",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Documentation",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Management of Care",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which entry is most appropriate for the health record?",
+      "options": [
+        {
+          "id": "A",
+          "text": "“Patient was rude and difficult.”"
+        },
+        {
+          "id": "B",
+          "text": "“Patient states, ‘I do not want the tablet’; reason discussed, questions answered, prescriber notified per policy.”"
+        },
+        {
+          "id": "C",
+          "text": "“Patient probably wants attention.”"
+        },
+        {
+          "id": "D",
+          "text": "“All care normal” without assessment"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Objective, respectful documentation records the patient's words, relevant discussion and actions. Avoid judgement and unsupported assumptions.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-ANA-SCOPE-2025"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-014",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Documentation integrity",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Management of Care",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A nurse realises that an entry was made in the wrong patient's record. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Delete or conceal the entry without a trace"
+        },
+        {
+          "id": "B",
+          "text": "Leave it because the care was similar"
+        },
+        {
+          "id": "C",
+          "text": "Follow the approved correction process promptly, notify the appropriate person and preserve the audit trail"
+        },
+        {
+          "id": "D",
+          "text": "Change the patient's identity details to match the entry"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Errors must be corrected through the approved process while preserving record integrity and audit trails. Never conceal or falsify documentation.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-ANA-SCOPE-2025"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-015",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Confidentiality",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Management of Care",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A staff member who is not involved in a patient's care asks to look at the patient's record out of curiosity. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Allow access if the staff member works in the hospital"
+        },
+        {
+          "id": "B",
+          "text": "Share only the diagnosis"
+        },
+        {
+          "id": "C",
+          "text": "Decline access and follow privacy policy because curiosity is not a legitimate care purpose"
+        },
+        {
+          "id": "D",
+          "text": "Print the record but remove the address"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Access should be limited to authorised purposes under applicable privacy rules and organisational policy. Employment alone does not justify curiosity access.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-ANA-SCOPE-2025"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-016",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Delegation decision",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which task is generally most appropriate to consider for delegation to trained assistive personnel, subject to patient stability, competence, state law and policy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Initial comprehensive nursing assessment"
+        },
+        {
+          "id": "B",
+          "text": "Developing the nursing care plan"
+        },
+        {
+          "id": "C",
+          "text": "Routine measurement of vital signs for a stable patient with clear instructions to report abnormal results"
+        },
+        {
+          "id": "D",
+          "text": "Evaluating response to a new treatment"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Routine data collection for a stable patient may be delegable when permitted and when the person is competent and clear escalation instructions and RN follow-up are in place.",
+      "sources": [
+        "SRC-NCSBN-DELEGATION",
+        "SRC-NCSBN-SCOPE"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-017",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Delegation accountability",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "After delegating a task, what remains the RN's responsibility?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nothing once the task is accepted"
+        },
+        {
+          "id": "B",
+          "text": "Appropriate direction, supervision, follow-up and evaluation of the delegation decision and patient response"
+        },
+        {
+          "id": "C",
+          "text": "Only signing the task sheet"
+        },
+        {
+          "id": "D",
+          "text": "Asking the delegatee to change the care plan"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Delegation does not remove the RN's responsibility for deciding whether delegation is appropriate, providing direction and supervision, and following up.",
+      "sources": [
+        "SRC-NCSBN-DELEGATION",
+        "SRC-NCSBN-SCOPE"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-018",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Scope of practice",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A nurse moves to a different US state. Which statement about scope and delegation is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The nurse can automatically use the previous state's rules"
+        },
+        {
+          "id": "B",
+          "text": "The employer's preference replaces state law"
+        },
+        {
+          "id": "C",
+          "text": "The nurse must review the new jurisdiction's nurse practice act and board rules as well as applicable policy"
+        },
+        {
+          "id": "D",
+          "text": "All US states have identical delegation rules"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Scope and delegation requirements vary by jurisdiction. Nurses must know the laws and regulations where they practise.",
+      "sources": [
+        "SRC-NCSBN-DELEGATION",
+        "SRC-NCSBN-SCOPE"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-019",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Quality improvement",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Management of Care",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A near miss occurs because a medication label is difficult to distinguish from another product. What is the best quality-improvement response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Blame the last person who handled the medication"
+        },
+        {
+          "id": "B",
+          "text": "Ignore it because no patient was harmed"
+        },
+        {
+          "id": "C",
+          "text": "Report the near miss according to policy and help examine system factors and possible safeguards"
+        },
+        {
+          "id": "D",
+          "text": "Discuss the event on social media without identifiers"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Near misses provide opportunities to identify system hazards and improve safety. Follow reporting policy and protect confidential information.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-ANA-SCOPE-2025"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NF030-020",
+      "version": 1,
+      "course": "Nursing Foundations",
+      "subject": "Nursing Role, Process and Professional Practice",
+      "topic": "Nursing process—revision",
+      "objective": "Apply the nursing process, professional accountability, person-centred communication, documentation, safe delegation and clinical judgement to entry-level RN scenarios.",
+      "client_needs": "Management of Care",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient's planned outcome is not met despite the intervention being completed. What should the nurse do next?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Repeat the same intervention indefinitely"
+        },
+        {
+          "id": "B",
+          "text": "Document that the goal was met because the task was completed"
+        },
+        {
+          "id": "C",
+          "text": "Reassess the patient, analyse possible reasons and revise the plan with the appropriate team"
+        },
+        {
+          "id": "D",
+          "text": "Remove the outcome from the record"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "An unmet outcome requires reassessment and analysis. The plan may need modification; completing an intervention is not equivalent to achieving the outcome.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-ANA-SCOPE-2025"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

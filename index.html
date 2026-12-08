@@ -891,8 +891,8 @@ async function loadDay13Lesson(){
 }
 loadDay13Lesson();
 
-function updateProgress(){const done=localStorage.getItem("nclexDay1Complete")==="yes";document.getElementById("progressBar").style.width=done?"16.66%":"0%";document.getElementById("progressText").textContent=done?"Day 1 passed (90% or higher). Day 2 unlocked; later days remain locked pending their own assessments.":"Day 1 not yet completed · Pass mark 18/20 (90%).";document.querySelectorAll("[data-tab^=lesson-day]").forEach(b=>{const day=Number(b.dataset.tab.replace("lesson-day",""));const unlocked=day===2?done:false;b.disabled=!unlocked;b.textContent=b.textContent.replace(/ 🔒$/,"")+(unlocked?"":" 🔒")})}
-function showTab(id){if(id==="lesson-day2"&&localStorage.getItem("nclexDay1Complete")!=="yes"){alert("Day 2 is locked. Pass the Day 1 assessment with at least 18/20 (90%) first.");return}if(/^lesson-day([3-9]|1[0-9]|20)$/.test(id)){alert("This day remains locked until its own lesson assessment is available and the previous day has been passed.");return}document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("hidden",p.id!==id));document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));window.scrollTo(0,0)}
+function updateProgress(){const done=localStorage.getItem("nclexDay1NursingAssessmentV2")==="passed";document.getElementById("progressBar").style.width=done?"16.66%":"0%";document.getElementById("progressText").textContent=done?"Day 1 passed (90% or higher). Day 2 unlocked; later days remain locked pending their own assessments.":"Day 1 not yet completed · Pass mark 18/20 (90%).";document.querySelectorAll("[data-tab^=lesson-day]").forEach(b=>{const day=Number(b.dataset.tab.replace("lesson-day",""));const unlocked=day===2?done:false;b.disabled=!unlocked;b.textContent=b.textContent.replace(/ 🔒$/,"")+(unlocked?"":" 🔒")})}
+function showTab(id){if(id==="lesson-day2"&&localStorage.getItem("nclexDay1NursingAssessmentV2")!=="passed"){alert("Day 2 is locked. Pass the Day 1 assessment with at least 18/20 (90%) first.");return}if(/^lesson-day([3-9]|1[0-9]|20)$/.test(id)){alert("This day remains locked until its own lesson assessment is available and the previous day has been passed.");return}document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("hidden",p.id!==id));document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));window.scrollTo(0,0)}
 document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
 document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>showTab(b.dataset.go));
 const getNum=k=>Number(localStorage.getItem(k)||0);
@@ -904,7 +904,7 @@ function updateStudentDashboard(){
  document.getElementById("studyHours").textContent=mins>=60?Math.floor(mins/60)+"h "+mins%60+"m":mins+"m";
  document.getElementById("starCount").textContent=(getNum("nclexQuizStars")+getNum("nclexSessionStars"))+" ⭐";
  document.getElementById("quizScore").textContent=quiz?quiz.score+"/"+quiz.total:"—";
- document.getElementById("dayStatus").textContent=localStorage.getItem("nclexDay1Complete")==="yes"?"Completed":"In progress";
+ document.getElementById("dayStatus").textContent=localStorage.getItem("nclexDay1NursingAssessmentV2")==="passed"?"Completed":"In progress";
  document.getElementById("studentName").value=localStorage.getItem("nclexDisplayName")||"";
  const history=JSON.parse(localStorage.getItem("nclexStudyHistory")||"[]");
  document.getElementById("studyHistory").innerHTML=history.length?history.slice().reverse().map(x=>"<p>"+new Date(x.date).toLocaleString()+" · "+Math.floor(x.seconds/60)+" minutes · "+x.stars+" stars</p>").join(""):"Your saved study sessions will appear here.";

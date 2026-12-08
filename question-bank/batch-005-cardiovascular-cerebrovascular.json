@@ -1,0 +1,1053 @@
+{
+  "bank_id": "NCLEXA-MS-005",
+  "title": "Medical-Surgical Nursing — Cardiovascular and Cerebrovascular Care — Batch 005",
+  "version": 3,
+  "created_date": "2026-12-06",
+  "content_scope": "Acute coronary syndrome, heart failure, stroke recognition, cardiac assessment, peripheral ischaemia, anticoagulant safety and clinical judgement",
+  "provenance": "Original questions written for NCLEX Academy; not copied from commercial question banks or recalled examination content.",
+  "status_note": "Source-checked draft using US ACC/AHA/CDC guidance and US National Library of Medicine patient-safety information. No Nigeria-specific acute cardiovascular protocol is asserted; use current Nigerian facility pathways and NMCN professional requirements. Qualified human clinical review is required.",
+  "source_registry": [
+    {
+      "source_id": "SRC-ACS-2025",
+      "title": "2025 ACC/AHA Guideline for the Management of Patients With Acute Coronary Syndromes",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309",
+      "publisher": "American Heart Association / American College of Cardiology",
+      "page_date": "2025-04-01",
+      "accessed": "2026-12-06",
+      "use": "Initial suspected ACS assessment, ECG timing, serial ECGs, troponin interpretation and oxygen therapy (avoid routine oxygen when SpO₂ is ≥90% without another indication)."
+    },
+    {
+      "source_id": "SRC-AHA-STROKE-2026",
+      "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+      "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513",
+      "publisher": "American Heart Association / American Stroke Association",
+      "published": "2026-01-26",
+      "accessed": "2026-12-06",
+      "use": "Current US early acute ischaemic stroke assessment and management; the item bank uses it for urgent recognition and time-sensitive team escalation, not independent treatment decisions."
+    },
+    {
+      "source_id": "SRC-CDC-STROKE",
+      "title": "CDC: Signs and Symptoms of Stroke",
+      "url": "https://www.cdc.gov/stroke/signs-symptoms/",
+      "publisher": "Centers for Disease Control and Prevention",
+      "accessed": "2026-12-06",
+      "use": "Sudden stroke symptoms and the importance of recording symptom onset."
+    },
+    {
+      "source_id": "SRC-AHA-ADULT-ALS-2025",
+      "title": "2025 AHA Guidelines: Adult Advanced Life Support",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+      "publisher": "American Heart Association",
+      "published": "2025-10",
+      "accessed": "2026-12-06",
+      "use": "Adult cardiac arrest, respiratory arrest and life-threatening cardiovascular emergencies."
+    },
+    {
+      "source_id": "SRC-HF-AHA-2022",
+      "title": "2022 ACC/AHA/HFSA Guideline for the Management of Heart Failure",
+      "url": "https://hfsa.org/hfguidelines2022",
+      "publisher": "American College of Cardiology, American Heart Association and Heart Failure Society of America",
+      "published": "2022-04-01",
+      "accessed": "2026-12-06",
+      "use": "US heart failure diagnosis, treatment and ongoing management."
+    },
+    {
+      "source_id": "SRC-OPENRN-VITALS",
+      "title": "Nursing Skills: Vital Signs",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK593203/",
+      "publisher": "Open Resources for Nursing",
+      "accessed": "2026-12-06",
+      "use": "Vital-sign concepts and measurement."
+    },
+    {
+      "source_id": "SRC-MERCK-ALI",
+      "title": "Acute Peripheral Arterial Occlusion",
+      "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/peripheral-arterial-diseases/acute-peripheral-arterial-occlusion",
+      "publisher": "Merck Manual Professional Edition",
+      "accessed": "2026-12-06",
+      "use": "Clinical features of acute limb ischaemia."
+    },
+    {
+      "source_id": "SRC-MEDLINEPLUS-ANTICOAG",
+      "title": "Blood Thinners",
+      "url": "https://medlineplus.gov/bloodthinners.html",
+      "publisher": "US National Library of Medicine",
+      "accessed": "2026-12-06",
+      "use": "Patient safety, interactions and warning signs of serious bleeding with anticoagulants and antiplatelet medicines."
+    },
+    {
+      "source_id": "SRC-NMCN-CODE",
+      "title": "Code of Professional Conduct",
+      "url": "https://nmcn.gov.ng/codec.html",
+      "publisher": "Nursing and Midwifery Council of Nigeria",
+      "accessed": "2026-12-06",
+      "use": "Nigerian professional accountability and escalation context; clinical management follows local facility protocols."
+    }
+  ],
+  "items": [
+    {
+      "id": "MS005-001",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Acute coronary syndrome",
+      "objective": "Recognise the need for rapid ECG",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient reports new central chest pressure, nausea and diaphoresis. Which action is a priority in the initial assessment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Obtain and arrange interpretation of a 12-lead ECG promptly, aiming for completion within 10 minutes of presentation."
+        },
+        {
+          "id": "B",
+          "text": "Obtain a chest radiograph before performing any cardiac assessment."
+        },
+        {
+          "id": "C",
+          "text": "Wait for the first troponin result before obtaining an ECG."
+        },
+        {
+          "id": "D",
+          "text": "Administer supplemental oxygen routinely even when oxygen saturation is normal."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "A 12-lead ECG within 10 minutes is recommended for suspected acute coronary syndrome. Do not delay urgent assessment while waiting for biomarkers.",
+      "sources": [
+        "SRC-ACS-2025"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-002",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Acute coronary syndrome",
+      "objective": "Understand a nondiagnostic initial ECG",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient has ongoing chest discomfort but the first 12-lead ECG is nondiagnostic. Which interpretation is safest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A nondiagnostic initial ECG does not exclude acute coronary syndrome; reassessment and serial ECGs may be required."
+        },
+        {
+          "id": "B",
+          "text": "Repeat the ECG if symptoms persist or change, while continuing clinical reassessment."
+        },
+        {
+          "id": "C",
+          "text": "A normal first ECG confirms that the pain is non-cardiac."
+        },
+        {
+          "id": "D",
+          "text": "Stop monitoring because the initial tracing has no diagnostic changes."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Ischaemic ECG changes can evolve. Persistent symptoms or deterioration warrant repeat assessment and serial ECGs.",
+      "sources": [
+        "SRC-ACS-2025"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-003",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Acute coronary syndrome",
+      "objective": "Prioritise assessment over premature reassurance",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with suspected myocardial infarction has a first troponin result within the laboratory reference range shortly after symptom onset. What should the nurse understand?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A single early result may be nondiagnostic; interpret it within the clinical pathway and prescribed serial testing."
+        },
+        {
+          "id": "B",
+          "text": "A single early normal troponin result excludes myocardial injury."
+        },
+        {
+          "id": "C",
+          "text": "Creatine kinase-MB should replace the high-sensitivity troponin pathway in every patient."
+        },
+        {
+          "id": "D",
+          "text": "Repeat testing should be delayed until the following day regardless of the assay pathway."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "High-sensitivity cardiac troponin is measured promptly, and repeat sampling may be required when the initial result is nondiagnostic. Assay-specific pathways apply.",
+      "sources": [
+        "SRC-ACS-2025"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-004",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Acute coronary syndrome",
+      "objective": "Recognise atypical symptom patterns",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which presentations can occur with acute coronary syndrome? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chest pressure"
+        },
+        {
+          "id": "B",
+          "text": "Dyspnoea"
+        },
+        {
+          "id": "C",
+          "text": "Nausea"
+        },
+        {
+          "id": "D",
+          "text": "Diaphoresis"
+        },
+        {
+          "id": "E",
+          "text": "Unexplained fatigue"
+        },
+        {
+          "id": "F",
+          "text": "Absence of chest pain rules out ACS"
+        },
+        {
+          "id": "G",
+          "text": "A normal appetite is a diagnostic sign of ACS"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "rationale": "ACS may present with chest discomfort or associated symptoms such as dyspnoea, nausea and sweating; presentation can vary. Do not use absence of classic pain to dismiss concern.",
+      "sources": [
+        "SRC-ACS-2025"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-005",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Acute coronary syndrome",
+      "objective": "Avoid delaying reperfusion assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient has an ECG interpreted by the treating team as showing STEMI. The troponin result is not yet available. Which principle is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Do not delay the reperfusion pathway solely to await the troponin result."
+        },
+        {
+          "id": "B",
+          "text": "Wait for troponin confirmation before activating the STEMI pathway."
+        },
+        {
+          "id": "C",
+          "text": "Obtain a second troponin before notifying the reperfusion team."
+        },
+        {
+          "id": "D",
+          "text": "Arrange routine outpatient cardiology review if the patient is currently pain-free."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "In a patient with ECG evidence of STEMI, reperfusion therapy should not be delayed pending biomarker results.",
+      "sources": [
+        "SRC-ACS-2025"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-006",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Heart failure",
+      "objective": "Recognise pulmonary congestion cues",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "A patient with known heart failure develops worsening breathlessness. Which findings may indicate pulmonary congestion? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Orthopnoea"
+        },
+        {
+          "id": "B",
+          "text": "Crackles on lung auscultation"
+        },
+        {
+          "id": "C",
+          "text": "Increasing work of breathing"
+        },
+        {
+          "id": "D",
+          "text": "New peripheral oedema"
+        },
+        {
+          "id": "E",
+          "text": "Improved exercise tolerance"
+        },
+        {
+          "id": "F",
+          "text": "A consistently lower body weight without other changes"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": "These findings can indicate worsening fluid congestion and require assessment of respiratory status, perfusion and overall clinical condition.",
+      "sources": [
+        "SRC-HF-AHA-2022"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-007",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Heart failure",
+      "objective": "Prioritise acute respiratory compromise",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with heart failure is suddenly severely breathless, cannot speak in full sentences and has falling oxygen saturation. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Urgently assess airway and breathing, summon appropriate emergency support and initiate actions within the local deterioration pathway."
+        },
+        {
+          "id": "B",
+          "text": "Encourage the patient to walk to improve ventilation."
+        },
+        {
+          "id": "C",
+          "text": "Place the patient flat and defer escalation until the next observation round."
+        },
+        {
+          "id": "D",
+          "text": "Wait for a chest radiograph before assessing airway and breathing."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Acute respiratory compromise is immediately life-threatening. Use a structured ABCDE assessment and escalate without delay.",
+      "sources": [
+        "SRC-AHA-ADULT-ALS-2025"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-008",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Heart failure",
+      "objective": "Interpret daily weight trends",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Why is a consistent daily weight useful for a patient with heart failure?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A trend can help identify fluid retention when measured consistently under comparable conditions."
+        },
+        {
+          "id": "B",
+          "text": "Measure weight at varying times and on different scales to capture daily variation."
+        },
+        {
+          "id": "C",
+          "text": "Use weight alone to determine whether heart failure is compensated."
+        },
+        {
+          "id": "D",
+          "text": "Stop daily weights once peripheral oedema is no longer visible."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Weight trends can contribute to monitoring fluid status. Interpret alongside symptoms, examination and the individual care plan; do not use one isolated value alone.",
+      "sources": [
+        "SRC-HF-AHA-2022"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-009",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Stroke",
+      "objective": "Recognise FAST signs",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient suddenly develops facial droop, unilateral arm weakness and slurred speech. What is the priority response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Activate the emergency stroke response immediately and establish the time the patient was last known well."
+        },
+        {
+          "id": "B",
+          "text": "Arrange a routine neurological review later in the shift if symptoms persist."
+        },
+        {
+          "id": "C",
+          "text": "Give oral fluids and food before activating the stroke response."
+        },
+        {
+          "id": "D",
+          "text": "Wait to see whether the weakness resolves before recording the time information."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Sudden facial weakness, arm weakness and speech disturbance are stroke warning signs. Time information is important for urgent assessment and treatment decisions.",
+      "sources": [
+        "SRC-AHA-STROKE-2026",
+        "SRC-CDC-STROKE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-010",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Stroke",
+      "objective": "Respond to transient neurological symptoms",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient's unilateral weakness and speech difficulty resolve after several minutes. What should the nurse advise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The patient still requires immediate emergency assessment because transient symptoms may represent a TIA."
+        },
+        {
+          "id": "B",
+          "text": "Arrange a routine appointment because the neurological symptoms have resolved."
+        },
+        {
+          "id": "C",
+          "text": "Advise the patient to return only if symptoms last longer next time."
+        },
+        {
+          "id": "D",
+          "text": "Assume the episode was caused by fatigue without urgent assessment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Symptoms that resolve can still indicate a transient ischaemic attack and require urgent medical evaluation.",
+      "sources": [
+        "SRC-AHA-STROKE-2026",
+        "SRC-CDC-STROKE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-011",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Stroke",
+      "objective": "Identify additional stroke warning signs",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which sudden symptoms are recognised warning signs of stroke? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Loss of balance or coordination"
+        },
+        {
+          "id": "B",
+          "text": "Sudden visual disturbance"
+        },
+        {
+          "id": "C",
+          "text": "One-sided weakness or numbness"
+        },
+        {
+          "id": "D",
+          "text": "Sudden confusion or difficulty speaking"
+        },
+        {
+          "id": "E",
+          "text": "Sudden severe headache without known cause"
+        },
+        {
+          "id": "F",
+          "text": "A gradual, unchanged visual prescription over several years"
+        },
+        {
+          "id": "G",
+          "text": "A chronic, familiar joint ache"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "rationale": "These are recognised sudden-onset stroke symptoms. Prompt emergency response is required.",
+      "sources": [
+        "SRC-CDC-STROKE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-012",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Stroke",
+      "objective": "Use last-known-well information",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient is found with new neurological deficits. Which time-related information should the nurse establish and communicate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The last time the patient was known to be at their neurological baseline."
+        },
+        {
+          "id": "B",
+          "text": "The time the patient was discovered, even if they were last seen well earlier."
+        },
+        {
+          "id": "C",
+          "text": "The time the nurse completed the first assessment, without checking earlier observations."
+        },
+        {
+          "id": "D",
+          "text": "The time symptoms were first reported by a relative, regardless of when the patient was last at baseline."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Last-known-well time helps the stroke team assess eligibility for time-dependent investigations and treatment.",
+      "sources": [
+        "SRC-CDC-STROKE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-013",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Cardiac assessment",
+      "objective": "Calculate pulse pressure",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "numeric_fill_in",
+      "stem": "A patient's blood pressure is 146/88 mmHg. Calculate the pulse pressure in mmHg. Enter a number only.",
+      "rationale": "Pulse pressure = systolic pressure − diastolic pressure = 146 − 88 = 58 mmHg. Interpret in clinical context; it is not a standalone diagnosis.",
+      "sources": [
+        "SRC-OPENRN-VITALS"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment",
+      "scoring": "exact_numeric_with_tolerance",
+      "answer_numeric": 58,
+      "unit": "mmHg",
+      "accepted_tolerance": 0,
+      "calculation_check": "146 mmHg − 88 mmHg = 58 mmHg."
+    },
+    {
+      "id": "MS005-014",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Cardiac assessment",
+      "objective": "Recognise a concerning rhythm change",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient on cardiac monitoring reports palpitations and becomes dizzy. The monitor displays a new rapid rhythm. What should the nurse do first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assess the patient immediately, including responsiveness, pulse and haemodynamic status, while activating help according to local protocol."
+        },
+        {
+          "id": "B",
+          "text": "Check the monitor leads and waveform while another team member assesses the symptomatic patient."
+        },
+        {
+          "id": "C",
+          "text": "Obtain a 12-lead ECG before checking whether the patient has a pulse."
+        },
+        {
+          "id": "D",
+          "text": "Give an antiarrhythmic medication based only on the displayed rhythm, without assessing stability."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Treat the patient, not just the monitor. A new rhythm with symptoms may represent instability and requires immediate assessment and escalation.",
+      "sources": [
+        "SRC-AHA-ADULT-ALS-2025"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-015",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Peripheral vascular assessment",
+      "objective": "Recognise acute limb ischaemia cues",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which findings are concerning for acute limb ischaemia? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sudden limb pain"
+        },
+        {
+          "id": "B",
+          "text": "Pallor"
+        },
+        {
+          "id": "C",
+          "text": "Pulselessness"
+        },
+        {
+          "id": "D",
+          "text": "Paraesthesia"
+        },
+        {
+          "id": "E",
+          "text": "Paralysis or new weakness"
+        },
+        {
+          "id": "F",
+          "text": "A cold affected limb"
+        },
+        {
+          "id": "G",
+          "text": "Bilateral warm limbs with normal sensation"
+        },
+        {
+          "id": "H",
+          "text": "A longstanding, unchanged skin pigmentation"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "rationale": "The classic '6 Ps' are pain, pallor, pulselessness, paraesthesia, paralysis and poikilothermia. Sudden symptoms require urgent vascular assessment.",
+      "sources": [
+        "SRC-MERCK-ALI"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-016",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Hypertension",
+      "objective": "Distinguish chronic risk from acute symptoms",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with a history of hypertension reports sudden severe chest pain and breathlessness. Which response is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Treat the new symptoms as a potential acute emergency and arrange immediate assessment rather than attributing them to chronic hypertension."
+        },
+        {
+          "id": "B",
+          "text": "Repeat the blood pressure after a period of quiet rest and defer further action if it falls."
+        },
+        {
+          "id": "C",
+          "text": "Attribute the symptoms to chronic hypertension and arrange routine follow-up."
+        },
+        {
+          "id": "D",
+          "text": "Treat the blood pressure number alone rather than assessing the acute chest pain and breathlessness."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "A history of hypertension must not distract from acute symptoms that may indicate a time-critical cardiovascular or respiratory emergency.",
+      "sources": [
+        "SRC-AHA-ADULT-ALS-2025"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-017",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Anticoagulation safety",
+      "objective": "Recognise bleeding red flags",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "A patient taking an anticoagulant reports new symptoms. Which findings require urgent clinical assessment? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Black, tarry stools"
+        },
+        {
+          "id": "B",
+          "text": "Vomiting blood"
+        },
+        {
+          "id": "C",
+          "text": "New severe headache after a fall"
+        },
+        {
+          "id": "D",
+          "text": "Persistent bleeding that does not stop"
+        },
+        {
+          "id": "E",
+          "text": "A small bruise that is unchanged for months"
+        },
+        {
+          "id": "F",
+          "text": "Mild thirst after exercise"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": "These may indicate significant bleeding. Escalate promptly and follow the local anticoagulant safety pathway.",
+      "sources": [
+        "SRC-MEDLINEPLUS-ANTICOAG"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-018",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Cardiac assessment",
+      "objective": "Interpret troponin correctly",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which statement about cardiac troponin is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An elevated troponin indicates myocardial injury, but the cause must be determined using the clinical context and other findings."
+        },
+        {
+          "id": "B",
+          "text": "An elevated troponin by itself confirms a type 1 myocardial infarction in every clinical setting."
+        },
+        {
+          "id": "C",
+          "text": "Any troponin elevation must be caused by coronary artery plaque rupture."
+        },
+        {
+          "id": "D",
+          "text": "A single troponin result within the reference range always excludes acute myocardial infarction."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Troponin identifies myocardial injury; it is not by itself proof of a type 1 myocardial infarction. A rise or fall and evidence of ischaemia inform diagnosis.",
+      "sources": [
+        "SRC-ACS-2025"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-019",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Acute coronary syndrome",
+      "objective": "Apply evidence-based oxygen therapy in suspected ACS",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "A patient with suspected acute coronary syndrome has an oxygen saturation of 96% on room air and is not in respiratory distress. Which action is most appropriate regarding oxygen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Do not administer routine supplemental oxygen solely for ACS; continue assessment and monitor for hypoxaemia."
+        },
+        {
+          "id": "B",
+          "text": "Give supplemental oxygen routinely because the patient has suspected ACS, even though oxygen saturation is 96% on room air."
+        },
+        {
+          "id": "C",
+          "text": "Delay the ECG until the patient has received oxygen."
+        },
+        {
+          "id": "D",
+          "text": "Withhold assessment until a troponin result confirms myocardial injury."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The 2025 ACC/AHA acute coronary syndrome guideline recommends supplemental oxygen for confirmed hypoxia (oxygen saturation below 90%) but does not recommend routine oxygen when saturation is 90% or higher because it does not improve cardiovascular outcomes. Treat the patient’s overall condition and any separate indication for oxygen.",
+      "sources": [
+        "SRC-ACS-2025"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    },
+    {
+      "id": "MS005-020",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Cardiovascular and Cerebrovascular Nursing",
+      "topic": "Clinical judgement",
+      "objective": "Evaluate response to escalation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with suspected stroke has been escalated. Which action best supports safe ongoing care while awaiting the stroke team?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue frequent neurological and physiological reassessment, document changes and communicate any deterioration immediately."
+        },
+        {
+          "id": "B",
+          "text": "Delay assessment until all laboratory results are available."
+        },
+        {
+          "id": "C",
+          "text": "Document the finding and wait for the next routine observation."
+        },
+        {
+          "id": "D",
+          "text": "Assume the symptom is expected because of the patient's history."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Stroke symptoms and clinical status can evolve. Maintain close observation and escalate changes; follow local stroke pathway instructions.",
+      "sources": [
+        "SRC-AHA-STROKE-2026",
+        "SRC-CDC-STROKE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Clinical assessment"
+    }
+  ]
+}

@@ -1,0 +1,1018 @@
+{
+  "bank_id": "NCLEXA-PE-010",
+  "title": "Paediatric Nursing — Time-Critical Emergencies: Sepsis, Anaphylaxis, Seizures and Acute Asthma",
+  "version": 3,
+  "created_date": "2026-12-06",
+  "content_scope": "Recognition and escalation of paediatric sepsis and septic shock, meningitis warning signs, anaphylaxis, convulsive status epilepticus, and acute asthma severity.",
+  "provenance": "Original NCLEX Academy practice items. Not copied from commercial question banks or recalled examination content.",
+  "status_note": "Source-checked draft with current US/NCLEX and international paediatric emergency references plus separately identified Nigerian policy/professional context. Qualified human clinical review is required before approval or publication.",
+  "source_registry": [
+    {
+      "source_id": "SRC-SSC-PEDS-2026",
+      "title": "Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026",
+      "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-the-management-of-sepsis-and-septic-shock-in",
+      "publisher": "Society of Critical Care Medicine and international guideline panel",
+      "published": "2026-03-23",
+      "accessed": "2026-12-06",
+      "use": "Current international paediatric sepsis guidance, including recognition, antimicrobial timing, fluid resuscitation and reassessment; recommendations vary by shock status and availability of intensive care."
+    },
+    {
+      "source_id": "SRC-AHA-PALS-2025",
+      "title": "2025 AHA/AAP Guidelines: Pediatric Advanced Life Support",
+      "url": "https://publications.aap.org/pediatrics/article/157/1/e2025074351/205236/Part-8-Pediatric-Advanced-Life-Support-2025",
+      "publisher": "American Heart Association and American Academy of Pediatrics",
+      "published": "2025",
+      "accessed": "2026-12-06",
+      "use": "US paediatric life-support and shock management reference, including reassessment after fluid boluses and 10- or 20-mL/kg aliquots for septic shock."
+    },
+    {
+      "source_id": "SRC-CDC-MENINGOCOCCAL",
+      "title": "Meningococcal Disease: Symptoms and Complications",
+      "url": "https://www.cdc.gov/meningococcal/symptoms/",
+      "publisher": "Centers for Disease Control and Prevention",
+      "updated": "2026-03-06",
+      "accessed": "2026-12-06",
+      "use": "US public-health reference for meningitis and meningococcal bloodstream infection symptoms, including infant presentations and the fact that a rash is not required."
+    },
+    {
+      "source_id": "SRC-AAAAI-ANAPHYLAXIS-2023",
+      "title": "Anaphylaxis: A 2023 practice parameter update",
+      "url": "https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist-Resources/Statements-and-Practice-Parameters/Anaphylaxis-Practice-Paramaters-2023.pdf",
+      "publisher": "AAAAI and ACAAI",
+      "published": "2023",
+      "accessed": "2026-12-06",
+      "use": "US professional practice parameter supporting prompt epinephrine as first-line treatment and emergency escalation for persistent or worsening respiratory/circulatory symptoms."
+    },
+    {
+      "source_id": "SRC-AES-STATUS",
+      "title": "Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults",
+      "url": "https://www.neurology.org/doi/10.1212/WNL.0000000000001487",
+      "publisher": "American Epilepsy Society",
+      "published": "2016",
+      "accessed": "2026-12-06",
+      "use": "US evidence-based treatment algorithm; operational treatment begins at 5 minutes of continuous convulsive seizure activity. Confirm any newer institutional protocol at clinical review."
+    },
+    {
+      "source_id": "SRC-MERCK-ASTHMA",
+      "title": "Asthma — Merck Manual Professional Edition",
+      "url": "https://www.merckmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma",
+      "publisher": "Merck Manual Professional Edition",
+      "published": "2020-12",
+      "accessed": "2026-12-06",
+      "use": "Clinical features of severe exacerbation and impending respiratory failure, including silent chest, altered consciousness, cyanosis and hypoxaemia.",
+      "page_date": "Updated 2025"
+    },
+    {
+      "source_id": "SRC-FMOH-CHILD-SURVIVAL",
+      "title": "Nigeria Child Survival Action Plan 2025–2029",
+      "url": "https://www.health.gov.ng/wp-content/uploads/2025/07/Nigeria-Child-Survival-Action-Plan.pdf",
+      "publisher": "Federal Ministry of Health and Social Welfare, Nigeria",
+      "published": "2025",
+      "accessed": "2026-12-06",
+      "use": "Nigerian child-survival policy context and integrated community case management; does not establish all hospital emergency algorithms."
+    },
+    {
+      "source_id": "SRC-NMCN-CODE",
+      "title": "Code of Professional Conduct",
+      "url": "https://nmcn.gov.ng/codec.html",
+      "publisher": "Nursing and Midwifery Council of Nigeria",
+      "accessed": "2026-12-06",
+      "use": "Nigerian professional accountability and scope context; clinical management must also follow current Nigerian facility protocols."
+    }
+  ],
+  "items": [
+    {
+      "id": "PE010-001",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Paediatric sepsis",
+      "objective": "Recognise suspected sepsis in a child",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A 6-year-old with a suspected infection is increasingly confused, tachycardic and has cool peripheries with delayed capillary refill. What is the nurse's priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Escalate immediately for urgent senior assessment and paediatric emergency management."
+        },
+        {
+          "id": "B",
+          "text": "Wait for the fever to rise before escalating."
+        },
+        {
+          "id": "C",
+          "text": "Treat the tachycardia as anxiety and repeat observations at the end of the shift."
+        },
+        {
+          "id": "D",
+          "text": "Offer oral fluids and arrange routine review tomorrow."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Altered mental status and impaired peripheral perfusion in a child with suspected infection are concerning for sepsis-associated organ dysfunction. Escalate immediately, obtain urgent senior/critical-care assessment and follow the local paediatric sepsis pathway.",
+      "sources": [
+        "SRC-SSC-PEDS-2026",
+        "SRC-AHA-PALS-2025",
+        "SRC-FMOH-CHILD-SURVIVAL"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-002",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Paediatric sepsis",
+      "objective": "Identify the current under-16 sepsis guideline",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which current guideline provides international evidence-based recommendations for managing sepsis and septic shock in children?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The 2026 Surviving Sepsis Campaign paediatric guidelines."
+        },
+        {
+          "id": "B",
+          "text": "An adult-only sepsis guideline published in 2016."
+        },
+        {
+          "id": "C",
+          "text": "The 2020 adult-only asthma guideline."
+        },
+        {
+          "id": "D",
+          "text": "A routine immunisation schedule."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The 2026 Surviving Sepsis Campaign guideline is the current international paediatric sepsis guideline. For NCLEX preparation, use it as an evidence-based clinical reference while keeping local US and Nigerian protocols distinct.",
+      "sources": [
+        "SRC-SSC-PEDS-2026"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-003",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Paediatric sepsis",
+      "objective": "Recognise features that should prompt consideration of sepsis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "A child has a suspected infection. Which findings should prompt the clinician to consider sepsis? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "New or increasing oxygen requirement."
+        },
+        {
+          "id": "B",
+          "text": "Altered mental state."
+        },
+        {
+          "id": "C",
+          "text": "Reduced peripheral perfusion."
+        },
+        {
+          "id": "D",
+          "text": "Temperature abnormality, including hypothermia."
+        },
+        {
+          "id": "E",
+          "text": "Improving interaction and normal perfusion with no other concerning features."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": "New or increasing oxygen need, altered mental status, reduced peripheral perfusion and temperature abnormalities may occur in paediatric sepsis. Assess the whole child, trend observations and use the relevant local sepsis pathway; no single finding confirms or excludes sepsis.",
+      "sources": [
+        "SRC-SSC-PEDS-2026",
+        "SRC-AHA-PALS-2025",
+        "SRC-FMOH-CHILD-SURVIVAL"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-004",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Paediatric sepsis",
+      "objective": "Apply high-risk sepsis escalation principles",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A child has suspected septic shock with signs of poor perfusion and altered mental status. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arrange urgent senior clinical assessment and start empiric broad-spectrum antimicrobials as soon as possible, ideally within 1 hour of recognising suspected septic shock."
+        },
+        {
+          "id": "B",
+          "text": "Wait for every culture result before considering antibiotics."
+        },
+        {
+          "id": "C",
+          "text": "Use a normal lactate result to rule out sepsis and stop assessment."
+        },
+        {
+          "id": "D",
+          "text": "Delay senior review until the next routine ward round."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "For children with suspected septic shock, the 2026 Surviving Sepsis Campaign recommends starting antimicrobial therapy as soon as possible, ideally within 1 hour of recognition of sepsis. Obtain cultures first only when this does not substantially delay treatment; urgent resuscitation and senior escalation proceed in parallel.",
+      "sources": [
+        "SRC-SSC-PEDS-2026"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-005",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Paediatric sepsis",
+      "objective": "Choose appropriate monitoring for high-risk sepsis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A child is being treated for suspected septic shock. Which monitoring approach is most appropriate during initial resuscitation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Frequent repeated assessment of heart rate, blood pressure, perfusion, mental status and urine output, with continuous monitoring where available."
+        },
+        {
+          "id": "B",
+          "text": "Observations every 8 hours if the child is asleep."
+        },
+        {
+          "id": "C",
+          "text": "Temperature monitoring only."
+        },
+        {
+          "id": "D",
+          "text": "Repeat observations only if the caregiver requests them."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Reassess frequently using clinical markers of haemodynamic status, including heart rate, blood pressure, capillary refill, extremity temperature, pulse quality, level of consciousness and urine output. Use continuous monitoring where available and adapt the frequency to acuity and setting; the guideline does not prescribe one universal 30-minute interval for every child.",
+      "sources": [
+        "SRC-SSC-PEDS-2026"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-006",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Septic shock",
+      "objective": "Calculate a weight-based fluid bolus example",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "numeric_fill_in",
+      "stem": "A child weighing 18 kg is prescribed an initial 10 mL/kg isotonic crystalloid aliquot for septic shock under a paediatric resuscitation plan. What volume is prescribed for this aliquot?",
+      "options": [],
+      "rationale": "10 mL/kg × 18 kg = 180 mL. The 2025 AHA/AAP PALS guideline considers 10- or 20-mL/kg aliquots reasonable in paediatric septic shock, with frequent reassessment after each bolus. This is a calculation exercise, not an instruction to give fluid without an authorised plan and reassessment.",
+      "sources": [
+        "SRC-AHA-PALS-2025"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment",
+      "answer_numeric": 180,
+      "unit": "mL",
+      "tolerance": 0.1
+    },
+    {
+      "id": "PE010-007",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Septic shock",
+      "objective": "Identify the need for reassessment during fluid resuscitation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "During paediatric septic shock resuscitation, which action is essential after each fluid bolus?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reassess perfusion and response, and look for signs of fluid overload before deciding on further fluid."
+        },
+        {
+          "id": "B",
+          "text": "Automatically give the maximum cumulative volume without reassessment."
+        },
+        {
+          "id": "C",
+          "text": "Stop monitoring blood pressure because children compensate."
+        },
+        {
+          "id": "D",
+          "text": "Assess only urine colour."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Reassess after every fluid bolus for response and signs of volume overload. Further fluid is guided by perfusion and the child's clinical setting; stop boluses if shock resolves or fluid overload develops.",
+      "sources": [
+        "SRC-AHA-PALS-2025"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-008",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Meningitis",
+      "objective": "Recognise meningitis warning signs in a young child",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A 2-year-old is febrile, unusually floppy and difficult to wake. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seek immediate emergency medical assessment for possible meningitis or other serious illness."
+        },
+        {
+          "id": "B",
+          "text": "Wait for a non-blanching rash before seeking help."
+        },
+        {
+          "id": "C",
+          "text": "Arrange a routine appointment in one week."
+        },
+        {
+          "id": "D",
+          "text": "Assume the symptoms are caused by teething."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Reduced responsiveness and unusual inactivity in a febrile young child are concerning for serious illness, including meningitis or sepsis. Seek immediate emergency assessment; do not wait for a rash.",
+      "sources": [
+        "SRC-CDC-MENINGOCOCCAL",
+        "SRC-FMOH-CHILD-SURVIVAL"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-009",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Meningitis",
+      "objective": "Avoid relying on the presence of a rash",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A child has fever, severe headache, neck stiffness and photophobia but no visible rash. Which interpretation is safest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meningitis remains a concern; urgent assessment is required because not everyone with meningitis develops a rash."
+        },
+        {
+          "id": "B",
+          "text": "Meningitis is excluded because a rash is absent."
+        },
+        {
+          "id": "C",
+          "text": "Photophobia is sufficient to diagnose migraine without assessment."
+        },
+        {
+          "id": "D",
+          "text": "Observe at home until a rash appears."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Fever, headache, neck stiffness and photophobia are concerning for meningitis. A rash is not required; altered mental status, vomiting and other systemic features may also occur. Arrange immediate emergency assessment.",
+      "sources": [
+        "SRC-CDC-MENINGOCOCCAL",
+        "SRC-FMOH-CHILD-SURVIVAL"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-010",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Anaphylaxis",
+      "objective": "Recognise anaphylaxis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A child develops sudden wheeze, hoarse voice and facial swelling shortly after eating a food allergen. What should the nurse suspect?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Anaphylaxis with airway and breathing involvement."
+        },
+        {
+          "id": "B",
+          "text": "An uncomplicated local skin reaction."
+        },
+        {
+          "id": "C",
+          "text": "A mild viral upper respiratory infection."
+        },
+        {
+          "id": "D",
+          "text": "An isolated panic attack."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Sudden airway or breathing compromise after exposure to a likely allergen is consistent with anaphylaxis. Skin findings may be absent. Activate emergency help and administer intramuscular epinephrine promptly according to the paediatric protocol.",
+      "sources": [
+        "SRC-AHA-PALS-2025",
+        "SRC-AAAAI-ANAPHYLAXIS-2023"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-011",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Anaphylaxis",
+      "objective": "Prioritise immediate response to anaphylaxis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "A child is suspected of having anaphylaxis in a clinical setting. Which actions are appropriate? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Call for emergency help and activate the local response."
+        },
+        {
+          "id": "B",
+          "text": "Remove the trigger if this can be done immediately."
+        },
+        {
+          "id": "C",
+          "text": "Position the child appropriately and administer IM adrenaline according to the paediatric algorithm."
+        },
+        {
+          "id": "D",
+          "text": "Continue airway, breathing and circulation support with monitoring and reassessment."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": "Promptly activate emergency help, stop/remove the trigger if possible, administer intramuscular epinephrine without delay and support airway, breathing and circulation. Position appropriately, monitor continuously and reassess; do not delay epinephrine for antihistamines or non-essential tasks.",
+      "sources": [
+        "SRC-AAAAI-ANAPHYLAXIS-2023"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-012",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Anaphylaxis",
+      "objective": "Identify the preferred intramuscular epinephrine injection site",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Where is intramuscular epinephrine administered for anaphylaxis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Into the anterolateral aspect of the middle thigh."
+        },
+        {
+          "id": "B",
+          "text": "Subcutaneously into the abdomen."
+        },
+        {
+          "id": "C",
+          "text": "Intramuscularly into the deltoid as the preferred site."
+        },
+        {
+          "id": "D",
+          "text": "Intravenously as the routine first-line route."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Intramuscular epinephrine into the anterolateral thigh is the preferred first-line route and site for anaphylaxis. IV epinephrine is not routine first-line treatment and requires experienced clinicians in a closely monitored setting.",
+      "sources": [
+        "SRC-AAAAI-ANAPHYLAXIS-2023"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-013",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Anaphylaxis",
+      "objective": "Recognise when repeat adrenaline is indicated",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A child with anaphylaxis continues to have airway or breathing symptoms after the first intramuscular epinephrine dose. What should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Repeat IM adrenaline after 5 minutes if there is no response, while continuing emergency management."
+        },
+        {
+          "id": "B",
+          "text": "Wait 30 minutes before reassessment."
+        },
+        {
+          "id": "C",
+          "text": "Replace adrenaline with an oral antihistamine."
+        },
+        {
+          "id": "D",
+          "text": "Give intravenous adrenaline routinely outside a specialist setting."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "If serious symptoms persist or worsen, activate emergency medical support and administer a further intramuscular epinephrine dose according to the prescribed/local protocol; repeat dosing is commonly considered at 5–15-minute intervals. Continue ABC support and monitoring.",
+      "sources": [
+        "SRC-AAAAI-ANAPHYLAXIS-2023",
+        "SRC-AHA-PALS-2025"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-014",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Anaphylaxis",
+      "objective": "Identify refractory anaphylaxis escalation",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A child has persistent breathing or circulation problems despite two IM adrenaline doses. What is the next appropriate step?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Treat as refractory anaphylaxis and follow the refractory algorithm with the resuscitation team."
+        },
+        {
+          "id": "B",
+          "text": "Discharge if the rash has faded."
+        },
+        {
+          "id": "C",
+          "text": "Continue to give oral antihistamine only."
+        },
+        {
+          "id": "D",
+          "text": "Stop monitoring because two doses have been given."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Persistent respiratory or circulatory compromise despite repeated IM epinephrine indicates refractory anaphylaxis. Continue emergency resuscitation and obtain immediate expert/critical-care support for advanced management; antihistamines are not a substitute for epinephrine.",
+      "sources": [
+        "SRC-AAAAI-ANAPHYLAXIS-2023"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-015",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Convulsive status epilepticus",
+      "objective": "Recognise the time threshold for convulsive status epilepticus",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A child has continuous generalised convulsive activity for 6 minutes. Which statement is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "This meets the time threshold for convulsive status epilepticus and requires immediate emergency treatment."
+        },
+        {
+          "id": "B",
+          "text": "It is not status epilepticus until the seizure has lasted 30 minutes."
+        },
+        {
+          "id": "C",
+          "text": "Wait for spontaneous recovery before checking airway or glucose."
+        },
+        {
+          "id": "D",
+          "text": "Only treat if the child has a known epilepsy diagnosis."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The American Epilepsy Society treatment algorithm operationalises convulsive status epilepticus treatment at 5 minutes of continuous seizure activity because seizures are less likely to stop spontaneously. Begin emergency treatment and follow the child's individualised plan when available.",
+      "sources": [
+        "SRC-AES-STATUS",
+        "SRC-AHA-PALS-2025"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-016",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Convulsive status epilepticus",
+      "objective": "Prioritise immediate seizure care",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A child is actively convulsing. Which actions form part of the immediate management approach?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assess airway, breathing and circulation, provide appropriate oxygen and monitoring, obtain access and check blood glucose while preparing emergency treatment."
+        },
+        {
+          "id": "B",
+          "text": "Restrain the child's limbs and place an object in the mouth."
+        },
+        {
+          "id": "C",
+          "text": "Give oral medication while the child is unconscious."
+        },
+        {
+          "id": "D",
+          "text": "Leave the child alone until the seizure stops."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Initial management follows paediatric resuscitation priorities: protect the airway, assess breathing and circulation, provide oxygen when indicated, monitor, obtain IV/IO access, check blood glucose and prepare time-critical antiseizure treatment. Do not restrain the child or place anything in the mouth.",
+      "sources": [
+        "SRC-AHA-PALS-2025",
+        "SRC-NMCN-CODE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-017",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Convulsive status epilepticus",
+      "objective": "Select appropriate seizure first aid",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which actions are appropriate while waiting for emergency help for a child having a convulsive seizure? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Protect the child from nearby hazards."
+        },
+        {
+          "id": "B",
+          "text": "Time the seizure."
+        },
+        {
+          "id": "C",
+          "text": "Do not restrain the child's movements."
+        },
+        {
+          "id": "D",
+          "text": "Do not put anything in the child's mouth."
+        },
+        {
+          "id": "E",
+          "text": "Force oral fluids during the seizure."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": "Protect the child from injury, time the seizure, loosen restrictive clothing if safe, and do not restrain movements or put anything in the mouth. Do not give oral fluids or medicines during active convulsions or when swallowing is unsafe.",
+      "sources": [
+        "SRC-AES-STATUS",
+        "SRC-AHA-PALS-2025"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-018",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Acute asthma",
+      "objective": "Recognise life-threatening asthma features",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A 9-year-old with acute asthma is exhausted, confused, cyanosed and has very poor air entry with an oxygen saturation of 89% on room air. What is the priority interpretation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Life-threatening asthma requiring immediate emergency escalation."
+        },
+        {
+          "id": "B",
+          "text": "Moderate asthma suitable for routine outpatient follow-up."
+        },
+        {
+          "id": "C",
+          "text": "Mild wheeze because the child is no longer coughing."
+        },
+        {
+          "id": "D",
+          "text": "An uncomplicated viral cough."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Exhaustion, confusion, cyanosis, markedly reduced air entry and hypoxaemia indicate a life-threatening asthma exacerbation. Initiate emergency escalation and support airway, breathing and oxygenation under the local paediatric acute-asthma pathway; do not wait for further deterioration.",
+      "sources": [
+        "SRC-MERCK-ASTHMA"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-019",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Acute asthma",
+      "objective": "Interpret a silent chest in severe asthma",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A child with severe asthma becomes quieter. On reassessment, wheeze is no longer audible, but respiratory effort is poor and the child is tiring. What is the best interpretation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A silent chest with poor effort may indicate life-threatening airflow limitation, not improvement."
+        },
+        {
+          "id": "B",
+          "text": "The asthma has resolved because wheezing has stopped."
+        },
+        {
+          "id": "C",
+          "text": "The child is sleeping and needs no further assessment."
+        },
+        {
+          "id": "D",
+          "text": "Air entry cannot be assessed in children."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "A silent chest with poor respiratory effort and exhaustion can indicate critically reduced airflow, not resolution of bronchospasm. Treat this as life-threatening deterioration and escalate immediately.",
+      "sources": [
+        "SRC-MERCK-ASTHMA"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    },
+    {
+      "id": "PE010-020",
+      "version": 1,
+      "course": "Paediatric Nursing",
+      "subject": "Paediatric Emergency Nursing",
+      "topic": "Emergency prioritisation",
+      "objective": "Prioritise multiple paediatric emergency presentations",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "The nurse receives handover on four children. Which child requires the most immediate emergency response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A child with suspected infection who is newly confused and has signs of poor peripheral perfusion."
+        },
+        {
+          "id": "B",
+          "text": "A child with mild diarrhoea who is drinking normally and playing."
+        },
+        {
+          "id": "C",
+          "text": "A child with a localised itchy rash but normal breathing and circulation."
+        },
+        {
+          "id": "D",
+          "text": "A child with a resolving cough who is alert and feeding."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "New altered mental status and impaired perfusion in a child with suspected infection are high-concern signs of sepsis-associated organ dysfunction. Prioritise immediate assessment, escalation and resuscitation.",
+      "sources": [
+        "SRC-SSC-PEDS-2026",
+        "SRC-AHA-PALS-2025",
+        "SRC-FMOH-CHILD-SURVIVAL"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Time-critical clinical assessment"
+    }
+  ]
+}

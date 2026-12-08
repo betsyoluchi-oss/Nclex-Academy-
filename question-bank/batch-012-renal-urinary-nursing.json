@@ -1,0 +1,1060 @@
+{
+  "bank_id": "NCLEXA-RN-012",
+  "title": "Renal and Urinary Nursing: Kidney Function, Dialysis and Urinary Care",
+  "version": 1,
+  "created_date": "2026-12-07",
+  "content_scope": "Original US NCLEX-RN practice items covering CKD evaluation, acute deterioration risks, medication stewardship, dialysis access and infection prevention, peritoneal dialysis, urinary catheter safety, and renal/urological warning signs.",
+  "provenance": "Original NCLEX Academy educational content. Not copied from commercial question banks or recalled/live NCLEX examinations.",
+  "status_note": "Draft content. Source references have been mapped for editorial checking; qualified human clinical and independent educational review remain pending. Not approved for publication or clinical decision-making.",
+  "source_registry": [
+    {
+      "source_id": "SRC-KDIGO-CKD-2024",
+      "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+      "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+      "publisher": "Kidney Disease: Improving Global Outcomes",
+      "published": "2024-03",
+      "accessed": "2026-12-07",
+      "use": "CKD detection using both GFR and urine albumin; confirmation of chronicity; medication dosing and monitoring; individualised management of complications."
+    },
+    {
+      "source_id": "SRC-KDIGO-ANEMIA-2026",
+      "title": "KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in CKD",
+      "url": "https://kdigo.org/guidelines/anemia-in-ckd/",
+      "publisher": "Kidney Disease: Improving Global Outcomes",
+      "published": "2026",
+      "accessed": "2026-12-07",
+      "use": "Current professional guideline for evaluation and management of anaemia in adults and children with CKD, including dialysis and transplant populations."
+    },
+    {
+      "source_id": "SRC-NIDDK-KIDNEY-FAILURE",
+      "title": "What If My Kidneys Fail?",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/what-if-my-kidneys-fail",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "accessed": "2026-12-07",
+      "use": "Kidney failure treatment options and limits of dialysis as partial replacement of kidney function."
+    },
+    {
+      "source_id": "SRC-NKF-ACCESS",
+      "title": "Hemodialysis Access",
+      "url": "https://www.kidney.org/kidney-topics/hemodialysis-access",
+      "publisher": "National Kidney Foundation",
+      "published": "2026",
+      "accessed": "2026-12-07",
+      "use": "Fistula/graft assessment and protection, absent thrill, infection signs, bleeding, and catheter dressing safety."
+    },
+    {
+      "source_id": "SRC-CDC-DIALYSIS-BSI-2026",
+      "title": "Best Practices for Bloodstream Infection Prevention in Dialysis Settings",
+      "url": "https://www.cdc.gov/dialysis-safety/hcp/clinical-safety/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "published": "2026-11-17",
+      "accessed": "2026-12-07",
+      "use": "Dialysis access infection prevention, hand hygiene, aseptic catheter connection/disconnection, hub disinfection, competency and patient education."
+    },
+    {
+      "source_id": "SRC-CDC-CAUTI-2024",
+      "title": "Prevention of Catheter-Associated Urinary Tract Infections: Summary of Recommendations",
+      "url": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "published": "2024",
+      "accessed": "2026-12-07",
+      "use": "Appropriate indications and duration for urinary catheters, closed drainage, unobstructed flow and drainage bag positioning."
+    },
+    {
+      "source_id": "SRC-CDC-URINE-CULTURE-2026",
+      "title": "Indwelling Urinary Catheter Culture Stewardship: Overview",
+      "url": "https://www.cdc.gov/uti/hcp/clinical-guidance/",
+      "publisher": "Centers for Disease Control and Prevention",
+      "published": "2026-07-28",
+      "accessed": "2026-12-07",
+      "use": "Appropriate urine culture indications and collection from the sampling port using aseptic technique; never collect a culture from the drainage bag."
+    },
+    {
+      "source_id": "SRC-NIDDK-STONES",
+      "title": "Symptoms & Causes of Kidney Stones",
+      "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/symptoms-causes",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "accessed": "2026-12-07",
+      "use": "Typical kidney stone symptoms including flank/side/groin pain, haematuria, urinary symptoms, nausea/vomiting, fever and chills."
+    },
+    {
+      "source_id": "SRC-NIDDK-PYELONEPHRITIS",
+      "title": "Symptoms & Causes of Kidney Infection (Pyelonephritis)",
+      "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis/symptoms-causes",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "accessed": "2026-12-07",
+      "use": "Kidney infection symptom pattern and warning signs of possible sepsis."
+    },
+    {
+      "source_id": "SRC-NIDDK-CKD-PROF",
+      "title": "Making Sense of CKD: A Concise Guide for Managing Chronic Kidney Disease in the Primary Care Setting",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Health-Information/Health-Professionals/Kidney-Disease/ckd-primary-care-guide-508.pdf",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "accessed": "2026-12-07",
+      "use": "CKD-associated susceptibility to acute kidney injury and caution with potentially nephrotoxic medicines, including NSAIDs; supplementary background alongside current KDIGO guidance."
+    }
+  ],
+  "items": [
+    {
+      "id": "RN012-001",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Chronic kidney disease evaluation",
+      "objective": "Distinguish CKD from a single abnormal kidney-function result",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "An adult has an estimated glomerular filtration rate (eGFR) of 52 mL/min/1.73 m² on one blood test. There are no previous results or other documented markers of kidney damage. Which interpretation is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The result alone confirms chronic kidney disease."
+        },
+        {
+          "id": "B",
+          "text": "The result is abnormal and requires clinical follow-up and assessment for chronicity; one result alone does not establish CKD."
+        },
+        {
+          "id": "C",
+          "text": "The result confirms kidney failure requiring dialysis."
+        },
+        {
+          "id": "D",
+          "text": "The result can be ignored if the patient feels well."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "KDIGO advises establishing chronicity, generally for at least 3 months, and not assuming CKD from a single abnormal eGFR or albuminuria result because acute kidney injury or acute kidney disease may explain it.",
+      "sources": [
+        "SRC-KDIGO-CKD-2024"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-002",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Chronic kidney disease evaluation",
+      "objective": "Identify the two core measures used to assess CKD in people at risk",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "A primary-care team is reviewing the kidney health of an adult with diabetes and hypertension. Which tests are central to CKD detection and risk assessment? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Estimated glomerular filtration rate based on serum creatinine"
+        },
+        {
+          "id": "B",
+          "text": "Urine albumin measurement, such as urine albumin-to-creatinine ratio"
+        },
+        {
+          "id": "C",
+          "text": "A single urine colour observation as the only kidney test"
+        },
+        {
+          "id": "D",
+          "text": "A serum sodium result as a substitute for eGFR"
+        },
+        {
+          "id": "E",
+          "text": "A urine dipstick result used instead of all quantitative assessment"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "rationale": "KDIGO recommends assessing both GFR and urine albumin in people at risk for or with CKD. Neither measure should be treated as a substitute for the other.",
+      "sources": [
+        "SRC-KDIGO-CKD-2024"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-003",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Medication safety in CKD",
+      "objective": "Recognise the need for medication review when kidney function is reduced",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with established CKD says they have started taking an over-the-counter pain medicine most days for joint pain. Which nursing response is best?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Advise the patient to continue because nonprescription medicines cannot affect kidney function."
+        },
+        {
+          "id": "B",
+          "text": "Ask the patient to identify the product and dose, document the use, and arrange prompt review with the prescribing clinician or pharmacist."
+        },
+        {
+          "id": "C",
+          "text": "Tell the patient to double the dose only on days with severe pain."
+        },
+        {
+          "id": "D",
+          "text": "Independently discontinue every prescribed medicine."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "People with CKD may be more vulnerable to medication-related kidney injury, and medication review is important. NSAIDs are among medicines that require particular caution. The nurse should identify the product and escalate for an appropriate medication review rather than independently changing the regimen.",
+      "sources": [
+        "SRC-NIDDK-CKD-PROF"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-004",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Acute kidney injury risk",
+      "objective": "Identify interacting risks for acute kidney injury in a person with CKD",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "A patient with CKD reports two days of vomiting and poor oral intake and says they have been taking ibuprofen for back pain. Which concerns should the nurse communicate to the clinical team? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reduced intake and gastrointestinal losses may contribute to reduced circulating volume."
+        },
+        {
+          "id": "B",
+          "text": "NSAID exposure may increase kidney-injury risk in a vulnerable patient."
+        },
+        {
+          "id": "C",
+          "text": "The patient should be assessed for changes in urine output and kidney-function results."
+        },
+        {
+          "id": "D",
+          "text": "The patient should independently stop all prescribed medicines permanently."
+        },
+        {
+          "id": "E",
+          "text": "The combination is irrelevant if the patient has no flank pain."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "rationale": "Vomiting and poor intake can contribute to volume depletion, while NSAIDs may worsen kidney injury risk in susceptible patients. Prompt assessment and medication review are appropriate; the nurse should not direct permanent discontinuation of all prescribed medicines.",
+      "sources": [
+        "SRC-NIDDK-CKD-PROF"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-005",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Hyperkalaemia in CKD",
+      "objective": "Prioritise escalation when hyperkalaemia is accompanied by ECG changes",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "A patient with advanced CKD has a reported serum potassium of 6.4 mmol/L. The ECG shows new peaked T waves. What is the nurse's priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arrange routine review at the next clinic appointment."
+        },
+        {
+          "id": "B",
+          "text": "Escalate immediately for urgent assessment and management under the emergency hyperkalaemia pathway."
+        },
+        {
+          "id": "C",
+          "text": "Encourage a high-potassium snack."
+        },
+        {
+          "id": "D",
+          "text": "Repeat the ECG tomorrow before informing anyone."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "A markedly elevated potassium result with new ECG changes is a time-critical safety concern because hyperkalaemia can cause life-threatening dysrhythmias. Immediate escalation is required; treatment follows the authorised emergency protocol.",
+      "sources": [
+        "SRC-KDIGO-CKD-2024"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "Time-critical clinical deterioration",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-006",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Hyperkalaemia and specimen quality",
+      "objective": "Avoid dismissing a potentially critical potassium result without clinical assessment",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "A laboratory report flags a raised potassium result and notes that the sample is haemolysed. The patient has CKD and reports new palpitations. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ignore the result because haemolysis always means the potassium is normal."
+        },
+        {
+          "id": "B",
+          "text": "Promptly assess the patient, escalate the symptoms and result, and seek repeat testing as directed without delaying urgent evaluation."
+        },
+        {
+          "id": "C",
+          "text": "Document the result as normal without contacting the team."
+        },
+        {
+          "id": "D",
+          "text": "Give a potassium supplement while waiting for a repeat sample."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Haemolysis can affect potassium measurement, but it does not make a potentially serious result safe to ignore. Symptoms require prompt clinical assessment and escalation; repeat sampling may be needed, but must not delay evaluation of a potentially unstable patient.",
+      "sources": [
+        "SRC-KDIGO-CKD-2024"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-007",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Anaemia in CKD",
+      "objective": "Recognise fatigue and reduced haemoglobin as cues requiring evaluation in CKD",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with CKD reports worsening fatigue and reduced exercise tolerance. Recent blood work shows a lower haemoglobin than the patient's previous result. Which nursing action is best?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume the fatigue is an unavoidable part of ageing."
+        },
+        {
+          "id": "B",
+          "text": "Communicate the symptoms and haemoglobin trend for assessment of anaemia and possible contributing causes."
+        },
+        {
+          "id": "C",
+          "text": "Recommend starting an iron supplement without reviewing investigations or the treatment plan."
+        },
+        {
+          "id": "D",
+          "text": "Tell the patient to stop all physical activity permanently."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Anaemia is a common complication of CKD, but its cause and appropriate management require evaluation. The KDIGO 2026 guideline provides current recommendations for assessment and management; iron or erythropoiesis-stimulating treatment should not be initiated from symptoms alone.",
+      "sources": [
+        "SRC-KDIGO-ANEMIA-2026"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-008",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "CKD nutrition education",
+      "objective": "Use individualised rather than blanket dietary advice for CKD",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with CKD asks whether they must avoid all foods containing potassium and phosphorus. Which response is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Everyone with CKD must completely avoid all fruit, vegetables and dairy products."
+        },
+        {
+          "id": "B",
+          "text": "Dietary advice should be individualised using kidney function, laboratory results, medicines, nutritional needs and advice from the renal dietitian or clinical team."
+        },
+        {
+          "id": "C",
+          "text": "Diet has no relevance to CKD complications."
+        },
+        {
+          "id": "D",
+          "text": "The patient should follow a strict internet diet without discussing it with the care team."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "KDIGO supports individualised management of CKD complications, including potassium disorders, with attention to comorbidities and quality of life. Blanket food prohibitions can be unsafe or nutritionally inappropriate.",
+      "sources": [
+        "SRC-KDIGO-CKD-2024"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-009",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Haemodialysis vascular access",
+      "objective": "Recognise loss of a fistula thrill as an urgent access concern",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "Before a scheduled haemodialysis session, a patient says the usual buzzing sensation over the arteriovenous fistula has disappeared. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Document the finding and wait until the next routine appointment."
+        },
+        {
+          "id": "B",
+          "text": "Notify the dialysis team immediately because the access may not be functioning."
+        },
+        {
+          "id": "C",
+          "text": "Apply a tight compression bandage over the fistula."
+        },
+        {
+          "id": "D",
+          "text": "Ask another staff member to take the blood pressure on that arm."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "A change or loss of the usual thrill may indicate impaired access flow and requires immediate contact with the dialysis team. The patient should not wait until the next treatment.",
+      "sources": [
+        "SRC-NKF-ACCESS"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "Time-critical access complication",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-010",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Haemodialysis vascular access",
+      "objective": "Protect an arteriovenous access from avoidable compression and puncture",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "A patient has a functioning arteriovenous fistula in the left forearm. Which actions help protect the access? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use the right arm for routine blood-pressure measurement when possible."
+        },
+        {
+          "id": "B",
+          "text": "Avoid routine venepuncture and IV placement in the fistula arm unless specifically directed by the dialysis team."
+        },
+        {
+          "id": "C",
+          "text": "Wear a tight watch directly over the fistula."
+        },
+        {
+          "id": "D",
+          "text": "Check the access as taught and report a change in the usual thrill."
+        },
+        {
+          "id": "E",
+          "text": "Sleep with body weight resting on the access arm every night."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "rationale": "The access arm should be protected from routine blood-pressure cuffs, blood draws and IV placement unless the dialysis team specifically directs otherwise. Patients should check the access and report changes in the thrill.",
+      "sources": [
+        "SRC-NKF-ACCESS"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-011",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Haemodialysis access complications",
+      "objective": "Recognise possible access infection",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "A patient with a haemodialysis graft reports increasing tenderness at the access site. Which additional findings should the nurse treat as possible signs of infection and report promptly? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Redness and warmth around the access"
+        },
+        {
+          "id": "B",
+          "text": "New swelling or drainage"
+        },
+        {
+          "id": "C",
+          "text": "Fever or chills"
+        },
+        {
+          "id": "D",
+          "text": "A stable, unchanged thrill without other symptoms"
+        },
+        {
+          "id": "E",
+          "text": "A clean, dry dressing with no local symptoms"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "rationale": "Redness, warmth, swelling, pain, drainage, fever and chills are warning signs that require prompt review. A stable thrill alone does not establish infection.",
+      "sources": [
+        "SRC-NKF-ACCESS"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-012",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Dialysis catheter infection prevention",
+      "objective": "Identify safe dialysis catheter hub practice",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "A haemodialysis catheter is about to be connected to the dialysis circuit. Which practice is essential to reduce bloodstream-infection risk?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Open the catheter caps and leave the hubs exposed while preparing other equipment."
+        },
+        {
+          "id": "B",
+          "text": "Disinfect the catheter hub/connector with the appropriate antiseptic according to the dialysis protocol before access."
+        },
+        {
+          "id": "C",
+          "text": "Use the same gloves after touching the patient's surroundings and then access the catheter."
+        },
+        {
+          "id": "D",
+          "text": "Skip hand hygiene if sterile gloves are available."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "CDC dialysis infection-prevention recommendations include hand hygiene and disinfecting catheter hubs after cap removal and before access, every time the catheter is accessed or disconnected. Staff must follow the current facility protocol and competency requirements.",
+      "sources": [
+        "SRC-CDC-DIALYSIS-BSI-2026"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-013",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Peritoneal dialysis complications",
+      "objective": "Recognise cloudy peritoneal dialysis effluent as a warning sign",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "A patient receiving peritoneal dialysis reports abdominal discomfort and notices that the drained effluent is cloudy. What is the nurse's priority response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reassure the patient that cloudy effluent is expected after every exchange."
+        },
+        {
+          "id": "B",
+          "text": "Promptly contact the peritoneal dialysis team for urgent assessment of possible peritonitis and follow the prescribed specimen and treatment pathway."
+        },
+        {
+          "id": "C",
+          "text": "Discard the effluent and wait several days to see whether it clears."
+        },
+        {
+          "id": "D",
+          "text": "Tell the patient to stop all fluid intake."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Cloudy effluent with abdominal discomfort is concerning for peritoneal dialysis-associated peritonitis and requires prompt assessment. The diagnostic and treatment pathway should follow the specialist team's protocol; do not delay reporting.",
+      "sources": [
+        "SRC-CDC-DIALYSIS-BSI-2026"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-014",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Peritoneal dialysis infection prevention",
+      "objective": "Recognise aseptic technique as central to peritoneal dialysis infection prevention",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "A patient is learning to perform a peritoneal dialysis exchange at home. Which actions should be included in infection-prevention teaching? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perform hand hygiene before handling the dialysis connection system."
+        },
+        {
+          "id": "B",
+          "text": "Use the prescribed aseptic connection technique taught by the dialysis team."
+        },
+        {
+          "id": "C",
+          "text": "Allow the sterile connection ends to touch clothing before connecting."
+        },
+        {
+          "id": "D",
+          "text": "Follow the unit's instructions for mask use and a clean exchange environment."
+        },
+        {
+          "id": "E",
+          "text": "Continue an exchange after a connection becomes contaminated without contacting the dialysis team."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "rationale": "Hand hygiene and aseptic connection/disconnection practices are central to preventing infection in peritoneal dialysis. If sterility is compromised, the patient should follow the dialysis team's contamination protocol rather than improvising.",
+      "sources": [
+        "SRC-CDC-DIALYSIS-BSI-2026"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-015",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Urinary catheter maintenance",
+      "objective": "Maintain dependent drainage and unobstructed urine flow",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient has an indwelling urinary catheter connected to a drainage bag. Which observation requires correction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The drainage bag is secured below bladder level and off the floor."
+        },
+        {
+          "id": "B",
+          "text": "The drainage tubing is unobstructed."
+        },
+        {
+          "id": "C",
+          "text": "The drainage bag is lying on the bed above bladder level."
+        },
+        {
+          "id": "D",
+          "text": "The catheter is secured to prevent traction."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The drainage bag should remain below bladder level and should not rest on the floor. The system should maintain unobstructed flow and avoid reflux or contamination.",
+      "sources": [
+        "SRC-CDC-CAUTI-2024"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-016",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Urinary catheter specimen collection",
+      "objective": "Select the correct source for a urine culture from an indwelling catheter",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A urine culture is prescribed for a patient with an indwelling urinary catheter. Which collection method is appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Collect urine from the drainage bag after it has been sitting for several hours."
+        },
+        {
+          "id": "B",
+          "text": "Use the designated sampling port, disinfect it and collect the specimen aseptically using the approved device."
+        },
+        {
+          "id": "C",
+          "text": "Disconnect the catheter from the drainage tubing and pour urine into a specimen cup."
+        },
+        {
+          "id": "D",
+          "text": "Collect urine from the floor if the bag leaks."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "CDC guidance advises obtaining a catheter urine culture from the sampling port using aseptic technique. A specimen should never be collected from the drainage bag because it may be contaminated and does not represent a fresh sample.",
+      "sources": [
+        "SRC-CDC-URINE-CULTURE-2026"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-017",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Urinary catheter indications",
+      "objective": "Identify an inappropriate reason for an indwelling urinary catheter",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient is incontinent but has no urinary retention, obstruction, critical illness requiring accurate hourly output, or other documented catheter indication. Which proposed action is least appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assess the patient's continence needs and use appropriate alternatives."
+        },
+        {
+          "id": "B",
+          "text": "Insert an indwelling catheter solely to make routine incontinence care easier."
+        },
+        {
+          "id": "C",
+          "text": "Review skin integrity and provide timely hygiene."
+        },
+        {
+          "id": "D",
+          "text": "Reassess whether a specific clinical indication for catheterisation exists."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "CDC recommends avoiding indwelling urinary catheters as a substitute for nursing care of incontinence. Catheters should be used only for appropriate indications and left in place only as long as needed.",
+      "sources": [
+        "SRC-CDC-CAUTI-2024"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-018",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Urinary catheter stewardship",
+      "objective": "Recognise the need to reassess catheter necessity",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "During a daily review, a patient is recovering from surgery. The original perioperative reason for an indwelling urinary catheter has resolved, and no ongoing indication is documented. Which actions are appropriate? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Review the current indication using the facility's catheter-removal protocol."
+        },
+        {
+          "id": "B",
+          "text": "Promptly discuss removal or use the approved nurse-driven protocol if authorised."
+        },
+        {
+          "id": "C",
+          "text": "Leave the catheter in place until discharge regardless of indication."
+        },
+        {
+          "id": "D",
+          "text": "Document the ongoing indication if one remains."
+        },
+        {
+          "id": "E",
+          "text": "Change the drainage bag every morning even when there is no clinical indication."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "rationale": "Catheter necessity should be reviewed and the device removed as soon as it is no longer needed, following facility policy and any authorised nurse-driven protocol. Routine fixed-interval changes are not recommended without a clinical indication.",
+      "sources": [
+        "SRC-CDC-CAUTI-2024"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-019",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Renal calculi",
+      "objective": "Recognise features that may indicate a kidney stone and need for urgent review",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "A patient reports sudden severe pain in the side that moves toward the groin and notices pink urine. Which additional findings should prompt particularly urgent clinical assessment? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fever or chills"
+        },
+        {
+          "id": "B",
+          "text": "Inability to pass urine"
+        },
+        {
+          "id": "C",
+          "text": "Persistent vomiting with inability to keep fluids down"
+        },
+        {
+          "id": "D",
+          "text": "Pain that comes and goes in waves"
+        },
+        {
+          "id": "E",
+          "text": "A remote history of seasonal allergies"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "rationale": "Kidney stones can cause severe side/back pain radiating to the lower abdomen or groin, haematuria, nausea and vomiting. Fever/chills or inability to urinate are concerning features that require urgent assessment for complications or another serious condition.",
+      "sources": [
+        "SRC-NIDDK-STONES"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RN012-020",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Renal and Urinary Nursing",
+      "topic": "Kidney infection",
+      "objective": "Recognise a possible upper urinary tract infection and systemic deterioration",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "An adult presents with fever, chills, flank pain, nausea and painful urination. The patient is now confused, with a rapid heart rate and rapid breathing. Which action should the nurse prioritise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arrange routine outpatient follow-up because urinary symptoms are common."
+        },
+        {
+          "id": "B",
+          "text": "Escalate immediately for urgent assessment of kidney infection with possible sepsis."
+        },
+        {
+          "id": "C",
+          "text": "Encourage the patient to delay assessment until a urine culture result is available."
+        },
+        {
+          "id": "D",
+          "text": "Treat the confusion as unrelated to the current illness."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Fever, chills, flank pain, nausea and urinary symptoms are consistent with possible kidney infection. Confusion, tachycardia and rapid breathing are concerning for possible sepsis and require immediate escalation; do not wait for culture results before seeking urgent assessment.",
+      "sources": [
+        "SRC-NIDDK-PYELONEPHRITIS"
+      ],
+      "review_status": "Source checking; clinical and educational review pending",
+      "risk_level": "Time-critical clinical deterioration",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

@@ -1,0 +1,969 @@
+{
+  "bank_id": "NCLEXA-AP-022",
+  "title": "Anatomy and Physiology: Renal and Urinary System",
+  "version": 1,
+  "created_date": "2026-12-07",
+  "content_scope": "Twenty original foundational questions on renal anatomy, renal blood flow, nephron structure, glomerular filtration, GFR, autoregulation, tubular transport, countercurrent mechanisms, ADH, aldosterone, RAAS, natriuretic peptides, acid–base balance, endocrine kidney functions, urine flow, micturition and nursing assessment.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft only. Source verification and qualified human clinical and independent educational review are pending. These items are not approved for high-stakes use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCBI-RENAL-2023",
+      "title": "Physiology, Renal",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538339/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "2023",
+      "accessed": "2026-12-07",
+      "use": "Renal anatomy, nephron physiology, filtration, tubular transport, hormonal regulation and acid–base handling."
+    },
+    {
+      "source_id": "SRC-NCBI-GFR-2023",
+      "title": "Physiology, Glomerular Filtration Rate",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK500032/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "2023",
+      "accessed": "2026-12-07",
+      "use": "GFR, filtration barrier, Starling forces, autoregulation and renal haemodynamics."
+    },
+    {
+      "source_id": "SRC-NIDDK-KIDNEYS",
+      "title": "Your Kidneys & How They Work",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "published": "n.d.",
+      "accessed": "2026-12-07",
+      "use": "Kidney functions, nephron overview, blood filtration, urine transport and homeostasis."
+    },
+    {
+      "source_id": "SRC-NCSBN-2026-RN",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/public-files/2026_rn_test-plan.pdf",
+      "publisher": "National Council of State Boards of Nursing",
+      "published": "2026",
+      "accessed": "2026-12-07",
+      "use": "Exam framework and clinical judgment context; not a renal physiology reference."
+    }
+  ],
+  "items": [
+    {
+      "id": "RU022-001",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "Renal blood supply",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which vessel carries blood directly into the glomerular capillary tuft?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Afferent arteriole"
+        },
+        {
+          "id": "B",
+          "text": "Efferent arteriole"
+        },
+        {
+          "id": "C",
+          "text": "Peritubular venule"
+        },
+        {
+          "id": "D",
+          "text": "Renal vein"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The afferent arteriole delivers blood to the glomerulus. The efferent arteriole carries blood away from the glomerular capillaries.",
+      "sources": [
+        "SRC-NCBI-RENAL-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-002",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "Filtration barrier",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which structure forms the specialised visceral layer of Bowman’s capsule and contributes slit diaphragms to the filtration barrier?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mesangial cells"
+        },
+        {
+          "id": "B",
+          "text": "Podocytes"
+        },
+        {
+          "id": "C",
+          "text": "Macula densa cells"
+        },
+        {
+          "id": "D",
+          "text": "Principal cells"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Podocytes wrap glomerular capillaries with foot processes. The filtration slits between these processes contribute to selective filtration.",
+      "sources": [
+        "SRC-NCBI-RENAL-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-003",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "Glomerular filtration",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which substance is normally retained in glomerular capillary blood rather than freely entering Bowman’s space?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Water"
+        },
+        {
+          "id": "B",
+          "text": "Sodium"
+        },
+        {
+          "id": "C",
+          "text": "Red blood cells"
+        },
+        {
+          "id": "D",
+          "text": "Glucose"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The filtration barrier normally retains blood cells and most large plasma proteins while allowing water and small solutes to pass.",
+      "sources": [
+        "SRC-NCBI-GFR-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-004",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "Net filtration pressure",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which force most directly opposes glomerular filtration by drawing water back toward the glomerular capillary?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Glomerular capillary hydrostatic pressure"
+        },
+        {
+          "id": "B",
+          "text": "Plasma colloid oncotic pressure"
+        },
+        {
+          "id": "C",
+          "text": "Bowman’s space hydrostatic pressure"
+        },
+        {
+          "id": "D",
+          "text": "Tubular osmotic pressure in the collecting duct"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Plasma proteins generate oncotic pressure within glomerular capillaries, opposing movement of fluid into Bowman’s space.",
+      "sources": [
+        "SRC-NCBI-GFR-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-005",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "GFR concept",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A learner is asked what GFR represents. Which response is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The volume of urine stored in the bladder each hour"
+        },
+        {
+          "id": "B",
+          "text": "The volume of filtrate formed by both kidneys per unit time"
+        },
+        {
+          "id": "C",
+          "text": "The total volume of blood entering the renal veins each day"
+        },
+        {
+          "id": "D",
+          "text": "The amount of sodium excreted in one void"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "GFR is the rate at which plasma is filtered from glomerular capillaries into Bowman’s space by both kidneys.",
+      "sources": [
+        "SRC-NCBI-GFR-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-006",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "Autoregulation",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "An increase in pressure stretches the afferent arteriole. Which intrinsic response helps limit an excessive rise in glomerular blood flow?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Afferent arteriolar smooth-muscle contraction"
+        },
+        {
+          "id": "B",
+          "text": "Complete relaxation of the efferent arteriole"
+        },
+        {
+          "id": "C",
+          "text": "Immediate insertion of aquaporin-2 channels"
+        },
+        {
+          "id": "D",
+          "text": "Increased detrusor contraction"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The myogenic response causes afferent arteriolar smooth muscle to contract when stretched, helping stabilise renal blood flow and GFR.",
+      "sources": [
+        "SRC-NCBI-RENAL-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-007",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "Tubular reabsorption",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which nephron segment is responsible for the greatest proportion of bulk reabsorption of filtered water and solutes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Collecting duct"
+        },
+        {
+          "id": "B",
+          "text": "Distal convoluted tubule"
+        },
+        {
+          "id": "C",
+          "text": "Proximal convoluted tubule"
+        },
+        {
+          "id": "D",
+          "text": "Renal pelvis"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The proximal convoluted tubule has extensive transport capacity and reabsorbs most filtered sodium and water as well as nearly all glucose and amino acids under normal conditions.",
+      "sources": [
+        "SRC-NCBI-RENAL-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-008",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "Glucose transport",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Glucose appears in the urine when the filtered glucose load exceeds the kidney’s reabsorptive capacity. Which concept best explains this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Countercurrent exchange"
+        },
+        {
+          "id": "B",
+          "text": "Transport maximum"
+        },
+        {
+          "id": "C",
+          "text": "Glomerular oncotic pressure"
+        },
+        {
+          "id": "D",
+          "text": "Micturition reflex"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Carrier-mediated reabsorption has a finite transport maximum. When filtered load exceeds available transport capacity, glucose remains in tubular fluid and may be excreted.",
+      "sources": [
+        "SRC-NCBI-RENAL-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-009",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "Loop of Henle",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement about the descending and ascending limbs of the loop of Henle is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both limbs are equally permeable to water"
+        },
+        {
+          "id": "B",
+          "text": "The descending limb reabsorbs salt but not water"
+        },
+        {
+          "id": "C",
+          "text": "The ascending limb reabsorbs solute and is relatively impermeable to water"
+        },
+        {
+          "id": "D",
+          "text": "The ascending limb is the principal site of glucose reabsorption"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The descending limb permits water movement, while the ascending limb reabsorbs sodium chloride and is relatively water-impermeable, helping establish the medullary gradient.",
+      "sources": [
+        "SRC-NCBI-RENAL-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-010",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "Countercurrent mechanism",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "What is the main contribution of the vasa recta to the kidney’s concentrating mechanism?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They generate the filtrate in Bowman’s capsule"
+        },
+        {
+          "id": "B",
+          "text": "They preserve the medullary osmotic gradient through countercurrent exchange"
+        },
+        {
+          "id": "C",
+          "text": "They store urine before it enters the ureter"
+        },
+        {
+          "id": "D",
+          "text": "They release aldosterone into the collecting duct"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The vasa recta supply blood to the medulla while limiting solute washout, helping maintain the osmotic gradient required for concentrated urine.",
+      "sources": [
+        "SRC-NCBI-RENAL-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-011",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "ADH action",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A rise in circulating ADH increases water reabsorption primarily by promoting insertion of which channels into collecting-duct principal cells?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aquaporin-2"
+        },
+        {
+          "id": "B",
+          "text": "Voltage-gated calcium channels"
+        },
+        {
+          "id": "C",
+          "text": "Sodium–glucose cotransporters"
+        },
+        {
+          "id": "D",
+          "text": "Chloride–bicarbonate exchangers"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "ADH promotes aquaporin-2 insertion into the apical membrane of collecting-duct principal cells, increasing water permeability.",
+      "sources": [
+        "SRC-NCBI-RENAL-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-012",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "Aldosterone",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which renal effect is most directly associated with aldosterone in the late distal nephron?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increased sodium reabsorption and potassium secretion"
+        },
+        {
+          "id": "B",
+          "text": "Reduced sodium reabsorption and potassium retention"
+        },
+        {
+          "id": "C",
+          "text": "Increased glucose filtration"
+        },
+        {
+          "id": "D",
+          "text": "Reduced water permeability through aquaporin removal"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Aldosterone increases sodium reabsorption and potassium secretion in principal cells of the distal nephron. Water balance is also influenced by ADH and other factors.",
+      "sources": [
+        "SRC-NCBI-RENAL-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-013",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "RAAS sequence",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which event occurs immediately after renin is released into the circulation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Renin converts angiotensinogen to angiotensin I"
+        },
+        {
+          "id": "B",
+          "text": "Aldosterone converts angiotensin II to renin"
+        },
+        {
+          "id": "C",
+          "text": "ADH converts sodium into angiotensin II"
+        },
+        {
+          "id": "D",
+          "text": "ANP stimulates erythropoietin release"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Renin cleaves liver-derived angiotensinogen to form angiotensin I, which is then converted to angiotensin II by angiotensin-converting enzyme.",
+      "sources": [
+        "SRC-NCBI-RENAL-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-014",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "Natriuretic peptides",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A patient has increased cardiac atrial stretch. Which response is consistent with atrial natriuretic peptide activity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Promoting sodium and water excretion"
+        },
+        {
+          "id": "B",
+          "text": "Increasing aldosterone secretion"
+        },
+        {
+          "id": "C",
+          "text": "Increasing collecting-duct water permeability through ADH release"
+        },
+        {
+          "id": "D",
+          "text": "Increasing renal potassium retention as its primary effect"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Atrial natriuretic peptide is released with atrial stretch and promotes natriuresis and diuresis while opposing aspects of RAAS activity.",
+      "sources": [
+        "SRC-NCBI-RENAL-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-015",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "Acid-base regulation",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which renal process helps the body respond to sustained acid excess?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Excreting more hydrogen ions and conserving or generating bicarbonate"
+        },
+        {
+          "id": "B",
+          "text": "Excreting all filtered bicarbonate"
+        },
+        {
+          "id": "C",
+          "text": "Stopping ammonium production"
+        },
+        {
+          "id": "D",
+          "text": "Increasing urinary glucose reabsorption"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The kidneys help correct acid excess by increasing net acid excretion, including hydrogen ion secretion and ammonium excretion, while reclaiming and generating bicarbonate.",
+      "sources": [
+        "SRC-NCBI-RENAL-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-016",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "Endocrine function",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which kidney-derived hormone stimulates red blood cell production in the bone marrow?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Renin"
+        },
+        {
+          "id": "B",
+          "text": "Erythropoietin"
+        },
+        {
+          "id": "C",
+          "text": "Aldosterone"
+        },
+        {
+          "id": "D",
+          "text": "Antidiuretic hormone"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Erythropoietin is produced largely by the kidneys in response to oxygen availability and stimulates erythropoiesis in bone marrow.",
+      "sources": [
+        "SRC-NIDDK-KIDNEYS"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-017",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "Urine pathway",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which sequence correctly traces urine from the renal papilla toward the bladder?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Major calyx → minor calyx → renal pelvis → ureter"
+        },
+        {
+          "id": "B",
+          "text": "Minor calyx → major calyx → renal pelvis → ureter"
+        },
+        {
+          "id": "C",
+          "text": "Renal pelvis → collecting duct → ureter → calyx"
+        },
+        {
+          "id": "D",
+          "text": "Ureter → renal pelvis → minor calyx → bladder"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Urine drains from papillary ducts into minor calyces, then major calyces, renal pelvis and ureter before reaching the bladder.",
+      "sources": [
+        "SRC-NIDDK-KIDNEYS"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-018",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "Micturition",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which muscle contracts to expel urine from the bladder during normal voiding?",
+      "options": [
+        {
+          "id": "A",
+          "text": "External urethral sphincter"
+        },
+        {
+          "id": "B",
+          "text": "Detrusor muscle"
+        },
+        {
+          "id": "C",
+          "text": "Internal anal sphincter"
+        },
+        {
+          "id": "D",
+          "text": "Ureteral circular muscle"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The detrusor is the smooth muscle of the bladder wall. Its contraction increases bladder pressure during micturition.",
+      "sources": [
+        "SRC-NCBI-RENAL-2023"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-019",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "Renal assessment",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A nurse notes a new downward trend in a patient’s urine output. Which interpretation is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It proves complete renal failure"
+        },
+        {
+          "id": "B",
+          "text": "It should be assessed alongside perfusion, intake/losses, measurement accuracy and other clinical findings"
+        },
+        {
+          "id": "C",
+          "text": "It can be ignored if the urine is pale"
+        },
+        {
+          "id": "D",
+          "text": "It confirms urinary infection"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Urine output is a useful trend but is not diagnostic alone. Verify collection accuracy and assess the wider clinical picture, including perfusion and fluid balance.",
+      "sources": [
+        "SRC-NIDDK-KIDNEYS"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "RU022-020",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Renal and Urinary System",
+      "topic": "Kidney functions",
+      "objective": "Explain renal anatomy, nephron function, urine formation, hormonal regulation, acid–base balance and urinary elimination.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which combination best represents major homeostatic roles of the kidneys?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Waste excretion, fluid/electrolyte balance, acid–base regulation and endocrine functions"
+        },
+        {
+          "id": "B",
+          "text": "Bile production, insulin secretion and oxygen transport"
+        },
+        {
+          "id": "C",
+          "text": "Gas exchange, thermoregulation and platelet production"
+        },
+        {
+          "id": "D",
+          "text": "Food absorption, glycogen storage and antibody synthesis"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The kidneys remove wastes, regulate water and electrolytes, contribute to acid–base balance and produce or activate hormones including renin, erythropoietin and calcitriol.",
+      "sources": [
+        "SRC-NIDDK-KIDNEYS"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

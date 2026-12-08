@@ -1,0 +1,980 @@
+{
+  "bank_id": "NCLEXA-PH-024",
+  "title": "Introductory Pathophysiology: Homeostasis and Feedback",
+  "version": 1,
+  "created_date": "2026-12-07",
+  "content_scope": "Twenty original foundational questions on homeostasis, control-loop components, negative and positive feedback, feedforward control, thermoregulation, glucose and blood pressure regulation, osmoregulation, calcium, acid–base regulation, compensation and nursing assessment.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft only. Source verification and qualified human clinical and independent educational review are pending. These items are not approved for high-stakes use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCBI-HOMEOSTASIS-2023",
+      "title": "Physiology, Homeostasis",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK559138/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "2023",
+      "accessed": "2026-12-07",
+      "use": "Homeostatic regulation, set points, sensors, control centres, effectors, negative and positive feedback, feedforward regulation."
+    },
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/public-files/2026_rn_test-plan.pdf",
+      "publisher": "National Council of State Boards of Nursing",
+      "published": "2026",
+      "accessed": "2026-12-07",
+      "use": "Exam framework and integration of biological sciences, nursing process and clinical judgement."
+    },
+    {
+      "source_id": "SRC-NIDDK-KIDNEYS",
+      "title": "Your Kidneys and How They Work",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "published": "n.d.",
+      "accessed": "2026-12-07",
+      "use": "Renal role in water, electrolyte and waste regulation."
+    }
+  ],
+  "items": [
+    {
+      "id": "HM024-001",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Homeostasis basics",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which statement best describes homeostasis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It keeps every internal measurement fixed at one value."
+        },
+        {
+          "id": "B",
+          "text": "It regulates internal conditions within ranges compatible with cellular function."
+        },
+        {
+          "id": "C",
+          "text": "It prevents all physiological responses to environmental change."
+        },
+        {
+          "id": "D",
+          "text": "It is controlled exclusively by the endocrine system."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Homeostasis limits harmful variation while allowing normal fluctuations and adaptation. It depends on interacting systems rather than a single organ or fixed value.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-002",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Control loop components",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A rise in core temperature is detected by thermoreceptors. Which component detects the initial change?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Effector"
+        },
+        {
+          "id": "B",
+          "text": "Control centre"
+        },
+        {
+          "id": "C",
+          "text": "Receptor or sensor"
+        },
+        {
+          "id": "D",
+          "text": "Efferent pathway"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The receptor or sensor detects the change in the regulated variable and sends information toward the integration centre.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-003",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Control loop components",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "After a sensory signal reaches the hypothalamus, which role does the hypothalamus perform in a thermoregulatory response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It acts as the integrating control centre."
+        },
+        {
+          "id": "B",
+          "text": "It is the sweat gland effector."
+        },
+        {
+          "id": "C",
+          "text": "It is the environmental stimulus."
+        },
+        {
+          "id": "D",
+          "text": "It is the afferent sensory receptor in the skin."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The hypothalamus integrates thermal information and coordinates responses through autonomic and endocrine pathways.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-004",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Negative feedback",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient's core temperature rises. Sweating and cutaneous vasodilation increase heat loss. This is an example of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Positive feedback"
+        },
+        {
+          "id": "B",
+          "text": "Feedforward control"
+        },
+        {
+          "id": "C",
+          "text": "Negative feedback"
+        },
+        {
+          "id": "D",
+          "text": "Loss of homeostasis without regulation"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The responses oppose the initial rise in temperature, tending to return the variable toward its regulated range.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-005",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Positive feedback",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which event is the clearest physiological example of positive feedback?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Insulin release after a meal lowers blood glucose."
+        },
+        {
+          "id": "B",
+          "text": "Sweating increases as core temperature rises."
+        },
+        {
+          "id": "C",
+          "text": "Cervical stretch promotes oxytocin release, strengthening uterine contractions and further stretch."
+        },
+        {
+          "id": "D",
+          "text": "Baroreceptor activity reduces sympathetic output when pressure rises."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The response reinforces the initiating change: contractions increase cervical stretch, which promotes further oxytocin release.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-006",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Feedforward",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A person begins salivating after seeing and smelling a favourite meal, before eating. This is best described as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Feedforward control"
+        },
+        {
+          "id": "B",
+          "text": "Negative feedback"
+        },
+        {
+          "id": "C",
+          "text": "Positive feedback"
+        },
+        {
+          "id": "D",
+          "text": "Renal compensation"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Feedforward control anticipates a predictable event and initiates a response before the regulated variable is substantially disturbed.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-007",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Glucose regulation",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "After a meal, blood glucose rises. Which pancreatic response normally helps lower circulating glucose?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alpha cells release glucagon."
+        },
+        {
+          "id": "B",
+          "text": "Beta cells release insulin."
+        },
+        {
+          "id": "C",
+          "text": "The adrenal cortex releases aldosterone."
+        },
+        {
+          "id": "D",
+          "text": "The posterior pituitary releases ADH."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Rising glucose stimulates pancreatic beta cells to release insulin, which promotes glucose uptake and storage pathways.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-008",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Glucose regulation",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "During fasting, which hormone helps support blood glucose by promoting hepatic glycogen breakdown and glucose production?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Insulin"
+        },
+        {
+          "id": "B",
+          "text": "Calcitonin"
+        },
+        {
+          "id": "C",
+          "text": "Glucagon"
+        },
+        {
+          "id": "D",
+          "text": "Oxytocin"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Glucagon from pancreatic alpha cells supports hepatic glucose release during fasting and low-glucose states.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-009",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Blood pressure",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Arterial baroreceptors primarily detect changes in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Blood glucose concentration"
+        },
+        {
+          "id": "B",
+          "text": "Vessel wall stretch associated with arterial pressure"
+        },
+        {
+          "id": "C",
+          "text": "Plasma calcium concentration"
+        },
+        {
+          "id": "D",
+          "text": "Urine osmolality"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Baroreceptors in the carotid sinus and aortic arch detect stretch, providing rapid feedback about arterial pressure.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-010",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Blood pressure",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A sudden rise in arterial pressure increases baroreceptor firing. Which response is expected through the brainstem reflex?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increased sympathetic stimulation of the heart"
+        },
+        {
+          "id": "B",
+          "text": "Reduced parasympathetic activity"
+        },
+        {
+          "id": "C",
+          "text": "Reduced sympathetic influence and increased parasympathetic influence"
+        },
+        {
+          "id": "D",
+          "text": "Immediate increased renin secretion as the only response"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Increased baroreceptor firing generally reduces sympathetic output and increases parasympathetic influence, tending to reduce heart rate and vascular tone.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-011",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Osmoregulation",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A rise in plasma osmolality is detected by hypothalamic osmoreceptors. Which response helps conserve water?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reduced ADH release"
+        },
+        {
+          "id": "B",
+          "text": "Increased ADH release and thirst"
+        },
+        {
+          "id": "C",
+          "text": "Increased urinary water loss"
+        },
+        {
+          "id": "D",
+          "text": "Suppression of thirst"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Increased osmolality stimulates thirst and ADH release. ADH increases collecting-duct water permeability and water reabsorption.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-012",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "ADH",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "What is the principal renal effect of antidiuretic hormone?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It decreases collecting-duct water permeability."
+        },
+        {
+          "id": "B",
+          "text": "It increases collecting-duct water permeability, promoting water reabsorption."
+        },
+        {
+          "id": "C",
+          "text": "It directly increases glucose excretion."
+        },
+        {
+          "id": "D",
+          "text": "It blocks all sodium reabsorption in the nephron."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "ADH promotes water reabsorption by increasing water permeability in the renal collecting ducts.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-013",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Calcium",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "When circulating calcium falls, which hormone normally increases to help restore calcium balance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Insulin"
+        },
+        {
+          "id": "B",
+          "text": "Parathyroid hormone"
+        },
+        {
+          "id": "C",
+          "text": "Aldosterone"
+        },
+        {
+          "id": "D",
+          "text": "Oxytocin"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Low circulating calcium stimulates parathyroid hormone secretion, which acts on bone and kidneys and supports vitamin D activation.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-014",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Thermoregulation",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which response is most consistent with heat conservation when a person is exposed to cold?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cutaneous vasodilation"
+        },
+        {
+          "id": "B",
+          "text": "Increased sweating"
+        },
+        {
+          "id": "C",
+          "text": "Cutaneous vasoconstriction and shivering"
+        },
+        {
+          "id": "D",
+          "text": "Reduced metabolic heat production in all tissues"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Vasoconstriction reduces heat loss from the skin, while shivering generates heat through muscle activity.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-015",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Fever and hyperthermia",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which statement best distinguishes fever from hyperthermia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fever always results from environmental heat exposure."
+        },
+        {
+          "id": "B",
+          "text": "Fever involves an altered hypothalamic temperature target; hyperthermia occurs without that regulated upward shift."
+        },
+        {
+          "id": "C",
+          "text": "Hyperthermia is always caused by infection."
+        },
+        {
+          "id": "D",
+          "text": "Fever and hyperthermia are physiologically identical."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Fever involves inflammatory signalling that raises the regulated temperature target. Hyperthermia reflects excess heat gain or production relative to heat loss without the same target shift.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-016",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Compensation",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with reduced circulating volume develops tachycardia. Which interpretation is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tachycardia proves the volume deficit has resolved."
+        },
+        {
+          "id": "B",
+          "text": "Tachycardia may be a compensatory response and does not correct the underlying volume loss."
+        },
+        {
+          "id": "C",
+          "text": "Tachycardia is always a positive-feedback loop."
+        },
+        {
+          "id": "D",
+          "text": "A normal blood pressure would exclude volume depletion."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "An increased heart rate can help support cardiac output when stroke volume falls, but it does not replace lost volume or establish that the cause is corrected.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-017",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Acid-base",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which system can change carbon dioxide elimination relatively rapidly to influence blood pH?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Respiratory system"
+        },
+        {
+          "id": "B",
+          "text": "Skeletal system"
+        },
+        {
+          "id": "C",
+          "text": "Integumentary system only"
+        },
+        {
+          "id": "D",
+          "text": "Reproductive system"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Changes in ventilation alter carbon dioxide elimination over minutes and therefore influence the carbon dioxide component of acid–base balance.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-018",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Integrated regulation",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which statement about renal and respiratory contributions to acid–base regulation is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both act at exactly the same speed."
+        },
+        {
+          "id": "B",
+          "text": "Respiratory changes affect carbon dioxide over minutes; renal mechanisms regulate hydrogen and bicarbonate over a longer period."
+        },
+        {
+          "id": "C",
+          "text": "The kidneys have no role in acid–base regulation."
+        },
+        {
+          "id": "D",
+          "text": "The lungs directly excrete bicarbonate in urine."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Respiratory regulation changes carbon dioxide elimination relatively quickly, while renal regulation of hydrogen ions and bicarbonate develops over a longer period.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-019",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Nursing assessment",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient has a rising respiratory rate and increasing work of breathing. Which nursing approach best reflects assessment of homeostatic regulation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Interpret the respiratory rate alone and document no concern."
+        },
+        {
+          "id": "B",
+          "text": "Compare trends, assess the patient and context, validate observations when appropriate, and escalate deterioration promptly."
+        },
+        {
+          "id": "C",
+          "text": "Assume the change is a normal compensatory response and wait until the next routine observation."
+        },
+        {
+          "id": "D",
+          "text": "Treat the respiratory rate without considering the underlying cause."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Nursing assessment integrates trends, the whole clinical picture and potential deterioration. Unexpected or worsening findings require timely escalation under local policy.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "HM024-020",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Homeostasis and Feedback",
+      "topic": "Clinical reasoning",
+      "objective": "Explain physiological regulation, feedback mechanisms, compensation and nursing assessment of homeostatic disturbance.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient has persistent vomiting, tachycardia and reduced urine output. Which conclusion is most defensible from these cues?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The patient definitely has a specific electrolyte disorder."
+        },
+        {
+          "id": "B",
+          "text": "The findings may indicate fluid loss and compensatory responses; further assessment and timely escalation are required."
+        },
+        {
+          "id": "C",
+          "text": "The tachycardia confirms that homeostasis is restored."
+        },
+        {
+          "id": "D",
+          "text": "Reduced urine output is unrelated to circulating volume."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Vomiting can cause fluid loss; tachycardia and reduced urine output may reflect compensatory responses and impaired perfusion. Assessment and escalation are needed; these cues alone do not establish a definitive diagnosis.",
+      "sources": [
+        "SRC-NCBI-HOMEOSTASIS-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

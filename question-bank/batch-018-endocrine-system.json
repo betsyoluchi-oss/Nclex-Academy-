@@ -1,0 +1,1014 @@
+{
+  "bank_id": "NCLEXA-AP-018",
+  "title": "Anatomy and Physiology: Endocrine System",
+  "version": 1,
+  "created_date": "2026-12-07",
+  "content_scope": "Twenty original foundational questions on endocrine signalling, feedback, pituitary, thyroid, parathyroid, adrenal, pancreatic and renal endocrine functions.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft only. Source verification and qualified human clinical and independent educational review are pending. These items are not approved for high-stakes use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-17-1",
+      "title": "17.1 An Overview of the Endocrine System",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Endocrine organs, hormone signalling and homeostasis."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-17-2",
+      "title": "17.2 Hormones",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Hormone classes, receptors, signal transduction and feedback."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-17-3",
+      "title": "17.3 The Pituitary Gland and Hypothalamus",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Hypothalamic and pituitary hormones."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-17-4",
+      "title": "17.4 The Thyroid Gland",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Thyroid hormones, iodine and calcitonin."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-17-5",
+      "title": "17.5 The Parathyroid Glands",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Parathyroid hormone and calcium balance."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-17-6",
+      "title": "17.6 The Adrenal Glands",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Adrenal cortex, medulla and major hormones."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-17-9",
+      "title": "17.9 The Endocrine Pancreas",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Pancreatic islets, insulin and glucagon."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-17-10",
+      "title": "17.10 Organs with Secondary Endocrine Functions",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Secondary endocrine roles of organs including kidneys and heart."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-17-REVIEW",
+      "title": "Chapter 17 Chapter Review",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Chapter-level review of endocrine physiology."
+    }
+  ],
+  "items": [
+    {
+      "id": "EN018-001",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Endocrine signalling",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement best describes endocrine signalling?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Electrical impulses travel only along axons"
+        },
+        {
+          "id": "B",
+          "text": "Hormones enter extracellular fluid and usually travel in blood to target cells"
+        },
+        {
+          "id": "C",
+          "text": "Neurotransmitters act only on distant organs"
+        },
+        {
+          "id": "D",
+          "text": "All body cells respond equally to every hormone"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Endocrine cells release hormones into extracellular fluid; hormones may enter the bloodstream and act on cells with appropriate receptors. Target-cell receptor expression determines responsiveness.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-1"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-002",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Target cells",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Why does a circulating hormone affect only particular target cells?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only target cells contain blood vessels"
+        },
+        {
+          "id": "B",
+          "text": "Only target cells have receptors that recognise that hormone"
+        },
+        {
+          "id": "C",
+          "text": "The hormone is destroyed in all other tissues"
+        },
+        {
+          "id": "D",
+          "text": "All other cells lack a nucleus"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "A target cell has a receptor capable of binding the hormone. Receptor presence and downstream signalling determine whether a cell responds.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-1"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-003",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Steroid hormones",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which receptor location is typical for many steroid hormones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inside the target cell, in the cytoplasm or nucleus"
+        },
+        {
+          "id": "B",
+          "text": "Only on the outer surface of red blood cells"
+        },
+        {
+          "id": "C",
+          "text": "Within the synaptic cleft"
+        },
+        {
+          "id": "D",
+          "text": "Inside the pancreatic duct"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Steroid hormones are lipid-soluble and can cross the plasma membrane to bind intracellular receptors, influencing gene transcription.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-2"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-004",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Water-soluble hormones",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "How do many water-soluble peptide hormones initiate a response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They diffuse through the lipid bilayer and bind DNA directly"
+        },
+        {
+          "id": "B",
+          "text": "They bind cell-surface receptors and activate intracellular signalling pathways"
+        },
+        {
+          "id": "C",
+          "text": "They enter the nucleus without a receptor"
+        },
+        {
+          "id": "D",
+          "text": "They permanently alter the target cell's genome"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Water-soluble peptide hormones generally bind membrane receptors and activate second-messenger or other intracellular signalling pathways.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-2"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-005",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Negative feedback",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which example best illustrates negative feedback in an endocrine pathway?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A hormone stimulates ever-increasing release of itself without limit"
+        },
+        {
+          "id": "B",
+          "text": "Rising thyroid hormone levels reduce hypothalamic and pituitary stimulation"
+        },
+        {
+          "id": "C",
+          "text": "A receptor stops recognising every hormone"
+        },
+        {
+          "id": "D",
+          "text": "A gland releases hormones only during sleep"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "As thyroid hormone concentrations rise, they inhibit hypothalamic TRH and pituitary TSH release, reducing further thyroid stimulation.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-2"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-006",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Pituitary anatomy",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement about the posterior pituitary is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It synthesises ADH and oxytocin independently"
+        },
+        {
+          "id": "B",
+          "text": "It stores and releases ADH and oxytocin made in the hypothalamus"
+        },
+        {
+          "id": "C",
+          "text": "It produces TSH and ACTH"
+        },
+        {
+          "id": "D",
+          "text": "It releases insulin into the blood"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "ADH and oxytocin are synthesised in hypothalamic neurons, transported down axons, then stored and released from the posterior pituitary.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-3"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-007",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Anterior pituitary",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which hormone is produced by the anterior pituitary?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oxytocin"
+        },
+        {
+          "id": "B",
+          "text": "Antidiuretic hormone"
+        },
+        {
+          "id": "C",
+          "text": "Thyroid-stimulating hormone"
+        },
+        {
+          "id": "D",
+          "text": "Aldosterone"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The anterior pituitary synthesises TSH, ACTH, GH, prolactin, FSH and LH. ADH and oxytocin are made in the hypothalamus and released by the posterior pituitary.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-3"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-008",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "ADH",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "What is the principal physiological effect of antidiuretic hormone (ADH)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increase water reabsorption by the kidneys"
+        },
+        {
+          "id": "B",
+          "text": "Increase glucose secretion into urine"
+        },
+        {
+          "id": "C",
+          "text": "Reduce water permeability in collecting ducts"
+        },
+        {
+          "id": "D",
+          "text": "Stimulate thyroid hormone synthesis"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "ADH increases water reabsorption in the kidneys, particularly by promoting aquaporin insertion in collecting-duct cells, helping conserve body water.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-3"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-009",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Thyroid hormones",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which elements are required for synthesis of thyroid hormones T3 and T4?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Iron and calcium"
+        },
+        {
+          "id": "B",
+          "text": "Iodine and tyrosine residues"
+        },
+        {
+          "id": "C",
+          "text": "Sodium and potassium"
+        },
+        {
+          "id": "D",
+          "text": "Magnesium and phosphate"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Thyroid hormone synthesis requires iodine, which is incorporated into tyrosine residues within thyroglobulin.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-010",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Thyroid regulation",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which pituitary hormone stimulates thyroid hormone production?",
+      "options": [
+        {
+          "id": "A",
+          "text": "ACTH"
+        },
+        {
+          "id": "B",
+          "text": "TSH"
+        },
+        {
+          "id": "C",
+          "text": "FSH"
+        },
+        {
+          "id": "D",
+          "text": "Prolactin"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Thyroid-stimulating hormone from the anterior pituitary acts on the thyroid gland to stimulate synthesis and release of T3 and T4.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-3"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-011",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Parathyroid hormone",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "What is the principal effect of parathyroid hormone (PTH) when blood calcium is low?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lower blood calcium further"
+        },
+        {
+          "id": "B",
+          "text": "Raise blood calcium concentration"
+        },
+        {
+          "id": "C",
+          "text": "Directly lower blood glucose"
+        },
+        {
+          "id": "D",
+          "text": "Suppress all renal vitamin D activation"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "PTH increases blood calcium through actions on bone and kidneys and by promoting activation of vitamin D, which increases intestinal calcium absorption.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-5"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-012",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Calcitonin",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which thyroid cells produce calcitonin?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Follicular cells"
+        },
+        {
+          "id": "B",
+          "text": "Parafollicular (C) cells"
+        },
+        {
+          "id": "C",
+          "text": "Anterior pituitary cells"
+        },
+        {
+          "id": "D",
+          "text": "Pancreatic beta cells"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Parafollicular or C cells of the thyroid produce calcitonin. It can oppose osteoclast activity, although its contribution to day-to-day calcium homeostasis in adults is limited.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-4"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-013",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Adrenal cortex",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which hormone is produced by the adrenal cortex?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Epinephrine"
+        },
+        {
+          "id": "B",
+          "text": "Norepinephrine"
+        },
+        {
+          "id": "C",
+          "text": "Cortisol"
+        },
+        {
+          "id": "D",
+          "text": "Melatonin"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The adrenal cortex produces steroid hormones, including cortisol, aldosterone and adrenal androgens. The adrenal medulla releases catecholamines such as epinephrine and norepinephrine.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-6"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-014",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Aldosterone",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which physiological change is associated with aldosterone activity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increased renal sodium reabsorption and potassium secretion"
+        },
+        {
+          "id": "B",
+          "text": "Reduced sodium reabsorption and potassium retention"
+        },
+        {
+          "id": "C",
+          "text": "Reduced water reabsorption regardless of sodium"
+        },
+        {
+          "id": "D",
+          "text": "Inhibition of all adrenal hormone release"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Aldosterone acts mainly on the distal nephron to increase sodium reabsorption and potassium secretion. Water may follow sodium, supporting extracellular fluid volume.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-6"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-015",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Adrenal medulla",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which hormones are released by the adrenal medulla during acute sympathetic activation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cortisol and aldosterone"
+        },
+        {
+          "id": "B",
+          "text": "Insulin and glucagon"
+        },
+        {
+          "id": "C",
+          "text": "Epinephrine and norepinephrine"
+        },
+        {
+          "id": "D",
+          "text": "T3 and T4"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "The adrenal medulla releases epinephrine and norepinephrine into the circulation in response to sympathetic neural stimulation.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-6"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-016",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Pancreatic beta cells",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which pancreatic islet cells release insulin?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alpha cells"
+        },
+        {
+          "id": "B",
+          "text": "Beta cells"
+        },
+        {
+          "id": "C",
+          "text": "Delta cells"
+        },
+        {
+          "id": "D",
+          "text": "PP cells"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Beta cells release insulin, particularly in response to elevated blood glucose. Insulin supports glucose uptake in insulin-responsive tissues and storage pathways.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-9"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-017",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Pancreatic alpha cells",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which pancreatic islet cells release glucagon?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alpha cells"
+        },
+        {
+          "id": "B",
+          "text": "Beta cells"
+        },
+        {
+          "id": "C",
+          "text": "Delta cells"
+        },
+        {
+          "id": "D",
+          "text": "Acinar cells"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Alpha cells secrete glucagon, especially when blood glucose falls. Glucagon acts mainly on the liver to increase glucose availability.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-9"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-018",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Glucose regulation",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "After a carbohydrate-containing meal, which hormonal response generally helps return blood glucose towards baseline?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increased insulin release"
+        },
+        {
+          "id": "B",
+          "text": "Increased glucagon release as the dominant response"
+        },
+        {
+          "id": "C",
+          "text": "Complete suppression of insulin"
+        },
+        {
+          "id": "D",
+          "text": "Increased PTH release"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Rising blood glucose stimulates pancreatic beta cells to release insulin. Insulin promotes glucose uptake and storage and reduces hepatic glucose output.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-9"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-019",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Renal endocrine function",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which hormone is produced by the kidneys in response to reduced oxygen availability?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Erythropoietin"
+        },
+        {
+          "id": "B",
+          "text": "Thyroxine"
+        },
+        {
+          "id": "C",
+          "text": "Calcitonin"
+        },
+        {
+          "id": "D",
+          "text": "Prolactin"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Renal interstitial cells increase erythropoietin production in response to reduced oxygen availability. Erythropoietin stimulates red blood cell production in bone marrow.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-10"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "EN018-020",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Endocrine System",
+      "topic": "Hormone stimulus",
+      "objective": "Explain hormone signalling, endocrine gland function and feedback regulation in the maintenance of homeostasis",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A change in blood potassium directly stimulates aldosterone secretion. What type of endocrine stimulus is this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neural"
+        },
+        {
+          "id": "B",
+          "text": "Humoral"
+        },
+        {
+          "id": "C",
+          "text": "Behavioural"
+        },
+        {
+          "id": "D",
+          "text": "Circadian only"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "A humoral stimulus is a change in blood levels of ions or nutrients that directly affects hormone release. Elevated potassium can stimulate aldosterone secretion.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-17-2"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

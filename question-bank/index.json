@@ -1,0 +1,221 @@
+{
+  "bank_name": "NCLEX Academy Original Practice Question Bank",
+  "version": 41,
+  "last_updated": "2026-12-08",
+  "status": "Development content; items require qualified human clinical approval before publication.",
+  "batches": [
+    {
+      "id": "NCLEXA-FE-001",
+      "path": "./question-bank/batch-001-fluid-electrolytes.json",
+      "title": "Fluid, Electrolyte and Acid–Base Foundations",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-FU-002",
+      "path": "./question-bank/batch-002-fundamentals-safety-infection.json",
+      "title": "Fundamentals: Infection Prevention, Safety, Oxygenation, Skin Integrity and Pain",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-PH-003",
+      "path": "./question-bank/batch-003-medication-safety.json",
+      "title": "Pharmacology: Medication Safety and Administration",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-MS-004",
+      "path": "./question-bank/batch-004-respiratory-care.json",
+      "title": "Medical-Surgical Nursing: Respiratory Assessment and Clinical Judgement",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-MS-005",
+      "path": "./question-bank/batch-005-cardiovascular-cerebrovascular.json",
+      "title": "Medical-Surgical Nursing: Cardiovascular and Cerebrovascular Care",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-EN-006",
+      "path": "./question-bank/batch-006-endocrine-diabetes.json",
+      "title": "Endocrine Nursing: Diabetes and Hyperglycaemic Emergencies",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-OB-007",
+      "path": "./question-bank/batch-007-maternal-obstetric-emergencies.json",
+      "title": "Maternal Nursing: Obstetric Emergencies and Maternal Warning Signs",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-NB-008",
+      "path": "./question-bank/batch-008-newborn-transition-screening.json",
+      "title": "Newborn Nursing: Transition, Assessment and Preventive Care",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-PA-009",
+      "path": "./question-bank/batch-009-paediatric-acute-care-development.json",
+      "title": "Paediatric Nursing: Acute Illness, Hydration, Respiratory Care and Development",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-PE-010",
+      "path": "./question-bank/batch-010-paediatric-time-critical-emergencies.json",
+      "title": "Paediatric Nursing: Time-Critical Emergencies — Sepsis, Anaphylaxis, Seizures and Acute Asthma",
+      "item_count": 20,
+      "review_status": "Source checked; clinical review pending"
+    },
+    {
+      "id": "NCLEXA-CASE-011",
+      "path": "./question-bank/batch-011-clinical-judgment-cases.json",
+      "title": "Clinical Judgment: Three Six-Item Unfolding Case Studies",
+      "item_count": 18,
+      "review_status": "Draft; source checking and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-RN-012",
+      "path": "./question-bank/batch-012-renal-urinary-nursing.json",
+      "title": "Renal and Urinary Nursing: Kidney Function, Dialysis and Urinary Care",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-MS-013",
+      "path": "./question-bank/batch-013-medication-mathematics.json",
+      "title": "Medication Mathematics: Metric Conversions, Dose Calculations and Safe Notation",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-AP-014",
+      "path": "./question-bank/batch-014-tissues-histology.json",
+      "title": "Anatomy and Physiology: Tissue Level of Organization",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-AP-015",
+      "path": "./question-bank/batch-015-integumentary-system.json",
+      "title": "Anatomy and Physiology: Integumentary System",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-AP-016",
+      "path": "./question-bank/batch-016-skeletal-muscular-system.json",
+      "title": "Anatomy and Physiology: Skeletal and Muscular Systems",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-AP-017",
+      "path": "./question-bank/batch-017-nervous-system-special-senses.json",
+      "title": "Anatomy and Physiology: Nervous System and Special Senses",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-AP-018",
+      "path": "./question-bank/batch-018-endocrine-system.json",
+      "title": "Anatomy and Physiology: Endocrine System",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-AP-019",
+      "path": "./question-bank/batch-019-cardiovascular-system.json",
+      "title": "Anatomy and Physiology: Cardiovascular System",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-AP-020",
+      "path": "./question-bank/batch-020-respiratory-system.json",
+      "title": "Anatomy and Physiology: Respiratory System",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-AP-021",
+      "path": "./question-bank/batch-021-digestive-system.json",
+      "title": "Anatomy and Physiology: Digestive System",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-AP-022",
+      "path": "./question-bank/batch-022-renal-urinary-system.json",
+      "title": "Anatomy and Physiology: Renal and Urinary System",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-AP-023",
+      "path": "./question-bank/batch-023-reproductive-system.json",
+      "title": "Anatomy and Physiology: Reproductive System",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-PH-024",
+      "path": "./question-bank/batch-024-homeostasis-feedback.json",
+      "title": "Introductory Pathophysiology: Homeostasis and Feedback",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-PH-025",
+      "path": "./question-bank/batch-025-cellular-adaptation-injury.json",
+      "title": "Introductory Pathophysiology: Cellular Adaptation and Injury",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-PH-026",
+      "path": "./question-bank/batch-026-inflammation-and-healing.json",
+      "title": "Introductory Pathophysiology: Inflammation and Healing",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-FE-027",
+      "path": "./question-bank/batch-027-advanced-fluid-electrolyte-acid-base.json",
+      "title": "Advanced Fluid, Electrolyte and Acid–Base Clinical Reasoning",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-IM-028",
+      "path": "./question-bank/batch-028-immunity-hypersensitivity.json",
+      "title": "Introductory Pathophysiology: Immunity and Hypersensitivity",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-MI-029",
+      "path": "./question-bank/batch-029-microbiology-infection.json",
+      "title": "Microbiology and Infection Prevention",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-NF-030",
+      "path": "./question-bank/batch-030-nursing-foundations.json",
+      "title": "Nursing Foundations: Professional Role, Nursing Process and Communication",
+      "item_count": 20,
+      "review_status": "Draft; source verification and qualified clinical/educational review pending"
+    }
+  ],
+  "actual_item_count": 578,
+  "approved_item_count": 0,
+  "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
+}

@@ -1,0 +1,998 @@
+{
+  "bank_id": "NCLEXA-MI-029",
+  "title": "Microbiology and Infection Prevention — Batch 029",
+  "version": 1,
+  "created_date": "2026-12-08",
+  "content_scope": "Twenty original questions covering microorganism groups, chain of infection, colonisation and infection, standard precautions, hand hygiene, PPE, contact/droplet/airborne precautions, specimens, injection safety, equipment reprocessing, antimicrobial stewardship, healthcare-associated infection and escalation.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft only. Sources are mapped but qualified human clinical and independent educational review remain pending. Not approved for high-stakes use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-CDC-CORE-IPC",
+      "title": "CDC Core Infection Prevention and Control Practices for Safe Healthcare Delivery in All Settings",
+      "url": "https://www.cdc.gov/infection-control/hcp/core-practices/",
+      "publisher": "US Centers for Disease Control and Prevention",
+      "published": "2026-11-27",
+      "accessed": "2026-12-08",
+      "use": "Core infection prevention practices, standard precautions, hand hygiene, PPE, safe injection, environmental cleaning and transmission-based precautions."
+    },
+    {
+      "source_id": "SRC-CDC-STANDARD",
+      "title": "Standard Precautions for All Patient Care",
+      "url": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+      "publisher": "US Centers for Disease Control and Prevention",
+      "published": "2024-04-03",
+      "accessed": "2026-12-08",
+      "use": "Standard precautions for every patient, risk assessment, hand hygiene, PPE and safe care."
+    },
+    {
+      "source_id": "SRC-CDC-TRANSMISSION",
+      "title": "Transmission-Based Precautions",
+      "url": "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html",
+      "publisher": "US Centers for Disease Control and Prevention",
+      "published": "2024-04-03",
+      "accessed": "2026-12-08",
+      "use": "Contact, droplet and airborne precautions, patient placement and transport."
+    },
+    {
+      "source_id": "SRC-NHS-SICPS",
+      "title": "National infection prevention and control manual: Chapter 1 Standard infection control precautions",
+      "url": "https://www.england.nhs.uk/infection-prevention-and-control/nipcm-for-england/chapter-1-standard-infection-control-precautions-sicps/",
+      "publisher": "NHS England",
+      "published": "current online manual",
+      "accessed": "2026-12-08",
+      "use": "UK standard infection control precautions and risk-based application; local national policy must be followed."
+    },
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/public-files/2026_rn_test-plan.pdf",
+      "publisher": "National Council of State Boards of Nursing",
+      "published": "2026",
+      "accessed": "2026-12-08",
+      "use": "Client-needs framework and clinical judgement."
+    }
+  ],
+  "items": [
+    {
+      "id": "MI029-001",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Microorganism groups",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which group consists of acellular infectious agents that require host cells to replicate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Viruses"
+        },
+        {
+          "id": "B",
+          "text": "Bacteria"
+        },
+        {
+          "id": "C",
+          "text": "Fungi"
+        },
+        {
+          "id": "D",
+          "text": "Protozoa"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Viruses are acellular and depend on host-cell machinery for replication. Bacteria are cellular organisms; fungi and protozoa are eukaryotic organisms.",
+      "sources": [
+        "SRC-CDC-CORE-IPC",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-002",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Bacterial structure",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Easy to moderate",
+      "format": "single_best_answer",
+      "stem": "Which structure is present in many bacteria and is a common target of beta-lactam antibiotics?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A peptidoglycan cell wall"
+        },
+        {
+          "id": "B",
+          "text": "A membrane-bound nucleus"
+        },
+        {
+          "id": "C",
+          "text": "Mitochondria"
+        },
+        {
+          "id": "D",
+          "text": "A host-cell ribosome"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Many bacteria have a peptidoglycan cell wall. Beta-lactam antibiotics act on bacterial cell-wall synthesis; they do not target a human nucleus or mitochondria.",
+      "sources": [
+        "SRC-CDC-CORE-IPC",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-003",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Colonisation versus infection",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy to moderate",
+      "format": "single_best_answer",
+      "stem": "A wound swab grows bacteria, but the patient has no local or systemic signs attributable to infection. Which interpretation is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The result alone proves invasive infection"
+        },
+        {
+          "id": "B",
+          "text": "The finding may represent colonisation; interpret with clinical assessment"
+        },
+        {
+          "id": "C",
+          "text": "Antibiotics are always required"
+        },
+        {
+          "id": "D",
+          "text": "The specimen must be discarded without review"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Microbial growth from a site does not by itself establish clinical infection. Colonisation, contamination and infection must be distinguished using the site, symptoms, examination and relevant investigations.",
+      "sources": [
+        "SRC-CDC-CORE-IPC",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-004",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Chain of infection",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy to moderate",
+      "format": "single_best_answer",
+      "stem": "Which link in the chain of infection is interrupted most directly by effective hand hygiene between patient contacts?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reservoir"
+        },
+        {
+          "id": "B",
+          "text": "Portal of exit"
+        },
+        {
+          "id": "C",
+          "text": "Mode of transmission"
+        },
+        {
+          "id": "D",
+          "text": "Susceptible host"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Hand hygiene reduces transfer of organisms on healthcare workers' hands and therefore interrupts a major route of transmission between people and surfaces.",
+      "sources": [
+        "SRC-CDC-CORE-IPC",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-005",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Reservoir",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A contaminated reusable piece of clinical equipment can act as which link in the chain of infection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reservoir"
+        },
+        {
+          "id": "B",
+          "text": "Portal of entry only"
+        },
+        {
+          "id": "C",
+          "text": "Susceptible host"
+        },
+        {
+          "id": "D",
+          "text": "Infectious dose"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Contaminated equipment and the care environment can harbour infectious organisms and act as reservoirs or vehicles for transmission. Cleaning and appropriate reprocessing reduce this risk.",
+      "sources": [
+        "SRC-CDC-CORE-IPC",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-006",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Portal of entry",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Easy to moderate",
+      "format": "single_best_answer",
+      "stem": "Which patient factor most directly creates a portal of entry for microorganisms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Intact skin"
+        },
+        {
+          "id": "B",
+          "text": "A clean, intact mucous membrane"
+        },
+        {
+          "id": "C",
+          "text": "An indwelling urinary catheter"
+        },
+        {
+          "id": "D",
+          "text": "Normal resident microbiota"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "An indwelling catheter crosses normal protective barriers and can provide a route for organisms to enter. Device necessity, aseptic insertion and ongoing care are important prevention measures.",
+      "sources": [
+        "SRC-CDC-CORE-IPC",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-007",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Standard precautions",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy to moderate",
+      "format": "single_best_answer",
+      "stem": "A nurse is caring for a patient admitted for a non-infectious condition with no known infection. Which approach is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use standard precautions for all care, guided by exposure risk"
+        },
+        {
+          "id": "B",
+          "text": "Use gloves only when the patient has a confirmed infection"
+        },
+        {
+          "id": "C",
+          "text": "Omit hand hygiene if gloves are worn"
+        },
+        {
+          "id": "D",
+          "text": "Use airborne precautions for every patient"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Standard precautions apply to every patient, regardless of known or suspected infection status. PPE is selected according to the anticipated exposure and task; gloves do not replace hand hygiene.",
+      "sources": [
+        "SRC-CDC-STANDARD",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-008",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Hand hygiene",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Easy to moderate",
+      "format": "single_best_answer",
+      "stem": "A healthcare worker's hands are visibly soiled after patient care. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use alcohol hand rub only"
+        },
+        {
+          "id": "B",
+          "text": "Wash with soap and water"
+        },
+        {
+          "id": "C",
+          "text": "Put on a second pair of gloves"
+        },
+        {
+          "id": "D",
+          "text": "Wipe hands on a clean towel"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "When hands are visibly soiled, wash with soap and water. Follow the current local hand-hygiene policy and product instructions.",
+      "sources": [
+        "SRC-CDC-CORE-IPC",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-009",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "PPE risk assessment",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A procedure is likely to generate splashes of blood toward the nurse's face. Which PPE principle applies?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use eye and face protection in addition to other task-appropriate PPE"
+        },
+        {
+          "id": "B",
+          "text": "Gloves alone are sufficient"
+        },
+        {
+          "id": "C",
+          "text": "Wear an apron instead of hand hygiene"
+        },
+        {
+          "id": "D",
+          "text": "PPE is unnecessary if the patient is afebrile"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "PPE is selected through a risk assessment of the task and anticipated exposure. Splash risk to mucous membranes requires appropriate eye and face protection as well as other indicated barriers.",
+      "sources": [
+        "SRC-CDC-STANDARD",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-010",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Contact precautions",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Easy to moderate",
+      "format": "single_best_answer",
+      "stem": "A patient has a suspected infection spread by direct contact and contaminated surfaces. Which additional precautions are generally indicated?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Contact precautions"
+        },
+        {
+          "id": "B",
+          "text": "Airborne precautions only"
+        },
+        {
+          "id": "C",
+          "text": "No precautions until culture results return"
+        },
+        {
+          "id": "D",
+          "text": "Protective isolation for all visitors"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Contact precautions are added to standard precautions when contact transmission is suspected. Use appropriate placement, gown and gloves for interactions with likely contact, and dedicated or properly reprocessed equipment.",
+      "sources": [
+        "SRC-CDC-TRANSMISSION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-011",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Droplet precautions",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy to moderate",
+      "format": "single_best_answer",
+      "stem": "A patient presents with a suspected infection spread by respiratory droplets. Which action is consistent with droplet precautions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Place a surgical/procedure mask on the patient for source control when tolerated and use staff PPE per guidance"
+        },
+        {
+          "id": "B",
+          "text": "Use a fit-tested respirator for every interaction as the defining requirement"
+        },
+        {
+          "id": "C",
+          "text": "Leave the patient in a crowded waiting area"
+        },
+        {
+          "id": "D",
+          "text": "Rely on gloves without respiratory protection"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Droplet precautions include source control for the patient and appropriate staff masking, placement and transport measures according to current guidance and local policy.",
+      "sources": [
+        "SRC-CDC-TRANSMISSION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-012",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Airborne precautions",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Easy to moderate",
+      "format": "single_best_answer",
+      "stem": "A patient is suspected of having infectious pulmonary tuberculosis. Which placement is most appropriate when available?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An airborne infection isolation room with appropriate ventilation"
+        },
+        {
+          "id": "B",
+          "text": "A standard multi-bed room with the door open"
+        },
+        {
+          "id": "C",
+          "text": "A room shared with an immunocompromised patient"
+        },
+        {
+          "id": "D",
+          "text": "Any room if staff wear gloves"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Suspected airborne infection requires airborne precautions, including an airborne infection isolation room where available and a fit-tested respirator for healthcare personnel in accordance with guidance.",
+      "sources": [
+        "SRC-CDC-TRANSMISSION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-013",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Precautions hierarchy",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which statement about transmission-based precautions is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They replace standard precautions"
+        },
+        {
+          "id": "B",
+          "text": "They are used in addition to standard precautions when indicated"
+        },
+        {
+          "id": "C",
+          "text": "They are only used after laboratory confirmation"
+        },
+        {
+          "id": "D",
+          "text": "They apply only in intensive care"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Transmission-based precautions are the second tier and supplement standard precautions for known or suspected infections requiring additional measures. Empiric precautions may begin based on clinical presentation.",
+      "sources": [
+        "SRC-CDC-TRANSMISSION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-014",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Specimen collection",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Easy to moderate",
+      "format": "single_best_answer",
+      "stem": "A urine specimen is required from a patient with an indwelling urinary catheter. Which practice best reduces contamination and patient harm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Collect from the catheter sampling port using the approved aseptic procedure, not from the drainage bag"
+        },
+        {
+          "id": "B",
+          "text": "Take urine from the drainage bag"
+        },
+        {
+          "id": "C",
+          "text": "Disconnect the catheter tubing and pour urine into a sterile pot"
+        },
+        {
+          "id": "D",
+          "text": "Collect from the bedpan"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "A specimen from a catheter should be obtained from the designated sampling port using aseptic technique and local policy. Urine in the drainage bag is not an appropriate culture specimen.",
+      "sources": [
+        "SRC-CDC-CORE-IPC",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-015",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Safe injection",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy to moderate",
+      "format": "single_best_answer",
+      "stem": "Which action is essential for safe injection practice?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use a new sterile needle and syringe for each patient and each injection"
+        },
+        {
+          "id": "B",
+          "text": "Reuse a syringe if the needle is changed"
+        },
+        {
+          "id": "C",
+          "text": "Use a single-dose vial for multiple patients if the vial looks clean"
+        },
+        {
+          "id": "D",
+          "text": "Recap used needles with both hands"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "A sterile needle and syringe are for one patient and one use. Never reuse a syringe, even if the needle is changed; follow sharps-safety procedures and local policy.",
+      "sources": [
+        "SRC-CDC-CORE-IPC",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-016",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Cleaning and disinfection",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Easy to moderate",
+      "format": "single_best_answer",
+      "stem": "A blood pressure cuff is shared between patients. What should happen between uses?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Clean and disinfect it according to the device and facility instructions"
+        },
+        {
+          "id": "B",
+          "text": "Wipe it only when visibly dirty"
+        },
+        {
+          "id": "C",
+          "text": "Cover it with a sheet and reuse it"
+        },
+        {
+          "id": "D",
+          "text": "Store it in the next patient's bed"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Reusable patient-care equipment must be appropriately cleaned and disinfected between patients, following manufacturer instructions and facility policy.",
+      "sources": [
+        "SRC-CDC-CORE-IPC",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-017",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Antimicrobial resistance",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which practice best supports antimicrobial stewardship?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use antimicrobials only when clinically indicated and follow the prescribed agent, dose, route and duration"
+        },
+        {
+          "id": "B",
+          "text": "Request antibiotics for every viral upper respiratory infection"
+        },
+        {
+          "id": "C",
+          "text": "Stop prescribed antibiotics as soon as symptoms improve without advice"
+        },
+        {
+          "id": "D",
+          "text": "Share leftover antibiotics with family"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Antimicrobial stewardship promotes appropriate antimicrobial use. Nurses support it by obtaining ordered specimens correctly, administering as prescribed, monitoring response and adverse effects, and escalating concerns rather than independently changing therapy.",
+      "sources": [
+        "SRC-CDC-CORE-IPC",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-018",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Healthcare-associated infection",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Easy to moderate",
+      "format": "single_best_answer",
+      "stem": "Which situation best describes a healthcare-associated infection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An infection acquired in connection with healthcare that was not present or incubating at the time of admission"
+        },
+        {
+          "id": "B",
+          "text": "Any infection diagnosed in a hospital, regardless of when acquired"
+        },
+        {
+          "id": "C",
+          "text": "An infection that only affects healthcare workers"
+        },
+        {
+          "id": "D",
+          "text": "An infection caused exclusively by antibiotic-resistant bacteria"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Healthcare-associated infections are linked to the delivery of healthcare and were not present or incubating at the relevant point of care. Definitions and surveillance criteria vary by infection and jurisdiction.",
+      "sources": [
+        "SRC-CDC-CORE-IPC",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-019",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Nursing assessment",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy to moderate",
+      "format": "single_best_answer",
+      "stem": "A patient develops new fever, rigors and confusion during an inpatient stay. What is the nurse's priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Promptly assess observations and clinical status, escalate using the local deterioration/sepsis pathway, and initiate indicated precautions"
+        },
+        {
+          "id": "B",
+          "text": "Wait for a culture result before notifying anyone"
+        },
+        {
+          "id": "C",
+          "text": "Assume the fever is a harmless medication effect"
+        },
+        {
+          "id": "D",
+          "text": "Give leftover antibiotics from a previous prescription"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "New fever, rigors and altered mental status may indicate serious infection or deterioration. Prompt assessment and escalation are required; follow local sepsis and deterioration protocols rather than delaying for microbiology results.",
+      "sources": [
+        "SRC-CDC-CORE-IPC",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MI029-020",
+      "version": 1,
+      "course": "Microbiology and Infection",
+      "subject": "Microbiology and Infection Prevention",
+      "topic": "Cross-contamination",
+      "objective": "Explain microorganism groups and the chain of infection, distinguish colonisation from infection, and apply evidence-based infection prevention and nursing escalation.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Easy to moderate",
+      "format": "single_best_answer",
+      "stem": "After removing gloves used for wound care, what should the nurse do before moving to another patient?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perform hand hygiene and follow the next task's PPE requirements"
+        },
+        {
+          "id": "B",
+          "text": "Put the same gloves back on"
+        },
+        {
+          "id": "C",
+          "text": "Touch the clean medication trolley before hand hygiene"
+        },
+        {
+          "id": "D",
+          "text": "Rely on the gloves to have prevented all contamination"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Gloves can become contaminated and may have microscopic defects or contaminate hands during removal. Hand hygiene is required after glove removal and between patient contacts.",
+      "sources": [
+        "SRC-CDC-CORE-IPC",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

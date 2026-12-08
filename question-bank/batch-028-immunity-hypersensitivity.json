@@ -1,0 +1,1025 @@
+{
+  "bank_id": "NCLEXA-IM-028",
+  "title": "Introductory Pathophysiology: Immunity and Hypersensitivity — Batch 028",
+  "version": 1,
+  "created_date": "2026-12-08",
+  "content_scope": "Twenty original questions covering innate and adaptive immunity, antigen presentation, lymphocyte function, immunoglobulins, active/passive immunity, hypersensitivity types I–IV, autoimmunity, immunodeficiency and complement.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft only. Sources are mapped but qualified human clinical and independent educational review remain pending. Not approved for high-stakes use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-IMMUNE-RESPONSE",
+      "title": "Physiology, Immune Response",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK539801/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "2025-12-01",
+      "accessed": "2026-12-08",
+      "use": "Innate and adaptive immunity, antigen recognition, B and T lymphocytes, complement, immune memory and immune dysregulation."
+    },
+    {
+      "source_id": "SRC-CDC-VACCINATION",
+      "title": "Chapter 1: Principles of Vaccination",
+      "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-1-principles-of-vaccination.html",
+      "publisher": "US Centers for Disease Control and Prevention",
+      "published": "2024-03-22",
+      "accessed": "2026-12-08",
+      "use": "Active and passive immunity, immunologic memory, vaccine principles and vaccine types; not current vaccine-specific schedules."
+    },
+    {
+      "source_id": "SRC-HYPER-I",
+      "title": "Type I Hypersensitivity Reaction",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560561/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "2025-08-03",
+      "accessed": "2026-12-08",
+      "use": "IgE-mediated immediate hypersensitivity, mast cells and mediator release."
+    },
+    {
+      "source_id": "SRC-HYPER-II",
+      "title": "Type II Hypersensitivity Reaction",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK563264/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "2025-11-07",
+      "accessed": "2026-12-08",
+      "use": "Antibody-mediated cytotoxic hypersensitivity."
+    },
+    {
+      "source_id": "SRC-HYPER-III",
+      "title": "Type III Hypersensitivity Reaction",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK559122/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "2025-09-15",
+      "accessed": "2026-12-08",
+      "use": "Immune-complex deposition, complement activation and tissue injury."
+    },
+    {
+      "source_id": "SRC-HYPER-IV",
+      "title": "Type IV Hypersensitivity Reaction",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK562228/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "2025-05-04",
+      "accessed": "2026-12-08",
+      "use": "Delayed T-cell-mediated hypersensitivity."
+    },
+    {
+      "source_id": "SRC-IMMUNODEF",
+      "title": "Immunodeficiency Disorders (Primary and Secondary)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK500027/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "2026",
+      "accessed": "2026-12-08",
+      "use": "Primary and secondary immune deficiency, humoral and cellular defects, HIV and immunosuppressive therapy."
+    },
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/public-files/2026_rn_test-plan.pdf",
+      "publisher": "National Council of State Boards of Nursing",
+      "published": "2026",
+      "accessed": "2026-12-08",
+      "use": "NCLEX-RN client-needs framework and clinical judgement."
+    }
+  ],
+  "items": [
+    {
+      "id": "IM028-001",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "Innate immunity",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which feature is characteristic of innate immunity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rapid responses using barriers, phagocytes and pattern-recognition receptors"
+        },
+        {
+          "id": "B",
+          "text": "Highly specific antibodies produced after clonal B-cell expansion"
+        },
+        {
+          "id": "C",
+          "text": "Long-lived antigen-specific memory as the defining feature"
+        },
+        {
+          "id": "D",
+          "text": "A response that begins only after vaccination"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Innate immune mechanisms respond rapidly using germline-encoded recognition systems and do not require prior antigen-specific exposure.",
+      "sources": [
+        "SRC-IMMUNE-RESPONSE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-002",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "Adaptive immunity",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which finding best demonstrates adaptive immune memory?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A neutrophil migrating toward a chemical signal"
+        },
+        {
+          "id": "B",
+          "text": "A stronger, faster antibody response after re-exposure to an antigen"
+        },
+        {
+          "id": "C",
+          "text": "Skin acting as a physical barrier"
+        },
+        {
+          "id": "D",
+          "text": "Complement proteins circulating before infection"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Memory B and T cells support a faster, more effective response after subsequent exposure to the same antigen.",
+      "sources": [
+        "SRC-IMMUNE-RESPONSE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-003",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "Antigen presentation",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A dendritic cell processes an extracellular antigen and activates a naïve CD4+ T cell. Which molecule generally presents the peptide?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MHC class I"
+        },
+        {
+          "id": "B",
+          "text": "MHC class II"
+        },
+        {
+          "id": "C",
+          "text": "Immunoglobulin E"
+        },
+        {
+          "id": "D",
+          "text": "Complement C3"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "MHC class II molecules on professional antigen-presenting cells present extracellularly derived peptides to CD4+ helper T cells.",
+      "sources": [
+        "SRC-IMMUNE-RESPONSE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-004",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "Cytotoxic T cells",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which immune function is most directly associated with CD8+ cytotoxic T lymphocytes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Secretion of antibodies into plasma"
+        },
+        {
+          "id": "B",
+          "text": "Direct killing of infected host cells displaying antigen on MHC class I"
+        },
+        {
+          "id": "C",
+          "text": "Release of histamine from mast cells"
+        },
+        {
+          "id": "D",
+          "text": "Opsonisation by circulating immunoglobulin"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "CD8+ T cells recognise peptide presented by MHC class I and can kill infected or abnormal host cells.",
+      "sources": [
+        "SRC-IMMUNE-RESPONSE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-005",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "B-cell function",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which sequence best describes a typical antibody-mediated response after a B cell is activated with appropriate help?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B cell → platelet → neutrophil"
+        },
+        {
+          "id": "B",
+          "text": "B cell → plasma cell and memory B cell"
+        },
+        {
+          "id": "C",
+          "text": "B cell → mast cell only"
+        },
+        {
+          "id": "D",
+          "text": "B cell → red blood cell"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Activated B cells proliferate and differentiate into antibody-secreting plasma cells and memory B cells.",
+      "sources": [
+        "SRC-IMMUNE-RESPONSE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-006",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "Antibody classes",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which immunoglobulin class is most associated with allergic immediate hypersensitivity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "IgA"
+        },
+        {
+          "id": "B",
+          "text": "IgD"
+        },
+        {
+          "id": "C",
+          "text": "IgE"
+        },
+        {
+          "id": "D",
+          "text": "IgG"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "IgE binds high-affinity receptors on mast cells and basophils; allergen-mediated cross-linking can trigger degranulation.",
+      "sources": [
+        "SRC-HYPER-I",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-007",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "IgA",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which location is particularly associated with secretory IgA-mediated mucosal protection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mucosal secretions"
+        },
+        {
+          "id": "B",
+          "text": "Only the cytoplasm of red blood cells"
+        },
+        {
+          "id": "C",
+          "text": "The neuromuscular junction"
+        },
+        {
+          "id": "D",
+          "text": "Bone matrix"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Secretory IgA is prominent in mucosal secretions such as saliva, tears, respiratory and gastrointestinal secretions, where it helps neutralise pathogens.",
+      "sources": [
+        "SRC-IMMUNE-RESPONSE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-008",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "IgG placental transfer",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which antibody class crosses the placenta and contributes to passive protection of the fetus/newborn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "IgM"
+        },
+        {
+          "id": "B",
+          "text": "IgA"
+        },
+        {
+          "id": "C",
+          "text": "IgE"
+        },
+        {
+          "id": "D",
+          "text": "IgG"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "rationale": "Maternal IgG is actively transported across the placenta, especially later in pregnancy, providing temporary passive protection to the infant.",
+      "sources": [
+        "SRC-CDC-VACCINATION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-009",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "Passive immunity",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient receives an immunoglobulin preparation after a specific exposure. Which type of immunity is provided?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Naturally acquired active immunity"
+        },
+        {
+          "id": "B",
+          "text": "Artificially acquired passive immunity"
+        },
+        {
+          "id": "C",
+          "text": "Naturally acquired active cellular memory"
+        },
+        {
+          "id": "D",
+          "text": "Innate immunity"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Administered antibodies provide passive immunity: protection is available without the recipient generating the primary antigen-specific response, and it is temporary.",
+      "sources": [
+        "SRC-CDC-VACCINATION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-010",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "Active immunity",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which statement best describes active immunity after vaccination?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Preformed antibodies are transferred and no immune response is stimulated"
+        },
+        {
+          "id": "B",
+          "text": "The recipient's immune system is stimulated to develop an antigen-specific response"
+        },
+        {
+          "id": "C",
+          "text": "Protection is always immediate and lifelong after one dose"
+        },
+        {
+          "id": "D",
+          "text": "It is identical to receiving immune globulin"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Vaccination exposes the immune system to antigen(s), stimulating the recipient's own adaptive response and often memory; protection and duration vary by vaccine and host.",
+      "sources": [
+        "SRC-CDC-VACCINATION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-011",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "Type I hypersensitivity",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient develops urticaria and wheeze shortly after re-exposure to a known allergen. Which mechanism underlies a type I reaction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "IgE-mediated mast-cell and basophil degranulation"
+        },
+        {
+          "id": "B",
+          "text": "IgG binding to a fixed cell-surface antigen with complement-mediated injury"
+        },
+        {
+          "id": "C",
+          "text": "Circulating immune-complex deposition in tissues"
+        },
+        {
+          "id": "D",
+          "text": "Sensitised T-cell response developing after 48–72 hours"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Type I hypersensitivity is IgE-mediated. Allergen cross-linking of IgE on mast cells and basophils triggers mediator release.",
+      "sources": [
+        "SRC-HYPER-I",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-012",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "Type II hypersensitivity",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which mechanism best characterises type II hypersensitivity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Soluble immune complexes depositing in glomeruli"
+        },
+        {
+          "id": "B",
+          "text": "IgG or IgM binding to cell-surface or matrix antigens"
+        },
+        {
+          "id": "C",
+          "text": "IgE cross-linking on mast cells"
+        },
+        {
+          "id": "D",
+          "text": "T-cell-mediated delayed contact response"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Type II reactions involve IgG or IgM directed against cell-surface or extracellular matrix antigens, with injury mediated by complement, phagocytes or altered receptor function.",
+      "sources": [
+        "SRC-HYPER-II",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-013",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "Type III hypersensitivity",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient develops immune-complex-mediated glomerular inflammation. Which process is most consistent with type III hypersensitivity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Antigen-antibody complexes depositing in tissue and activating complement"
+        },
+        {
+          "id": "B",
+          "text": "IgE binding mast cells at the skin surface"
+        },
+        {
+          "id": "C",
+          "text": "Cytotoxic T cells recognising MHC I only"
+        },
+        {
+          "id": "D",
+          "text": "A failure of neutrophil production"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Type III disease involves antigen-antibody complexes depositing in tissues, activating complement and recruiting inflammatory cells.",
+      "sources": [
+        "SRC-HYPER-III",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-014",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "Type IV hypersensitivity",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient develops an itchy, eczematous rash two days after contact with a sensitising plant. Which mechanism is most likely?",
+      "options": [
+        {
+          "id": "A",
+          "text": "IgE-mediated mast-cell degranulation within minutes"
+        },
+        {
+          "id": "B",
+          "text": "IgM-mediated red-cell destruction"
+        },
+        {
+          "id": "C",
+          "text": "T-cell-mediated delayed hypersensitivity"
+        },
+        {
+          "id": "D",
+          "text": "Immune-complex deposition in small vessels"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Allergic contact dermatitis is a delayed type IV reaction mediated by sensitised T lymphocytes rather than circulating IgE.",
+      "sources": [
+        "SRC-HYPER-IV",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-015",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "Autoimmunity",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "What is the central immunological failure in autoimmune disease?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Failure to distinguish self from non-self adequately"
+        },
+        {
+          "id": "B",
+          "text": "Complete absence of all innate immune activity"
+        },
+        {
+          "id": "C",
+          "text": "Excessive production of red blood cells"
+        },
+        {
+          "id": "D",
+          "text": "Loss of all complement proteins in every case"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Autoimmunity arises when mechanisms of self-tolerance fail and immune responses target self-antigens, with clinical effects depending on the tissues involved.",
+      "sources": [
+        "SRC-IMMUNE-RESPONSE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-016",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "Immunodeficiency",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient receiving prolonged immunosuppressive treatment develops recurrent infections. Which category best describes this potential cause?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Primary congenital immunodeficiency only"
+        },
+        {
+          "id": "B",
+          "text": "Secondary immunodeficiency"
+        },
+        {
+          "id": "C",
+          "text": "Type IV hypersensitivity"
+        },
+        {
+          "id": "D",
+          "text": "Naturally acquired passive immunity"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Medication-associated immune suppression is a cause of secondary immunodeficiency; the specific immune compartment affected depends on the drug and patient.",
+      "sources": [
+        "SRC-IMMUNODEF",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-017",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "Humoral immunity",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient has markedly reduced mature B cells and antibody production. Which infection pattern is particularly concerning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Recurrent sinopulmonary infections with encapsulated bacteria"
+        },
+        {
+          "id": "B",
+          "text": "Isolated contact dermatitis after nickel exposure"
+        },
+        {
+          "id": "C",
+          "text": "Immediate pollen-triggered urticaria only"
+        },
+        {
+          "id": "D",
+          "text": "Reduced risk of all bacterial infections"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Humoral defects impair antibody-mediated defence, increasing susceptibility to recurrent infections with extracellular bacteria, including encapsulated organisms.",
+      "sources": [
+        "SRC-IMMUNODEF",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-018",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "Cellular immunity",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with profound CD4+ T-cell depletion is at increased risk for which broad category of infection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only infections caused by extracellular encapsulated bacteria"
+        },
+        {
+          "id": "B",
+          "text": "Opportunistic viral, fungal and other intracellular infections"
+        },
+        {
+          "id": "C",
+          "text": "Only toxin-mediated food poisoning"
+        },
+        {
+          "id": "D",
+          "text": "No increased infection risk if antibody levels are normal"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "T-cell-mediated cellular immunity is important for control of intracellular pathogens and opportunistic infections; CD4 depletion impairs coordination of immune responses.",
+      "sources": [
+        "SRC-IMMUNODEF",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-019",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "Complement",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which statement best describes a major function of the complement system?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It generates antigen-specific memory B cells"
+        },
+        {
+          "id": "B",
+          "text": "It contributes to opsonisation, inflammation and microbial lysis"
+        },
+        {
+          "id": "C",
+          "text": "It produces all circulating immunoglobulins"
+        },
+        {
+          "id": "D",
+          "text": "It replaces the need for phagocytes"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Complement supports innate defence through opsonisation, inflammatory signalling and, for susceptible targets, membrane attack complex-mediated lysis.",
+      "sources": [
+        "SRC-IMMUNE-RESPONSE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IM028-020",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Immunity and Hypersensitivity",
+      "topic": "Immunosuppression nursing",
+      "objective": "Explain innate and adaptive immune mechanisms, distinguish hypersensitivity pathways and immune dysfunction, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient taking immunosuppressive medication reports fever and new chills. Which nursing interpretation is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Infection is unlikely because inflammation is suppressed"
+        },
+        {
+          "id": "B",
+          "text": "The symptoms should be ignored unless a rash develops"
+        },
+        {
+          "id": "C",
+          "text": "Prompt assessment and escalation are warranted because infection may progress rapidly"
+        },
+        {
+          "id": "D",
+          "text": "The patient should independently stop all prescribed medicines"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Immunosuppression may blunt typical inflammatory signs and increase infection risk. New fever or systemic symptoms require timely assessment and escalation under local policy.",
+      "sources": [
+        "SRC-IMMUNODEF",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

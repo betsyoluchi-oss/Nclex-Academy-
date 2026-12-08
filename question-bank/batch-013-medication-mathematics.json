@@ -1,0 +1,812 @@
+{
+  "bank_id": "NCLEXA-MS-013",
+  "title": "Medication Mathematics: Metric Conversions, Dose Calculations and Safe Notation",
+  "version": 1,
+  "created_date": "2026-12-07",
+  "content_scope": "Original NCLEX-RN practice questions covering metric conversions, oral dose and liquid calculations, weight-based arithmetic, IV pump and gravity rates, safe dose notation, order clarification and calculation checks.",
+  "provenance": "Original NCLEX Academy educational content. Not copied from commercial question banks or recalled/live NCLEX examinations.",
+  "status_note": "Draft. NCSBN test-plan alignment and ISMP safe-notation references mapped; qualified human clinical and independent educational review pending. Not approved for clinical use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCSBN-2026-RN-TEST-PLAN",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/public-files/2026_rn_test-plan.pdf#page=16",
+      "publisher": "National Council of State Boards of Nursing",
+      "published": "2026",
+      "accessed": "2026-12-07",
+      "use": "Exam blueprint context: pharmacological and parenteral therapies includes performing calculations needed for medication administration, safe medication preparation, review of relevant data and high-risk medication safety."
+    },
+    {
+      "source_id": "SRC-ISMP-2019-ELECTRONIC-GUIDELINES",
+      "title": "Guidelines for Safe Electronic Communication of Medication Information",
+      "url": "https://www.ismp.org/system/files/resources/2019-03/Electronic-Guidelines-2019.pdf#page=2",
+      "publisher": "Institute for Safe Medication Practices",
+      "published": "2019",
+      "accessed": "2026-12-07",
+      "use": "Safe dose notation: leading zero for doses below one, no trailing zero after a whole-number dose, and spell out units."
+    }
+  ],
+  "items": [
+    {
+      "id": "MS013-001",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "Metric conversions",
+      "objective": "Convert grams to milligrams",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "numeric_fill_in",
+      "stem": "A medication order is for 0.75 g. Express this dose in milligrams. Enter the number only.",
+      "rationale": "One gram equals 1,000 milligrams. Therefore 0.75 g × 1,000 = 750 mg.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item",
+      "answer_numeric": 750,
+      "unit": "mg",
+      "tolerance": 0
+    },
+    {
+      "id": "MS013-002",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "Metric conversions",
+      "objective": "Convert milligrams to grams",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "numeric_fill_in",
+      "stem": "A medication label states 1,250 mg. Express this amount in grams. Enter the number only.",
+      "rationale": "One gram equals 1,000 milligrams. Therefore 1,250 mg ÷ 1,000 = 1.25 g.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item",
+      "answer_numeric": 1.25,
+      "unit": "g",
+      "tolerance": 0
+    },
+    {
+      "id": "MS013-003",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "Metric conversions",
+      "objective": "Convert millilitres to litres",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "numeric_fill_in",
+      "stem": "A fluid balance record shows 1,500 mL of intake. Express this volume in litres. Enter the number only.",
+      "rationale": "One litre equals 1,000 millilitres. Therefore 1,500 mL ÷ 1,000 = 1.5 L.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item",
+      "answer_numeric": 1.5,
+      "unit": "L",
+      "tolerance": 0
+    },
+    {
+      "id": "MS013-004",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "Oral dose calculations",
+      "objective": "Calculate tablets from prescribed dose and stock strength",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "numeric_fill_in",
+      "stem": "The prescription is 500 mg by mouth. The available tablets contain 250 mg each. How many tablets make one prescribed dose? Enter the number only.",
+      "rationale": "Required dose ÷ dose per tablet = 500 mg ÷ 250 mg/tablet = 2 tablets.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item",
+      "answer_numeric": 2,
+      "unit": "tablets",
+      "tolerance": 0
+    },
+    {
+      "id": "MS013-005",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "Oral liquid calculations",
+      "objective": "Calculate volume from concentration",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "numeric_fill_in",
+      "stem": "A prescribed dose is 300 mg. The oral liquid contains 150 mg in 5 mL. What volume provides the prescribed dose? Enter the number only.",
+      "rationale": "300 mg ÷ 150 mg × 5 mL = 10 mL. Check that the units cancel to leave millilitres.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item",
+      "answer_numeric": 10,
+      "unit": "mL",
+      "tolerance": 0
+    },
+    {
+      "id": "MS013-006",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "Oral dose calculations",
+      "objective": "Identify an order that requires clarification before administration",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A nurse receives a medication order with a dose that is difficult to read and could reasonably be interpreted as either 5 mg or 50 mg. What is the safest action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Choose the lower dose and administer it."
+        },
+        {
+          "id": "B",
+          "text": "Ask a colleague to guess what the prescriber intended."
+        },
+        {
+          "id": "C",
+          "text": "Hold administration and clarify the complete order with the authorised prescriber or appropriate clinician."
+        },
+        {
+          "id": "D",
+          "text": "Administer 5 mg now and document the uncertainty later."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "An ambiguous medication order must be clarified before administration. Guessing, choosing a dose independently or administering first and documenting later creates avoidable medication risk.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item",
+      "risk": "High"
+    },
+    {
+      "id": "MS013-007",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "Weight-based calculations",
+      "objective": "Calculate a weight-based dose using a stated prescription",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "numeric_fill_in",
+      "stem": "A medication is prescribed at 10 mg/kg for a patient weighing 18 kg. What dose in milligrams is prescribed for this administration? Enter the number only.",
+      "rationale": "10 mg/kg × 18 kg = 180 mg. The kilogram units cancel, leaving milligrams. In practice, verify the weight, maximum dose, indication and order before administration.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item",
+      "answer_numeric": 180,
+      "unit": "mg",
+      "tolerance": 0,
+      "risk": "High"
+    },
+    {
+      "id": "MS013-008",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "Weight-based calculations",
+      "objective": "Convert pounds to kilograms before applying a weight-based order",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "numeric_fill_in",
+      "stem": "A patient weighs 44 lb. Using 2.2 lb = 1 kg, calculate the patient's weight in kilograms. Enter the number only.",
+      "rationale": "44 lb ÷ 2.2 lb/kg = 20 kg. Use the measured weight and the conversion specified by the question; clinical dosing requires following the organisation's approved weight and rounding policy.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item",
+      "answer_numeric": 20,
+      "unit": "kg",
+      "tolerance": 0
+    },
+    {
+      "id": "MS013-009",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "IV infusion calculations",
+      "objective": "Calculate a pump rate from volume and time",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "numeric_fill_in",
+      "stem": "An IV infusion of 1,000 mL is prescribed to run over 8 hours. What pump rate in mL/hr delivers the volume evenly over the prescribed time? Enter the number only.",
+      "rationale": "Rate = total volume ÷ time = 1,000 mL ÷ 8 hr = 125 mL/hr. Verify the prescription, fluid, patient and pump settings before starting.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item",
+      "answer_numeric": 125,
+      "unit": "mL/hr",
+      "tolerance": 0,
+      "risk": "High"
+    },
+    {
+      "id": "MS013-010",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "IV infusion calculations",
+      "objective": "Calculate a gravity drip rate from volume, time and drop factor",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "numeric_fill_in",
+      "stem": "A 500 mL infusion is prescribed over 4 hours using tubing with a drop factor of 15 drops/mL. Calculate the approximate flow rate in drops/minute. Round to the nearest whole drop. Enter the number only.",
+      "rationale": "(500 mL × 15 drops/mL) ÷ (4 hr × 60 min/hr) = 31.25 drops/min, rounded to 31 drops/min. Gravity rates are counted and reassessed according to local policy.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item",
+      "answer_numeric": 31,
+      "unit": "drops/min",
+      "tolerance": 0,
+      "risk": "High"
+    },
+    {
+      "id": "MS013-011",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "Safe dose notation",
+      "objective": "Select safe expressions for medication doses",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which written dose expressions follow the safe notation principles described by ISMP? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.5 mg"
+        },
+        {
+          "id": "B",
+          "text": "5.0 mg"
+        },
+        {
+          "id": "C",
+          "text": "5 mg"
+        },
+        {
+          "id": "D",
+          "text": ".25 mg"
+        },
+        {
+          "id": "E",
+          "text": "0.25 mg"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "E"
+      ],
+      "rationale": "Use a leading zero for a dose less than one (0.5 mg; 0.25 mg) and do not use a trailing zero after a whole-number dose (5 mg, not 5.0 mg). A missing leading zero or trailing zero can contribute to tenfold errors.",
+      "sources": [
+        "SRC-ISMP-2019-ELECTRONIC-GUIDELINES"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item",
+      "risk": "High"
+    },
+    {
+      "id": "MS013-012",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "Medication order verification",
+      "objective": "Identify essential checks before administering a calculated dose",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "A nurse has calculated a medication dose from a prescription. Which checks should be completed before administration? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Confirm the correct patient using approved identifiers."
+        },
+        {
+          "id": "B",
+          "text": "Check the medication, dose, route and timing against the authorised order."
+        },
+        {
+          "id": "C",
+          "text": "Review relevant allergies, clinical data and contraindications."
+        },
+        {
+          "id": "D",
+          "text": "Assume the calculation is correct because a calculator was used."
+        },
+        {
+          "id": "E",
+          "text": "Confirm the dose is appropriate for the patient and within any stated maximum or protocol limits."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "rationale": "A mathematically correct calculation does not prove that the medication order is appropriate. Verify patient, order, medication, route, timing, allergies, relevant data and dose limits. Follow local policy for independent checks where required.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item",
+      "risk": "High"
+    },
+    {
+      "id": "MS013-013",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "Medication calculation reasoning",
+      "objective": "Choose the correct calculation setup for an oral liquid",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient is prescribed 400 mg of a medicine. The bottle contains 200 mg per 5 mL. Which calculation correctly determines the volume to administer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "400 mg ÷ 200 mg × 5 mL"
+        },
+        {
+          "id": "B",
+          "text": "200 mg ÷ 400 mg × 5 mL"
+        },
+        {
+          "id": "C",
+          "text": "400 mg × 200 mg × 5 mL"
+        },
+        {
+          "id": "D",
+          "text": "400 mg ÷ 5 mL"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Required dose ÷ available dose × available volume = 400 mg ÷ 200 mg × 5 mL = 10 mL. Units should cancel so the final unit is mL.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MS013-014",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "Medication calculation reasoning",
+      "objective": "Identify an unsafe calculation assumption",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A medication order is written in milligrams, but the stock label is expressed in micrograms. What should the nurse do before calculating the amount to administer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Treat milligrams and micrograms as interchangeable."
+        },
+        {
+          "id": "B",
+          "text": "Convert both quantities to the same unit, verify the conversion and then calculate."
+        },
+        {
+          "id": "C",
+          "text": "Ignore the stock concentration and use the number on the prescription."
+        },
+        {
+          "id": "D",
+          "text": "Round both numbers to the nearest whole number before converting."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The units must be made consistent before calculating. One milligram equals 1,000 micrograms. A unit mismatch can produce a 1,000-fold error, so verify the conversion and the final result.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MS013-015",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "Medication safety",
+      "objective": "Respond to a dose outside a stated safe range",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A medication reference and authorised order specify a maximum single dose of 500 mg. The calculated dose from the current order is 750 mg. What is the safest nursing action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer 500 mg and discard the remainder without clarification."
+        },
+        {
+          "id": "B",
+          "text": "Administer 750 mg because the prescription takes priority over the reference."
+        },
+        {
+          "id": "C",
+          "text": "Do not administer; promptly clarify the order with the prescriber or pharmacist and follow the escalation policy."
+        },
+        {
+          "id": "D",
+          "text": "Split the dose over two administrations without an updated order."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "A dose that exceeds a stated maximum requires clarification before administration. The nurse should not independently alter, split or cap the prescribed dose unless authorised by an applicable protocol or clarified order.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item",
+      "risk": "High"
+    },
+    {
+      "id": "MS013-016",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "Medication calculation and rounding",
+      "objective": "Apply rounding only at the appropriate final step",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A calculation produces 2.46 mL. No rounding instruction is provided in the question. Which principle is safest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Always round every calculation to a whole number."
+        },
+        {
+          "id": "B",
+          "text": "Round intermediate values repeatedly to make the arithmetic easier."
+        },
+        {
+          "id": "C",
+          "text": "Do not invent a rounding rule; follow the stated precision and the medication/device or institutional policy."
+        },
+        {
+          "id": "D",
+          "text": "Always round down to avoid giving too much."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Rounding rules depend on the medication, device, measurement precision and institutional policy. Avoid repeated rounding of intermediate calculations and do not invent a universal rule.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "MS013-017",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "Medication safety and documentation",
+      "objective": "Recognise why units should be written in full",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A medication order is written as “10 U” and the intended meaning is unclear. Which response best reflects safe medication communication?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume U means units and proceed."
+        },
+        {
+          "id": "B",
+          "text": "Clarify the order and use the word “units” in medication communication rather than the error-prone abbreviation."
+        },
+        {
+          "id": "C",
+          "text": "Change U to mL because both describe medication amounts."
+        },
+        {
+          "id": "D",
+          "text": "Ignore the letter and administer 10 mg."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "ISMP advises spelling out “units” because U can be misread and contribute to serious dose errors. An unclear order must be clarified before administration.",
+      "sources": [
+        "SRC-ISMP-2019-ELECTRONIC-GUIDELINES"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item",
+      "risk": "High"
+    },
+    {
+      "id": "MS013-018",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "Medication calculation double-checks",
+      "objective": "Use an independent check for high-alert medication calculations when required",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A facility policy requires an independent double-check for a specific high-alert infusion. Which action best meets the intent of an independent check?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ask a second nurse to initial the form after being told the first nurse's answer."
+        },
+        {
+          "id": "B",
+          "text": "Have the second qualified clinician independently verify the relevant order, calculation, concentration, pump settings and patient before administration, as specified by policy."
+        },
+        {
+          "id": "C",
+          "text": "Ask a non-clinical staff member to confirm the arithmetic."
+        },
+        {
+          "id": "D",
+          "text": "Skip the check if the nurse has administered the medication before."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Where an independent double-check is required, the second clinician should independently verify the elements specified by policy rather than simply endorsing another person's calculation. The exact process depends on the medication and facility procedure.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item",
+      "risk": "High"
+    },
+    {
+      "id": "MS013-019",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "IV infusion calculations",
+      "objective": "Recognise when an infusion rate calculation cannot be completed safely",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "An order states “infuse over the usual period” but gives no volume, rate or duration. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use the rate from the previous patient."
+        },
+        {
+          "id": "B",
+          "text": "Estimate a rate based on the patient's age."
+        },
+        {
+          "id": "C",
+          "text": "Clarify the complete infusion order before programming the pump."
+        },
+        {
+          "id": "D",
+          "text": "Set the pump to its maximum rate and reassess."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "An incomplete order does not provide enough information to calculate or safely programme an infusion. Clarify the prescription rather than assuming a usual rate.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item",
+      "risk": "High"
+    },
+    {
+      "id": "MS013-020",
+      "version": 1,
+      "course": "Medication Safety and Dosage Calculations",
+      "subject": "Medication Mathematics",
+      "topic": "Dimensional analysis",
+      "objective": "Use units to check whether a medication calculation is logically arranged",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A nurse calculates a dose using the expression: (300 mg ÷ 100 mg) × 5 mL. What unit should the final answer have?",
+      "options": [
+        {
+          "id": "A",
+          "text": "mg"
+        },
+        {
+          "id": "B",
+          "text": "mL"
+        },
+        {
+          "id": "C",
+          "text": "mg/mL"
+        },
+        {
+          "id": "D",
+          "text": "mL/hr"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The milligram units cancel: (300 mg ÷ 100 mg) × 5 mL = 3 × 5 mL = 15 mL. Dimensional analysis helps identify whether the final unit matches the requested quantity.",
+      "sources": [
+        "SRC-NCSBN-2026-RN-TEST-PLAN"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

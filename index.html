@@ -37,9 +37,22 @@ button.secondary{background:white;color:var(--green);border:1px solid #b9c8bd;bo
 .option.selected{border-color:var(--green);background:#eaf1eb}
 .feedback{padding:12px;border-radius:10px;margin-top:10px;background:#f4f0e6}
 .hidden{display:none}
-footer{text-align:center;color:var(--muted);font-size:12px;padding:12px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:12px}.beta-banner{background:#fff8e9;border:1px solid #e7d7b8;border-left:4px solid var(--gold);border-radius:12px;padding:13px 15px;margin:0 0 16px;font-size:13px}.beta-banner strong{color:var(--green)}.beta-banner a{color:var(--green);font-weight:700;text-decoration:underline}
 ul{padding-left:21px}
-</style>
+
+.community-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px}
+.metric{background:#f6f8f5;border:1px solid #e5e8e2;border-radius:14px;padding:13px}
+.metric strong{display:block;color:var(--green);font-size:23px}
+.metric small{color:var(--muted)}
+.rank-row{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid #edf0eb}
+.rank-row:last-child{border:0}
+input,select{font:inherit;padding:10px;border:1px solid #cbd6ce;border-radius:10px;max-width:100%}
+.timer{font-variant-numeric:tabular-nums;font-size:30px;font-weight:750;color:var(--green)}
+.notice{background:#f8f3e8;border-left:3px solid var(--gold);padding:12px;border-radius:8px;font-size:13px}
+.course-month{margin:18px 0}.course-month h3{border-bottom:1px solid #e5e8e2;padding-bottom:8px}.course-item{border:1px solid #e5e8e2;border-radius:12px;padding:12px;margin:9px 0}.course-item summary{cursor:pointer;color:var(--green);font-weight:700}.course-item ul{margin-bottom:4px}.status-pill{display:inline-block;margin-left:6px;padding:2px 7px;border-radius:20px;background:#f1f2ee;color:#56635d;font-size:11px;font-weight:650}.status-pill.active{background:#e4efe6;color:#24533d}
+
+.bank-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0}.bank-question{border:1px solid #e5e8e2;border-radius:14px;padding:15px;margin:14px 0;background:#fff}.bank-question h3{margin-top:0}.bank-answer-area{display:grid;gap:8px;margin-top:12px}.bank-option{display:flex;gap:9px;align-items:flex-start;padding:10px;border:1px solid #e1e7e1;border-radius:10px;background:#fbfcfa}.bank-option input{margin-top:5px}.bank-field-label{display:block;font-weight:650;margin-top:7px}.bank-answer-area select,.bank-answer-area input{width:100%;min-width:0}.bank-order-row{display:grid;grid-template-columns:1fr 110px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #edf0eb}.bank-sources{font-size:13px;margin-top:10px}.bank-sources a{color:var(--green);text-decoration:underline}.bank-question .feedback{margin-top:12px}.bank-choice-group{border:0;padding:0;margin:0;min-width:0}.bank-choice-group legend{font-weight:700;color:var(--green);padding:0 0 5px}.bank-field-label{display:block;font-weight:650;margin:7px 0 2px}
+.bank-case-group{border:1px solid #cbd6ce;border-radius:16px;padding:14px;margin:18px 0;background:#f7f8f4}.bank-case-heading{padding:4px 4px 8px}.bank-case-heading h3{margin:0;color:var(--green)}.bank-case-heading p{margin:4px 0 0}.bank-case-group .bank-question{margin:10px 0;background:#fff}.bank-case-exhibit{margin:8px 0 14px}</style>
 </head>
 <body>
 <header>
@@ -48,12 +61,45 @@ ul{padding-left:21px}
   <p>Build your knowledge from the foundations, one focused study session at a time.</p>
 </header>
 <main>
+  <aside class="beta-banner" id="betaNotice" aria-label="Beta release notice"><strong>Beta version — independent testing in progress.</strong> Some lessons and features are still being developed. The question bank contains 598 original draft questions; none has completed qualified human clinical and independent educational approval. This app is not an official NCSBN product, a validated predictor of NCLEX success, or a source for clinical decision-making. Please report errors or usability issues through <a href="https://github.com/betsyoluchi-oss/Nclex-Academy-/issues/new" target="_blank" rel="noopener noreferrer">beta feedback</a>. Do not include patient-identifiable or other confidential information.</aside>
   <nav class="tabs" aria-label="Main navigation">
     <button class="active" data-tab="home">Overview</button>
     <button data-tab="lesson">Day 1 lesson</button>
+    <button data-tab="lesson-day2">Day 2 lesson</button>
+    <button data-tab="lesson-day3">Day 3 lesson</button>
+    <button data-tab="lesson-day4">Day 4 lesson</button>
+    <button data-tab="lesson-day5">Day 5 lesson</button>
+    <button data-tab="lesson-day6">Day 6 lesson</button>
+    <button data-tab="lesson-day7">Day 7 lesson</button>
+    <button data-tab="lesson-day8">Day 8 lesson</button>
+    <button data-tab="lesson-day9">Day 9 lesson</button>
+    <button data-tab="lesson-day10">Day 10 lesson</button>
+    <button data-tab="lesson-day11">Day 11 lesson</button>
+    <button data-tab="lesson-day12">Day 12 lesson</button>
+    <button data-tab="lesson-day13">Day 13 lesson</button>
+    <button data-tab="lesson-day14">Day 14 lesson</button>
+    <button data-tab="lesson-day15">Day 15 lesson</button>
+    <button data-tab="lesson-day16">Day 16 lesson</button>
+    <button data-tab="lesson-day17">Day 17 lesson</button>
+    <button data-tab="lesson-day18">Day 18 lesson</button>
+    <button data-tab="lesson-day19">Day 19 lesson</button>
+    <button data-tab="lesson-day20">Day 20 lesson</button>
     <button data-tab="quiz">Knowledge check</button>
+    <button data-tab="bank">Question bank</button>
     <button data-tab="plan">Study plan</button>
+    <button data-tab="courses">Courses</button>
+    <button data-tab="progress">My progress</button>
+    <button data-tab="community">Community</button>
   </nav>
+
+  <section id="courses" class="panel hidden">
+    <div class="card">
+      <span class="tag">Course catalogue</span>
+      <h2>Six-month learning pathway</h2>
+      <p class="muted">Browse the planned subjects and topic sequence. A subject marked “planned” is an outline; its full lessons, activities and assessments are still being developed.</p>
+      <div id="courseCatalogue" aria-live="polite"><p class="muted">Loading course catalogue…</p></div>
+    </div>
+  </section>
 
   <section id="home" class="panel">
     <div class="card">
@@ -119,6 +165,201 @@ ul{padding-left:21px}
     </div>
   </section>
 
+  <section id="lesson-day2" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 1 · Day 2 · 2 hours</span>
+      <h2>Cells and membrane transport</h2>
+      <p class="muted">A full foundational lesson covering cell structure, organelles, the plasma membrane, passive and active transport, osmosis, tonicity and clinical connections.</p>
+      <div id="day2LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Learning note: this lesson teaches foundational physiology. Clinical examples are for examination preparation and do not replace current protocols or supervised practice.</p>
+    </div>
+  </section>
+
+  <section id="lesson-day3" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 1 · Day 3 · 100 minutes</span>
+      <h2>Anatomical terminology and body organisation</h2>
+      <p class="muted">Learn the shared language used to describe body position, location, direction, planes, cavities and organ systems.</p>
+      <div id="day3LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; independent nurse educator review is pending.</p>
+    </div>
+  </section>
+
+  <section id="lesson-day4" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 1 · Day 4 · 110 minutes</span>
+      <h2>Tissues and histology</h2>
+      <p class="muted">Explore the four primary tissue types, their structure and function, and the basics of tissue repair.</p>
+      <div id="day4LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; independent nurse educator review is pending.</p>
+    </div>
+  </section>
+
+  <section id="lesson-day5" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 1 · Day 5 · 115 minutes</span>
+      <h2>The integumentary system</h2>
+      <p class="muted">Study skin layers, accessory structures, protective functions, thermoregulation and age-related changes.</p>
+      <div id="day5LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; independent nurse educator review is pending.</p>
+    </div>
+  </section>
+
+  <section id="lesson-day6" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 1 · Day 6 · 125 minutes</span>
+      <h2>Skeletal and muscular systems</h2>
+      <p class="muted">Explore bone structure and remodelling, joints, muscle tissue, neuromuscular transmission and contraction.</p>
+      <div id="day6LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; independent nurse educator review is pending.</p>
+    </div>
+  </section>
+
+  <section id="lesson-day7" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 1 · Day 7 · 130–150 minutes</span>
+      <h2>Nervous system and special senses</h2>
+      <p class="muted">Study neurons, electrical signalling, CNS and PNS organisation, reflexes, autonomic regulation and the special senses.</p>
+      <div id="day7LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; independent nurse educator review is pending.</p>
+    </div>
+  </section>
+
+  <section id="lesson-day8" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 1 · Day 8 · 135–155 minutes</span>
+      <h2>Endocrine system</h2>
+      <p class="muted">Study hormone signalling, feedback, pituitary, thyroid, parathyroid, adrenal and pancreatic function.</p>
+      <div id="day8LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; independent nurse educator review is pending.</p>
+    </div>
+  </section>
+
+  <section id="lesson-day9" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 1 · Day 9 · 140–160 minutes</span>
+      <h2>Cardiovascular system</h2>
+      <p class="muted">Study heart anatomy, blood flow, cardiac conduction, cardiac output, vessels and blood-pressure regulation.</p>
+      <div id="day9LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; independent nurse educator review is pending.</p>
+    </div>
+  </section>
+
+
+
+
+  <section id="lesson-day15" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 2 · Day 15 · 150–180 minutes</span>
+      <h2>Cellular adaptation and injury</h2>
+      <p class="muted">Study cellular adaptation, reversible and irreversible injury, cell death, ischaemia and the nursing significance of impaired tissue perfusion.</p>
+      <div id="day15LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; independent nurse educator and clinical review are pending.</p>
+    </div>
+  </section>
+
+
+
+  <section id="lesson-day16" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 2 · Day 16 · 150–180 minutes</span>
+      <h2>Inflammation and healing</h2>
+      <p class="muted">Study acute and chronic inflammation, vascular and cellular events, wound-healing phases, factors that delay repair and nursing assessment of wound deterioration.</p>
+      <div id="day16LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; independent nurse educator and clinical review are pending.</p>
+    </div>
+  </section>
+
+  <section id="lesson-day17" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 2 · Day 17 · 150–180 minutes</span>
+      <h2>Advanced fluid, electrolyte and acid–base clinical reasoning</h2>
+      <p class="muted">Build on the foundations lesson: fluid shifts and effective circulation, crystalloid tonicity, fluid monitoring, ABG interpretation, compensation, anion gap and electrolyte safety.</p>
+      <div id="day17LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; qualified independent clinical and educational review is pending.</p>
+    </div>
+  </section>
+
+
+  <section id="lesson-day19" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 1 · Day 19 · 150–180 minutes</span>
+      <h2>Microbiology and infection prevention</h2>
+      <div id="day19LessonContent"><p class="muted">Loading lesson…</p></div>
+    </div>
+  </section>
+
+
+
+  <section id="lesson-day20" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 1 · Day 20 · 150–180 minutes</span>
+      <h2>Nursing foundations: professional role and nursing process</h2>
+      <div id="day20LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; qualified independent clinical and educational review is pending.</p>
+    </div>
+  </section>
+
+  <section id="lesson-day18" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 2 · Day 18 · 150–180 minutes</span>
+      <h2>Immunity and hypersensitivity</h2>
+      <p class="muted">Study innate and adaptive immunity, antigen presentation, antibody classes, immune memory, hypersensitivity types I–IV, autoimmunity, immunodeficiency and nursing assessment.</p>
+      <div id="day18LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; qualified independent clinical and educational review is pending.</p>
+    </div>
+  </section>
+
+  <section id="lesson-day14" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 2 · Day 14 · 150–180 minutes</span>
+      <h2>Homeostasis and feedback</h2>
+      <p class="muted">Study the control systems that regulate internal conditions, negative and positive feedback, feedforward responses, compensation and nursing assessment.</p>
+      <div id="day14LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; independent nurse educator and clinical review are pending.</p>
+    </div>
+  </section>
+
+  <section id="lesson-day13" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 1 · Day 13 · 150–180 minutes</span>
+      <h2>Reproductive system</h2>
+      <p class="muted">Study male and female reproductive anatomy, gametogenesis, hormonal regulation, menstrual cycling, fertilisation and implantation.</p>
+      <div id="day13LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; independent nurse educator review is pending.</p>
+    </div>
+  </section>
+
+  <section id="lesson-day12" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 1 · Day 12 · 150–180 minutes</span>
+      <h2>Renal and urinary system</h2>
+      <p class="muted">Study kidney anatomy, nephron physiology, filtration, tubular transport, hormonal regulation, acid–base balance and urinary elimination.</p>
+      <div id="day12LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; independent nurse educator review is pending.</p>
+    </div>
+  </section>
+
+  <section id="lesson-day11" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 1 · Day 11 · 145–165 minutes</span>
+      <h2>Digestive system</h2>
+      <p class="muted">Study digestive anatomy, gut-wall structure, motility, secretions, digestion, absorption and elimination.</p>
+      <div id="day11LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; independent nurse educator review is pending.</p>
+    </div>
+  </section>
+
+  <section id="lesson-day10" class="panel hidden">
+    <div class="card">
+      <span class="tag">Month 1 · Day 10 · 145–165 minutes</span>
+      <h2>Respiratory system</h2>
+      <p class="muted">Study respiratory anatomy, ventilation, gas exchange, gas transport and regulation of breathing.</p>
+      <div id="day10LessonContent"><p class="muted">Loading lesson…</p></div>
+      <p class="muted">Draft learning resource; independent nurse educator review is pending.</p>
+    </div>
+  </section>
+
   <section id="quiz" class="panel hidden">
     <div class="card">
       <span class="tag">Day 1 · Knowledge check</span>
@@ -127,6 +368,21 @@ ul{padding-left:21px}
       <div id="quizArea"></div>
       <div class="actions"><button class="primary" id="submitQuiz">Submit answers</button><button class="secondary" id="resetQuiz">Try again</button></div>
       <div id="quizResult" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section id="bank" class="panel hidden">
+    <div class="card">
+      <span class="tag">Original practice library</span>
+      <h2>NCLEX-style question bank</h2>
+      <p class="muted">Practise with different item formats, clinical cases and rationales. Each new attempt prioritises questions you have not previously submitted.</p>
+      <div class="notice"><b>Content status:</b> These are original, source-checked development questions awaiting qualified human clinical review. They are not official NCLEX questions, and practice scores are not a validated pass prediction.</div>
+      <div class="bank-controls"><label for="bankSetSize">Practice set size</label><select id="bankSetSize" aria-label="Practice set size"><option>Loading…</option></select></div>
+      <p id="bankStatus" class="muted" aria-live="polite">Loading question bank…</p>
+      <p id="bankHistory" class="muted"></p>
+      <div id="bankResult" aria-live="polite"></div>
+      <div id="bankArea"></div>
+      <div class="actions"><button class="primary" id="submitBank" type="button">Submit practice set</button><button class="secondary" id="resetBank" type="button">New question set</button></div>
     </div>
   </section>
 
@@ -145,7 +401,60 @@ ul{padding-left:21px}
       <p class="muted">The sequence is a teaching plan, not a prediction of the exact content or weighting on an individual NCLEX exam. The current NCSBN test plan should guide final preparation.</p>
     </div>
   </section>
-  <footer>NCLEX Academy · Independent learning resource</footer>
+
+  <section id="progress" class="panel hidden">
+    <div class="card">
+      <span class="tag">Personal learning dashboard</span>
+      <h2>My progress</h2>
+      <label for="studentName">Display name (saved on this device)</label><br>
+      <input id="studentName" maxlength="24" placeholder="Choose a display name">
+      <div class="community-grid" style="margin-top:16px">
+        <div class="metric"><strong id="studyHours">0m</strong><small>Study time logged</small></div>
+        <div class="metric"><strong id="starCount">0 ⭐</strong><small>Academy stars</small></div>
+        <div class="metric"><strong id="quizScore">—</strong><small>Latest quiz score</small></div>
+        <div class="metric"><strong id="dayStatus">In progress</strong><small>Day 1 status</small></div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Study session timer</h2>
+      <p class="muted">Start when you begin focused study. Pause when you take a break.</p>
+      <div class="timer" id="studyClock">00:00:00</div>
+      <div class="actions">
+        <button class="primary" id="timerStart">Start session</button>
+        <button class="secondary" id="timerPause">Pause</button>
+        <button class="secondary" id="timerSave">Save session</button>
+      </div>
+      <p class="muted" id="timerMessage" aria-live="polite">No active session.</p>
+    </div>
+    <div class="card">
+      <h2>Learning record</h2>
+      <div id="studyHistory" class="muted">Your saved study sessions will appear here.</div>
+    </div>
+    <div class="card">
+      <h2>How stars are earned</h2>
+      <ul><li>Complete a knowledge check with a passing score: earn stars based on your result.</li><li>Finish a study session: earn one star per completed 30 minutes, capped at four per session.</li><li>Complete learning milestones as new courses are added.</li></ul>
+    </div>
+  </section>
+  <section id="community" class="panel hidden">
+    <div class="card">
+      <span class="tag">Community preview</span>
+      <h2>Learn together</h2>
+      <p>Study groups, friendly challenges and academy-wide rankings are planned for the shared online version.</p>
+      <div class="notice"><b>Preview only:</b> This version does not yet have student accounts or a shared database. Your progress is saved only in this browser on this device. No real students or live rankings are shown here.</div>
+    </div>
+    <div class="card">
+      <h2>Leaderboard design preview</h2>
+      <div class="rank-row"><span>🥇 1 · Consistency champion</span><b>— ⭐</b></div>
+      <div class="rank-row"><span>🥈 2 · Clinical reasoning star</span><b>— ⭐</b></div>
+      <div class="rank-row"><span>🥉 3 · Study streak achiever</span><b>— ⭐</b></div>
+      <p class="muted">Real rankings will appear only after secure student accounts are connected and learners opt in.</p>
+    </div>
+    <div class="card">
+      <h2>Study groups</h2>
+      <p class="muted">Planned features include private invite codes, group goals, weekly challenges and group progress summaries. Individual quiz mistakes and private notes will not be shared with other members.</p>
+    </div>
+  </section>
+  <footer>NCLEX Academy · Independent learning resource · Beta version</footer>
 </main>
 <script>
 const questions=[
@@ -159,14 +468,283 @@ let answers={};
 const quizArea=document.getElementById("quizArea");
 function renderQuiz(){quizArea.innerHTML="";answers={};questions.forEach((q,i)=>{const box=document.createElement("div");box.className="question";box.innerHTML=`<b>${i+1}. ${q.q}</b>`;q.o.forEach((op,j)=>{const b=document.createElement("button");b.className="option";b.textContent=String.fromCharCode(65+j)+". "+op;b.onclick=()=>{answers[i]=j;[...box.querySelectorAll("button")].forEach(x=>x.classList.remove("selected"));b.classList.add("selected")};box.appendChild(b)});quizArea.appendChild(box)})}
 renderQuiz();
-document.getElementById("submitQuiz").onclick=()=>{let score=0;let details=questions.map((q,i)=>{const correct=answers[i]===q.a;if(correct)score++;return `<p><b>${i+1}. ${correct?"Correct":"Review"}.</b> ${q.r}</p>`}).join("");document.getElementById("quizResult").innerHTML=`<div class="feedback"><b>Score: ${score} / ${questions.length}</b>${details}</div>`;if(score===questions.length){localStorage.setItem("nclexDay1Complete","yes");updateProgress()}};
+document.getElementById("submitQuiz").onclick=()=>{let score=0;let details=questions.map((q,i)=>{const correct=answers[i]===q.a;if(correct)score++;return `<p><b>${i+1}. ${correct?"Correct":"Review"}.</b> ${q.r}</p>`}).join("");document.getElementById("quizResult").innerHTML=`<div class="feedback"><b>Score: ${score} / ${questions.length}</b>${details}</div>`;localStorage.setItem("nclexLatestQuiz",JSON.stringify({score,total:questions.length,at:new Date().toISOString()}));if(score>=3){localStorage.setItem("nclexDay1Complete","yes");localStorage.setItem("nclexQuizStars",String(Math.max(Number(localStorage.getItem("nclexQuizStars")||0),score)));updateProgress()}updateStudentDashboard()};
 document.getElementById("resetQuiz").onclick=()=>{document.getElementById("quizResult").innerHTML="";renderQuiz()};
+async function loadCourseCatalogue(){
+ const target=document.getElementById("courseCatalogue");
+ try{
+  const response=await fetch("./courses.json");
+  if(!response.ok) throw new Error("Course catalogue unavailable");
+  const data=await response.json();
+  target.innerHTML=data.months.map(month=>`<div class="course-month"><h3>Month ${month.month} — ${month.title}</h3>${month.courses.map(course=>{
+   const active=course.status==="active-sample";
+   const label=active?"Sample lesson available":"Planned";
+   const lessonTarget=course.id==="anatomy-physiology"?"lesson-day2":"lesson";
+   const lessonLabel=course.id==="anatomy-physiology"?"Open Day 2 lesson":"Open Day 1 sample lesson";
+   return `<details class="course-item"><summary>${course.title}<span class="status-pill ${active?"active":""}">${label}</span></summary><ul>${course.topics.map(topic=>`<li>${topic}</li>`).join("")}</ul>${course.available_lessons?.length?course.available_lessons.map(lesson=>`<p><button class="secondary" data-go="${lesson.day===2?"lesson-day2":lesson.day===3?"lesson-day3":lesson.day===4?"lesson-day4":lesson.day===5?"lesson-day5":lesson.day===6?"lesson-day6":lesson.day===7?"lesson-day7":lesson.day===8?"lesson-day8":lesson.day===9?"lesson-day9":lesson.day===10?"lesson-day10":lesson.day===11?"lesson-day11":lesson.day===12?"lesson-day12":lesson.day===13?"lesson-day13":lesson.day===14?"lesson-day14":lesson.day===15?"lesson-day15":lesson.day===16?"lesson-day16":lesson.day===17?"lesson-day17":"lesson"}">Open Day ${lesson.day}: ${lesson.title}</button></p>`).join(""):(active?`<p><button class="secondary" data-go="lesson">Open Day 1 sample lesson</button></p>`:"")}</details>`;
+  }).join("")}</div>`).join("");
+  target.addEventListener("click",event=>{const button=event.target.closest("[data-go]");if(button)showTab(button.dataset.go)});
+ }catch(error){target.innerHTML='<p class="muted">The course catalogue could not be loaded. Please refresh when you are online.</p>'}
+}
+loadCourseCatalogue();
+async function loadDay2Lesson(){
+ const target=document.getElementById("day2LessonContent");
+ try{
+  const response=await fetch("./lessons/day-02-cells-membrane-transport.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.innerHTML='<p class="muted">The Day 2 lesson could not be loaded. Please refresh when online.</p>';
+ }
+}
+loadDay2Lesson();
+async function loadDay3Lesson(){
+ const target=document.getElementById("day3LessonContent");
+ try{
+  const response=await fetch("./lessons/day-03-anatomical-terminology-and-body-organisation.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.innerHTML='<p class="muted">The Day 3 lesson could not be loaded. Please refresh when online.</p>';
+ }
+}
+loadDay3Lesson();
+async function loadDay4Lesson(){
+ const target=document.getElementById("day4LessonContent");
+ try{
+  const response=await fetch("./lessons/day-04-tissues-and-histology.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.innerHTML='<p class="muted">The Day 4 lesson could not be loaded. Please refresh when online.</p>';
+ }
+}
+loadDay4Lesson();
+async function loadDay5Lesson(){
+ const target=document.getElementById("day5LessonContent");
+ try{
+  const response=await fetch("./lessons/day-05-integumentary-system.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.innerHTML='<p class="muted">The Day 5 lesson could not be loaded. Please refresh when online.</p>';
+ }
+}
+loadDay5Lesson();
+
+async function loadDay6Lesson(){
+ const target=document.getElementById("day6LessonContent");
+ try{
+  const response=await fetch("./lessons/day-06-skeletal-and-muscular-systems.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.innerHTML='<p class="muted">The Day 6 lesson could not be loaded. Please refresh when online.</p>';
+ }
+}
+loadDay6Lesson();
+
+async function loadDay7Lesson(){
+ const target=document.getElementById("day7LessonContent");
+ try{
+  const response=await fetch("./lessons/day-07-nervous-system-and-special-senses.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.innerHTML='<p class="muted">The Day 7 lesson could not be loaded. Please refresh when online.</p>';
+ }
+}
+loadDay7Lesson();
+
+async function loadDay8Lesson(){
+ const target=document.getElementById("day8LessonContent");
+ try{
+  const response=await fetch("./lessons/day-08-endocrine-system.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.innerHTML='<p class="muted">The Day 8 lesson could not be loaded. Please refresh when online.</p>';
+ }
+}
+loadDay8Lesson();
+
+async function loadDay9Lesson(){
+ const target=document.getElementById("day9LessonContent");
+ try{
+  const response=await fetch("./lessons/day-09-cardiovascular-system.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.innerHTML='<p class="muted">The Day 9 lesson could not be loaded. Please refresh when online.</p>';
+ }
+}
+loadDay9Lesson();
+
+async function loadDay10Lesson(){
+ const target=document.getElementById("day10LessonContent");
+ try{
+  const response=await fetch("./lessons/day-10-respiratory-system.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.innerHTML='<p class="muted">The Day 10 lesson could not be loaded. Please refresh when online.</p>';
+ }
+}
+loadDay10Lesson();
+
+
+async function loadDay11Lesson(){
+ const target=document.getElementById("day11LessonContent");
+ try{
+  const response=await fetch("./lessons/day-11-digestive-system.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.textContent="The Day 11 lesson could not be loaded. Please refresh when online.";
+ }
+}
+loadDay11Lesson();
+
+
+async function loadDay12Lesson(){
+ const target=document.getElementById("day12LessonContent");
+ try{
+  const response=await fetch("./lessons/day-12-renal-and-urinary-system.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.textContent="The Day 12 lesson could not be loaded. Please refresh when online.";
+ }
+}
+loadDay12Lesson();
+
+
+
+
+async function loadDay16Lesson(){
+ const target=document.getElementById("day16LessonContent");
+ try{
+  const response=await fetch("./lessons/day-16-inflammation-and-healing.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.textContent="The Day 16 lesson could not be loaded. Please refresh when online.";
+ }
+}
+loadDay16Lesson();
+
+async function loadDay17Lesson(){
+ const target=document.getElementById("day17LessonContent");
+ try{
+  const response=await fetch("./lessons/day-17-advanced-fluid-electrolyte-acid-base.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.textContent="The Day 17 lesson could not be loaded. Please refresh when online.";
+ }
+}
+loadDay17Lesson();
+
+async function loadDay18Lesson(){
+ const target=document.getElementById("day18LessonContent");
+ try{
+  const response=await fetch("./lessons/day-18-immunity-and-hypersensitivity.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.textContent="The Day 18 lesson could not be loaded. Please refresh when online.";
+ }
+}
+loadDay18Lesson();
+
+async function loadDay19Lesson(){
+ const target=document.getElementById("day19LessonContent");
+ try{
+  const response=await fetch("./lessons/day-19-microbiology-and-infection.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.textContent="The Day 19 lesson could not be loaded. Please refresh when online.";
+ }
+}
+loadDay19Lesson();
+
+async function loadDay20Lesson(){
+ const target=document.getElementById("day20LessonContent");
+ try{
+  const response=await fetch("./lessons/day-20-nursing-foundations-professional-role-process.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.textContent="The Day 20 lesson could not be loaded. Please refresh when online.";
+ }
+}
+loadDay20Lesson();
+
+
+
+
+async function loadDay15Lesson(){
+ const target=document.getElementById("day15LessonContent");
+ try{
+  const response=await fetch("./lessons/day-15-cellular-adaptation-and-injury.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.textContent="The Day 15 lesson could not be loaded. Please refresh when online.";
+ }
+}
+loadDay15Lesson();
+
+async function loadDay14Lesson(){
+ const target=document.getElementById("day14LessonContent");
+ try{
+  const response=await fetch("./lessons/day-14-homeostasis-and-feedback.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.textContent="The Day 14 lesson could not be loaded. Please refresh when online.";
+ }
+}
+loadDay14Lesson();
+
+async function loadDay13Lesson(){
+ const target=document.getElementById("day13LessonContent");
+ try{
+  const response=await fetch("./lessons/day-13-reproductive-system.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.textContent="The Day 13 lesson could not be loaded. Please refresh when online.";
+ }
+}
+loadDay13Lesson();
+
 function updateProgress(){const done=localStorage.getItem("nclexDay1Complete")==="yes";document.getElementById("progressBar").style.width=done?"16.66%":"0%";document.getElementById("progressText").textContent=done?"Day 1 knowledge check completed":"Day 1 not yet completed"}
 function showTab(id){document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("hidden",p.id!==id));document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));window.scrollTo(0,0)}
 document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
 document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>showTab(b.dataset.go));
-updateProgress();
+const getNum=k=>Number(localStorage.getItem(k)||0);
+let sessionSeconds=0,sessionStart=null,timerTick=null;
+function formatTime(s){const h=Math.floor(s/3600),m=Math.floor(s%3600/60),sec=s%60;return [h,m,sec].map(v=>String(v).padStart(2,"0")).join(":")}
+function refreshClock(){const elapsed=sessionSeconds+(sessionStart?Math.floor((Date.now()-sessionStart)/1000):0);document.getElementById("studyClock").textContent=formatTime(elapsed)}
+function updateStudentDashboard(){
+ const total=getNum("nclexStudySeconds"), mins=Math.floor(total/60), quiz=JSON.parse(localStorage.getItem("nclexLatestQuiz")||"null");
+ document.getElementById("studyHours").textContent=mins>=60?Math.floor(mins/60)+"h "+mins%60+"m":mins+"m";
+ document.getElementById("starCount").textContent=(getNum("nclexQuizStars")+getNum("nclexSessionStars"))+" ⭐";
+ document.getElementById("quizScore").textContent=quiz?quiz.score+"/"+quiz.total:"—";
+ document.getElementById("dayStatus").textContent=localStorage.getItem("nclexDay1Complete")==="yes"?"Completed":"In progress";
+ document.getElementById("studentName").value=localStorage.getItem("nclexDisplayName")||"";
+ const history=JSON.parse(localStorage.getItem("nclexStudyHistory")||"[]");
+ document.getElementById("studyHistory").innerHTML=history.length?history.slice().reverse().map(x=>"<p>"+new Date(x.date).toLocaleString()+" · "+Math.floor(x.seconds/60)+" minutes · "+x.stars+" stars</p>").join(""):"Your saved study sessions will appear here.";
+}
+document.getElementById("studentName").addEventListener("change",e=>localStorage.setItem("nclexDisplayName",e.target.value.trim()));
+document.getElementById("timerStart").onclick=()=>{if(!sessionStart){sessionStart=Date.now();document.getElementById("timerMessage").textContent="Session running. Pause when you stop studying.";timerTick=setInterval(refreshClock,1000)}};
+document.getElementById("timerPause").onclick=()=>{if(sessionStart){sessionSeconds+=Math.floor((Date.now()-sessionStart)/1000);sessionStart=null;clearInterval(timerTick);refreshClock();document.getElementById("timerMessage").textContent="Session paused."}};
+document.getElementById("timerSave").onclick=()=>{if(sessionStart){sessionSeconds+=Math.floor((Date.now()-sessionStart)/1000);sessionStart=null;clearInterval(timerTick)}if(sessionSeconds<60){document.getElementById("timerMessage").textContent="Study for at least one minute before saving.";refreshClock();return}const stars=Math.min(4,Math.floor(sessionSeconds/1800));localStorage.setItem("nclexStudySeconds",String(getNum("nclexStudySeconds")+sessionSeconds));localStorage.setItem("nclexSessionStars",String(getNum("nclexSessionStars")+stars));const history=JSON.parse(localStorage.getItem("nclexStudyHistory")||"[]");history.push({date:new Date().toISOString(),seconds:sessionSeconds,stars});localStorage.setItem("nclexStudyHistory",JSON.stringify(history));sessionSeconds=0;refreshClock();document.getElementById("timerMessage").textContent="Session saved. You earned "+stars+" stars.";updateStudentDashboard()};
+updateProgress();updateStudentDashboard();refreshClock();
 if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(()=>{}))}
 </script>
+<script src="./question-bank.js" defer></script>
 </body>
 </html>

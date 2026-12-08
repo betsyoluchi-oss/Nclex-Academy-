@@ -1,0 +1,1080 @@
+{
+  "bank_id": "NCLEXA-PH-003",
+  "title": "Pharmacology — Medication Safety and Administration — Batch 003",
+  "version": 2,
+  "created_date": "2026-12-06",
+  "content_scope": "Foundational pharmacology, safe medication administration, medication reconciliation, high-alert medicines, pharmacokinetics and dosage calculations",
+  "provenance": "Original questions written for NCLEX Academy; not copied from commercial question banks or recalled examination content.",
+  "status_note": "Source-checked draft. Qualified human clinical review is required before approval or publication.",
+  "source_registry": [
+    {
+      "source_id": "SRC-OPENRN-PHARM",
+      "title": "Open RN Nursing Pharmacology, 2nd edition (2023)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK595000/",
+      "publisher": "Chippewa Valley Technical College / Open Resources for Nursing",
+      "licence": "Creative Commons Attribution 4.0 International",
+      "accessed": "2026-12-06",
+      "use": "Foundational pharmacology and nursing process."
+    },
+    {
+      "source_id": "SRC-OPENRN-MEDSAFE",
+      "title": "Open RN Nursing Pharmacology, Chapter 2: Legal/Ethical",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK597872/",
+      "publisher": "Open Resources for Nursing",
+      "accessed": "2026-12-06",
+      "use": "Medication administration rights, barcode systems, medication errors and safe practice."
+    },
+    {
+      "source_id": "SRC-OPENRN-PK",
+      "title": "Open RN Nursing Pharmacology, Chapter 1: Pharmacokinetics and Pharmacodynamics",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK595000/",
+      "publisher": "Open Resources for Nursing",
+      "accessed": "2026-12-06",
+      "use": "Pharmacokinetics, pharmacodynamics and drug response."
+    },
+    {
+      "source_id": "SRC-ISMP-HIGH",
+      "title": "ISMP List of High-Alert Medications in Acute Care Settings (2024)",
+      "url": "https://www.ismp.org/system/files/resources/2024-01/ISMP_HighAlert_AcuteCare_List_010924_MS5760.pdf",
+      "publisher": "Institute for Safe Medication Practices",
+      "page_date": "2024-01-09",
+      "accessed": "2026-12-06",
+      "use": "High-alert medication categories and risk-reduction safeguards."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-PHARM",
+      "title": "Pharmacology for Nurses",
+      "url": "https://assets.openstax.org/oscms-prodcms/media/documents/Pharmacology-WEB.pdf",
+      "publisher": "OpenStax",
+      "accessed": "2026-12-06",
+      "licence": "Open educational resource; verify applicable licence notice in source",
+      "use": "Medication administration process and nursing checks."
+    },
+    {
+      "source_id": "SRC-NMCN-CODE",
+      "title": "Nursing and Midwifery Council of Nigeria: Code of Professional Conduct",
+      "url": "https://nmcn.gov.ng/codec.html",
+      "publisher": "Nursing and Midwifery Council of Nigeria",
+      "accessed": "2026-12-06",
+      "use": "Nigeria-specific professional context for patient autonomy, informed consent, refusal of care, confidentiality and professional accountability. Not a substitute for applicable law or facility policy."
+    },
+    {
+      "source_id": "SRC-AHRQ-MATCH",
+      "title": "Medications at Transitions and Clinical Handoffs (MATCH) Toolkit for Medication Reconciliation",
+      "url": "https://www.ahrq.gov/patient-safety/settings/hospital/match/intro.html",
+      "publisher": "Agency for Healthcare Research and Quality",
+      "accessed": "2026-12-06",
+      "use": "Medication reconciliation and obtaining/verifying prescribed, over-the-counter and herbal medication histories."
+    },
+    {
+      "source_id": "SRC-NCC-MERP-MEDADMIN",
+      "title": "Recommendations to Enhance Accuracy of Administration of Medications",
+      "url": "https://www.nccmerp.org/recommendations-enhance-accuracy-administration-medications",
+      "publisher": "National Coordinating Council for Medication Error Reporting and Prevention",
+      "revised": "2023-03-30",
+      "accessed": "2026-12-06",
+      "use": "Clarifying incomplete or concerning orders, access to patient-specific medication information, safe labelling and medication administration safeguards."
+    }
+  ],
+  "items": [
+    {
+      "id": "PH003-001",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "Medication administration rights",
+      "objective": "Apply medication administration rights as safety checks rather than a memorised checklist alone.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A nurse scans a patient's wristband and a medication barcode. The system displays a mismatch between the medication and the active order. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Override the alert because the barcode has been scanned."
+        },
+        {
+          "id": "B",
+          "text": "Stop and investigate the discrepancy before administering the medication."
+        },
+        {
+          "id": "C",
+          "text": "Ask the patient whether the tablet looks familiar and administer it if they agree."
+        },
+        {
+          "id": "D",
+          "text": "Document the alert after giving the medication."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Barcode medication administration is an additional safety layer, not a substitute for clinical checks. A mismatch may indicate a wrong medication, patient, dose or order and must be resolved before administration.",
+      "distractor_rationales": {
+        "A": "Scanning does not make an unresolved mismatch safe.",
+        "C": "Patient familiarity cannot replace verification against the current authorised order.",
+        "D": "Documentation after administration does not prevent a potential error."
+      },
+      "sources": [
+        "SRC-OPENRN-MEDSAFE",
+        "SRC-NCC-MERP-MEDADMIN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—medication safety"
+    },
+    {
+      "id": "PH003-002",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "Patient identification",
+      "objective": "Use approved patient identifiers before medication administration.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which approach is most appropriate for confirming a patient's identity before administering a medication?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ask the patient to state two approved identifiers and compare them with the medication record and wristband according to policy."
+        },
+        {
+          "id": "B",
+          "text": "Use the bed number and room location."
+        },
+        {
+          "id": "C",
+          "text": "Ask another patient to identify them."
+        },
+        {
+          "id": "D",
+          "text": "Use the name displayed on the door only."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Use the organisation's approved patient identifiers and compare them with the authorised record and identification band. Room or bed number is not a reliable patient identifier.",
+      "distractor_rationales": {
+        "B": "Bed and room assignments can change and are not patient identifiers.",
+        "C": "Another patient is not an approved identification source.",
+        "D": "Door labels alone do not provide adequate identity verification."
+      },
+      "sources": [
+        "SRC-OPENRN-MEDSAFE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—medication safety"
+    },
+    {
+      "id": "PH003-003",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "Allergy assessment",
+      "objective": "Respond safely to an allergy history that conflicts with a medication order.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient reports a previous immediate reaction involving facial swelling and difficulty breathing after taking a prescribed antibiotic. The same drug is listed on today's medication chart. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer the medication because it is on the chart."
+        },
+        {
+          "id": "B",
+          "text": "Withhold the dose and urgently clarify the allergy and prescription with the appropriate prescriber/pharmacist before administration."
+        },
+        {
+          "id": "C",
+          "text": "Give half the dose to reduce the risk."
+        },
+        {
+          "id": "D",
+          "text": "Ask the patient to take the medication with food."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "A history suggestive of a serious immediate hypersensitivity reaction requires the nurse to stop and clarify the order before administration. Do not independently alter the dose or assume the order overrides the allergy history.",
+      "distractor_rationales": {
+        "A": "An active order does not remove the need to assess and resolve a serious allergy conflict.",
+        "C": "Dose reduction does not make a potentially allergenic medication safe.",
+        "D": "Food does not prevent an immediate allergic reaction."
+      },
+      "sources": [
+        "SRC-OPENRN-MEDSAFE",
+        "SRC-OPENRN-PHARM"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—potential anaphylaxis"
+    },
+    {
+      "id": "PH003-004",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "Unclear medication orders",
+      "objective": "Recognise when a medication order requires clarification.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A medication order is missing the route of administration. The medication is available in both oral and injectable formulations. What is the safest response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Choose the route most commonly used on the ward."
+        },
+        {
+          "id": "B",
+          "text": "Ask a colleague to guess the intended route."
+        },
+        {
+          "id": "C",
+          "text": "Do not administer until the authorised prescriber clarifies the incomplete order."
+        },
+        {
+          "id": "D",
+          "text": "Use the injectable formulation because it acts faster."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "A medication order must contain sufficient information to administer it safely. An omitted route is a material ambiguity and must be clarified before administration.",
+      "distractor_rationales": {
+        "A": "Usual practice cannot replace a complete patient-specific order.",
+        "B": "A colleague's guess does not authorise an ambiguous order.",
+        "D": "Faster onset is not a reason to select an unprescribed route."
+      },
+      "sources": [
+        "SRC-OPENRN-MEDSAFE",
+        "SRC-NCC-MERP-MEDADMIN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—medication safety"
+    },
+    {
+      "id": "PH003-005",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "High-alert medications",
+      "objective": "Recognise high-alert medication categories and the need for safeguards.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues",
+        "Generate solutions"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which medication groups are included on the ISMP 2024 high-alert medication list for acute care settings? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Insulin, including subcutaneous and intravenous forms"
+        },
+        {
+          "id": "B",
+          "text": "Anticoagulants and other antithrombotic agents"
+        },
+        {
+          "id": "C",
+          "text": "Opioids across routes of administration"
+        },
+        {
+          "id": "D",
+          "text": "All topical moisturisers"
+        },
+        {
+          "id": "E",
+          "text": "Neuromuscular blocking agents"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "rationale": "ISMP's 2024 acute-care list includes insulin, antithrombotic agents, opioids and neuromuscular blocking agents among other high-alert categories. High-alert means errors may cause significant harm; it does not mean errors are necessarily more frequent.",
+      "distractor_rationales": {
+        "D": "Topical moisturisers are not listed as a high-alert medication category in this ISMP list."
+      },
+      "sources": [
+        "SRC-ISMP-HIGH"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—high-alert medication"
+    },
+    {
+      "id": "PH003-006",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "High-alert medication safeguards",
+      "objective": "Select risk-reduction strategies for high-alert medicines.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Generate solutions"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "A clinical unit is reviewing its safeguards for high-alert medications. Which strategies are consistent with ISMP risk-reduction recommendations? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Standardise medication ordering, storage, preparation and administration where possible."
+        },
+        {
+          "id": "B",
+          "text": "Make drug information and decision support accessible at the point of care."
+        },
+        {
+          "id": "C",
+          "text": "Use independent double checks for every medication without considering whether they are useful or required."
+        },
+        {
+          "id": "D",
+          "text": "Use targeted safeguards and redundancies where appropriate to the medication and process."
+        },
+        {
+          "id": "E",
+          "text": "Remove auxiliary labels to reduce visual clutter."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "rationale": "ISMP recommends system-level safeguards such as standardisation, access to information, limiting access where appropriate, auxiliary labels and selected redundancies. Manual independent double checks are not the optimal strategy for every medication and should be targeted according to risk and policy.",
+      "distractor_rationales": {
+        "C": "ISMP specifically notes that manual independent double checks are not always the optimal or practical risk-reduction strategy.",
+        "E": "Auxiliary labels can be one of the safeguards used for high-alert medications."
+      },
+      "sources": [
+        "SRC-ISMP-HIGH"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—high-alert medication"
+    },
+    {
+      "id": "PH003-007",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Pharmacokinetics",
+      "topic": "Pharmacokinetics definition",
+      "objective": "Distinguish pharmacokinetics from pharmacodynamics.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement best describes pharmacokinetics?",
+      "options": [
+        {
+          "id": "A",
+          "text": "What a drug does to the body at its receptor or target."
+        },
+        {
+          "id": "B",
+          "text": "How the body absorbs, distributes, metabolises and excretes a drug."
+        },
+        {
+          "id": "C",
+          "text": "The financial cost of a medication."
+        },
+        {
+          "id": "D",
+          "text": "The process by which a medication is prescribed."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Pharmacokinetics describes the movement of a drug through the body, commonly summarised as absorption, distribution, metabolism and excretion (ADME). Pharmacodynamics concerns the drug's effects and mechanisms of action.",
+      "distractor_rationales": {
+        "A": "This describes pharmacodynamics.",
+        "C": "Cost is not pharmacokinetics.",
+        "D": "Prescribing is a clinical and legal process, not pharmacokinetics."
+      },
+      "sources": [
+        "SRC-OPENRN-PK"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Low"
+    },
+    {
+      "id": "PH003-008",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Pharmacokinetics",
+      "topic": "Pharmacodynamics definition",
+      "objective": "Identify the meaning of pharmacodynamics.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A medication binds to a receptor and produces a measurable physiological response. Which concept describes the drug's effects on the body?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pharmacodynamics"
+        },
+        {
+          "id": "B",
+          "text": "Pharmacokinetics"
+        },
+        {
+          "id": "C",
+          "text": "First-pass metabolism only"
+        },
+        {
+          "id": "D",
+          "text": "Drug excretion"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Pharmacodynamics concerns the biochemical and physiological effects of drugs and their mechanisms of action, including interactions with receptors.",
+      "distractor_rationales": {
+        "B": "Pharmacokinetics concerns what the body does to the drug.",
+        "C": "First-pass metabolism is one aspect of drug metabolism, not the general description of drug effects.",
+        "D": "Excretion is one pharmacokinetic process."
+      },
+      "sources": [
+        "SRC-OPENRN-PK"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Low"
+    },
+    {
+      "id": "PH003-009",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Pharmacokinetics",
+      "topic": "Absorption",
+      "objective": "Identify factors that can affect drug absorption.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "multiple_response",
+      "stem": "Which factors can influence the absorption of an orally administered medication? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gastrointestinal motility"
+        },
+        {
+          "id": "B",
+          "text": "Formulation and dissolution characteristics"
+        },
+        {
+          "id": "C",
+          "text": "Presence of food or other substances in the gastrointestinal tract"
+        },
+        {
+          "id": "D",
+          "text": "The colour of the patient's hospital gown"
+        },
+        {
+          "id": "E",
+          "text": "The drug's physicochemical properties"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "rationale": "Oral drug absorption can be influenced by gastrointestinal motility, formulation, food and interactions in the gut, and the drug's physicochemical properties. The patient's clothing colour has no pharmacological effect on absorption.",
+      "distractor_rationales": {
+        "D": "Clothing colour is not a recognised determinant of drug absorption."
+      },
+      "sources": [
+        "SRC-OPENRN-PK"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Low"
+    },
+    {
+      "id": "PH003-010",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Pharmacokinetics",
+      "topic": "Half-life",
+      "objective": "Interpret the concept of elimination half-life.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A medication has an elimination half-life of 8 hours. Under a simplified first-order elimination model, approximately what proportion of the drug amount present would remain after 16 hours?",
+      "options": [
+        {
+          "id": "A",
+          "text": "75%"
+        },
+        {
+          "id": "B",
+          "text": "50%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "0%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Sixteen hours is two half-lives. After one half-life 50% remains; after two half-lives 25% remains (50% × 0.5). This is a simplified model and does not replace drug-specific pharmacokinetic information.",
+      "distractor_rationales": {
+        "A": "75% is not the remaining amount after two half-lives.",
+        "B": "50% remains after one half-life, not two.",
+        "D": "A drug is not generally eliminated completely after two half-lives."
+      },
+      "sources": [
+        "SRC-OPENRN-PK"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Low"
+    },
+    {
+      "id": "PH003-011",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "Medication reconciliation",
+      "objective": "Identify the purpose of medication reconciliation during transitions of care.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient is admitted to hospital and reports taking a prescribed anticoagulant, an over-the-counter pain reliever and a herbal product. What is the nurse's most appropriate action during medication history collection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Record only prescribed medicines."
+        },
+        {
+          "id": "B",
+          "text": "Obtain a best possible medication history that includes prescribed, over-the-counter and herbal products, then communicate discrepancies through the reconciliation process."
+        },
+        {
+          "id": "C",
+          "text": "Tell the patient to stop all home medicines permanently."
+        },
+        {
+          "id": "D",
+          "text": "Assume herbal products cannot interact with prescribed medicines."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "A comprehensive medication history includes prescribed medicines, over-the-counter products, supplements and herbal remedies. Discrepancies and possible interactions should be communicated to the responsible clinical team as part of reconciliation.",
+      "distractor_rationales": {
+        "A": "Over-the-counter and herbal products may affect treatment and should be included.",
+        "C": "The nurse should not independently discontinue all medicines.",
+        "D": "Herbal products can have clinically relevant effects and interactions."
+      },
+      "sources": [
+        "SRC-OPENRN-MEDSAFE",
+        "SRC-OPENRN-PHARM",
+        "SRC-AHRQ-MATCH"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "PH003-012",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "Medication error response",
+      "objective": "Prioritise patient assessment and escalation after a medication error.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Recognise cues",
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A nurse realises that a patient received a dose of medication intended for another patient. What is the priority action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wait to see whether the patient develops symptoms before informing anyone."
+        },
+        {
+          "id": "B",
+          "text": "Assess the patient promptly, obtain urgent clinical advice/escalation, and follow the organisation's medication incident procedure."
+        },
+        {
+          "id": "C",
+          "text": "Alter the medication record so it appears the correct dose was given."
+        },
+        {
+          "id": "D",
+          "text": "Ask the patient not to mention the error."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The immediate priority is patient safety: assess the patient, seek appropriate clinical advice and monitoring, and follow local escalation and incident-reporting procedures. Documentation must be accurate and transparent; never conceal or falsify an error.",
+      "distractor_rationales": {
+        "A": "Waiting may delay necessary assessment or treatment.",
+        "C": "Falsifying the record compounds the error and creates further risk.",
+        "D": "Patients should receive honest communication in accordance with applicable policy and law."
+      },
+      "sources": [
+        "SRC-OPENRN-MEDSAFE",
+        "SRC-NCC-MERP-MEDADMIN"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—medication error"
+    },
+    {
+      "id": "PH003-013",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "Patient refusal",
+      "objective": "Respond appropriately when a patient refuses a medication.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Recognise cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with decision-making capacity declines a prescribed medication and explains that they are worried about a side effect. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer the medication covertly."
+        },
+        {
+          "id": "B",
+          "text": "Respect the refusal, explore the concern, provide appropriate information, and communicate/document according to policy."
+        },
+        {
+          "id": "C",
+          "text": "Threaten to discharge the patient."
+        },
+        {
+          "id": "D",
+          "text": "Record the medication as administered to avoid a missed-dose alert."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "US NCLEX-RN principle: a patient with decision-making capacity has the right to make an informed decision, including refusing treatment. Explore the concern, provide balanced information, notify the appropriate clinician when needed and document accurately. Nigeria practice context: the NMCN Code of Professional Conduct also directs nurses to respect patient autonomy and the right to refuse an intervention, while recognising applicable legal and emergency exceptions. Apply the law and facility policy relevant to the practice setting.",
+      "distractor_rationales": {
+        "A": "Covert administration without an appropriate legal and clinical framework is not acceptable.",
+        "C": "Threatening the patient is coercive and inappropriate.",
+        "D": "Documentation must reflect what actually occurred."
+      },
+      "sources": [
+        "SRC-OPENRN-MEDSAFE",
+        "SRC-NMCN-CODE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "PH003-014",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Dosage Calculation",
+      "topic": "Oral dose calculation",
+      "objective": "Calculate the volume required from a supplied concentration.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Generate solutions"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "numeric_fill_in",
+      "stem": "A hypothetical oral liquid contains 125 mg in 5 mL. The prescribed dose is 250 mg. What volume contains the prescribed dose? Enter a number in mL.",
+      "answer_numeric": 10,
+      "unit": "mL",
+      "tolerance": 0.01,
+      "calculation_check": "250 mg ÷ 125 mg × 5 mL = 10 mL. Units cancel to mL.",
+      "rationale": "Use the proportion: prescribed dose ÷ dose available × volume available. 250 ÷ 125 × 5 = 10 mL. This is arithmetic practice only; verify the actual product concentration, prescription, patient and measuring device before administration.",
+      "sources": [
+        "SRC-OPENRN-PHARM",
+        "SRC-OPENSTAX-PHARM"
+      ],
+      "review_status": "Source checked; arithmetic independently recalculated; clinical review pending",
+      "risk_level": "High—dosage calculation"
+    },
+    {
+      "id": "PH003-015",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Dosage Calculation",
+      "topic": "Tablet dose calculation",
+      "objective": "Calculate the number of tablets using the prescribed and available strengths.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Generate solutions"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Easy",
+      "format": "numeric_fill_in",
+      "stem": "A hypothetical prescription is for 50 mg. Tablets available contain 25 mg each. How many tablets make up the prescribed dose? Enter a number of tablets.",
+      "answer_numeric": 2,
+      "unit": "tablets",
+      "tolerance": 0.001,
+      "calculation_check": "50 mg ÷ 25 mg/tablet = 2 tablets.",
+      "rationale": "Prescribed dose ÷ strength per tablet = number of tablets. 50 mg ÷ 25 mg/tablet = 2 tablets. Confirm that the tablet formulation can be safely administered as ordered; do not split modified-release or otherwise unsuitable tablets.",
+      "sources": [
+        "SRC-OPENRN-PHARM",
+        "SRC-OPENSTAX-PHARM"
+      ],
+      "review_status": "Source checked; arithmetic independently recalculated; clinical review pending",
+      "risk_level": "High—dosage calculation"
+    },
+    {
+      "id": "PH003-016",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Dosage Calculation",
+      "topic": "Weight-based dose calculation",
+      "objective": "Calculate a hypothetical weight-based dose using a supplied order.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Generate solutions"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "numeric_fill_in",
+      "stem": "For arithmetic practice only, a hypothetical medication order is 5 mg/kg for a patient weighing 18 kg. What is the calculated dose in mg?",
+      "answer_numeric": 90,
+      "unit": "mg",
+      "tolerance": 0.01,
+      "calculation_check": "5 mg/kg × 18 kg = 90 mg; kg units cancel.",
+      "rationale": "Multiply the prescribed dose per kilogram by the patient's weight: 5 mg/kg × 18 kg = 90 mg. In practice, confirm the patient's current measured weight, indication, dose range, maximum dose, formulation and authorised order with an appropriate reference before administration.",
+      "sources": [
+        "SRC-OPENRN-PHARM",
+        "SRC-OPENSTAX-PHARM"
+      ],
+      "review_status": "Source checked; arithmetic independently recalculated; clinical review pending",
+      "risk_level": "High—weight-based calculation"
+    },
+    {
+      "id": "PH003-017",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "Pharmacokinetic processes",
+      "objective": "Match ADME processes with their descriptions.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "matching",
+      "stem": "Match each pharmacokinetic process with its best description.",
+      "pairs": [
+        {
+          "left": "Absorption",
+          "right": "Movement of a drug from its administration site into the systemic circulation"
+        },
+        {
+          "left": "Distribution",
+          "right": "Movement of a drug between blood and body tissues"
+        },
+        {
+          "left": "Metabolism",
+          "right": "Chemical alteration of a drug, commonly by enzymes"
+        },
+        {
+          "left": "Excretion",
+          "right": "Removal of a drug or its metabolites from the body"
+        }
+      ],
+      "answer_pairs": [
+        [
+          "Absorption",
+          "Movement of a drug from its administration site into the systemic circulation"
+        ],
+        [
+          "Distribution",
+          "Movement of a drug between blood and body tissues"
+        ],
+        [
+          "Metabolism",
+          "Chemical alteration of a drug, commonly by enzymes"
+        ],
+        [
+          "Excretion",
+          "Removal of a drug or its metabolites from the body"
+        ]
+      ],
+      "rationale": "ADME summarises absorption, distribution, metabolism and excretion. These processes influence the concentration of a drug and the time course of its effects.",
+      "sources": [
+        "SRC-OPENRN-PK"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Low"
+    },
+    {
+      "id": "PH003-018",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "Medication administration sequence",
+      "objective": "Sequence core safety checks before administering a medication.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Generate solutions",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "ordered_response",
+      "stem": "Place these broad safety actions in a sensible sequence before administering a routine medication. Continue to apply all required checks throughout the process and follow local policy.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prepare the medication using the current authorised order and appropriate checking process."
+        },
+        {
+          "id": "B",
+          "text": "Confirm the patient's identity using approved identifiers."
+        },
+        {
+          "id": "C",
+          "text": "Review the order, indication, allergies, relevant observations and contraindications."
+        },
+        {
+          "id": "D",
+          "text": "Administer only after resolving discrepancies and completing required checks."
+        }
+      ],
+      "answer_order": [
+        "C",
+        "B",
+        "A",
+        "D"
+      ],
+      "rationale": "Review the order and patient-specific risks, confirm identity, prepare using required safety checks, then administer only when all discrepancies are resolved. This is a simplified learning sequence; real medication workflows include repeated checks and local policy requirements.",
+      "sources": [
+        "SRC-OPENRN-MEDSAFE",
+        "SRC-OPENSTAX-PHARM"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate"
+    },
+    {
+      "id": "PH003-019",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "Unfolding case—insulin safety",
+      "objective": "Recognise cues that require clarification before administering insulin.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "case_study_multiple_response",
+      "case_id": "PH003-CASE-01",
+      "case_sequence": 1,
+      "case_exhibit": "A patient with diabetes has an order for rapid-acting insulin to be administered with a meal. The dose notation on the order is unclear. The meal tray has not arrived. A current capillary glucose result is available in the record, but the nurse has not reviewed it.",
+      "stem": "Which factors must the nurse address as part of safe preparation before administering the prescribed insulin? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "The insulin dose notation is unclear."
+        },
+        {
+          "id": "B",
+          "text": "The meal tray has not arrived."
+        },
+        {
+          "id": "C",
+          "text": "The latest glucose result has not yet been reviewed."
+        },
+        {
+          "id": "D",
+          "text": "Insulin is a high-alert medication and requires the prescribed safety safeguards."
+        },
+        {
+          "id": "E",
+          "text": "The patient has a documented diagnosis of diabetes."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": "The unclear dose must be clarified before administration. Because this is rapid-acting mealtime insulin, the nurse must consider meal availability and timing. The current glucose result must be reviewed and interpreted with the prescribed regimen and patient condition. Insulin is a high-alert medication, so required safeguards must be used. A diabetes diagnosis alone does not establish that a particular dose is safe or due.",
+      "sources": [
+        "SRC-ISMP-HIGH",
+        "SRC-OPENRN-MEDSAFE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—high-alert medication"
+    },
+    {
+      "id": "PH003-020",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "Unfolding case—evaluate safe action",
+      "objective": "Select the safest response to an ambiguous high-alert medication order.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Generate solutions",
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "case_study_single_best_answer",
+      "case_id": "PH003-CASE-01",
+      "case_sequence": 2,
+      "stem": "Based on the case exhibit in item PH003-019, what should the nurse do next?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Estimate the intended insulin dose from the patient's previous admission."
+        },
+        {
+          "id": "B",
+          "text": "Clarify the ambiguous order with the authorised prescriber, review the relevant glucose and nutrition information, and follow the insulin safety protocol before administration."
+        },
+        {
+          "id": "C",
+          "text": "Administer the usual dose and document the uncertainty afterwards."
+        },
+        {
+          "id": "D",
+          "text": "Ask the patient to choose the dose."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Insulin dosing errors can cause serious harm. Do not guess, extrapolate from a previous admission or delegate dose selection to the patient. Clarify the order and complete the patient-specific checks and local high-alert medication safeguards.",
+      "distractor_rationales": {
+        "A": "A previous dose does not authorise the current ambiguous order.",
+        "C": "An unresolved order must not be administered.",
+        "D": "The patient can contribute information but cannot resolve an ambiguous prescription."
+      },
+      "sources": [
+        "SRC-ISMP-HIGH",
+        "SRC-OPENRN-MEDSAFE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—high-alert medication"
+    }
+  ],
+  "batch_quality_checks": {
+    "item_count": 20,
+    "unique_item_ids": true,
+    "format_variety": [
+      "single_best_answer",
+      "multiple_response",
+      "numeric_fill_in",
+      "matching",
+      "ordered_response",
+      "case_study_multiple_response",
+      "case_study_single_best_answer"
+    ],
+    "conceptual_duplication_check": "Distinct medication-safety and foundational pharmacology objectives; no deliberate reuse of fluid/electrolyte or infection-prevention questions from batches 001–002.",
+    "source_check": "Sources and cited medication safety concepts checked on 2026-12-06. The ISMP high-alert list is explicitly dated 2024.",
+    "calculation_checks": [
+      "PH003-014 independently recalculated: 250/125×5=10 mL.",
+      "PH003-015 independently recalculated: 50/25=2 tablets.",
+      "PH003-016 independently recalculated: 5×18=90 mg.",
+      "PH003-010 checked: two half-lives leave 25% under first-order model."
+    ],
+    "unresolved_checks": [
+      "Qualified human clinical reviewer approval",
+      "Automated schema validation and browser interaction test",
+      "Near-duplicate scan against all future batches"
+    ],
+    "publication_status": "Not approved for publication; all items remain clinical-review-pending"
+  }
+}

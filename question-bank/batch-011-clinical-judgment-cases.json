@@ -1,0 +1,1100 @@
+{
+  "bank_id": "NCLEXA-CASE-011",
+  "title": "Clinical Judgment — Three Six-Item Unfolding Case Studies — Batch 011",
+  "version": 1,
+  "created_date": "2026-12-06",
+  "content_scope": "Original US/NCLEX-framed adult nursing case studies: fluid-volume/perfusion in heart failure, infection prevention across patient transitions, and rapid-acting mealtime insulin safety.",
+  "provenance": "All 18 items are newly authored for NCLEX Academy and are not copied from commercial question banks or recalled examinations.",
+  "status_note": "Draft case-study batch. Source checking is preliminary; all items require qualified human clinical and educational review before approval or publication.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCSBN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/files/2026_rn_test-plan.pdf#page=8",
+      "publisher": "National Council of State Boards of Nursing",
+      "accessed": "2026-12-06",
+      "use": "Six-item case study structure and six clinical-judgment functions."
+    },
+    {
+      "source_id": "SRC-AHA-HF-2022",
+      "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+      "url": "https://www.jacc.org/doi/10.1016/j.jacc.2021.12.012",
+      "publisher": "American Heart Association, American College of Cardiology and Heart Failure Society of America",
+      "accessed": "2026-12-06",
+      "use": "Assessment of congestion and perfusion; monitoring intake/output, vital signs, weight, symptoms and laboratory values during active treatment adjustment."
+    },
+    {
+      "source_id": "SRC-CDC-STANDARD-2024",
+      "title": "Standard Precautions for All Patient Care",
+      "url": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "page_date": "2024-04-03",
+      "accessed": "2026-12-06",
+      "use": "Standard precautions apply to all patient care; hand hygiene and risk-based PPE."
+    },
+    {
+      "source_id": "SRC-CDC-EQUIPMENT",
+      "title": "CDC Guideline for Isolation Precautions: Patient-care equipment and instruments/devices",
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/recommendations.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "accessed": "2026-12-06",
+      "use": "Shared noncritical equipment, including blood-pressure cuffs, must be cleaned and disinfected before use on another patient if common use is unavoidable."
+    },
+    {
+      "source_id": "SRC-CDC-HAND-2026",
+      "title": "Clinical Safety: Hand Hygiene for Healthcare Workers",
+      "url": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/",
+      "publisher": "Centers for Disease Control and Prevention",
+      "accessed": "2026-12-06",
+      "use": "Hand hygiene after glove removal and between patient-care activities."
+    },
+    {
+      "source_id": "SRC-ADA-HOSPITAL-2026",
+      "title": "Standards of Care in Diabetes—2026, Section 16: Diabetes Care in the Hospital",
+      "url": "https://doi.org/10.2337/dc26-s016",
+      "publisher": "American Diabetes Association",
+      "accessed": "2026-12-06",
+      "use": "Inpatient glucose monitoring and coordination of glucose checks, meal delivery and nutritional insulin coverage; individualized insulin plans based on intake and clinical status."
+    },
+    {
+      "source_id": "SRC-ISMP-HIGH-2024",
+      "title": "ISMP List of High-Alert Medications in Acute Care Settings (2024)",
+      "url": "https://www.ismp.org/system/files/resources/2024-01/ISMP_HighAlert_AcuteCare_List_010924_MS5760.pdf",
+      "publisher": "Institute for Safe Medication Practices",
+      "page_date": "2024-01-09",
+      "accessed": "2026-12-06",
+      "use": "Insulin is a high-alert medication in acute care."
+    },
+    {
+      "source_id": "SRC-NCC-MERP-2023",
+      "title": "Recommendations to Enhance Accuracy of Administration of Medications",
+      "url": "https://www.nccmerp.org/recommendations-enhance-accuracy-administration-medications",
+      "publisher": "National Coordinating Council for Medication Error Reporting and Prevention",
+      "revised": "2023-03-30",
+      "accessed": "2026-12-06",
+      "use": "Resolve incomplete or concerning medication orders before administration."
+    },
+    {
+      "source_id": "SRC-ADA-HYPO-2026",
+      "title": "Standards of Care in Diabetes—2026, Section 6: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises",
+      "url": "https://doi.org/10.2337/dc26-s006",
+      "publisher": "American Diabetes Association",
+      "accessed": "2026-12-06",
+      "use": "2026 hypoglycemia definitions, clinically important glucose threshold below 70 mg/dL (3.9 mmol/L), symptoms, and treatment principles."
+    },
+    {
+      "source_id": "SRC-AHRQ-RAPID-RESPONSE",
+      "title": "Rapid Response Systems",
+      "url": "https://psnet.ahrq.gov/primer/rapid-response-systems",
+      "publisher": "Agency for Healthcare Research and Quality, Patient Safety Network",
+      "accessed": "2026-12-06",
+      "use": "Examples of rapid-response activation criteria, including acute change in mental status and staff concern; local hospital escalation criteria remain controlling."
+    }
+  ],
+  "items": [
+    {
+      "id": "FE011-001",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Fluid and Electrolyte Balance",
+      "topic": "Unfolding case—recognise fluid/perfusion cues",
+      "objective": "Identify relevant cues from a client history and initial observations.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "case_study_extended_multiple_response",
+      "case_id": "FE011-CASE-01",
+      "case_sequence": 1,
+      "case_exhibit": "A 72-year-old client with chronic heart failure is admitted after 2 days of vomiting and poor oral intake. The client takes a prescribed loop diuretic. The client reports dizziness when sitting upright and markedly less urine than usual. Current heart rate is 108/min (documented baseline 78/min) and blood pressure is 104/66 mmHg (documented baseline 132/78 mmHg). Respiratory rate is 18/min; oxygen saturation is 96% on room air. No current laboratory results or treatment orders are available in this exhibit.",
+      "stem": "Which findings are relevant cues that require further assessment? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two days of vomiting"
+        },
+        {
+          "id": "B",
+          "text": "Poor oral intake"
+        },
+        {
+          "id": "C",
+          "text": "Dizziness on sitting upright"
+        },
+        {
+          "id": "D",
+          "text": "Urine output markedly lower than usual"
+        },
+        {
+          "id": "E",
+          "text": "Heart rate higher and blood pressure lower than the documented baseline"
+        },
+        {
+          "id": "F",
+          "text": "Oxygen saturation of 96% on room air, by itself"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "rationale": "Vomiting and reduced intake may contribute to fluid loss. Postural dizziness, reduced urine output and changes from baseline vital signs raise concern about perfusion and require prompt focused assessment. The oxygen saturation provided is not, by itself, evidence of volume depletion.",
+      "distractor_rationales": {
+        "F": "A normal-range oxygen saturation does not establish or exclude a fluid-volume problem."
+      },
+      "sources": [
+        "SRC-AHA-HF-2022"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE011-002",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Fluid and Electrolyte Balance",
+      "topic": "Unfolding case—analyse perfusion and congestion cues",
+      "objective": "Connect new assessment findings with the client's clinical presentation without assuming a definitive diagnosis.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "case_study_single_best_answer",
+      "case_id": "FE011-CASE-01",
+      "case_sequence": 2,
+      "stem": "The nurse completes a focused assessment. The client has dry oral mucosa, cool hands and delayed capillary refill. There is no new orthopnoea, lung crackles or peripheral oedema. Which interpretation best fits the combined findings?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The findings raise concern for reduced circulating volume and impaired peripheral perfusion; heart-failure congestion still needs ongoing assessment."
+        },
+        {
+          "id": "B",
+          "text": "The client is definitely fluid overloaded because of the heart-failure history."
+        },
+        {
+          "id": "C",
+          "text": "The findings confirm acute kidney injury without laboratory assessment."
+        },
+        {
+          "id": "D",
+          "text": "The absence of crackles proves that the client can safely receive unrestricted fluids."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The history and assessment raise concern for volume depletion and reduced perfusion, while the absence of current congestion signs is useful but does not prove that unrestricted fluid administration is safe. A definitive diagnosis of acute kidney injury requires appropriate clinical and laboratory evaluation.",
+      "distractor_rationales": {
+        "B": "A history of heart failure does not establish the client's current volume status.",
+        "C": "The assessment raises concern but does not independently confirm acute kidney injury.",
+        "D": "Absence of crackles does not justify unrestricted fluids or replace an individualised plan."
+      },
+      "sources": [
+        "SRC-AHA-HF-2022"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE011-003",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Fluid and Electrolyte Balance",
+      "topic": "Unfolding case—prioritise the immediate hypothesis",
+      "objective": "Prioritise the most urgent concern from the current assessment data.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "case_study_single_best_answer",
+      "case_id": "FE011-CASE-01",
+      "case_sequence": 3,
+      "stem": "The client becomes more light-headed when sitting upright. Which hypothesis should the nurse prioritise for prompt escalation and further evaluation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Possible worsening hypoperfusion associated with reduced effective circulating volume"
+        },
+        {
+          "id": "B",
+          "text": "Stable chronic heart failure without an acute change"
+        },
+        {
+          "id": "C",
+          "text": "An isolated electrolyte disorder, despite no electrolyte results"
+        },
+        {
+          "id": "D",
+          "text": "A primary respiratory problem, despite no new respiratory findings"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The combination of fluid losses, reduced intake, postural symptoms, reduced urine output and peripheral perfusion changes makes possible worsening hypoperfusion the priority concern. The nurse should escalate and continue assessment rather than claim a definitive cause.",
+      "distractor_rationales": {
+        "B": "The client has new symptoms and changes from baseline, so the situation should not be labelled stable.",
+        "C": "Electrolyte disturbance is possible but cannot be prioritised as established without results and does not explain away the perfusion cues.",
+        "D": "The provided respiratory assessment does not indicate a primary respiratory problem."
+      },
+      "sources": [
+        "SRC-AHA-HF-2022"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE011-004",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Fluid and Electrolyte Balance",
+      "topic": "Unfolding case—generate safe solutions",
+      "objective": "Select expected outcomes and nursing interventions consistent with a documented individualised plan.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Generate solutions"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "case_study_multiple_response",
+      "case_id": "FE011-CASE-01",
+      "case_sequence": 4,
+      "stem": "The clinician reviews the client and enters an individualised plan for monitored assessment and treatment. Which nursing actions support safe implementation and evaluation of that plan? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Measure and document intake and output accurately."
+        },
+        {
+          "id": "B",
+          "text": "Trend vital signs and reassess symptoms and peripheral perfusion."
+        },
+        {
+          "id": "C",
+          "text": "Assess for new or worsening signs of pulmonary or systemic congestion."
+        },
+        {
+          "id": "D",
+          "text": "Administer a large fluid bolus independently because vomiting is reported."
+        },
+        {
+          "id": "E",
+          "text": "Review ordered laboratory results and report clinically significant changes."
+        },
+        {
+          "id": "F",
+          "text": "Stop the prescribed loop diuretic without an authorised order."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "rationale": "Heart-failure guidance supports assessment of congestion and perfusion and monitoring intake/output, vital signs, weight, symptoms and relevant laboratory values during treatment adjustment. Interventions must follow the client's authorised individualised plan.",
+      "distractor_rationales": {
+        "D": "The nurse must not independently prescribe a fluid bolus; the client has heart failure and requires an individualised assessment and plan.",
+        "F": "Changing prescribed therapy requires appropriate authorisation and clinical escalation."
+      },
+      "sources": [
+        "SRC-AHA-HF-2022"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE011-005",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Fluid and Electrolyte Balance",
+      "topic": "Unfolding case—take action when the client deteriorates",
+      "objective": "Choose the immediate nursing response to new deterioration while carrying out the authorised plan.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "case_study_single_best_answer",
+      "case_id": "FE011-CASE-01",
+      "case_sequence": 5,
+      "stem": "During reassessment, the client becomes acutely confused and the blood pressure falls further. What should the nurse do first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Activate the facility's urgent/emergency response pathway and remain with the client while initiating immediate assessment and support within protocol."
+        },
+        {
+          "id": "B",
+          "text": "Wait for the next scheduled observation round to confirm the trend."
+        },
+        {
+          "id": "C",
+          "text": "Encourage the client to walk to improve circulation."
+        },
+        {
+          "id": "D",
+          "text": "Give an additional dose of the loop diuretic without contacting the prescriber."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "New confusion with a further blood-pressure decline suggests acute deterioration. The nurse should escalate immediately through the facility's emergency pathway, assess and support the client within protocol, and communicate the trend. Do not delay for routine observations or independently alter medication.",
+      "distractor_rationales": {
+        "B": "Waiting risks delay in responding to possible deterioration.",
+        "C": "Ambulation is unsafe in a client with acute confusion and hypotension.",
+        "D": "An unauthorised additional diuretic dose could worsen the situation and is outside the nurse's prescribing authority."
+      },
+      "sources": [
+        "SRC-AHA-HF-2022",
+        "SRC-AHRQ-RAPID-RESPONSE"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—clinical deterioration",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FE011-006",
+      "version": 1,
+      "course": "Medical-Surgical Nursing",
+      "subject": "Fluid and Electrolyte Balance",
+      "topic": "Unfolding case—evaluate response to the plan",
+      "objective": "Compare subsequent observations with expected outcomes and identify the need for further escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Evaluate outcomes"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "case_study_single_best_answer",
+      "case_id": "FE011-CASE-01",
+      "case_sequence": 6,
+      "stem": "Two hours after the clinician-directed plan and escalation, the client reports less dizziness when sitting upright. Urine output has increased from the earlier low trend. Heart rate is now 92/min and blood pressure is 116/70 mmHg. The client has no new crackles or breathlessness. Which interpretation best evaluates the response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The observed trend supports improving perfusion without current new signs of pulmonary congestion; continue the prescribed monitoring plan."
+        },
+        {
+          "id": "B",
+          "text": "The client is fully recovered, so further observations and intake/output monitoring can stop."
+        },
+        {
+          "id": "C",
+          "text": "The client is developing worsening fluid overload because urine output has increased."
+        },
+        {
+          "id": "D",
+          "text": "The plan has failed because the heart rate and blood pressure have not returned exactly to baseline."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The client has improving symptoms, urine-output trend and vital signs, without new respiratory or congestion findings. These observations support improvement, but do not prove full recovery; continue monitoring and reassess against the individualised plan.",
+      "distractor_rationales": {
+        "B": "Improvement does not establish complete recovery or justify stopping the monitoring plan.",
+        "C": "An improving urine-output trend alone does not establish fluid overload; assess the full clinical picture for congestion.",
+        "D": "A trend toward baseline can be clinically meaningful; exact return to baseline is not required to recognise improvement."
+      },
+      "sources": [
+        "SRC-AHA-HF-2022"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—clinical deterioration",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FU011-001",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Infection Prevention",
+      "topic": "Unfolding case—recognise cross-contamination cues",
+      "objective": "Identify the infection-prevention cues in a transition between clients.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Recognise cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "case_study_extended_multiple_response",
+      "case_id": "FU011-CASE-01",
+      "case_sequence": 1,
+      "case_exhibit": "A nurse has completed a dressing change for Client A, whose wound has moderate drainage. During the task, the nurse's gloves contacted wound drainage. Before removing those gloves, the nurse handled the outer surface of a reusable manual blood-pressure cuff while moving the equipment aside. The nurse then removes the gloves and plans to enter the next room to measure Client B's blood pressure using the same cuff. Client B has no known infection. The cuff is shared equipment and has not been cleaned or disinfected since use on Client A.",
+      "stem": "Which details in the exhibit are relevant to preventing transmission between clients? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "The nurse has completed care involving a draining wound."
+        },
+        {
+          "id": "B",
+          "text": "The gloves contacted wound drainage before the nurse handled the cuff."
+        },
+        {
+          "id": "C",
+          "text": "The same reusable blood-pressure cuff is planned for use on the next client."
+        },
+        {
+          "id": "D",
+          "text": "The cuff has not been cleaned or disinfected since the first client's care."
+        },
+        {
+          "id": "E",
+          "text": "The second client has no known infection, so standard precautions do not apply."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": "The draining wound and contact with wound drainage are relevant exposure cues. The nurse then handled shared equipment with those gloves, creating a plausible contamination route. Because the cuff has not been cleaned and disinfected before planned use on another client, the equipment must not be reused yet. Standard precautions apply to both clients.",
+      "distractor_rationales": {
+        "E": "Standard precautions apply to every patient, regardless of known infection status."
+      },
+      "sources": [
+        "SRC-CDC-STANDARD-2024",
+        "SRC-CDC-EQUIPMENT"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FU011-002",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Infection Prevention",
+      "topic": "Unfolding case—analyse the transmission route",
+      "objective": "Connect contaminated equipment and hand hygiene cues to the risk of transmission.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "case_study_single_best_answer",
+      "case_id": "FU011-CASE-01",
+      "case_sequence": 2,
+      "stem": "The nurse identifies the cuff as noncritical equipment because it contacts intact skin. Which interpretation is correct when the cuff will be shared between clients?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Noncritical equipment can still transmit organisms; shared equipment must be cleaned and disinfected before use on another patient, following applicable instructions."
+        },
+        {
+          "id": "B",
+          "text": "Only equipment that enters sterile tissue requires cleaning between patients."
+        },
+        {
+          "id": "C",
+          "text": "The cuff does not require cleaning if no visible soil is present."
+        },
+        {
+          "id": "D",
+          "text": "A fresh pair of gloves makes reuse of the uncleaned cuff safe."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Noncritical devices such as blood-pressure cuffs contact intact skin, but they can still act as vehicles for transmission. CDC recommends cleaning and disinfection of shared noncritical equipment before use on another patient, using the manufacturer's reprocessing instructions.",
+      "distractor_rationales": {
+        "B": "Noncritical equipment also requires appropriate cleaning and disinfection; the level of reprocessing depends on device classification and use.",
+        "C": "Absence of visible soil does not remove the requirement to reprocess shared equipment between patients.",
+        "D": "Gloves do not decontaminate equipment and do not replace hand hygiene or device reprocessing."
+      },
+      "sources": [
+        "SRC-CDC-STANDARD-2024",
+        "SRC-CDC-EQUIPMENT",
+        "SRC-CDC-HAND-2026"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FU011-003",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Infection Prevention",
+      "topic": "Unfolding case—prioritise the immediate safety risk",
+      "objective": "Prioritise the action needed to prevent exposure before contact with the next client.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "case_study_single_best_answer",
+      "case_id": "FU011-CASE-01",
+      "case_sequence": 3,
+      "stem": "The nurse is at Client B's bedside and has not yet applied the cuff. Which risk should the nurse prioritise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Potential transfer of microorganisms via the uncleaned shared cuff or contaminated hands"
+        },
+        {
+          "id": "B",
+          "text": "The possibility that Client B has an undiagnosed infection, despite no supporting cues"
+        },
+        {
+          "id": "C",
+          "text": "A risk of latex allergy from the blood-pressure cuff"
+        },
+        {
+          "id": "D",
+          "text": "The risk that the blood-pressure reading will be too low because the cuff was used before"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The known facts establish an uncleaned shared device and a transition between clients. The immediate preventable risk is cross-transmission through equipment or hands. The case provides no evidence for the other proposed risks.",
+      "distractor_rationales": {
+        "B": "The task is to apply standard precautions, not assume an undisclosed infection diagnosis.",
+        "C": "No latex exposure or allergy cue is provided.",
+        "D": "Prior use does not inherently alter the accuracy of a properly functioning cuff; the infection-prevention issue is the priority."
+      },
+      "sources": [
+        "SRC-CDC-STANDARD-2024",
+        "SRC-CDC-EQUIPMENT"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FU011-004",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Infection Prevention",
+      "topic": "Unfolding case—generate transmission-prevention solutions",
+      "objective": "Select measures that will interrupt the identified transmission route.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Generate solutions"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "case_study_multiple_response",
+      "case_id": "FU011-CASE-01",
+      "case_sequence": 4,
+      "stem": "Before proceeding with Client B's care, which measures should be included in the safe plan? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Remove gloves used for the previous task and perform hand hygiene."
+        },
+        {
+          "id": "B",
+          "text": "Use a clean, appropriately disinfected cuff or a patient-dedicated cuff."
+        },
+        {
+          "id": "C",
+          "text": "Follow the device manufacturer's instructions and facility process for cleaning and disinfection."
+        },
+        {
+          "id": "D",
+          "text": "Put a fresh pair of gloves over the gloves already worn."
+        },
+        {
+          "id": "E",
+          "text": "Use the cuff immediately if no visible drainage is present."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "rationale": "The safe plan interrupts both hand-mediated and equipment-mediated transmission. Gloves must be removed and hand hygiene performed at the indicated moment. Shared noncritical equipment must be cleaned and disinfected before use on another patient, following applicable device instructions and facility policy.",
+      "distractor_rationales": {
+        "D": "Putting new gloves over contaminated gloves is unsafe and does not correct the contamination.",
+        "E": "Absence of visible soil does not replace cleaning and disinfection."
+      },
+      "sources": [
+        "SRC-CDC-STANDARD-2024",
+        "SRC-CDC-EQUIPMENT",
+        "SRC-CDC-HAND-2026"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "FU011-005",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Infection Prevention",
+      "topic": "Unfolding case—take action before patient contact",
+      "objective": "Implement the selected infection-prevention measures in the correct immediate sequence.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "case_study_ordered_response",
+      "case_id": "FU011-CASE-01",
+      "case_sequence": 5,
+      "stem": "Place the nurse's actions in the safest order before measuring Client B's blood pressure.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Remove and discard the gloves used for the previous client."
+        },
+        {
+          "id": "B",
+          "text": "Perform hand hygiene."
+        },
+        {
+          "id": "C",
+          "text": "Obtain a patient-dedicated cuff or a shared cuff cleaned and disinfected according to instructions."
+        },
+        {
+          "id": "D",
+          "text": "Proceed with Client B's blood-pressure measurement using the prepared cuff."
+        }
+      ],
+      "rationale": "Remove contaminated gloves and perform hand hygiene before moving to the next client. Ensure the cuff is patient-dedicated or appropriately cleaned and disinfected before use. Then proceed with the measurement.",
+      "distractor_rationales": {},
+      "sources": [
+        "SRC-CDC-STANDARD-2024",
+        "SRC-CDC-EQUIPMENT",
+        "SRC-CDC-HAND-2026"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item",
+      "answer_order": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "FU011-006",
+      "version": 1,
+      "course": "Fundamentals of Nursing",
+      "subject": "Infection Prevention",
+      "topic": "Unfolding case—evaluate infection-prevention outcome",
+      "objective": "Evaluate whether the transmission risk has been controlled and identify further action if an exposure occurred.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Control",
+      "cjmm": [
+        "Evaluate outcomes"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "case_study_single_best_answer",
+      "case_id": "FU011-CASE-01",
+      "case_sequence": 6,
+      "stem": "The nurse removes the gloves, performs hand hygiene, and obtains a cuff that has been cleaned and disinfected according to the manufacturer's instructions and facility policy. Client B has not yet been touched. Which conclusion is best?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The identified hand and equipment transmission risks have been addressed, so the nurse may proceed with routine care using standard precautions."
+        },
+        {
+          "id": "B",
+          "text": "The second client must automatically be placed in isolation."
+        },
+        {
+          "id": "C",
+          "text": "Hand hygiene can be omitted because the cuff is clean."
+        },
+        {
+          "id": "D",
+          "text": "The nurse should disinfect Client B's skin before applying the cuff."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The nurse has addressed the identified risks before patient contact. Standard precautions continue throughout care, and additional precautions are based on clinical indications rather than automatically imposed because equipment was previously used.",
+      "distractor_rationales": {
+        "B": "There is no information indicating that Client B requires isolation.",
+        "C": "A clean cuff does not replace hand hygiene.",
+        "D": "Routine blood-pressure measurement does not require disinfecting intact skin."
+      },
+      "sources": [
+        "SRC-CDC-STANDARD-2024",
+        "SRC-CDC-EQUIPMENT",
+        "SRC-CDC-HAND-2026"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH011-001",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "Unfolding case—recognise insulin safety cues",
+      "objective": "Identify the safety-critical cues before administering rapid-acting mealtime insulin.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "case_study_extended_multiple_response",
+      "case_id": "PH011-CASE-01",
+      "case_sequence": 1,
+      "case_exhibit": "An adult inpatient with diabetes has an active order for rapid-acting insulin with meals. The dose field in the current order is illegible and cannot be interpreted reliably. The meal tray has not arrived. A point-of-care glucose result was recorded recently, but the nurse has not yet reviewed the value or its time. The client is awake and reports feeling well. No insulin has been administered for this meal.",
+      "stem": "Which findings require the nurse to pause and resolve safety questions before administration? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "The prescribed dose cannot be interpreted reliably."
+        },
+        {
+          "id": "B",
+          "text": "The meal tray has not arrived."
+        },
+        {
+          "id": "C",
+          "text": "The current point-of-care glucose result has not been reviewed."
+        },
+        {
+          "id": "D",
+          "text": "The client has diabetes."
+        },
+        {
+          "id": "E",
+          "text": "No insulin has yet been administered for this meal."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "rationale": "An illegible dose is an unresolved medication-order problem. Meal availability and the current glucose result are important to the safe coordination of mealtime insulin. A diabetes diagnosis alone does not establish that insulin is due or determine the dose.",
+      "distractor_rationales": {
+        "D": "The diagnosis is relevant background but is not itself a reason to pause or administer a specific dose.",
+        "E": "The fact that a dose has not yet been given does not establish that it should be administered before the order and patient-specific information are checked."
+      },
+      "sources": [
+        "SRC-ADA-HOSPITAL-2026",
+        "SRC-ISMP-HIGH-2024"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH011-002",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "Unfolding case—analyse insulin administration risk",
+      "objective": "Analyse the relationship between the unclear order, glucose result and meal timing.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "case_study_single_best_answer",
+      "case_id": "PH011-CASE-01",
+      "case_sequence": 2,
+      "stem": "The nurse reviews the record: the glucose is 68 mg/dL (3.8 mmol/L), measured 12 minutes ago. The meal remains delayed and the dose is illegible. Which interpretation is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "There is a current low glucose result, an unresolved dose and no meal; the nurse must not administer the unclear mealtime insulin and must promptly follow the hypoglycaemia protocol and clarify the order."
+        },
+        {
+          "id": "B",
+          "text": "The nurse should estimate the dose because the glucose result is recent."
+        },
+        {
+          "id": "C",
+          "text": "The nurse should administer the usual mealtime dose because the client reports feeling well."
+        },
+        {
+          "id": "D",
+          "text": "The glucose result can be ignored because the client is awake."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The supplied glucose is below 70 mg/dL, a clinically important hypoglycaemia threshold used in diabetes care. The nurse must not administer an illegible insulin dose. The current low result requires prompt action under the facility's hypoglycaemia protocol, and the order must be clarified. The meal delay also requires coordination of the nutritional plan.",
+      "distractor_rationales": {
+        "B": "A recent glucose result cannot resolve an illegible dose or authorise dose estimation.",
+        "C": "Absence of symptoms does not make a low glucose result safe to ignore, and the dose remains unclear.",
+        "D": "A conscious client can still have clinically important hypoglycaemia."
+      },
+      "sources": [
+        "SRC-ADA-HOSPITAL-2026",
+        "SRC-ISMP-HIGH-2024",
+        "SRC-ADA-HYPO-2026"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH011-003",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "Unfolding case—prioritise the immediate medication risk",
+      "objective": "Prioritise the most urgent client-safety concern using the newly available glucose result.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Prioritise hypotheses"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "case_study_single_best_answer",
+      "case_id": "PH011-CASE-01",
+      "case_sequence": 3,
+      "stem": "Which problem should the nurse prioritise now?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Current hypoglycaemia, with risk of progression if rapid-acting insulin is administered before the low glucose is addressed and the order is clarified."
+        },
+        {
+          "id": "B",
+          "text": "Risk of hyperglycaemia from delaying an unverified dose for a short period while clarifying the order"
+        },
+        {
+          "id": "C",
+          "text": "Risk of injection-site infection"
+        },
+        {
+          "id": "D",
+          "text": "Risk of long-term diabetic complications"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The client already has a glucose result below 70 mg/dL, so current hypoglycaemia is the immediate concern. The delayed meal and illegible rapid-acting insulin order add risk of worsening hypoglycaemia if the dose is administered without treatment, reassessment and clarification.",
+      "distractor_rationales": {
+        "B": "A short delay to resolve an unsafe order is not the priority over the documented low glucose and protocol-based treatment.",
+        "C": "No injection has been given and no infection cues are provided.",
+        "D": "Long-term complications are not the immediate concern in this event."
+      },
+      "sources": [
+        "SRC-ADA-HOSPITAL-2026",
+        "SRC-ISMP-HIGH-2024",
+        "SRC-ADA-HYPO-2026"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—high-alert medication",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH011-004",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "Unfolding case—generate a safe insulin plan",
+      "objective": "Select a safe plan for managing the low glucose and unresolved mealtime insulin order.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Generate solutions"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "case_study_multiple_response",
+      "case_id": "PH011-CASE-01",
+      "case_sequence": 4,
+      "stem": "Given the current glucose of 68 mg/dL and the delayed meal, which actions should the nurse plan before considering any mealtime insulin administration? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Follow the facility's hypoglycaemia protocol and reassess glucose at the protocol-specified interval."
+        },
+        {
+          "id": "B",
+          "text": "Withhold the unclear mealtime insulin dose until the authorised prescriber clarifies the order."
+        },
+        {
+          "id": "C",
+          "text": "Notify the appropriate prescriber/clinical team and communicate the glucose result and delayed meal."
+        },
+        {
+          "id": "D",
+          "text": "Coordinate the revised nutritional and insulin plan with the meal delivery and current glucose."
+        },
+        {
+          "id": "E",
+          "text": "Calculate a likely dose from the client's previous outpatient prescription and administer it."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rationale": "The immediate plan addresses the low glucose using the facility protocol, prevents administration of an ambiguous high-alert medication order, obtains clarification and coordinates glucose monitoring, food and nutritional insulin. The exact treatment and reassessment interval must follow the applicable protocol.",
+      "distractor_rationales": {
+        "E": "A previous outpatient prescription does not authorise an unclear inpatient order."
+      },
+      "sources": [
+        "SRC-ADA-HOSPITAL-2026",
+        "SRC-ISMP-HIGH-2024",
+        "SRC-ADA-HYPO-2026"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH011-005",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "Unfolding case—take action after order clarification",
+      "objective": "Implement a clarified authorised order safely while coordinating nutritional insulin with food.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "case_study_single_best_answer",
+      "case_id": "PH011-CASE-01",
+      "case_sequence": 5,
+      "stem": "The low glucose has been treated according to protocol and a repeat result is 112 mg/dL (6.2 mmol/L). The prescriber discontinues the ambiguous order and enters a complete patient-specific mealtime insulin order with instructions to coordinate administration with the meal. The tray arrives and the client confirms they are ready to eat. What should the nurse do next?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Verify the complete authorised order, patient identity, medication, dose, route and timing; then administer according to the order and facility safeguards while coordinating with the meal."
+        },
+        {
+          "id": "B",
+          "text": "Use the original illegible order because the glucose is now within the stated range."
+        },
+        {
+          "id": "C",
+          "text": "Give the insulin before checking the clarified order because the tray has arrived."
+        },
+        {
+          "id": "D",
+          "text": "Change the prescribed dose based on the nurse's estimate of the meal carbohydrate content."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The original ambiguous order has been discontinued and replaced by a complete authorised order. The nurse must verify the active order and patient-specific medication checks, then coordinate administration with the meal as directed. The nurse must not independently alter the dose.",
+      "distractor_rationales": {
+        "B": "The original order is no longer active and was ambiguous.",
+        "C": "The active order and required medication checks must be verified before administration.",
+        "D": "Dose changes require an authorised order or an explicitly prescribed protocol; the nurse must not independently alter the dose."
+      },
+      "sources": [
+        "SRC-ADA-HOSPITAL-2026",
+        "SRC-ISMP-HIGH-2024"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH011-006",
+      "version": 1,
+      "course": "Pharmacology",
+      "subject": "Medication Safety",
+      "topic": "Unfolding case—evaluate response after mealtime insulin",
+      "objective": "Evaluate glucose and clinical response after the clarified mealtime plan is implemented.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Evaluate outcomes"
+      ],
+      "cognitive_level": "Analyse",
+      "difficulty": "Moderate",
+      "format": "case_study_multiple_response",
+      "case_id": "PH011-CASE-01",
+      "case_sequence": 6,
+      "stem": "After the clarified mealtime insulin is administered with the meal, which findings require prompt reassessment and action under the facility protocol? Select all that apply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "The client becomes diaphoretic and shaky and reports sudden hunger."
+        },
+        {
+          "id": "B",
+          "text": "The client becomes confused and the repeat glucose is 58 mg/dL (3.2 mmol/L)."
+        },
+        {
+          "id": "C",
+          "text": "The client remains alert, eats the planned meal and has a glucose result within the individualised target documented in the plan."
+        },
+        {
+          "id": "D",
+          "text": "The client vomits and is unable to finish the meal."
+        },
+        {
+          "id": "E",
+          "text": "The client reports no symptoms and has a glucose result of 58 mg/dL (3.2 mmol/L)."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "rationale": "Symptoms such as diaphoresis, shakiness and hunger may indicate hypoglycaemia. A glucose of 58 mg/dL is below 70 mg/dL and requires action even if symptoms are absent. Vomiting or inability to complete the meal after mealtime insulin creates a need for prompt reassessment and action under the prescribed protocol. A glucose within the individualised target with expected intake and no symptoms is reassuring but still requires ongoing monitoring.",
+      "distractor_rationales": {
+        "C": "This is a reassuring response in the context given; continue monitoring according to the care plan."
+      },
+      "sources": [
+        "SRC-ADA-HOSPITAL-2026",
+        "SRC-ISMP-HIGH-2024",
+        "SRC-ADA-HYPO-2026"
+      ],
+      "review_status": "Source checked; clinical review pending",
+      "risk_level": "High—high-alert medication",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

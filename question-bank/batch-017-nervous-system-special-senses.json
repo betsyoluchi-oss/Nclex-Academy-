@@ -1,0 +1,969 @@
+{
+  "bank_id": "NCLEXA-AP-017",
+  "title": "Anatomy and Physiology: Nervous System and Special Senses",
+  "version": 1,
+  "created_date": "2026-12-07",
+  "content_scope": "Twenty original foundational questions on neurons and glia, membrane potentials and synapses, CNS organisation, reflexes, autonomic divisions and special senses.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft only. Source verification and qualified human clinical and independent educational review are pending. These items are not approved for high-stakes use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-CH12",
+      "title": "Anatomy and Physiology 2e, Chapter 12: Nervous System and Nervous Tissue",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-introduction",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Neurons, glia, membrane potentials and synapses."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-CH13",
+      "title": "Anatomy and Physiology 2e, Section 13.2: Central Nervous System",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Brain regions, spinal cord, CNS organisation and integration."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-CH14",
+      "title": "Anatomy and Physiology 2e, Section 14.1: Sensory Perception",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Sensory receptors and special senses."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-AP2E-CH15",
+      "title": "Anatomy and Physiology 2e, Section 15.1: Autonomic Nervous System",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system",
+      "publisher": "OpenStax, Rice University",
+      "published": "2022",
+      "accessed": "2026-12-07",
+      "use": "Somatic, autonomic, sympathetic and parasympathetic functions."
+    }
+  ],
+  "items": [
+    {
+      "id": "NS017-001",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "Neuron structure",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which part of a typical neuron primarily receives incoming signals?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Axon terminal"
+        },
+        {
+          "id": "B",
+          "text": "Dendrite"
+        },
+        {
+          "id": "C",
+          "text": "Myelin sheath"
+        },
+        {
+          "id": "D",
+          "text": "Node of Ranvier"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Dendrites receive many incoming synaptic signals and convey graded changes towards the cell body. The axon carries action potentials away from the cell body.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH12"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-002",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "CNS myelin",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which cell forms myelin around axons in the central nervous system?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Schwann cell"
+        },
+        {
+          "id": "B",
+          "text": "Astrocyte"
+        },
+        {
+          "id": "C",
+          "text": "Oligodendrocyte"
+        },
+        {
+          "id": "D",
+          "text": "Microglial cell"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Oligodendrocytes form myelin in the CNS. Schwann cells form myelin in the PNS; astrocytes and microglia have different support and immune roles.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH12"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-003",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "Information flow",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which sequence best represents the usual direction of information flow within a typical neuron?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Axon → dendrites → cell body"
+        },
+        {
+          "id": "B",
+          "text": "Dendrites → cell body → axon"
+        },
+        {
+          "id": "C",
+          "text": "Cell body → dendrites → axon terminal"
+        },
+        {
+          "id": "D",
+          "text": "Myelin → soma → dendrites"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Dendrites receive input, the cell body integrates signals, and the axon conducts output towards its target.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH12"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-004",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "Resting potential",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which ion is normally more concentrated inside a neuron than outside?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sodium"
+        },
+        {
+          "id": "B",
+          "text": "Potassium"
+        },
+        {
+          "id": "C",
+          "text": "Calcium"
+        },
+        {
+          "id": "D",
+          "text": "Chloride"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Potassium concentration is normally higher inside neurons, while sodium concentration is higher outside. Selective permeability and active transport maintain these gradients.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH12"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-005",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "Depolarisation",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "During the rising phase of a typical neuronal action potential, what occurs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Voltage-gated sodium channels open and sodium enters"
+        },
+        {
+          "id": "B",
+          "text": "Potassium channels close permanently"
+        },
+        {
+          "id": "C",
+          "text": "Chloride rapidly leaves the cell"
+        },
+        {
+          "id": "D",
+          "text": "Neurotransmitter is released from dendrites"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Voltage-gated sodium channels open, allowing sodium influx and making the membrane potential more positive.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH12"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-006",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "Absolute refractory period",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "What is the main significance of the absolute refractory period?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It permits unlimited repeated firing"
+        },
+        {
+          "id": "B",
+          "text": "A second action potential cannot be initiated in that membrane region"
+        },
+        {
+          "id": "C",
+          "text": "It traps neurotransmitter in the synaptic cleft"
+        },
+        {
+          "id": "D",
+          "text": "It permanently prevents conduction"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "During the absolute refractory period, sodium channels are inactivated and another action potential cannot be initiated in that region.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH12"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-007",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "Chemical synapse",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "At a typical chemical synapse, what directly triggers neurotransmitter release?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Potassium leaving the postsynaptic cell"
+        },
+        {
+          "id": "B",
+          "text": "Calcium entering the presynaptic terminal"
+        },
+        {
+          "id": "C",
+          "text": "Sodium entering the nucleus"
+        },
+        {
+          "id": "D",
+          "text": "Myelin breaking down"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "An arriving action potential opens voltage-gated calcium channels. Calcium entry promotes synaptic vesicle fusion and neurotransmitter release.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH12"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-008",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "CNS structures",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which structures make up the central nervous system?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cranial and spinal nerves"
+        },
+        {
+          "id": "B",
+          "text": "Brain and spinal cord"
+        },
+        {
+          "id": "C",
+          "text": "Sensory receptors and ganglia"
+        },
+        {
+          "id": "D",
+          "text": "Autonomic ganglia and peripheral nerves"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The CNS consists of the brain and spinal cord. Peripheral nerves and ganglia belong to the PNS.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH13"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-009",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "Cerebellum",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which brain structure is particularly associated with coordinating voluntary movement, balance and posture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cerebellum"
+        },
+        {
+          "id": "B",
+          "text": "Thalamus"
+        },
+        {
+          "id": "C",
+          "text": "Hypothalamus"
+        },
+        {
+          "id": "D",
+          "text": "Medulla only"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The cerebellum contributes to coordination, balance, posture and the precision and timing of movement.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH13"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-010",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "Thalamus",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which statement best describes the general role of the thalamus?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It produces cerebrospinal fluid"
+        },
+        {
+          "id": "B",
+          "text": "It relays and helps process most sensory information travelling to the cerebral cortex"
+        },
+        {
+          "id": "C",
+          "text": "It directly contracts skeletal muscle"
+        },
+        {
+          "id": "D",
+          "text": "It forms myelin in the brain"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The thalamus is a major relay and processing centre for most sensory information travelling to the cerebral cortex. Olfaction is a notable exception.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH13"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-011",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "Meninges",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which sequence lists the meninges from outermost to innermost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pia, arachnoid, dura"
+        },
+        {
+          "id": "B",
+          "text": "Dura, arachnoid, pia"
+        },
+        {
+          "id": "C",
+          "text": "Arachnoid, dura, pia"
+        },
+        {
+          "id": "D",
+          "text": "Dura, pia, arachnoid"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The meninges are arranged from outside inward as dura mater, arachnoid mater and pia mater.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH13"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-012",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "CSF",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Cerebrospinal fluid circulates around the brain and spinal cord in which space?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Epidural space only"
+        },
+        {
+          "id": "B",
+          "text": "Subarachnoid space"
+        },
+        {
+          "id": "C",
+          "text": "Inside the dura mater"
+        },
+        {
+          "id": "D",
+          "text": "Between skull and scalp"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "CSF circulates through the ventricles and subarachnoid space, providing buoyancy and cushioning and contributing to a stable chemical environment.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH13"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-013",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "Reflex arc",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which sequence best represents a basic spinal reflex arc?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Effector → motor neuron → receptor → sensory neuron"
+        },
+        {
+          "id": "B",
+          "text": "Receptor → sensory neuron → integration centre → motor neuron → effector"
+        },
+        {
+          "id": "C",
+          "text": "Cortex → receptor → effector → spinal cord"
+        },
+        {
+          "id": "D",
+          "text": "Sensory neuron → effector → receptor → motor neuron"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "A basic reflex arc begins with a receptor, carries input through a sensory neuron to an integration centre, then sends output through a motor neuron to an effector.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH12"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-014",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "Autonomic function",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which functions are primarily regulated by the autonomic nervous system?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Voluntary skeletal muscle only"
+        },
+        {
+          "id": "B",
+          "text": "Cardiac muscle, smooth muscle and gland activity"
+        },
+        {
+          "id": "C",
+          "text": "Conscious language and memory only"
+        },
+        {
+          "id": "D",
+          "text": "Bone remodelling and red-cell production"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The ANS regulates involuntary activity in cardiac and smooth muscle and glands, contributing to internal homeostasis.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH15"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-015",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "Sympathetic activity",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which response is most consistent with increased sympathetic activity during an acute stress response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reduced heart rate and increased digestion"
+        },
+        {
+          "id": "B",
+          "text": "Increased heart rate and pupil dilation"
+        },
+        {
+          "id": "C",
+          "text": "Constricted pupils and increased intestinal motility"
+        },
+        {
+          "id": "D",
+          "text": "Reduced alertness and increased salivation"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Sympathetic activity generally supports readiness for action, including increased heart rate and pupil dilation, while many digestive activities decrease.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH15"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-016",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "Parasympathetic activity",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which description best characterises parasympathetic activity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rest-and-digest functions supporting routine maintenance"
+        },
+        {
+          "id": "B",
+          "text": "Universal shutdown of organ activity"
+        },
+        {
+          "id": "C",
+          "text": "The only pathway controlling voluntary skeletal muscle"
+        },
+        {
+          "id": "D",
+          "text": "A response limited to the limbs"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Parasympathetic activity supports routine maintenance, digestion and energy conservation. Its effects work with sympathetic activity in a coordinated system.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH15"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-017",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "Photoreceptors",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which receptor type is specialised to detect light?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chemoreceptor"
+        },
+        {
+          "id": "B",
+          "text": "Photoreceptor"
+        },
+        {
+          "id": "C",
+          "text": "Mechanoreceptor"
+        },
+        {
+          "id": "D",
+          "text": "Nociceptor"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Photoreceptors in the retina detect light and convert it into neural signals used in vision.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH14"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-018",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "Retina",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which structure contains the photoreceptors responsible for converting light into neural signals?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cornea"
+        },
+        {
+          "id": "B",
+          "text": "Retina"
+        },
+        {
+          "id": "C",
+          "text": "Iris"
+        },
+        {
+          "id": "D",
+          "text": "Sclera"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The retina contains rods and cones. The cornea and lens help focus light; the iris regulates pupil size.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH14"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-019",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "Vestibular system",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which inner-ear structures are especially important for detecting rotational head movements?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semicircular canals"
+        },
+        {
+          "id": "B",
+          "text": "Cochlea only"
+        },
+        {
+          "id": "C",
+          "text": "Auditory ossicles"
+        },
+        {
+          "id": "D",
+          "text": "Tympanic membrane"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The semicircular canals detect angular or rotational acceleration. The cochlea is primarily involved in hearing.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH14"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "NS017-020",
+      "version": 1,
+      "course": "Anatomy and Physiology",
+      "subject": "Nervous System and Special Senses",
+      "topic": "Chemical senses",
+      "objective": "Explain foundational nervous-system structure and function and relate sensory and motor pathways to accurate nursing terminology",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Taste and smell are grouped together physiologically because both rely primarily on which type of detection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Photoreception"
+        },
+        {
+          "id": "B",
+          "text": "Chemoreception"
+        },
+        {
+          "id": "C",
+          "text": "Thermoreception"
+        },
+        {
+          "id": "D",
+          "text": "Proprioception"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Taste and smell are chemical senses; receptors respond to molecules and initiate neural signals.",
+      "sources": [
+        "SRC-OPENSTAX-AP2E-CH14"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

@@ -1,0 +1,993 @@
+{
+  "bank_id": "NCLEXA-PH-026",
+  "title": "Introductory Pathophysiology: Inflammation and Healing",
+  "version": 1,
+  "created_date": "2026-12-07",
+  "content_scope": "Twenty original foundational questions on acute and chronic inflammation, vascular and cellular events, inflammatory mediators, systemic response, wound healing phases, granulation, intention, healing factors and nursing escalation.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft only. Source verification and qualified human clinical and independent educational review are pending. These items are not approved for high-stakes use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCBI-ACUTE-INFLAMMATION",
+      "title": "Acute Inflammatory Response",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK556083/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "2025",
+      "accessed": "2026-12-07",
+      "use": "Acute and chronic inflammation, mediators, vascular and cellular events, outcomes and resolution."
+    },
+    {
+      "source_id": "SRC-NCBI-WOUND-HEALING",
+      "title": "Physiology, Wound Healing",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535406/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "2025",
+      "accessed": "2026-12-07",
+      "use": "Overlapping phases of wound healing, cellular participants, granulation tissue and remodelling."
+    },
+    {
+      "source_id": "SRC-NCBI-PRINCIPLES-WOUND",
+      "title": "Principles of Wound Healing",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK534261/",
+      "publisher": "NCBI Bookshelf",
+      "published": "2010",
+      "accessed": "2026-12-07",
+      "use": "Haemostasis, inflammation, proliferation, remodelling and factors that delay healing."
+    },
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/public-files/2026_rn_test-plan.pdf",
+      "publisher": "National Council of State Boards of Nursing",
+      "published": "2026",
+      "accessed": "2026-12-07",
+      "use": "Exam framework, Physiological Adaptation and clinical judgement."
+    }
+  ],
+  "items": [
+    {
+      "id": "IH026-001",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Inflammation basics",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which statement best distinguishes inflammation from infection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A response that occurs only when bacteria invade tissue"
+        },
+        {
+          "id": "B",
+          "text": "Inflammation is a host tissue response that may occur with or without microorganisms; infection involves pathogenic microorganisms entering and multiplying in the host."
+        },
+        {
+          "id": "C",
+          "text": "A process that always damages healthy tissue"
+        },
+        {
+          "id": "D",
+          "text": "A synonym for sepsis"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Inflammation is a host response to injury or harmful stimuli and can be sterile. Infection specifically involves microorganisms. They often coexist but are not interchangeable.",
+      "sources": [
+        "SRC-NCBI-ACUTE-INFLAMMATION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-002",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Cardinal signs",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient develops warmth and redness around a minor sterile tissue injury. Which mechanism most directly explains these two findings?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Local arteriolar vasodilation increases blood flow to the affected tissue."
+        },
+        {
+          "id": "B",
+          "text": "Reduced capillary blood flow"
+        },
+        {
+          "id": "C",
+          "text": "Increased venous pressure alone"
+        },
+        {
+          "id": "D",
+          "text": "Platelet aggregation without a vascular response"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Vasodilation increases local blood flow, producing redness and warmth. Increased permeability contributes more directly to swelling.",
+      "sources": [
+        "SRC-NCBI-ACUTE-INFLAMMATION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-003",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Vascular permeability",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which inflammatory change is most directly responsible for local oedema?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increased lymphatic drainage"
+        },
+        {
+          "id": "B",
+          "text": "Reduced hydrostatic pressure in all capillaries"
+        },
+        {
+          "id": "C",
+          "text": "Increased endothelial permeability allows protein-rich fluid to enter the interstitial space."
+        },
+        {
+          "id": "D",
+          "text": "Vasoconstriction that prevents fluid movement"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Increased vascular permeability allows plasma proteins and fluid to move into tissues, increasing interstitial volume and swelling.",
+      "sources": [
+        "SRC-NCBI-ACUTE-INFLAMMATION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-004",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Leukocyte recruitment",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which sequence correctly describes leukocyte movement from blood to an inflamed tissue?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Firm adhesion, rolling, chemotaxis, transmigration"
+        },
+        {
+          "id": "B",
+          "text": "Rolling, phagocytosis, adhesion, transmigration"
+        },
+        {
+          "id": "C",
+          "text": "Margination, platelet aggregation, vasoconstriction, chemotaxis"
+        },
+        {
+          "id": "D",
+          "text": "Rolling, firm adhesion, transmigration, then chemotaxis."
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "rationale": "Leukocytes first roll along activated endothelium, adhere firmly, cross the vessel wall and then follow chemical gradients to the injury.",
+      "sources": [
+        "SRC-NCBI-ACUTE-INFLAMMATION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-005",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Acute inflammation",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which cell type commonly predominates early in many acute bacterial inflammatory responses?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eosinophils"
+        },
+        {
+          "id": "B",
+          "text": "Neutrophils"
+        },
+        {
+          "id": "C",
+          "text": "Fibroblasts"
+        },
+        {
+          "id": "D",
+          "text": "Mature erythrocytes"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Neutrophils are often recruited early in acute bacterial inflammation. The timing and cell pattern vary with the cause and tissue.",
+      "sources": [
+        "SRC-NCBI-ACUTE-INFLAMMATION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-006",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Macrophage function",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "What is an important role of macrophages during inflammation and tissue repair?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They phagocytose debris and help coordinate resolution and repair through mediator release."
+        },
+        {
+          "id": "B",
+          "text": "They produce antibodies as their only function"
+        },
+        {
+          "id": "C",
+          "text": "They form collagen as their main role in every wound"
+        },
+        {
+          "id": "D",
+          "text": "They prevent all scar formation"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Macrophages clear microbes, apoptotic cells and debris and release mediators that influence inflammation, fibroblasts and repair.",
+      "sources": [
+        "SRC-NCBI-ACUTE-INFLAMMATION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-007",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Inflammatory mediators",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Histamine released from mast cells contributes most directly to which local effects?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reduced vascular permeability and vasoconstriction"
+        },
+        {
+          "id": "B",
+          "text": "Inhibition of all leukocyte recruitment"
+        },
+        {
+          "id": "C",
+          "text": "Vasodilation and increased vascular permeability"
+        },
+        {
+          "id": "D",
+          "text": "Direct formation of mature collagen scar"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Histamine is an important early mediator that promotes vasodilation and vascular permeability, contributing to redness, warmth and oedema.",
+      "sources": [
+        "SRC-NCBI-ACUTE-INFLAMMATION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-008",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Chronic inflammation",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which pattern is most characteristic of chronic inflammation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A brief response dominated by platelets"
+        },
+        {
+          "id": "B",
+          "text": "An immediate process involving only red blood cells"
+        },
+        {
+          "id": "C",
+          "text": "A response without tissue repair activity"
+        },
+        {
+          "id": "D",
+          "text": "Persistent macrophage and lymphocyte activity with ongoing tissue injury and attempts at repair"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "rationale": "Chronic inflammation involves mononuclear cells, tissue destruction and repair processes that may lead to fibrosis.",
+      "sources": [
+        "SRC-NCBI-ACUTE-INFLAMMATION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-009",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Resolution",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A limited acute inflammatory response ends after the harmful stimulus is removed. Which outcome is possible when tissue damage is minimal and regeneration is effective?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Obligatory abscess formation"
+        },
+        {
+          "id": "B",
+          "text": "Complete resolution with restoration toward normal tissue structure"
+        },
+        {
+          "id": "C",
+          "text": "Immediate replacement by scar in every tissue"
+        },
+        {
+          "id": "D",
+          "text": "Permanent persistence of neutrophils"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "When the stimulus is removed and tissue can regenerate, inflammation may resolve with restoration of normal structure and function.",
+      "sources": [
+        "SRC-NCBI-ACUTE-INFLAMMATION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-010",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Granulomatous inflammation",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which description best defines granulomatous inflammation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aggregates of activated macrophages, sometimes with multinucleated giant cells, in a chronic inflammatory pattern"
+        },
+        {
+          "id": "B",
+          "text": "A diffuse collection of red blood cells"
+        },
+        {
+          "id": "C",
+          "text": "A fibrin clot without immune cells"
+        },
+        {
+          "id": "D",
+          "text": "A group of fibroblasts that always indicates malignancy"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Granulomas are organised collections of activated macrophages and may include giant cells and surrounding lymphocytes. They are a pattern, not a single diagnosis.",
+      "sources": [
+        "SRC-NCBI-ACUTE-INFLAMMATION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-011",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Systemic response",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which statement about C-reactive protein is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It identifies the organism responsible for inflammation"
+        },
+        {
+          "id": "B",
+          "text": "It independently confirms sepsis"
+        },
+        {
+          "id": "C",
+          "text": "It is an acute-phase protein that can rise with inflammation but does not identify a specific cause by itself."
+        },
+        {
+          "id": "D",
+          "text": "It measures tissue oxygenation directly"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "CRP is a nonspecific acute-phase marker. It must be interpreted with the history, examination, timing and other investigations.",
+      "sources": [
+        "SRC-NCBI-ACUTE-INFLAMMATION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-012",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Haemostasis",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "What is the principal purpose of the haemostatic phase immediately after a skin wound?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To initiate epithelialisation without clot formation"
+        },
+        {
+          "id": "B",
+          "text": "To replace all damaged tissue with mature collagen immediately"
+        },
+        {
+          "id": "C",
+          "text": "To recruit only lymphocytes and suppress platelet activity"
+        },
+        {
+          "id": "D",
+          "text": "To limit blood loss and create a temporary fibrin scaffold for repair"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "rationale": "Platelet activation and fibrin clot formation help stop bleeding and provide a provisional matrix for incoming cells.",
+      "sources": [
+        "SRC-NCBI-WOUND-HEALING",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-013",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Wound healing phases",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which sequence lists the commonly taught phases of wound healing in the correct order?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Haemostasis, inflammation, proliferation, remodelling"
+        },
+        {
+          "id": "B",
+          "text": "Proliferation, haemostasis, inflammation, remodelling"
+        },
+        {
+          "id": "C",
+          "text": "Haemostasis, proliferation, remodelling, inflammation"
+        },
+        {
+          "id": "D",
+          "text": "Remodelling, inflammation, haemostasis, proliferation"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The four phases are haemostasis, inflammation, proliferation and remodelling. They overlap rather than occur as completely separate stages.",
+      "sources": [
+        "SRC-NCBI-WOUND-HEALING",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-014",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Proliferation",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which cell is especially important for producing collagen and extracellular matrix during the proliferative phase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Platelet"
+        },
+        {
+          "id": "B",
+          "text": "Fibroblast"
+        },
+        {
+          "id": "C",
+          "text": "Keratinocyte"
+        },
+        {
+          "id": "D",
+          "text": "Mature erythrocyte"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Fibroblasts synthesise extracellular matrix and collagen, supporting granulation tissue and wound repair.",
+      "sources": [
+        "SRC-NCBI-WOUND-HEALING",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-015",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Granulation tissue",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A healing wound has moist red tissue with a fine granular appearance. Which interpretation is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "This is always slough and should be removed"
+        },
+        {
+          "id": "B",
+          "text": "This proves the wound is colonised by resistant bacteria"
+        },
+        {
+          "id": "C",
+          "text": "This may be healthy granulation tissue and should be assessed with the full wound picture."
+        },
+        {
+          "id": "D",
+          "text": "This is a sign of wound dehiscence"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Granulation tissue is vascular connective tissue and commonly appears red or pink. Colour alone does not establish infection.",
+      "sources": [
+        "SRC-NCBI-WOUND-HEALING",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-016",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Remodelling",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "What generally occurs during the remodelling phase of wound healing?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neutrophils continue to dominate and no matrix changes occur"
+        },
+        {
+          "id": "B",
+          "text": "The wound becomes identical to uninjured skin"
+        },
+        {
+          "id": "C",
+          "text": "All collagen is removed and not replaced"
+        },
+        {
+          "id": "D",
+          "text": "Collagen is reorganised and scar strength increases over time, without usually restoring full original tissue strength."
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "rationale": "Remodelling reorganises the extracellular matrix over an extended period. Scar tissue generally remains structurally different and weaker than intact tissue.",
+      "sources": [
+        "SRC-NCBI-WOUND-HEALING",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-017",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Intention",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A wound has substantial tissue loss and its edges cannot be approximated. It is expected to fill from the base with granulation tissue and contract. Which healing process is this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Secondary intention"
+        },
+        {
+          "id": "B",
+          "text": "Primary intention"
+        },
+        {
+          "id": "C",
+          "text": "Delayed primary closure"
+        },
+        {
+          "id": "D",
+          "text": "Regeneration without scar formation in every tissue"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Secondary intention occurs when wound edges cannot be brought together or tissue is missing, so the defect fills with granulation tissue and contracts.",
+      "sources": [
+        "SRC-NCBI-WOUND-HEALING",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-018",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Healing factors",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "cognitive_level": "Understand",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which patient factor can delay wound healing through impaired perfusion and oxygen delivery?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Adequate hydration"
+        },
+        {
+          "id": "B",
+          "text": "Peripheral arterial disease"
+        },
+        {
+          "id": "C",
+          "text": "A clean dressing alone"
+        },
+        {
+          "id": "D",
+          "text": "Normal immune function"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Poor arterial perfusion limits oxygen and nutrient delivery needed for repair. It is one of several local or systemic healing barriers.",
+      "sources": [
+        "SRC-NCBI-PRINCIPLES-WOUND",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-019",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Wound assessment",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A nurse notes increasing wound pain, spreading erythema and new purulent drainage compared with yesterday. What is the priority response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "This is an expected finding that requires no reassessment"
+        },
+        {
+          "id": "B",
+          "text": "Apply a topical antimicrobial and delay review"
+        },
+        {
+          "id": "C",
+          "text": "Promptly assess the patient and wound, obtain relevant observations, and escalate the concerning change according to local policy."
+        },
+        {
+          "id": "D",
+          "text": "Record only the drainage and ignore the pain"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Worsening pain, spreading erythema and new purulent drainage require prompt clinical assessment and escalation. Do not diagnose from one sign alone or delay review.",
+      "sources": [
+        "SRC-NCBI-ACUTE-INFLAMMATION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "IH026-020",
+      "version": 1,
+      "course": "Introductory Pathophysiology",
+      "subject": "Inflammation and Healing",
+      "topic": "Clinical judgement",
+      "objective": "Explain inflammatory mechanisms and wound repair, distinguish expected healing from concerning deterioration, and apply safe nursing assessment and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "cognitive_level": "Apply",
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with a wound becomes newly confused, tachypnoeic and hypotensive. What should the nurse do first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Complete routine documentation before responding"
+        },
+        {
+          "id": "B",
+          "text": "Arrange a routine outpatient review"
+        },
+        {
+          "id": "C",
+          "text": "Wait for a fever before escalating"
+        },
+        {
+          "id": "D",
+          "text": "Treat this as acute deterioration and initiate urgent escalation/emergency response while assessing the patient."
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "rationale": "New confusion, tachypnoea and hypotension suggest possible serious systemic deterioration. Immediate assessment and urgent escalation take priority over routine wound care.",
+      "sources": [
+        "SRC-NCBI-ACUTE-INFLAMMATION",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

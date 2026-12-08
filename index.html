@@ -362,9 +362,9 @@ input,select{font:inherit;padding:10px;border:1px solid #cbd6ce;border-radius:10
 
   <section id="quiz" class="panel hidden">
     <div class="card">
-      <span class="tag">Day 1 · Knowledge check</span>
+      <span class="tag">Day 1 · 20-question assessment</span>
       <h2>Test your understanding</h2>
-      <p class="muted">Choose one answer for each question. Read the rationale after submitting.</p>
+      <p class="muted">Answer all 20 questions. You need at least 18 correct (90%) to unlock Day 2. Read the rationales after submitting.</p>
       <div id="quizArea"></div>
       <div class="actions"><button class="primary" id="submitQuiz">Submit answers</button><button class="secondary" id="resetQuiz">Try again</button></div>
       <div id="quizResult" aria-live="polite"></div>
@@ -458,17 +458,32 @@ input,select{font:inherit;padding:10px;border:1px solid #cbd6ce;border-radius:10
 </main>
 <script>
 const questions=[
- {q:"Which sequence correctly represents the nursing process?",o:["Assessment, diagnosis/analysis, planning, implementation, evaluation","Planning, assessment, implementation, diagnosis, evaluation","Assessment, implementation, planning, evaluation, diagnosis"],a:0,r:"ADPIE stands for Assessment, Diagnosis/analysis, Planning, Implementation and Evaluation."},
- {q:"What is the basic structural and functional unit of the human body?",o:["Tissue","Cell","Organ"],a:1,r:"The cell is the basic structural and functional unit. Similar cells form tissues."},
- {q:"A group of different tissue types working together forms a(n):",o:["Cell","Organ","Organism"],a:1,r:"An organ contains two or more tissue types that work together for specific functions."},
- {q:"What is the main effect of a negative-feedback response?",o:["It amplifies the initial change","It reduces or reverses the initial change","It prevents all changes in the body"],a:1,r:"Negative feedback counteracts the initial change and helps maintain homeostasis."},
- {q:"The term distal means:",o:["Closer to the trunk or point of origin","Farther from the trunk or point of origin","Toward the midline"],a:1,r:"Distal means farther from the trunk or point of origin; proximal means nearer."}
+ {q:"Which sequence correctly represents the nursing process?",o:["Assessment, diagnosis/analysis, planning, implementation, evaluation","Planning, assessment, implementation, diagnosis, evaluation","Assessment, implementation, planning, evaluation, diagnosis"],a:0,r:"ADPIE: Assessment, Diagnosis/analysis, Planning, Implementation and Evaluation."},
+ {q:"What is the basic structural and functional unit of the human body?",o:["Tissue","Cell","Organ"],a:1,r:"The cell is the basic structural and functional unit of the body."},
+ {q:"A group of different tissue types working together forms a(n):",o:["Cell","Organ","Organism"],a:1,r:"An organ contains two or more tissue types working together."},
+ {q:"What is the main effect of negative feedback?",o:["Amplifies the initial change","Reduces or reverses the initial change","Prevents all body changes"],a:1,r:"Negative feedback counteracts the initial change and supports homeostasis."},
+ {q:"The term distal means:",o:["Closer to the trunk","Farther from the trunk or point of origin","Toward the midline"],a:1,r:"Distal means farther from the trunk or point of origin."},
+ {q:"Which is an example of subjective assessment data?",o:["Blood pressure 128/76 mmHg","Patient reports nausea","Temperature 37.1°C"],a:1,r:"Subjective data are symptoms or experiences reported by the patient."},
+ {q:"Which is an example of objective assessment data?",o:["I feel dizzy","My pain is severe","Respiratory rate is 24/min"],a:2,r:"Objective data are observed or measured findings."},
+ {q:"A patient reports new shortness of breath. What should the nurse do first?",o:["Document it at the end of the shift","Assess respiratory status promptly","Offer a routine meal"],a:1,r:"A new breathing complaint requires prompt assessment of airway, breathing, oxygenation and vital signs, with escalation as indicated."},
+ {q:"Which position describes the standard anatomical position?",o:["Standing upright, facing forward, palms forward","Standing with palms facing backward","Supine with arms crossed"],a:0,r:"The standard anatomical position is upright, facing forward, arms at sides and palms facing forward."},
+ {q:"Which term means toward the body's midline?",o:["Lateral","Medial","Distal"],a:1,r:"Medial means toward the midline; lateral means away from it."},
+ {q:"Which level of organisation comes directly after tissue?",o:["Cell","Organ","Organ system"],a:1,r:"Tissues combine to form organs."},
+ {q:"What does evaluation involve in the nursing process?",o:["Comparing patient responses with expected outcomes","Collecting only the admission history","Carrying out every possible intervention"],a:0,r:"Evaluation determines whether outcomes were achieved and whether the plan needs revision."},
+ {q:"Which statement best describes homeostasis?",o:["The internal environment never changes","Regulation of internal conditions within ranges compatible with function","A process that occurs only during illness"],a:1,r:"Homeostasis maintains internal conditions within workable ranges; values can fluctuate."},
+ {q:"Which feedback mechanism helps reduce an increase in body temperature?",o:["Sweating","Shivering","Increased heat production"],a:0,r:"Sweating promotes heat loss and helps counter rising body temperature."},
+ {q:"Which term means nearer to the point of attachment of a limb?",o:["Distal","Proximal","Posterior"],a:1,r:"Proximal means nearer the trunk or point of origin."},
+ {q:"A patient says, 'I have had a headache since morning.' This is:",o:["Objective data","Subjective data","A laboratory result"],a:1,r:"The patient's reported symptom is subjective data."},
+ {q:"Which action is part of the planning phase?",o:["Setting measurable patient-centred outcomes","Measuring the pulse","Evaluating the response after intervention"],a:0,r:"Planning includes prioritising needs and setting measurable outcomes."},
+ {q:"Which statement about clinical reasoning is most accurate?",o:["It ends after the first intervention","It involves interpreting cues, acting and evaluating responses","It replaces patient assessment"],a:1,r:"Clinical reasoning is iterative: notice and interpret cues, act, then evaluate."},
+ {q:"Which term means toward the back of the body?",o:["Anterior","Posterior","Superior"],a:1,r:"Posterior means toward the back; anterior means toward the front."},
+ {q:"A nurse finds a concerning change in a patient's condition. What is the appropriate approach?",o:["Wait until the next routine review in all cases","Escalate promptly according to the patient's condition and local policy","Ask another patient what to do"],a:1,r:"Respond promptly to deterioration and use the appropriate escalation pathway and local policy."}
 ];
 let answers={};
 const quizArea=document.getElementById("quizArea");
 function renderQuiz(){quizArea.innerHTML="";answers={};questions.forEach((q,i)=>{const box=document.createElement("div");box.className="question";box.innerHTML=`<b>${i+1}. ${q.q}</b>`;q.o.forEach((op,j)=>{const b=document.createElement("button");b.className="option";b.textContent=String.fromCharCode(65+j)+". "+op;b.onclick=()=>{answers[i]=j;[...box.querySelectorAll("button")].forEach(x=>x.classList.remove("selected"));b.classList.add("selected")};box.appendChild(b)});quizArea.appendChild(box)})}
 renderQuiz();
-document.getElementById("submitQuiz").onclick=()=>{let score=0;let details=questions.map((q,i)=>{const correct=answers[i]===q.a;if(correct)score++;return `<p><b>${i+1}. ${correct?"Correct":"Review"}.</b> ${q.r}</p>`}).join("");document.getElementById("quizResult").innerHTML=`<div class="feedback"><b>Score: ${score} / ${questions.length}</b>${details}</div>`;localStorage.setItem("nclexLatestQuiz",JSON.stringify({score,total:questions.length,at:new Date().toISOString()}));if(score>=3){localStorage.setItem("nclexDay1Complete","yes");localStorage.setItem("nclexQuizStars",String(Math.max(Number(localStorage.getItem("nclexQuizStars")||0),score)));updateProgress()}updateStudentDashboard()};
+document.getElementById("submitQuiz").onclick=()=>{let score=0;let details=questions.map((q,i)=>{const correct=answers[i]===q.a;if(correct)score++;return `<p><b>${i+1}. ${correct?"Correct":"Review"}.</b> ${q.r}</p>`}).join("");document.getElementById("quizResult").innerHTML=`<div class="feedback"><b>Score: ${score} / ${questions.length}</b>${details}</div>`;localStorage.setItem("nclexLatestQuiz",JSON.stringify({score,total:questions.length,at:new Date().toISOString()}));if(score>=Math.ceil(questions.length*0.9)){localStorage.setItem("nclexDay1Complete","yes");localStorage.setItem("nclexUnlockedDay","2");localStorage.setItem("nclexQuizStars",String(Math.max(Number(localStorage.getItem("nclexQuizStars")||0),score)));document.getElementById("quizResult").insertAdjacentHTML("afterbegin","<p><b>Passed — Day 2 is now unlocked.</b></p>")}else{localStorage.removeItem("nclexDay1Complete");document.getElementById("quizResult").insertAdjacentHTML("afterbegin","<p><b>Not passed yet.</b> You need 18 correct answers out of 20 (90%) to unlock Day 2. Review the explanations and try again.</p>")}updateProgress();updateStudentDashboard()};
 document.getElementById("resetQuiz").onclick=()=>{document.getElementById("quizResult").innerHTML="";renderQuiz()};
 async function loadCourseCatalogue(){
  const target=document.getElementById("courseCatalogue");
@@ -721,7 +736,8 @@ async function loadDay13Lesson(){
 loadDay13Lesson();
 
 function updateProgress(){const done=localStorage.getItem("nclexDay1Complete")==="yes";document.getElementById("progressBar").style.width=done?"16.66%":"0%";document.getElementById("progressText").textContent=done?"Day 1 knowledge check completed":"Day 1 not yet completed"}
-function showTab(id){document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("hidden",p.id!==id));document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));window.scrollTo(0,0)}
+function unlockedDay(){return Math.max(1,Math.min(30,Number(localStorage.getItem("nclexUnlockedDay")||1)))}
+function showTab(id){const match=id.match(/^lesson-day(\\d+)$/);const requested=match?Number(match[1]):(id==="lesson"?1:null);if(requested&&requested>unlockedDay()){alert("This day is locked. Score at least 90% on the previous day's assessment to unlock it.");return}document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("hidden",p.id!==id));document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));window.scrollTo(0,0)}
 document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
 document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>showTab(b.dataset.go));
 const getNum=k=>Number(localStorage.getItem(k)||0);
@@ -733,7 +749,7 @@ function updateStudentDashboard(){
  document.getElementById("studyHours").textContent=mins>=60?Math.floor(mins/60)+"h "+mins%60+"m":mins+"m";
  document.getElementById("starCount").textContent=(getNum("nclexQuizStars")+getNum("nclexSessionStars"))+" ⭐";
  document.getElementById("quizScore").textContent=quiz?quiz.score+"/"+quiz.total:"—";
- document.getElementById("dayStatus").textContent=localStorage.getItem("nclexDay1Complete")==="yes"?"Completed":"In progress";
+ document.getElementById("dayStatus").textContent=localStorage.getItem("nclexDay1Complete")==="yes"?"Day 1 passed · Day 2 unlocked":"Day 1 in progress";
  document.getElementById("studentName").value=localStorage.getItem("nclexDisplayName")||"";
  const history=JSON.parse(localStorage.getItem("nclexStudyHistory")||"[]");
  document.getElementById("studyHistory").innerHTML=history.length?history.slice().reverse().map(x=>"<p>"+new Date(x.date).toLocaleString()+" · "+Math.floor(x.seconds/60)+" minutes · "+x.stars+" stars</p>").join(""):"Your saved study sessions will appear here.";

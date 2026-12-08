@@ -15,9 +15,9 @@ This is an independent study resource, not an official NCSBN product. Check the 
 
 The development build is intended for controlled beta testing, not as a clinically approved NCLEX preparation product.
 
-- The question bank currently contains 578 original draft questions across 29 batches; **0 are clinically approved**.
+- The question bank currently contains 598 original draft questions across 30 batches; **0 are clinically approved**.
 - Qualified US RN clinical review and independent nurse-educator/NCLEX-educator review are still required before questions can be labelled approved.
-- Course catalogue entries marked planned are outlines, not completed lessons. Month 1 currently includes draft teaching modules for Days 2–19, including microbiology and infection prevention; all remain educational drafts pending qualified review.
+- Course catalogue entries marked planned are outlines, not completed lessons. Month 1 currently includes draft teaching modules for Days 2–20, including microbiology/infection prevention and nursing foundations; all remain educational drafts pending qualified review.
 - This is not an official NCSBN product, a validated NCLEX pass predictor, or a tool for clinical decision-making.
 - Testers can report bugs, unclear wording and content concerns through [GitHub beta feedback](https://github.com/betsyoluchi-oss/Nclex-Academy-/issues/new).
 - Never include patient-identifiable information, confidential workplace information, passwords or personal data in feedback.

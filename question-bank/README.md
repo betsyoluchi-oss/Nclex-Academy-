@@ -214,3 +214,9 @@ Batch 026 uses NCBI Bookshelf material on acute inflammation and wound healing f
 
 
 - **Batch 027 advanced fluid, electrolyte and acid–base clinical reasoning — 7 December 2026:** Added 20 original draft items on effective circulating volume and third spacing, crystalloid tonicity, monitoring for fluid-related harm, ABG interpretation and compensation, mixed-disorder recognition, anion-gap calculation, electrolyte safety and clinical escalation. Sources: Open RN Chapter 15, NCBI Bookshelf StatPearls *Physiology, Acid Base Balance*, Merck Manual Professional Edition acid–base material, and the NCSBN 2026 RN Test Plan. All 20 items remain not approved; source verification and qualified human clinical and independent educational review are pending. Static checks do not constitute clinical approval.
+
+
+| NCLEXA-IM-028 | Introductory pathophysiology: immunity and hypersensitivity | 20 | Draft; source verification and qualified clinical/educational review pending |
+
+### Immunity and hypersensitivity batch source note
+Batch 028 contains 20 original draft questions on innate/adaptive immunity, antigen presentation, lymphocyte and antibody functions, active/passive immunity, hypersensitivity mechanisms, autoimmunity, immunodeficiency and complement. Sources include NCBI Bookshelf StatPearls chapters on immune response, hypersensitivity types I–IV and immunodeficiency; the CDC Pink Book chapter on vaccination principles; and the NCSBN 2026 RN Test Plan. Source mapping is not independent approval; all items remain pending qualified human clinical and educational review.

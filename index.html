@@ -645,6 +645,18 @@ async function loadDay18Lesson(){
 }
 loadDay18Lesson();
 
+async function loadDay19Lesson(){
+ const target=document.getElementById("day19LessonContent");
+ try{
+  const response=await fetch("./lessons/day-19-microbiology-and-infection.html");
+  if(!response.ok) throw new Error("Lesson unavailable");
+  target.innerHTML=await response.text();
+ }catch(error){
+  target.textContent="The Day 19 lesson could not be loaded. Please refresh when online.";
+ }
+}
+loadDay19Lesson();
+
 
 
 async function loadDay15Lesson(){

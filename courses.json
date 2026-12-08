@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -145,12 +145,24 @@
         {
           "id": "microbiology",
           "title": "Microbiology and infection",
-          "status": "planned",
+          "status": "active-draft",
           "topics": [
-            "Microorganisms and infection chain",
-            "Transmission and standard precautions",
-            "Asepsis and specimen principles",
-            "Antimicrobial resistance basics"
+            "Microorganism groups and basic microbiology",
+            "Normal microbiota, contamination, colonisation and infection",
+            "Chain of infection and modes of transmission",
+            "Standard precautions and hand hygiene",
+            "Contact, droplet and airborne precautions",
+            "PPE, safe injection, specimens and equipment reprocessing",
+            "Antimicrobial resistance and stewardship",
+            "Healthcare-associated infection and nursing escalation"
+          ],
+          "available_lessons": [
+            {
+              "day": 19,
+              "title": "Microbiology and infection prevention",
+              "path": "./lessons/day-19-microbiology-and-infection.html",
+              "status": "draft-teaching-module"
+            }
           ]
         },
         {

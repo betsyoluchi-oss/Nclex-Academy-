@@ -105,14 +105,8 @@ function submit(){
  state.shown.forEach(q=>{const card=document.querySelector('[data-question="'+q.id+'"]');const d=details.find(x=>x.id===q.id);if(card){card.appendChild(feedback(q,d.correct));card.querySelectorAll("input,select").forEach(control=>{control.disabled=true})}});
 }
 function resetAnswers(){
- submitted=false;
- $("bankResult").replaceChildren();
- $("bankArea").querySelectorAll(".bank-question .feedback").forEach(feedback=>feedback.remove());
- $("bankArea").querySelectorAll("input,select").forEach(control=>{
-  control.disabled=false;
-  if(control.type==="checkbox"||control.type==="radio")control.checked=false;
-  else control.value="";
- });
+ // A retry starts a new set; submitted attempts remain in local history.
+ drawNextSet();
 }
 async function init(){
  const status=$("bankStatus"),area=$("bankArea");if(!status||!area)return;
@@ -127,9 +121,18 @@ async function init(){
    const n=Number(selector.value),grouped=new Map(),units=[];
    items.forEach(q=>{if(q.case_id){if(!grouped.has(q.case_id))grouped.set(q.case_id,[]);grouped.get(q.case_id).push(q)}else units.push({type:"single",items:[q]})});
    grouped.forEach((questions,caseId)=>units.push({type:"case",caseId,items:questions}));
-   for(let i=units.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[units[i],units[j]]=[units[j],units[i]]}
+   const history=(()=>{try{const h=JSON.parse(localStorage.getItem("nclexQuestionBankHistory")||"[]");return Array.isArray(h)?h:[]}catch(e){return []}})();
+   const seen=new Map();
+   history.forEach((attempt,attemptIndex)=>{(attempt.details||[]).forEach(d=>{if(d&&d.id)seen.set(d.id,attemptIndex)})});
+   const fresh=[],previous=[];
+   units.forEach(unit=>{const used=unit.items.filter(q=>seen.has(q.id)).length;if(used===0)fresh.push(unit);else previous.push(unit)});
+   const shuffle=list=>{for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]]}return list};
+   shuffle(fresh);
+   // Reuse prior questions only when the unused pool cannot fill this set.
+   previous.sort((a,b)=>Math.min(...a.items.map(q=>seen.get(q.id)??-1))-Math.min(...b.items.map(q=>seen.get(q.id)??-1)));
+   shuffle(previous);
    const chosen=[];let count=0;
-   for(const unit of units){if(count+unit.items.length<=n){chosen.push(unit);count+=unit.items.length}if(count===n)break}
+   for(const unit of fresh.concat(previous)){if(count+unit.items.length<=n){chosen.push(unit);count+=unit.items.length}if(count>=n)break}
    state.shown=chosen.flatMap(unit=>unit.items);submitted=false;$("bankResult").replaceChildren();area.replaceChildren();
    let index=0;
    chosen.forEach(unit=>{
@@ -139,9 +142,10 @@ async function init(){
     const exhibit=cases[unit.caseId];if(exhibit){const box=el("div","notice bank-case-exhibit");box.appendChild(el("b","","Client information"));box.appendChild(el("p","",exhibit));section.appendChild(box)}
     unit.items.forEach(q=>section.appendChild(render(q,index++,cases,false)));area.appendChild(section);
    });
-   status.textContent=items.length+" original draft questions available across "+batches.length+" batches. "+state.shown.length+" questions selected without splitting linked case sets. Case sets may make the requested 10- or 20-question set slightly shorter when a complete set will not fit. All items await qualified human clinical review.";
+   const unused=items.filter(q=>!seen.has(q.id)).length;
+   status.textContent=items.length+" original draft questions available across "+batches.length+" batches. "+state.shown.length+" questions selected; "+unused+" have not yet appeared in a submitted attempt. New sets prioritise unseen questions and only reuse earlier questions when needed to fill the requested set. Linked case sets stay together. All items await qualified human clinical review.";
   }
-  selector.addEventListener("change",draw);draw();$("submitBank").addEventListener("click",submit);$("resetBank").addEventListener("click",resetAnswers);
+  const drawNextSet=draw;selector.addEventListener("change",draw);draw();$("submitBank").addEventListener("click",submit);$("resetBank").addEventListener("click",resetAnswers);
   refreshHistory();
  }catch(e){status.textContent="The practice bank could not be loaded. Please refresh while online."}
 }

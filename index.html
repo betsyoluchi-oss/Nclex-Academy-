@@ -364,7 +364,7 @@ input,select{font:inherit;padding:10px;border:1px solid #cbd6ce;border-radius:10
     <div class="card">
       <span class="tag">Day 1 · Knowledge check</span>
       <h2>Test your understanding</h2>
-      <p class="muted">Choose one answer for each question. Read the rationale after submitting.</p>
+      <p class="muted">Choose one answer for each question. There are 20 questions. You must score at least 18/20 (90%) to pass Day 1. Read every rationale, then retake the assessment if needed.</p>
       <div id="quizArea"></div>
       <div class="actions"><button class="primary" id="submitQuiz">Submit answers</button><button class="secondary" id="resetQuiz">Try again</button></div>
       <div id="quizResult" aria-live="polite"></div>
@@ -463,12 +463,27 @@ const questions=[
  {q:"A group of different tissue types working together forms a(n):",o:["Cell","Organ","Organism"],a:1,r:"An organ contains two or more tissue types that work together for specific functions."},
  {q:"What is the main effect of a negative-feedback response?",o:["It amplifies the initial change","It reduces or reverses the initial change","It prevents all changes in the body"],a:1,r:"Negative feedback counteracts the initial change and helps maintain homeostasis."},
  {q:"The term distal means:",o:["Closer to the trunk or point of origin","Farther from the trunk or point of origin","Toward the midline"],a:1,r:"Distal means farther from the trunk or point of origin; proximal means nearer."}
-];
+,
+ {q:"Which statement best describes person-centred care?",o:["The nurse makes every decision","Care is planned with the person and respects their values and preferences","All patients receive identical care","Preferences are considered only after discharge"],a:1,r:"Person-centred care involves the person in decisions and considers their needs, values and goals while maintaining safety."},
+ {q:"Which is subjective assessment data?",o:["Respiratory rate 28/min","Patient says, I feel breathless","Oxygen saturation 91%","Visible accessory muscle use"],a:1,r:"Subjective data are reported by the patient; measured and observed findings are objective."},
+ {q:"Which finding is objective data?",o:["I feel dizzy","My pain is sharp","Measured temperature 38.2 °C","I feel anxious"],a:2,r:"A measured temperature is objective data."},
+ {q:"What should a nurse do if a task is outside their competence?",o:["Proceed because it was delegated","Seek appropriate guidance or supervision before proceeding","Ask someone to sign the record","Complete it and report later"],a:1,r:"Recognising limits and seeking help protects patient safety; delegation does not remove accountability."},
+ {q:"During evaluation, the expected outcome has not been met. What should the nurse do?",o:["Record success","Reassess and review the plan","Repeat the intervention indefinitely","Assume non-compliance"],a:1,r:"An unmet outcome requires reassessment and possible revision of the plan."},
+ {q:"Which best distinguishes a medical diagnosis from nursing judgement?",o:["They are identical","Medical diagnosis identifies disease; nursing judgement focuses on responses and care needs","Nursing diagnoses are made only by physicians","Medical diagnoses use only subjective data"],a:1,r:"Medical diagnoses identify pathology; nursing judgement guides care for responses, risks and needs."},
+ {q:"Which order shows body organisation from simplest to most complex?",o:["Tissue, cell, organ, organism, system","Cell, tissue, organ, organ system, organism","Cell, organ, tissue, system, organism","Organ, tissue, cell, organism, system"],a:1,r:"Cells form tissues; tissues form organs; organs work in systems; systems support the organism."},
+ {q:"The heart is classified as a(n):",o:["Cell","Tissue","Organ","Organ system"],a:2,r:"The heart is an organ composed of multiple tissue types."},
+ {q:"Kidney injury affecting blood pressure and electrolytes demonstrates that:",o:["Systems work independently","A change in one organ can affect other systems","Only cells matter","Homeostasis prevents all effects"],a:1,r:"Body systems are interdependent; organ dysfunction can have whole-body effects."},
+ {q:"What is homeostasis?",o:["Keeping every measurement exactly constant","Regulating internal conditions within ranges that support function","Stopping responses to the environment","Increasing every physiological response"],a:1,r:"Homeostasis is dynamic regulation, not a perfectly fixed state."},
+ {q:"Which part of a control loop detects a change?",o:["Effector","Receptor or sensor","Outcome","Organism"],a:1,r:"A receptor or sensor detects a change and sends information to a control centre."},
+ {q:"Sweating when body temperature rises is an example of:",o:["Negative feedback promoting heat loss","Positive feedback increasing temperature","Failure of regulation","A process unrelated to temperature"],a:0,r:"Sweating counteracts the initial rise in temperature, which is negative feedback."},
+ {q:"Which is an example of positive feedback?",o:["Sweating in heat","Insulin lowering blood glucose","Cervical stretch contributing to stronger labour contractions","Shivering in cold"],a:2,r:"Cervical stretch can increase oxytocin release and contractions, amplifying the process until delivery."},
+ {q:"In standard anatomical position, the palms face:",o:["Posteriorly","Medially","Anteriorly","Inferiorly"],a:2,r:"The person faces forward with palms facing anteriorly."},
+ {q:"The wrist is _____ to the elbow.",o:["Proximal","Distal","Medial","Superior"],a:1,r:"Distal means farther from the trunk or point of origin of a limb."}];
 let answers={};
 const quizArea=document.getElementById("quizArea");
 function renderQuiz(){quizArea.innerHTML="";answers={};questions.forEach((q,i)=>{const box=document.createElement("div");box.className="question";box.innerHTML=`<b>${i+1}. ${q.q}</b>`;q.o.forEach((op,j)=>{const b=document.createElement("button");b.className="option";b.textContent=String.fromCharCode(65+j)+". "+op;b.onclick=()=>{answers[i]=j;[...box.querySelectorAll("button")].forEach(x=>x.classList.remove("selected"));b.classList.add("selected")};box.appendChild(b)});quizArea.appendChild(box)})}
 renderQuiz();
-document.getElementById("submitQuiz").onclick=()=>{let score=0;let details=questions.map((q,i)=>{const correct=answers[i]===q.a;if(correct)score++;return `<p><b>${i+1}. ${correct?"Correct":"Review"}.</b> ${q.r}</p>`}).join("");document.getElementById("quizResult").innerHTML=`<div class="feedback"><b>Score: ${score} / ${questions.length}</b>${details}</div>`;localStorage.setItem("nclexLatestQuiz",JSON.stringify({score,total:questions.length,at:new Date().toISOString()}));if(score>=3){localStorage.setItem("nclexDay1Complete","yes");localStorage.setItem("nclexQuizStars",String(Math.max(Number(localStorage.getItem("nclexQuizStars")||0),score)));updateProgress()}updateStudentDashboard()};
+document.getElementById("submitQuiz").onclick=()=>{let score=0;let details=questions.map((q,i)=>{const correct=answers[i]===q.a;if(correct)score++;return `<p><b>${i+1}. ${correct?"Correct":"Review"}.</b> ${q.r}</p>`}).join("");document.getElementById("quizResult").innerHTML=`<div class="feedback"><b>Score: ${score} / ${questions.length}</b>${details}</div>`;localStorage.setItem("nclexLatestQuiz",JSON.stringify({score,total:questions.length,at:new Date().toISOString()}));if(score>=18){localStorage.setItem("nclexDay1Complete","yes");localStorage.setItem("nclexQuizStars",String(Math.max(Number(localStorage.getItem("nclexQuizStars")||0),score)));updateProgress()}else{localStorage.removeItem("nclexDay1Complete");updateProgress()}updateStudentDashboard()};
 document.getElementById("resetQuiz").onclick=()=>{document.getElementById("quizResult").innerHTML="";renderQuiz()};
 async function loadCourseCatalogue(){
  const target=document.getElementById("courseCatalogue");
@@ -720,8 +735,8 @@ async function loadDay13Lesson(){
 }
 loadDay13Lesson();
 
-function updateProgress(){const done=localStorage.getItem("nclexDay1Complete")==="yes";document.getElementById("progressBar").style.width=done?"16.66%":"0%";document.getElementById("progressText").textContent=done?"Day 1 knowledge check completed":"Day 1 not yet completed"}
-function showTab(id){document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("hidden",p.id!==id));document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));window.scrollTo(0,0)}
+function updateProgress(){const done=localStorage.getItem("nclexDay1Complete")==="yes";document.getElementById("progressBar").style.width=done?"16.66%":"0%";document.getElementById("progressText").textContent=done?"Day 1 passed (90% or higher). Day 2 unlocked; later days remain locked pending their own assessments.":"Day 1 not yet completed · Pass mark 18/20 (90%).";document.querySelectorAll("[data-tab^=lesson-day]").forEach(b=>{const day=Number(b.dataset.tab.replace("lesson-day",""));const unlocked=day===2?done:false;b.disabled=!unlocked;b.textContent=b.textContent.replace(/ 🔒$/,"")+(unlocked?"":" 🔒")})}
+function showTab(id){if(id==="lesson-day2"&&localStorage.getItem("nclexDay1Complete")!=="yes"){alert("Day 2 is locked. Pass the Day 1 assessment with at least 18/20 (90%) first.");return}if(/^lesson-day([3-9]|1[0-9]|20)$/.test(id)){alert("This day remains locked until its own lesson assessment is available and the previous day has been passed.");return}document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("hidden",p.id!==id));document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));window.scrollTo(0,0)}
 document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
 document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>showTab(b.dataset.go));
 const getNum=k=>Number(localStorage.getItem(k)||0);

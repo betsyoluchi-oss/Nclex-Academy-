@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -204,12 +204,20 @@
         {
           "id": "assessment",
           "title": "Nursing assessment",
-          "status": "planned",
+          "status": "active-draft",
           "topics": [
             "Health history and general survey",
             "Vital signs and pain assessment",
             "Focused physical assessment",
             "Recognising deterioration"
+          ],
+          "available_lessons": [
+            {
+              "day": 21,
+              "title": "Nursing assessment I: health history, general survey and vital signs",
+              "path": "./lessons/day-21-nursing-assessment-health-history-general-survey-vital-signs.html",
+              "status": "draft-teaching-module"
+            }
           ]
         },
         {

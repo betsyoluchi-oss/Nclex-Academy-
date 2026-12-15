@@ -1,5 +1,5 @@
 {
-  "version": 22,
+  "version": 23,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -210,7 +210,8 @@
             "Vital signs and pain assessment",
             "Focused physical assessment",
             "Recognising deterioration",
-            "Focused physical assessment: respiratory, cardiovascular, neurological, abdominal, skin and musculoskeletal systems"
+            "Focused physical assessment: respiratory, cardiovascular, neurological, abdominal, skin and musculoskeletal systems",
+            "Pain assessment, person-centred comfort, medication safety and reassessment"
           ],
           "available_lessons": [
             {
@@ -223,6 +224,12 @@
               "day": 22,
               "title": "Nursing assessment II: focused physical assessment and recognising change",
               "path": "./lessons/day-22-focused-physical-assessment.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 23,
+              "title": "Pain assessment, comfort and reassessment",
+              "path": "./lessons/day-23-pain-assessment-comfort-reassessment.html",
               "status": "draft-teaching-module"
             }
           ]

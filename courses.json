@@ -1,5 +1,5 @@
 {
-  "version": 23,
+  "version": 24,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -249,13 +249,24 @@
         {
           "id": "fundamental-care",
           "title": "Basic care and comfort",
-          "status": "planned",
+          "status": "active-draft",
           "topics": [
             "Mobility and positioning",
             "Nutrition and hydration",
             "Elimination and continence",
             "Skin integrity and wound basics",
-            "Sleep, comfort and pain"
+            "Sleep, comfort and pain",
+            "Safe mobility and transfers",
+            "Positioning, pressure, shear and friction",
+            "Individualised falls prevention and post-fall care"
+          ],
+          "available_lessons": [
+            {
+              "day": 24,
+              "title": "Safe mobility, positioning and falls prevention",
+              "path": "./lessons/day-24-safe-mobility-positioning-falls-prevention.html",
+              "status": "draft-teaching-module"
+            }
           ]
         },
         {

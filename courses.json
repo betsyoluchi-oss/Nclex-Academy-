@@ -1,5 +1,5 @@
 {
-  "version": 24,
+  "version": 25,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -258,13 +258,20 @@
             "Sleep, comfort and pain",
             "Safe mobility and transfers",
             "Positioning, pressure, shear and friction",
-            "Individualised falls prevention and post-fall care"
+            "Individualised falls prevention and post-fall care",
+            "Nutritional screening, oral intake, enteral feeding safety, hydration and refeeding risk"
           ],
           "available_lessons": [
             {
               "day": 24,
               "title": "Safe mobility, positioning and falls prevention",
               "path": "./lessons/day-24-safe-mobility-positioning-falls-prevention.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 25,
+              "title": "Nutrition, hydration, feeding support and fluid balance",
+              "path": "./lessons/day-25-nutrition-hydration-feeding-fluid-balance.html",
               "status": "draft-teaching-module"
             }
           ]

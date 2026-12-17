@@ -1,0 +1,262 @@
+{
+  "bank_id": "NCLEXA-BC-031",
+  "title": "Basic Care and Comfort: Nutrition, Hydration and Feeding Safety — Batch 031",
+  "version": 1,
+  "created_date": "2026-12-17",
+  "content_scope": "Five original application-level questions covering adult malnutrition screening, swallowing safety, enteral tube position, refeeding risk and interpretation of fluid balance.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft only. Source mapping checked; qualified human clinical and independent educational review pending. Not approved for high-stakes use.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/files/2026_rn_test-plan.pdf",
+      "publisher": "National Council of State Boards of Nursing",
+      "published": "2026",
+      "accessed": "2026-12-17",
+      "use": "Basic Care and Comfort: nutrition, hydration, tube feeding, intake/output and cultural food preferences."
+    },
+    {
+      "source_id": "SRC-NICE-CG32",
+      "title": "Nutrition support for adults: oral nutrition support, enteral tube feeding and parenteral nutrition (CG32)",
+      "url": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence",
+      "published": "2006; last updated 2017",
+      "accessed": "2026-12-17",
+      "use": "Malnutrition screening, nutrition support, enteral feeding, refeeding risk and monitoring."
+    }
+  ],
+  "items": [
+    {
+      "id": "BC031-001",
+      "version": 1,
+      "course": "Basic Care and Comfort",
+      "subject": "Nutrition, Hydration and Feeding Safety",
+      "topic": "Nutrition screening",
+      "objective": "Apply safe nursing assessment and clinical judgement to nutrition and hydration scenarios.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A nurse is screening an adult for malnutrition risk. Which information is included in the NICE screening approach?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Current BMI, percentage unintentional weight loss and duration of reduced intake"
+        },
+        {
+          "id": "B",
+          "text": "Serum albumin alone"
+        },
+        {
+          "id": "C",
+          "text": "Appetite at the current meal only"
+        },
+        {
+          "id": "D",
+          "text": "Daily fluid intake without weight history"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "The NICE approach considers BMI, percentage unintentional weight loss and the duration of reduced intake or likelihood of future impaired intake. No single laboratory value or one meal establishes nutritional status.",
+      "sources": [
+        "SRC-NICE-CG32"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "BC031-002",
+      "version": 1,
+      "course": "Basic Care and Comfort",
+      "subject": "Nutrition, Hydration and Feeding Safety",
+      "topic": "Swallowing safety",
+      "objective": "Apply safe nursing assessment and clinical judgement to nutrition and hydration scenarios.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "During a meal, a patient begins coughing repeatedly and develops a wet-sounding voice after a sip of water. What should the nurse do first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Offer thicker fluid without an assessment"
+        },
+        {
+          "id": "B",
+          "text": "Stop oral intake and seek prompt swallowing/clinical assessment according to local policy"
+        },
+        {
+          "id": "C",
+          "text": "Encourage the patient to finish quickly"
+        },
+        {
+          "id": "D",
+          "text": "Lay the patient flat"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Coughing and a wet voice during intake may indicate impaired swallowing and aspiration risk. Stop the attempt, maintain safety and obtain appropriate assessment; do not independently prescribe texture modification.",
+      "sources": [
+        "SRC-NICE-CG32"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "BC031-003",
+      "version": 1,
+      "course": "Basic Care and Comfort",
+      "subject": "Nutrition, Hydration and Feeding Safety",
+      "topic": "Enteral tube safety",
+      "objective": "Apply safe nursing assessment and clinical judgement to nutrition and hydration scenarios.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A feeding tube's position is uncertain after the patient returns from imaging. What is the safest action before using it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inject air and listen over the stomach"
+        },
+        {
+          "id": "B",
+          "text": "Compare external length only"
+        },
+        {
+          "id": "C",
+          "text": "Do not use the tube until position is confirmed by the approved method"
+        },
+        {
+          "id": "D",
+          "text": "Flush with water to see whether resistance is present"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "An uncertain tube must not be used. Follow the tube-specific local protocol for confirmation. The air-auscultation method and external length alone do not establish safe position.",
+      "sources": [
+        "SRC-NICE-CG32"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "BC031-004",
+      "version": 1,
+      "course": "Basic Care and Comfort",
+      "subject": "Nutrition, Hydration and Feeding Safety",
+      "topic": "Refeeding risk",
+      "objective": "Apply safe nursing assessment and clinical judgement to nutrition and hydration scenarios.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient reports minimal food intake for 12 days and has marked recent weight loss. What is the priority before advancing nutritional support?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Start the full calculated feed rate immediately"
+        },
+        {
+          "id": "B",
+          "text": "Assess refeeding risk and obtain the prescribed specialist nutrition and monitoring plan"
+        },
+        {
+          "id": "C",
+          "text": "Restrict all fluids without an order"
+        },
+        {
+          "id": "D",
+          "text": "Wait until the patient develops oedema"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Prolonged minimal intake and weight loss warrant assessment for refeeding risk. Nutrition may need cautious initiation with prescribed thiamine, electrolyte and fluid monitoring; the nurse should not independently prescribe the regimen.",
+      "sources": [
+        "SRC-NICE-CG32"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "BC031-005",
+      "version": 1,
+      "course": "Basic Care and Comfort",
+      "subject": "Nutrition, Hydration and Feeding Safety",
+      "topic": "Fluid balance",
+      "objective": "Apply safe nursing assessment and clinical judgement to nutrition and hydration scenarios.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A fluid balance chart shows a large positive balance over 24 hours. Which interpretation is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The patient definitely has pulmonary oedema"
+        },
+        {
+          "id": "B",
+          "text": "The chart proves the patient is adequately hydrated"
+        },
+        {
+          "id": "C",
+          "text": "Verify entries and time period, assess clinical findings and trends, then escalate concerns"
+        },
+        {
+          "id": "D",
+          "text": "Ignore the chart if urine is present"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "A chart is one source of information. Verify accuracy and interpret with weight, respiratory status, oedema, observations, renal/cardiac context and clinical trend; it does not independently diagnose overload.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-NICE-CG32"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

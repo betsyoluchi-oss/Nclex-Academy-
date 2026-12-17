@@ -1,7 +1,7 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 41,
-  "last_updated": "2026-12-08",
+  "version": 42,
+  "last_updated": "2026-12-17",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
     {
@@ -213,6 +213,13 @@
       "title": "Nursing Foundations: Professional Role, Nursing Process and Communication",
       "item_count": 20,
       "review_status": "Draft; source verification and qualified clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-BC-031",
+      "path": "./question-bank/batch-031-nutrition-hydration-feeding-safety.json",
+      "title": "Basic Care and Comfort: Nutrition, Hydration and Feeding Safety",
+      "item_count": 5,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
     }
   ],
   "actual_item_count": 578,

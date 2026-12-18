@@ -1,7 +1,7 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 42,
-  "last_updated": "2026-12-17",
+  "version": 43,
+  "last_updated": "2026-12-18",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
     {
@@ -220,9 +220,16 @@
       "title": "Basic Care and Comfort: Nutrition, Hydration and Feeding Safety",
       "item_count": 5,
       "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-BC-032",
+      "path": "./question-bank/batch-032-elimination-urinary-bowel-management.json",
+      "title": "Basic Care and Comfort: Elimination, Urinary Function and Bowel Management",
+      "item_count": 5,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
     }
   ],
-  "actual_item_count": 578,
+  "actual_item_count": 583,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

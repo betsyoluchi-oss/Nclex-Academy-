@@ -1,0 +1,279 @@
+{
+  "bank_id": "NCLEXA-BC-032",
+  "title": "Basic Care and Comfort: Elimination, Urinary Function and Bowel Management",
+  "version": 1,
+  "created_date": "2026-12-18",
+  "content_scope": "Urinary assessment, retention, catheter-associated infection prevention, constipation, diarrhoea, bowel red flags and stoma observation.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft; source verification and qualified human clinical/educational review pending. Not a validated NCLEX predictor or clinical decision aid.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/files/2026_rn_test-plan.pdf",
+      "publisher": "National Council of State Boards of Nursing",
+      "published": "2026",
+      "accessed": "2026-12-18",
+      "use": "Basic Care and Comfort and clinical judgement."
+    },
+    {
+      "source_id": "SRC-CDC-CAUTI-2025",
+      "title": "Clinical Safety: Preventing Catheter-associated Urinary Tract Infections",
+      "url": "https://www.cdc.gov/uti/hcp/clinical-safety/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "published": "Reviewed 27 June 2025",
+      "accessed": "2026-12-18",
+      "use": "Catheter indication, maintenance, closed drainage and prompt removal."
+    },
+    {
+      "source_id": "SRC-NICE-NG113",
+      "title": "Urinary tract infection (catheter-associated): antimicrobial prescribing",
+      "url": "https://www.nice.org.uk/guidance/ng113/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence",
+      "published": "Guideline NG113; check current version",
+      "accessed": "2026-12-18",
+      "use": "Symptomatic catheter-associated UTI, sampling, escalation and antimicrobial stewardship."
+    },
+    {
+      "source_id": "SRC-NHS-CATHETER",
+      "title": "Living with a urinary catheter",
+      "url": "https://www.nhs.uk/tests-and-treatments/urinary-catheters/living-with/",
+      "publisher": "National Health Service",
+      "published": "Current NHS patient guidance",
+      "accessed": "2026-12-18",
+      "use": "Everyday catheter hygiene and drainage bag positioning."
+    }
+  ],
+  "items": [
+    {
+      "id": "BC032-001",
+      "version": 1,
+      "course": "Basic Care and Comfort",
+      "subject": "Elimination and Continence",
+      "topic": "Urinary retention",
+      "objective": "Recognise cues of possible acute urinary retention and prioritise assessment.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "An older adult who usually voids independently reports lower abdominal pressure. The patient has passed only a few drops of urine despite repeated attempts. Which action is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Document the small void as adequate output"
+        },
+        {
+          "id": "B",
+          "text": "Arrange prompt clinical assessment for possible urinary retention"
+        },
+        {
+          "id": "C",
+          "text": "Restrict oral fluids until a full void occurs"
+        },
+        {
+          "id": "D",
+          "text": "Reassure the patient that frequent small voids are expected with ageing"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Pain/pressure with inability to empty and only small-volume voids can indicate acute retention. Prompt assessment is needed; a small void does not exclude a full bladder. Do not impose fluid restriction or dismiss the change.",
+      "sources": [
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "BC032-002",
+      "version": 1,
+      "course": "Basic Care and Comfort",
+      "subject": "Elimination and Continence",
+      "topic": "Catheter specimen collection",
+      "objective": "Select the appropriate sampling site for urine culture in a catheterised patient.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Generate solutions",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with an indwelling urinary catheter develops new symptoms that prompt a urine culture. The catheter has a designated sampling port. Where should the nurse obtain the specimen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "From the bottom of the drainage bag"
+        },
+        {
+          "id": "B",
+          "text": "From the sampling port using aseptic technique, following local policy"
+        },
+        {
+          "id": "C",
+          "text": "By disconnecting the catheter tubing and collecting the first urine that drains"
+        },
+        {
+          "id": "D",
+          "text": "From the outside of the drainage bag tap"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "When a sampling port is provided, obtain the specimen from that port using aseptic technique and local procedure. Urine from the drainage bag is not an appropriate culture specimen; unnecessary disconnection compromises the closed system.",
+      "sources": [
+        "SRC-NICE-NG113",
+        "SRC-CDC-CAUTI-2025"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "BC032-003",
+      "version": 1,
+      "course": "Basic Care and Comfort",
+      "subject": "Elimination and Continence",
+      "topic": "Catheter-associated bacteriuria",
+      "objective": "Differentiate urine appearance from evidence of symptomatic infection.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Analyse cues",
+        "Prioritise hypotheses"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A long-term catheterised patient has cloudy, strong-smelling urine but is otherwise at baseline and reports no new symptoms. Which interpretation is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cloudiness confirms symptomatic catheter-associated UTI and antibiotics are required"
+        },
+        {
+          "id": "B",
+          "text": "Urine appearance alone does not establish symptomatic infection; assess for new symptoms and follow local guidance"
+        },
+        {
+          "id": "C",
+          "text": "The catheter should be irrigated with antiseptic solution"
+        },
+        {
+          "id": "D",
+          "text": "The drainage bag should be disconnected and replaced immediately in every case"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Bacteriuria is common with long-term catheters, and appearance or odour alone does not diagnose symptomatic infection. Assess for new clinical features and use local diagnostic and antimicrobial guidance. Routine prophylactic antibiotics or antiseptic irrigation are not appropriate.",
+      "sources": [
+        "SRC-NICE-NG113",
+        "SRC-CDC-CAUTI-2025"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "BC032-004",
+      "version": 1,
+      "course": "Basic Care and Comfort",
+      "subject": "Elimination and Continence",
+      "topic": "Constipation red flags",
+      "objective": "Recognise symptoms requiring urgent assessment rather than routine constipation treatment.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Recognise cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with constipation develops worsening severe abdominal pain, marked distension, repeated vomiting and inability to pass flatus. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer the usual laxative and reassess tomorrow"
+        },
+        {
+          "id": "B",
+          "text": "Encourage a high-fibre meal immediately"
+        },
+        {
+          "id": "C",
+          "text": "Seek urgent clinical assessment for possible bowel obstruction or acute abdominal pathology"
+        },
+        {
+          "id": "D",
+          "text": "Document expected constipation in an older adult"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Severe pain, distension, vomiting and inability to pass flatus are red flags for possible obstruction or other acute abdominal pathology. Do not treat as uncomplicated constipation or delay urgent assessment.",
+      "sources": [
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "BC032-005",
+      "version": 1,
+      "course": "Basic Care and Comfort",
+      "subject": "Elimination and Continence",
+      "topic": "Catheter-associated infection prevention",
+      "objective": "Identify a maintenance practice that reduces catheter-associated infection risk.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Basic Care and Comfort",
+      "cjmm": [
+        "Generate solutions",
+        "Take action"
+      ],
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which nursing action best supports prevention of catheter-associated urinary tract infection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keep the drainage bag above bladder level"
+        },
+        {
+          "id": "B",
+          "text": "Disconnect the drainage system daily to rinse the tubing"
+        },
+        {
+          "id": "C",
+          "text": "Review catheter necessity and remove it promptly when no longer indicated under an authorised plan"
+        },
+        {
+          "id": "D",
+          "text": "Request prophylactic antibiotics for every patient with an indwelling catheter"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Minimising catheter use and duration is a central prevention strategy. Maintain a closed drainage system and avoid unnecessary disconnection; routine prophylactic antibiotics are not recommended solely because a catheter is present.",
+      "sources": [
+        "SRC-CDC-CAUTI-2025",
+        "SRC-NICE-NG113"
+      ],
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

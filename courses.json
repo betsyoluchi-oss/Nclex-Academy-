@@ -1,5 +1,5 @@
 {
-  "version": 25,
+  "version": 26,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -259,7 +259,10 @@
             "Safe mobility and transfers",
             "Positioning, pressure, shear and friction",
             "Individualised falls prevention and post-fall care",
-            "Nutritional screening, oral intake, enteral feeding safety, hydration and refeeding risk"
+            "Nutritional screening, oral intake, enteral feeding safety, hydration and refeeding risk",
+            "Urinary assessment, retention and continence care",
+            "Catheter necessity, maintenance and infection prevention",
+            "Constipation, diarrhoea, bowel red flags and stoma support"
           ],
           "available_lessons": [
             {
@@ -272,6 +275,12 @@
               "day": 25,
               "title": "Nutrition, hydration, feeding support and fluid balance",
               "path": "./lessons/day-25-nutrition-hydration-feeding-fluid-balance.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 26,
+              "title": "Elimination, urinary function and bowel management",
+              "path": "./lessons/day-26-elimination-urinary-bowel-management.html",
               "status": "draft-teaching-module"
             }
           ]

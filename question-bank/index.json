@@ -1,7 +1,7 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 43,
-  "last_updated": "2026-12-18",
+  "version": 44,
+  "last_updated": "2026-12-19",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
     {
@@ -225,6 +225,13 @@
       "id": "NCLEXA-BC-032",
       "path": "./question-bank/batch-032-elimination-urinary-bowel-management.json",
       "title": "Basic Care and Comfort: Elimination, Urinary Function and Bowel Management",
+      "item_count": 5,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-BC-033",
+      "path": "./question-bank/batch-033-infection-prevention-aseptic-wound-care.json",
+      "title": "Basic Care and Comfort: Infection Prevention, Aseptic Technique and Wound Care",
       "item_count": 5,
       "review_status": "Draft; source verification and qualified human clinical/educational review pending"
     }

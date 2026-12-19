@@ -1,5 +1,5 @@
 {
-  "version": 26,
+  "version": 27,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -237,13 +237,25 @@
         {
           "id": "safety",
           "title": "Safety and infection prevention",
-          "status": "planned",
+          "status": "active-draft",
           "topics": [
             "Patient identification and safety checks",
             "Falls and injury prevention",
             "Standard and transmission-based precautions",
             "Aseptic technique",
-            "Pressure injury prevention"
+            "Pressure injury prevention",
+            "Standard precautions, hand hygiene and risk-based PPE",
+            "Transmission-based precautions and patient placement",
+            "Aseptic non-touch technique and key-part protection",
+            "Wound assessment, dressing principles and infection escalation"
+          ],
+          "available_lessons": [
+            {
+              "day": 27,
+              "title": "Infection prevention, aseptic technique and wound care",
+              "path": "./lessons/day-27-infection-prevention-aseptic-technique-wound-care.html",
+              "status": "draft-teaching-module"
+            }
           ]
         },
         {

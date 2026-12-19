@@ -1,0 +1,289 @@
+{
+  "bank_id": "NCLEXA-BC-033",
+  "title": "Basic Care and Comfort: Infection Prevention, Aseptic Technique and Wound Care",
+  "version": 1,
+  "created_date": "2026-12-19",
+  "content_scope": "Standard precautions, hand hygiene, PPE, transmission-based precautions, aseptic non-touch technique, wound assessment, surgical dressing principles, sharps safety and infection escalation.",
+  "provenance": "Original NCLEX Academy questions authored for learning; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft; source verification and qualified human clinical/educational review pending. Not a validated NCLEX predictor or clinical decision aid.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/files/2026_rn_test-plan.pdf",
+      "publisher": "National Council of State Boards of Nursing",
+      "published": "2026",
+      "accessed": "2026-12-19",
+      "use": "Exam alignment and client-needs categories."
+    },
+    {
+      "source_id": "SRC-CDC-STANDARD-2024",
+      "title": "Standard Precautions for All Patient Care",
+      "url": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "published": "Reviewed 3 April 2024",
+      "accessed": "2026-12-19",
+      "use": "Standard precautions, hand hygiene and PPE risk assessment."
+    },
+    {
+      "source_id": "SRC-CDC-CORE",
+      "title": "Core Infection Prevention and Control Practices for Safe Healthcare Delivery in All Settings",
+      "url": "https://www.cdc.gov/infection-control/hcp/core-practices/",
+      "publisher": "Centers for Disease Control and Prevention",
+      "published": "Current online guidance",
+      "accessed": "2026-12-19",
+      "use": "Hand hygiene, PPE, equipment reprocessing and safe care practices."
+    },
+    {
+      "source_id": "SRC-WHO-IPC-2022",
+      "title": "Standard precautions for the prevention and control of infections: aide-memoire",
+      "url": "https://www.who.int/publications/i/item/WHO-UHL-IHS-IPC-2022.1",
+      "publisher": "World Health Organization",
+      "published": "20 June 2022",
+      "accessed": "2026-12-19",
+      "use": "Core IPC practices across healthcare settings."
+    },
+    {
+      "source_id": "SRC-NICE-NG125",
+      "title": "Surgical site infections: prevention and treatment",
+      "url": "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence",
+      "published": "Guideline NG125; online recommendations",
+      "accessed": "2026-12-19",
+      "use": "Aseptic non-touch technique for surgical dressing changes and wound-care principles."
+    }
+  ],
+  "items": [
+    {
+      "id": "BC033-001",
+      "version": 1,
+      "course": "Basic Care and Comfort",
+      "subject": "Infection Prevention",
+      "topic": "Hand hygiene after glove removal",
+      "objective": "Apply standard precautions after glove removal.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Prevention and Control",
+      "cjmm": [
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A nurse removes gloves after emptying a patient's urinary drainage bag. What should the nurse do next?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Put on a new pair of gloves without cleaning the hands"
+        },
+        {
+          "id": "B",
+          "text": "Perform hand hygiene"
+        },
+        {
+          "id": "C",
+          "text": "Wipe the gloves with alcohol and reuse them"
+        },
+        {
+          "id": "D",
+          "text": "Wait until the end of the shift to wash the hands"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Hand hygiene is required after glove removal. Gloves can have defects or become contaminated during removal and do not replace hand hygiene.",
+      "sources": [
+        "SRC-CDC-STANDARD-2024",
+        "SRC-CDC-CORE"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "risk_level": "Low",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "BC033-002",
+      "version": 1,
+      "course": "Basic Care and Comfort",
+      "subject": "Aseptic Technique",
+      "topic": "Protecting key parts during a dressing change",
+      "objective": "Recognise contamination during aseptic non-touch technique.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Prevention and Control",
+      "cjmm": [
+        "Recognise cues",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "During an aseptic non-touch dressing change, the sterile forceps tip touches the bed linen. What is the safest action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue because the forceps still look clean"
+        },
+        {
+          "id": "B",
+          "text": "Wipe the tip with a dry gauze and continue"
+        },
+        {
+          "id": "C",
+          "text": "Treat the forceps as contaminated and replace them or re-establish the field according to policy"
+        },
+        {
+          "id": "D",
+          "text": "Cover the tip with a clean glove"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "A key part that contacts a non-sterile surface is contaminated. Do not attempt to make it acceptable by wiping or covering it; replace it and restore asepsis using the approved procedure.",
+      "sources": [
+        "SRC-NICE-NG125",
+        "SRC-WHO-IPC-2022"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "BC033-003",
+      "version": 1,
+      "course": "Basic Care and Comfort",
+      "subject": "Standard Precautions",
+      "topic": "PPE selection by exposure risk",
+      "objective": "Select PPE according to anticipated exposure.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Prevention and Control",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A nurse is irrigating a wound where splashing of drainage is reasonably anticipated. Which PPE selection best addresses the exposure risk?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gloves only, regardless of splash risk"
+        },
+        {
+          "id": "B",
+          "text": "Gloves, and gown or apron plus mask and eye/face protection appropriate to the anticipated splash"
+        },
+        {
+          "id": "C",
+          "text": "A surgical cap only"
+        },
+        {
+          "id": "D",
+          "text": "No PPE if the patient has no documented infection"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Standard precautions apply regardless of known infection status. PPE is selected through risk assessment; anticipated splash requires protection of hands, clothing and mucous membranes as appropriate to the task and policy.",
+      "sources": [
+        "SRC-CDC-STANDARD-2024",
+        "SRC-CDC-CORE"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "risk_level": "Moderate",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "BC033-004",
+      "version": 1,
+      "course": "Basic Care and Comfort",
+      "subject": "Wound Care",
+      "topic": "Recognising wound infection and deterioration",
+      "objective": "Prioritise assessment and escalation when wound and systemic cues occur together.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Reduction of Risk Potential",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A postoperative patient reports worsening wound pain. The dressing has increased drainage, the surrounding skin is warmer, and the patient is newly confused and shivery. What is the priority nursing action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Change the dressing and reassess at the next routine observation round"
+        },
+        {
+          "id": "B",
+          "text": "Assess the patient promptly and escalate for possible infection and acute deterioration using the local pathway"
+        },
+        {
+          "id": "C",
+          "text": "Apply an over-the-counter topical antibiotic without an order"
+        },
+        {
+          "id": "D",
+          "text": "Document the findings as expected postoperative healing"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Worsening local wound findings combined with new confusion and rigors may indicate infection with systemic deterioration. Assess promptly, compare observations with baseline and escalate; dressing care alone is insufficient.",
+      "sources": [
+        "SRC-NICE-NG125",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "BC033-005",
+      "version": 1,
+      "course": "Basic Care and Comfort",
+      "subject": "Sharps Safety",
+      "topic": "Immediate sharps disposal",
+      "objective": "Choose safe handling of a used needle.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Prevention and Control",
+      "cjmm": [
+        "Take action"
+      ],
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "After administering an injection, a nurse is holding a used needle. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Recap the needle with both hands before disposal"
+        },
+        {
+          "id": "B",
+          "text": "Place it on the medication trolley until the end of the round"
+        },
+        {
+          "id": "C",
+          "text": "Dispose of it immediately at the point of use in the approved sharps container, following local policy"
+        },
+        {
+          "id": "D",
+          "text": "Remove the needle manually and place it in general waste"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Immediate disposal at the point of use reduces needlestick risk. Do not recap, leave used sharps unattended or manually separate them unless a specific engineered procedure and policy require it.",
+      "sources": [
+        "SRC-CDC-CORE",
+        "SRC-WHO-IPC-2022"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "risk_level": "High",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

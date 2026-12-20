@@ -1,7 +1,7 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 44,
-  "last_updated": "2026-12-19",
+  "version": 45,
+  "last_updated": "2026-12-20",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
     {
@@ -232,6 +232,13 @@
       "id": "NCLEXA-BC-033",
       "path": "./question-bank/batch-033-infection-prevention-aseptic-wound-care.json",
       "title": "Basic Care and Comfort: Infection Prevention, Aseptic Technique and Wound Care",
+      "item_count": 5,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-MS-034",
+      "path": "./question-bank/batch-034-medication-administration-safety.json",
+      "title": "Medication Administration and Medication Safety",
       "item_count": 5,
       "review_status": "Draft; source verification and qualified human clinical/educational review pending"
     }

@@ -1,5 +1,5 @@
 {
-  "version": 27,
+  "version": 28,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -318,7 +318,16 @@
             "Medication reconciliation",
             "Rights and checks of medication administration",
             "Allergy and adverse reaction response",
-            "Documentation and patient education"
+            "Documentation and patient education",
+            "Medication order verification, reconciliation, high-alert medicines, dosage calculation, adverse reactions and medication-error response"
+          ],
+          "available_lessons": [
+            {
+              "day": 28,
+              "title": "Medication administration and medication safety",
+              "path": "./lessons/day-28-medication-administration-safety.html",
+              "status": "draft-teaching-module"
+            }
           ]
         }
       ]

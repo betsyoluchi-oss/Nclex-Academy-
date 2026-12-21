@@ -1,7 +1,7 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 45,
-  "last_updated": "2026-12-20",
+  "version": 46,
+  "last_updated": "2026-12-21",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
     {
@@ -241,9 +241,16 @@
       "title": "Medication Administration and Medication Safety",
       "item_count": 5,
       "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-PH-035",
+      "path": "./question-bank/batch-035-pharmacology-foundations-pk-pd.json",
+      "title": "Pharmacology Foundations: Pharmacokinetics and Pharmacodynamics",
+      "item_count": 5,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
     }
   ],
-  "actual_item_count": 583,
+  "actual_item_count": 588,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

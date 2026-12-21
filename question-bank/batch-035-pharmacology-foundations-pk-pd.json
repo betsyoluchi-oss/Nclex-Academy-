@@ -1,0 +1,267 @@
+{
+  "bank_id": "NCLEXA-PH-035",
+  "title": "Pharmacology Foundations: Pharmacokinetics and Pharmacodynamics",
+  "version": 1,
+  "created_date": "2026-12-21",
+  "content_scope": "ADME, bioavailability, half-life, steady state, receptor actions, potency and efficacy.",
+  "provenance": "Original NCLEX Academy items; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft; source verification and qualified human clinical/educational review pending.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/files/2026_rn_test-plan.pdf",
+      "publisher": "NCSBN",
+      "published": "2026",
+      "accessed": "2026-12-21",
+      "use": "Pharmacological and parenteral therapies."
+    },
+    {
+      "source_id": "SRC-OPENRN-PHARM-2023",
+      "title": "Nursing Pharmacology, Chapter 1",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK595006/",
+      "publisher": "Open RN / NCBI Bookshelf",
+      "published": "2023",
+      "accessed": "2026-12-21",
+      "use": "ADME and receptor pharmacology."
+    },
+    {
+      "source_id": "SRC-OPENSTAX-PHARM",
+      "title": "Pharmacology for Nurses: Pharmacokinetics and Pharmacodynamics",
+      "url": "https://openstax.org/books/pharmacology/pages/2-2-pharmacokinetics-and-pharmacodynamics",
+      "publisher": "OpenStax",
+      "published": "2024",
+      "accessed": "2026-12-21",
+      "use": "Half-life, dose response, potency and efficacy."
+    },
+    {
+      "source_id": "SRC-STATPEARLS-PK",
+      "title": "Pharmacokinetics",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557744/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "published": "Updated 30 July 2023",
+      "accessed": "2026-12-21",
+      "use": "Clearance, half-life and altered physiology."
+    }
+  ],
+  "items": [
+    {
+      "id": "PH035-001",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "ADME classification",
+      "objective": "Distinguish pharmacokinetic processes.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A medicine is chemically transformed by enzymes, often in the liver, before metabolites are eliminated. Which process is described?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Absorption"
+        },
+        {
+          "id": "B",
+          "text": "Distribution"
+        },
+        {
+          "id": "C",
+          "text": "Metabolism"
+        },
+        {
+          "id": "D",
+          "text": "Receptor antagonism"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Metabolism chemically transforms a drug and may produce inactive, active or toxic metabolites. Excretion is removal from the body.",
+      "sources": [
+        "SRC-OPENRN-PHARM-2023"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH035-002",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Renal clearance and safety",
+      "objective": "Recognise patient factors altering exposure.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient's renal function has declined since a medicine substantially cleared by the kidneys was prescribed. What is the safest nursing action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Independently halve the prescribed dose"
+        },
+        {
+          "id": "B",
+          "text": "Ignore the result if there are no symptoms"
+        },
+        {
+          "id": "C",
+          "text": "Review the current order and relevant data, then seek prescriber or pharmacist review through the approved pathway"
+        },
+        {
+          "id": "D",
+          "text": "Give an extra dose to compensate for slower elimination"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Reduced renal clearance can increase exposure to some medicines or active metabolites. Identify the change and obtain medicine-specific review; do not independently alter a prescription outside authorised protocols.",
+      "sources": [
+        "SRC-STATPEARLS-PK",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH035-003",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Agonist and antagonist",
+      "objective": "Identify receptor antagonist action.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "Which description best fits a receptor antagonist?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Binds to and activates a receptor"
+        },
+        {
+          "id": "B",
+          "text": "Binds without activating the receptor and blocks agonist action"
+        },
+        {
+          "id": "C",
+          "text": "Always produces a greater maximal response than an agonist"
+        },
+        {
+          "id": "D",
+          "text": "Increases renal excretion of every medicine"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "An antagonist binds without activating the receptor and reduces or blocks agonist action.",
+      "sources": [
+        "SRC-OPENRN-PHARM-2023",
+        "SRC-OPENSTAX-PHARM"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH035-004",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Half-life and steady state",
+      "objective": "Interpret an approximate time to steady state.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Evaluate outcomes"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "For a medicine with approximately first-order elimination and stable dosing, which statement is a general teaching estimate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Steady state is always reached after one half-life"
+        },
+        {
+          "id": "B",
+          "text": "About four to five half-lives are often needed to approach steady state"
+        },
+        {
+          "id": "C",
+          "text": "Half-life is the time required for every drug to be completely removed"
+        },
+        {
+          "id": "D",
+          "text": "Half-life alone determines whether another dose is safe"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "For many medicines with first-order kinetics, roughly four to five half-lives is a common estimate for approaching steady state. It is not universal and does not replace medicine-specific monitoring.",
+      "sources": [
+        "SRC-OPENSTAX-PHARM",
+        "SRC-STATPEARLS-PK"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH035-005",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Potency versus efficacy",
+      "objective": "Differentiate potency from efficacy.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Two medicines are compared in the same experimental system. Medicine X produces a specified effect at a lower concentration than Y, but both produce the same maximum effect. Which conclusion is supported?",
+      "options": [
+        {
+          "id": "A",
+          "text": "X is more potent in this comparison, but not more efficacious"
+        },
+        {
+          "id": "B",
+          "text": "X is more efficacious because it needs less drug"
+        },
+        {
+          "id": "C",
+          "text": "Y has greater potency because it needs more drug"
+        },
+        {
+          "id": "D",
+          "text": "Potency and efficacy mean the same thing"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Potency concerns the amount or concentration needed for a specified effect; efficacy concerns the maximum effect. They are different properties.",
+      "sources": [
+        "SRC-OPENSTAX-PHARM",
+        "SRC-OPENRN-PHARM-2023"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

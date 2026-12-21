@@ -412,7 +412,7 @@
         {
           "id": "pharmacology",
           "title": "Pharmacology",
-          "status": "planned",
+          "status": "active-draft",
           "topics": [
             "Pharmacokinetics and pharmacodynamics",
             "Autonomic and cardiovascular medicines",
@@ -420,7 +420,19 @@
             "Antimicrobials",
             "Analgesics and anti-inflammatory medicines",
             "Psychotropic medicines",
-            "High-alert medicines and monitoring"
+            "High-alert medicines and monitoring",
+            "ADME, bioavailability, clearance, half-life and steady state",
+            "Agonists, partial agonists and antagonists",
+            "Dose-response, potency, efficacy and therapeutic window",
+            "Patient-specific pharmacokinetic variation and monitoring"
+          ],
+          "available_lessons": [
+            {
+              "day": 29,
+              "title": "Pharmacology foundations: pharmacokinetics and pharmacodynamics",
+              "path": "./lessons/day-29-pharmacology-foundations-pk-pd.html",
+              "status": "draft-teaching-module"
+            }
           ]
         },
         {

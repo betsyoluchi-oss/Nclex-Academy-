@@ -1,0 +1,269 @@
+{
+  "bank_id": "NCLEXA-PH-036",
+  "title": "Autonomic and Cardiovascular Pharmacology I",
+  "version": 1,
+  "created_date": "2026-12-22",
+  "content_scope": "Autonomic receptor foundations, beta blockers, ACE inhibitors, ARBs, calcium-channel blockers and diuretics.",
+  "provenance": "Original NCLEX Academy items; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft; source verification and qualified human clinical/educational review pending.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/files/2026_rn_test-plan.pdf",
+      "publisher": "NCSBN",
+      "published": "2026",
+      "accessed": "2026-12-22",
+      "use": "Pharmacological and parenteral therapies."
+    },
+    {
+      "source_id": "SRC-OPENRN-PHARM-2023",
+      "title": "Nursing Pharmacology",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK595006/",
+      "publisher": "Open RN / NCBI Bookshelf",
+      "published": "2023",
+      "accessed": "2026-12-22",
+      "use": "Receptor pharmacology and medicine safety."
+    },
+    {
+      "source_id": "SRC-STATPEARLS-ANTIHYP",
+      "title": "Antihypertensive Medications",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430896/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "accessed": "2026-12-22",
+      "use": "Major antihypertensive classes and monitoring."
+    },
+    {
+      "source_id": "SRC-NICE-NG136",
+      "title": "Hypertension in adults: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng136",
+      "publisher": "NICE",
+      "accessed": "2026-12-22",
+      "use": "Adult hypertension management context; apply current updates."
+    }
+  ],
+  "items": [
+    {
+      "id": "PH036-001",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Beta blockers and assessment",
+      "objective": "Recognise a need to withhold and escalate according to prescribed parameters.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient is prescribed a beta blocker with a specific pre-administration pulse parameter. The current pulse is below that parameter and the patient reports light-headedness. What is the nurse's best action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer the medicine because the dose is scheduled"
+        },
+        {
+          "id": "B",
+          "text": "Withhold it according to the authorised parameter, assess the patient and promptly notify the appropriate clinician"
+        },
+        {
+          "id": "C",
+          "text": "Give half the dose without contacting the prescriber"
+        },
+        {
+          "id": "D",
+          "text": "Ask the patient to walk to increase the pulse"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "The prescribed parameter and symptomatic bradycardia require assessment and escalation before administration. Nurses should not invent a new dose or override the authorised order.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-OPENRN-PHARM-2023"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH036-002",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "ACE inhibitors and potassium",
+      "objective": "Identify an important laboratory safety cue for ACE inhibitor therapy.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient taking an ACE inhibitor has a newly elevated serum potassium result compared with baseline. Which concern is most directly relevant?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hypoglycaemia caused by increased insulin release"
+        },
+        {
+          "id": "B",
+          "text": "Hyperkalaemia with potential cardiac conduction effects"
+        },
+        {
+          "id": "C",
+          "text": "Severe hypocalcaemia in every patient"
+        },
+        {
+          "id": "D",
+          "text": "Reduced risk of dysrhythmia"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "ACE inhibitors can increase potassium. The result, trend, symptoms, renal function and interacting medicines need prompt medicine-specific clinical review; severity determines urgency.",
+      "sources": [
+        "SRC-OPENRN-PHARM-2023",
+        "SRC-STATPEARLS-ANTIHYP"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH036-003",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Calcium-channel blocker classes",
+      "objective": "Differentiate cardiovascular effects of non-dihydropyridine calcium-channel blockers.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "Which prescribed medicine is in the non-dihydropyridine calcium-channel blocker group and can slow AV-node conduction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Amlodipine"
+        },
+        {
+          "id": "B",
+          "text": "Verapamil"
+        },
+        {
+          "id": "C",
+          "text": "Hydrochlorothiazide"
+        },
+        {
+          "id": "D",
+          "text": "Losartan"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Verapamil is a non-dihydropyridine calcium-channel blocker with effects on cardiac conduction and contractility. Amlodipine is a dihydropyridine and acts predominantly on vascular smooth muscle.",
+      "sources": [
+        "SRC-OPENRN-PHARM-2023",
+        "SRC-STATPEARLS-ANTIHYP"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH036-004",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Diuretics and potassium",
+      "objective": "Recognise hyperkalaemia risk with potassium-sparing diuretics.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient taking spironolactone has worsening renal function. Which laboratory result is the priority to review for a medication-related safety concern?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Serum potassium"
+        },
+        {
+          "id": "B",
+          "text": "Serum amylase only"
+        },
+        {
+          "id": "C",
+          "text": "Haemoglobin only"
+        },
+        {
+          "id": "D",
+          "text": "Serum lipase only"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Spironolactone can increase potassium, and impaired renal function can further increase hyperkalaemia risk. Review potassium and the full clinical picture and escalate according to urgency and local policy.",
+      "sources": [
+        "SRC-OPENRN-PHARM-2023",
+        "SRC-STATPEARLS-ANTIHYP"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH036-005",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "ACE inhibitor angioedema",
+      "objective": "Prioritise emergency response to suspected angioedema.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "High",
+      "format": "single_best_answer",
+      "stem": "A patient taking an ACE inhibitor develops tongue swelling and difficulty breathing. What is the priority nursing action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Document the symptom and reassess at the next routine observation"
+        },
+        {
+          "id": "B",
+          "text": "Offer oral fluids and wait for improvement"
+        },
+        {
+          "id": "C",
+          "text": "Activate the emergency response pathway and support airway and breathing within competence"
+        },
+        {
+          "id": "D",
+          "text": "Ask the patient to take the next scheduled dose with food"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Tongue swelling with breathing difficulty suggests potentially life-threatening angioedema. Emergency airway and breathing support and immediate escalation take priority.",
+      "sources": [
+        "SRC-OPENRN-PHARM-2023",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

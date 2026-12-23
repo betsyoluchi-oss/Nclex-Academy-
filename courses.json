@@ -1,5 +1,5 @@
 {
-  "version": 28,
+  "version": 29,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -425,7 +425,8 @@
             "Agonists, partial agonists and antagonists",
             "Dose-response, potency, efficacy and therapeutic window",
             "Patient-specific pharmacokinetic variation and monitoring",
-            "Autonomic receptor actions and cardiovascular pharmacology: beta blockers, ACE inhibitors, ARBs, calcium-channel blockers and diuretics"
+            "Autonomic receptor actions and cardiovascular pharmacology: beta blockers, ACE inhibitors, ARBs, calcium-channel blockers and diuretics",
+            "Cardiovascular pharmacology II: nitrates, antiarrhythmics, antiplatelets, anticoagulants and lipid-lowering medicines"
           ],
           "available_lessons": [
             {
@@ -438,6 +439,12 @@
               "day": 30,
               "title": "Major drug classes I: autonomic nervous system and cardiovascular pharmacology",
               "path": "./lessons/day-30-autonomic-cardiovascular-pharmacology.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 31,
+              "title": "Cardiovascular pharmacology II: antianginals, antiarrhythmics, antithrombotics and lipid-lowering medicines",
+              "path": "./lessons/day-31-cardiovascular-pharmacology-ii-antithrombotics.html",
               "status": "draft-teaching-module"
             }
           ]

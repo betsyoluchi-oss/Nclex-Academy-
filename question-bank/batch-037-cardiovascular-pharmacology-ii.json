@@ -1,0 +1,279 @@
+{
+  "bank_id": "NCLEXA-PH-037",
+  "title": "Cardiovascular Pharmacology II: Antianginals, Antiarrhythmics, Antithrombotics and Lipid-Lowering Medicines",
+  "version": 1,
+  "created_date": "2026-12-23",
+  "content_scope": "Nitrates and interactions, antiarrhythmic monitoring principles, antiplatelet and anticoagulant distinctions, warfarin INR, DOAC bleeding safety and statin muscle adverse effects.",
+  "provenance": "Original NCLEX Academy items; not copied from commercial or live NCLEX materials.",
+  "status_note": "Draft; source verification and qualified nurse educator/pharmacist/clinical specialist review pending.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/public-files/2026_rn_test-plan.pdf",
+      "publisher": "NCSBN",
+      "published": "2026",
+      "accessed": "2026-12-23",
+      "use": "Medication safety, monitoring, interactions and patient education."
+    },
+    {
+      "source_id": "SRC-DAILYMED-APIXABAN-2026",
+      "title": "Eliquis (apixaban) current prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a454cd24-0c6d-46e8-b1e4-197388606175",
+      "publisher": "US National Library of Medicine / DailyMed",
+      "accessed": "2026-12-23",
+      "use": "Bleeding risk, interactions and thrombotic risk after premature discontinuation."
+    },
+    {
+      "source_id": "SRC-NICE-NG196",
+      "title": "Atrial fibrillation: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng196/chapter/Recommendations",
+      "publisher": "NICE",
+      "published": "2021-04-27",
+      "updated": "2021-06-30",
+      "accessed": "2026-12-23",
+      "use": "Anticoagulation decision-making and monitoring context; check for later updates."
+    },
+    {
+      "source_id": "SRC-ACC-DOAC-2026",
+      "title": "2026 ACC Scientific Statement on Direct Oral Anticoagulants",
+      "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.05.033",
+      "publisher": "American College of Cardiology",
+      "published": "2026",
+      "accessed": "2026-12-23",
+      "use": "DOAC monitoring, bleeding risk and clinical follow-up."
+    },
+    {
+      "source_id": "SRC-NHS-WARFARIN",
+      "title": "Warfarin",
+      "url": "https://www.nhs.uk/medicines/warfarin/",
+      "publisher": "NHS",
+      "accessed": "2026-12-23",
+      "use": "Patient education and INR monitoring."
+    }
+  ],
+  "items": [
+    {
+      "id": "PH037-001",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Nitrates and drug interactions",
+      "objective": "Recognise a high-risk interaction with nitrate therapy.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient prescribed sublingual nitroglycerin for angina tells the nurse they recently took sildenafil. What is the safest response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Advise the patient to take both together with food"
+        },
+        {
+          "id": "B",
+          "text": "Recognise the risk of profound hypotension, withhold nitrate administration pending urgent clinical direction, and follow the emergency plan for chest pain"
+        },
+        {
+          "id": "C",
+          "text": "Recommend doubling the nitroglycerin dose"
+        },
+        {
+          "id": "D",
+          "text": "Explain that the interaction only causes headache"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Nitrates with phosphodiesterase-5 inhibitors can cause severe hypotension. The nurse should not administer the nitrate in this setting without urgent authorised clinical direction; chest pain still requires appropriate emergency assessment.",
+      "sources": [
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH037-002",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Warfarin and INR",
+      "objective": "Interpret the purpose of INR monitoring for warfarin.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient taking warfarin asks why the clinic checks an INR. Which explanation is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It measures the anticoagulant effect of warfarin and helps guide dose adjustment against the patient's indication-specific target"
+        },
+        {
+          "id": "B",
+          "text": "It measures platelet count directly"
+        },
+        {
+          "id": "C",
+          "text": "It is used to calculate apixaban doses"
+        },
+        {
+          "id": "D",
+          "text": "A normal INR proves that no bleeding risk exists"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "INR standardises prothrombin time and is used to monitor vitamin K antagonist therapy. Target ranges are indication-specific; INR does not measure platelet count and a normal result does not eliminate bleeding risk.",
+      "sources": [
+        "SRC-NHS-WARFARIN",
+        "SRC-NICE-NG196"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH037-003",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "DOAC safety and bleeding",
+      "objective": "Prioritise suspected major bleeding in a patient taking apixaban.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "High",
+      "format": "single_best_answer",
+      "stem": "A patient taking apixaban reports black, tarry stools and dizziness. The blood pressure is lower than the patient's documented baseline. What is the priority action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wait for a routine INR result before acting"
+        },
+        {
+          "id": "B",
+          "text": "Urgently assess and escalate for suspected significant bleeding using the local emergency pathway"
+        },
+        {
+          "id": "C",
+          "text": "Reassure the patient that dark stools are expected"
+        },
+        {
+          "id": "D",
+          "text": "Advise the patient to take an additional apixaban dose"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Melaena with dizziness and a falling blood pressure may indicate significant gastrointestinal bleeding. Prompt assessment and escalation are required. INR is not a reliable measure of apixaban activity and must not delay emergency care.",
+      "sources": [
+        "SRC-DAILYMED-APIXABAN-2026",
+        "SRC-ACC-DOAC-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH037-004",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Anticoagulant interactions and patient education",
+      "objective": "Identify an unsafe unsupervised medicine addition for a patient receiving anticoagulation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient taking apixaban asks whether they can start taking over-the-counter ibuprofen regularly for joint pain. What is the best response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It is always safe because ibuprofen is available without a prescription"
+        },
+        {
+          "id": "B",
+          "text": "Discuss the potential increased bleeding risk and advise the patient to check with the prescriber or pharmacist before using it"
+        },
+        {
+          "id": "C",
+          "text": "Stop apixaban whenever ibuprofen is taken"
+        },
+        {
+          "id": "D",
+          "text": "Take twice the apixaban dose to compensate"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "NSAIDs can increase bleeding risk when combined with apixaban. The patient should obtain medicine-specific advice; anticoagulation should not be stopped or altered independently.",
+      "sources": [
+        "SRC-DAILYMED-APIXABAN-2026",
+        "SRC-ACC-DOAC-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH037-005",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Statin-associated muscle symptoms",
+      "objective": "Recognise symptoms requiring prompt review during statin therapy.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient taking a statin reports new severe muscle pain and weakness with dark urine. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Explain that these symptoms are expected and need no review"
+        },
+        {
+          "id": "B",
+          "text": "Promptly escalate for assessment of possible serious muscle injury and follow the authorised medication plan"
+        },
+        {
+          "id": "C",
+          "text": "Recommend strenuous exercise to improve muscle strength"
+        },
+        {
+          "id": "D",
+          "text": "Advise doubling the next dose"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Severe muscle symptoms with dark urine may indicate myopathy or rhabdomyolysis and require prompt clinical assessment. The nurse should escalate and follow authorised instructions rather than independently adjusting the dose.",
+      "sources": [
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

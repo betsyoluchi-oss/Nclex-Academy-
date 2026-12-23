@@ -1,7 +1,7 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 47,
-  "last_updated": "2026-12-22",
+  "version": 48,
+  "last_updated": "2026-12-23",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
     {
@@ -255,9 +255,16 @@
       "title": "Pharmacology: Autonomic and Cardiovascular Drug Classes I",
       "item_count": 5,
       "review_status": "Draft; source verification and qualified human clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-PH-037",
+      "path": "./question-bank/batch-037-cardiovascular-pharmacology-ii.json",
+      "title": "Cardiovascular Pharmacology II: Antianginals, Antiarrhythmics, Antithrombotics and Lipid-Lowering Medicines",
+      "item_count": 5,
+      "review_status": "Draft; source verification and qualified human clinical/educational review pending"
     }
   ],
-  "actual_item_count": 588,
+  "actual_item_count": 633,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

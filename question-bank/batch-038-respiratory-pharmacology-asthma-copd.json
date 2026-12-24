@@ -1,0 +1,262 @@
+{
+  "bank_id": "NCLEXA-PH-038",
+  "title": "Respiratory Pharmacology: Asthma and COPD Medicines",
+  "version": 1,
+  "created_date": "2026-12-24",
+  "content_scope": "Beta-2 agonists, inhaled corticosteroids, LABA/LAMA/SAMA, leukotriene modifiers, asthma controller-reliever distinctions, COPD maintenance/exacerbation principles, inhaler technique and deterioration.",
+  "provenance": "Original NCLEX Academy questions; draft educational content.",
+  "status_note": "All items require qualified clinical, pharmacist and nurse-educator review before use as validated exam preparation.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/publications/2026-nclex-rn-test-plan",
+      "publisher": "NCSBN",
+      "published": "2025",
+      "accessed": "2026-12-24",
+      "use": "Client-needs and clinical-judgement mapping."
+    },
+    {
+      "source_id": "SRC-GINA-2026",
+      "title": "GINA 2026 Strategy Report",
+      "url": "https://ginasthma.org/2026-gina-strategy-report/",
+      "publisher": "Global Initiative for Asthma",
+      "published": "2026",
+      "accessed": "2026-12-24",
+      "use": "Asthma ICS-containing treatment and reliever/controller distinctions."
+    },
+    {
+      "source_id": "SRC-GOLD-2026",
+      "title": "GOLD 2026 Report",
+      "url": "https://goldcopd.org/2026-gold-report/",
+      "publisher": "Global Initiative for Chronic Obstructive Lung Disease",
+      "published": "2025",
+      "accessed": "2026-12-24",
+      "use": "COPD bronchodilator maintenance and exacerbation principles."
+    }
+  ],
+  "items": [
+    {
+      "id": "PH038-001",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Asthma controller and reliever therapy",
+      "objective": "Differentiate anti-inflammatory controller treatment from reliever-only assumptions.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Generate solutions"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "An adult with asthma reports using only a short-acting beta-2 agonist whenever symptoms occur and has no inhaled corticosteroid-containing treatment. Which teaching point best reflects current GINA 2026 strategy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "SABA-only treatment is preferred when symptoms are intermittent"
+        },
+        {
+          "id": "B",
+          "text": "Asthma treatment should include an ICS-containing regimen; the appropriate reliever/controller plan should be reviewed with the prescriber"
+        },
+        {
+          "id": "C",
+          "text": "Replace the SABA with salmeterol alone"
+        },
+        {
+          "id": "D",
+          "text": "Use oral corticosteroids every day to prevent all attacks"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "GINA 2026 does not recommend SABA-only treatment for adults, adolescents or children aged 6–11 years. ICS-containing therapy reduces exacerbation risk. The specific regimen depends on age, clinical assessment, availability and an authorised plan.",
+      "sources": [
+        "SRC-GINA-2026",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH038-002",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "LABA safety in asthma",
+      "objective": "Recognise unsafe LABA monotherapy in asthma.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with asthma says they have been prescribed salmeterol as their only inhaled medicine. What is the nurse's best response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Explain that salmeterol is the preferred rapid rescue inhaler"
+        },
+        {
+          "id": "B",
+          "text": "Advise doubling the dose during sudden severe breathlessness"
+        },
+        {
+          "id": "C",
+          "text": "Promptly clarify the regimen with the prescriber because LABA monotherapy is not appropriate for asthma"
+        },
+        {
+          "id": "D",
+          "text": "Tell the patient to stop all asthma medicines permanently"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "LABAs should not be used alone to treat asthma; they should be combined with ICS in an appropriate regimen. Salmeterol is a maintenance medicine, not a rapid rescue inhaler. Clarify the order promptly rather than independently changing therapy.",
+      "sources": [
+        "SRC-GINA-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH038-003",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Inhaled corticosteroid teaching",
+      "objective": "Teach prevention of local adverse effects from ICS.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Generate solutions",
+        "Take action"
+      ],
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A patient uses a prescribed inhaled corticosteroid through a compatible pressurised metered-dose inhaler. Which action helps reduce oral candidiasis risk?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rinse the mouth and spit after inhalation"
+        },
+        {
+          "id": "B",
+          "text": "Swallow the rinse water"
+        },
+        {
+          "id": "C",
+          "text": "Use the inhaler only when sudden wheezing begins"
+        },
+        {
+          "id": "D",
+          "text": "Avoid cleaning the spacer"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Rinsing the mouth and spitting after ICS use reduces residual medication in the oropharynx and helps lower the risk of local effects such as oral candidiasis. Follow the specific product and device instructions.",
+      "sources": [
+        "SRC-GINA-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH038-004",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "COPD maintenance pharmacology",
+      "objective": "Differentiate routine COPD bronchodilator therapy from automatic ICS use.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with confirmed COPD asks whether every person with COPD should receive an inhaled corticosteroid. Which response is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes; ICS is mandatory for every person with COPD"
+        },
+        {
+          "id": "B",
+          "text": "No; the decision depends on factors such as exacerbation history, blood eosinophils, coexisting asthma and individual benefit-risk assessment"
+        },
+        {
+          "id": "C",
+          "text": "ICS replaces all bronchodilator treatment"
+        },
+        {
+          "id": "D",
+          "text": "ICS is used only as an immediate rescue medicine"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "GOLD 2026 does not recommend automatic ICS for every patient with COPD. The potential benefit, including exacerbation reduction in selected patients, must be balanced against risks such as pneumonia. Coexisting asthma is an important reason to ensure ICS-containing treatment.",
+      "sources": [
+        "SRC-GOLD-2026",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH038-005",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Recognising respiratory deterioration",
+      "objective": "Prioritise emergency escalation for signs of severe respiratory distress.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Prioritise hypotheses",
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient with asthma becomes exhausted, can speak only one or two words at a time and has markedly reduced air entry. What is the priority nursing response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arrange routine inhaler-technique teaching before further assessment"
+        },
+        {
+          "id": "B",
+          "text": "Encourage the patient to walk to improve ventilation"
+        },
+        {
+          "id": "C",
+          "text": "Activate emergency escalation and follow the acute asthma pathway while assessing and supporting airway and breathing"
+        },
+        {
+          "id": "D",
+          "text": "Wait for the next routine observation round"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Exhaustion, inability to speak and markedly reduced air entry are danger signs of potentially life-threatening asthma deterioration. Emergency escalation and acute management take priority; education and routine review must not delay care.",
+      "sources": [
+        "SRC-GINA-2026",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "version": 29,
+  "version": 30,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -426,7 +426,8 @@
             "Dose-response, potency, efficacy and therapeutic window",
             "Patient-specific pharmacokinetic variation and monitoring",
             "Autonomic receptor actions and cardiovascular pharmacology: beta blockers, ACE inhibitors, ARBs, calcium-channel blockers and diuretics",
-            "Cardiovascular pharmacology II: nitrates, antiarrhythmics, antiplatelets, anticoagulants and lipid-lowering medicines"
+            "Cardiovascular pharmacology II: nitrates, antiarrhythmics, antiplatelets, anticoagulants and lipid-lowering medicines",
+            "Respiratory pharmacology: asthma and COPD medicines, ICS-containing asthma therapy, bronchodilators, inhaler technique and escalation"
           ],
           "available_lessons": [
             {
@@ -445,6 +446,12 @@
               "day": 31,
               "title": "Cardiovascular pharmacology II: antianginals, antiarrhythmics, antithrombotics and lipid-lowering medicines",
               "path": "./lessons/day-31-cardiovascular-pharmacology-ii-antithrombotics.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 32,
+              "title": "Respiratory pharmacology: asthma and COPD medicines",
+              "path": "./lessons/day-32-respiratory-pharmacology-asthma-copd.html",
               "status": "draft-teaching-module"
             }
           ]

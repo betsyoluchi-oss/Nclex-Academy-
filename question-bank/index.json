@@ -1,7 +1,7 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 49,
-  "last_updated": "2026-12-24",
+  "version": 50,
+  "last_updated": "2026-12-25",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
     {
@@ -269,9 +269,16 @@
       "title": "Respiratory Pharmacology: Asthma and COPD Medicines",
       "item_count": 5,
       "review_status": "Draft; current source verification and qualified clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-PH-039",
+      "path": "./question-bank/batch-039-endocrine-pharmacology-diabetes-insulin-safety.json",
+      "title": "Endocrine Pharmacology I: Diabetes and Insulin Safety",
+      "item_count": 5,
+      "review_status": "Draft; current source verification and qualified clinical/educational review pending"
     }
   ],
-  "actual_item_count": 638,
+  "actual_item_count": 643,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

@@ -1,0 +1,277 @@
+{
+  "bank_id": "NCLEXA-PH-039",
+  "title": "Endocrine Pharmacology I: Diabetes and Insulin Safety",
+  "version": 1,
+  "created_date": "2026-12-25",
+  "content_scope": "Insulin classes and roles, basal/prandial/correction therapy, insulin administration safety, hypoglycaemia, DKA/HHS, selected non-insulin medicines, calculation and clinical judgement.",
+  "provenance": "Original NCLEX Academy questions; draft educational content.",
+  "status_note": "All items require qualified clinical, pharmacist and nurse-educator review before use as validated exam preparation.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/publications/2026-nclex-rn-test-plan",
+      "publisher": "NCSBN",
+      "published": "2026",
+      "accessed": "2026-12-25",
+      "use": "Client-needs and clinical-judgement mapping."
+    },
+    {
+      "source_id": "SRC-ADA-SOC-2026",
+      "title": "Standards of Care in Diabetes—2026",
+      "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+      "publisher": "American Diabetes Association",
+      "published": "2025-2026",
+      "accessed": "2026-12-25",
+      "use": "Glycaemic care, hypoglycaemia and hyperglycaemic crisis guidance."
+    },
+    {
+      "source_id": "SRC-DKA-CONSENSUS-2024",
+      "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+      "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/Hyperglycemic-Crises-in-Adults-With-Diabetes-A",
+      "publisher": "Diabetes Care",
+      "published": "2024",
+      "accessed": "2026-12-25",
+      "use": "DKA/HHS diagnosis and potassium-dependent insulin timing."
+    },
+    {
+      "source_id": "SRC-NG-DM-VALIDATION-2026",
+      "title": "Report on validation of Nigeria's revised national diabetes guideline",
+      "url": "https://hsdf.org.ng/finalization-and-validation-of-the-revised-national-guideline-for-the-prevention-control-and-management-of-diabetes-mellitus/",
+      "publisher": "Health Strategy and Delivery Foundation",
+      "published": "2026-09-18",
+      "accessed": "2026-12-25",
+      "use": "Confirms validation activity; not evidence that the final guideline has been published."
+    }
+  ],
+  "items": [
+    {
+      "id": "PH039-001",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Basal insulin and type 1 diabetes",
+      "objective": "Prioritise continuation planning for basal insulin during reduced oral intake.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "An adult with type 1 diabetes is admitted with vomiting and poor oral intake. The patient says, “I did not take my usual basal insulin because I could not eat.” Which response is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Confirm the current insulin plan, assess for ketosis/DKA and urgently clarify management with the prescriber or diabetes team; basal insulin is not automatically omitted."
+        },
+        {
+          "id": "B",
+          "text": "Document that all insulin should be withheld until the patient eats a full meal."
+        },
+        {
+          "id": "C",
+          "text": "Give an unprescribed double dose of rapid-acting insulin."
+        },
+        {
+          "id": "D",
+          "text": "Wait until the next routine clinic appointment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "People with type 1 diabetes generally require ongoing basal insulin even when not eating. Vomiting and missed basal insulin increase concern for ketosis and DKA. Assess and escalate urgently; use an individual sick-day or inpatient plan rather than independently changing doses.",
+      "sources": [
+        "SRC-ADA-SOC-2026",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH039-002",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Hypoglycaemia response",
+      "objective": "Select an immediate response for a conscious patient with hypoglycaemia who can swallow safely.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "A conscious adult receiving insulin reports sweating and tremor. Capillary glucose is 62 mg/dL (3.4 mmol/L), and the patient can swallow safely. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Give the next scheduled insulin dose before reassessing."
+        },
+        {
+          "id": "B",
+          "text": "Follow the hypoglycaemia protocol, commonly giving 15 g of fast-acting glucose and rechecking glucose after 15 minutes."
+        },
+        {
+          "id": "C",
+          "text": "Give a large high-fat meal and do not recheck glucose."
+        },
+        {
+          "id": "D",
+          "text": "Encourage the patient to walk briskly."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "A glucose below 70 mg/dL (3.9 mmol/L) is clinically significant. For a conscious person who can swallow, a common protocol uses 15 g fast-acting glucose with repeat measurement after 15 minutes; repeat treatment or escalate according to the current protocol. Never give oral intake to someone with unsafe swallowing or reduced consciousness.",
+      "sources": [
+        "SRC-ADA-SOC-2026",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH039-003",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "DKA and potassium safety",
+      "objective": "Recognise why insulin timing in DKA depends on serum potassium.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Generate solutions",
+        "Take action"
+      ],
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "An adult with DKA has a serum potassium of 3.2 mmol/L. Which principle should guide the team’s protocol-based management?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Start IV insulin immediately because insulin will raise serum potassium."
+        },
+        {
+          "id": "B",
+          "text": "Withhold all fluids until potassium is normal."
+        },
+        {
+          "id": "C",
+          "text": "Escalate and replace potassium under the DKA protocol; insulin is delayed while potassium is below 3.5 mmol/L, with close monitoring."
+        },
+        {
+          "id": "D",
+          "text": "Give an oral potassium supplement and discharge the patient."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Insulin shifts potassium into cells and can worsen hypokalaemia. The 2024 international consensus report advises delaying insulin when potassium is below 3.5 mmol/L until it is corrected above that threshold, with close monitoring. Fluids, potassium replacement and insulin timing must follow the authorised institutional DKA protocol.",
+      "sources": [
+        "SRC-DKA-CONSENSUS-2024",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH039-004",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Insulin carbohydrate-ratio calculation",
+      "objective": "Calculate a meal insulin dose using an explicitly prescribed carbohydrate ratio.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient's written insulin plan states 1 unit of rapid-acting insulin for every 10 g of carbohydrate. The planned meal contains 60 g carbohydrate. What meal dose does this ratio calculate, before considering any separately prescribed correction or rounding instructions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.6 units"
+        },
+        {
+          "id": "B",
+          "text": "6 units"
+        },
+        {
+          "id": "C",
+          "text": "10 units"
+        },
+        {
+          "id": "D",
+          "text": "60 units"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "60 g ÷ 10 g per unit = 6 units. This is only the arithmetic from the stated individual plan; real administration must also follow prescribed rounding, correction, active-insulin and meal instructions. Never generalise one person's ratio to another.",
+      "sources": [
+        "SRC-ADA-SOC-2026",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH039-005",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "SGLT2 inhibitors and euglycaemic DKA",
+      "objective": "Recognise possible DKA despite glucose that is not markedly elevated.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Physiological Adaptation",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "A patient taking an SGLT2 inhibitor presents with nausea, abdominal pain, deep breathing and dehydration. The glucose is 176 mg/dL (9.8 mmol/L). Which interpretation is safest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DKA is excluded because glucose is below 250 mg/dL."
+        },
+        {
+          "id": "B",
+          "text": "This is definitely uncomplicated hypoglycaemia."
+        },
+        {
+          "id": "C",
+          "text": "Consider euglycaemic DKA and urgently escalate for ketone and acid-base assessment."
+        },
+        {
+          "id": "D",
+          "text": "Advise the patient to take an extra SGLT2 inhibitor dose."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "SGLT2 inhibitor-associated DKA may occur without marked hyperglycaemia. Symptoms such as nausea, abdominal pain, deep breathing and dehydration require urgent assessment, including ketones and acid-base status. A glucose value alone must not be used to rule out DKA.",
+      "sources": [
+        "SRC-DKA-CONSENSUS-2024",
+        "SRC-ADA-SOC-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

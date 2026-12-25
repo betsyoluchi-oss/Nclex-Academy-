@@ -1,5 +1,5 @@
 {
-  "version": 30,
+  "version": 31,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -427,7 +427,8 @@
             "Patient-specific pharmacokinetic variation and monitoring",
             "Autonomic receptor actions and cardiovascular pharmacology: beta blockers, ACE inhibitors, ARBs, calcium-channel blockers and diuretics",
             "Cardiovascular pharmacology II: nitrates, antiarrhythmics, antiplatelets, anticoagulants and lipid-lowering medicines",
-            "Respiratory pharmacology: asthma and COPD medicines, ICS-containing asthma therapy, bronchodilators, inhaler technique and escalation"
+            "Respiratory pharmacology: asthma and COPD medicines, ICS-containing asthma therapy, bronchodilators, inhaler technique and escalation",
+            "Endocrine pharmacology I: diabetes medicines, insulin preparations, basal/prandial/correction therapy, hypoglycaemia and DKA/HHS safety"
           ],
           "available_lessons": [
             {
@@ -452,6 +453,12 @@
               "day": 32,
               "title": "Respiratory pharmacology: asthma and COPD medicines",
               "path": "./lessons/day-32-respiratory-pharmacology-asthma-copd.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 33,
+              "title": "Endocrine pharmacology I: diabetes and insulin safety",
+              "path": "./lessons/day-33-endocrine-pharmacology-diabetes-insulin-safety.html",
               "status": "draft-teaching-module"
             }
           ]

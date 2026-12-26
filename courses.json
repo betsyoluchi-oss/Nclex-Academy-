@@ -1,5 +1,5 @@
 {
-  "version": 31,
+  "version": 32,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -428,7 +428,8 @@
             "Autonomic receptor actions and cardiovascular pharmacology: beta blockers, ACE inhibitors, ARBs, calcium-channel blockers and diuretics",
             "Cardiovascular pharmacology II: nitrates, antiarrhythmics, antiplatelets, anticoagulants and lipid-lowering medicines",
             "Respiratory pharmacology: asthma and COPD medicines, ICS-containing asthma therapy, bronchodilators, inhaler technique and escalation",
-            "Endocrine pharmacology I: diabetes medicines, insulin preparations, basal/prandial/correction therapy, hypoglycaemia and DKA/HHS safety"
+            "Endocrine pharmacology I: diabetes medicines, insulin preparations, basal/prandial/correction therapy, hypoglycaemia and DKA/HHS safety",
+            "Endocrine pharmacology II: thyroid hormone replacement, antithyroid medicines, corticosteroids, adrenal insufficiency and emergency recognition"
           ],
           "available_lessons": [
             {
@@ -459,6 +460,12 @@
               "day": 33,
               "title": "Endocrine pharmacology I: diabetes and insulin safety",
               "path": "./lessons/day-33-endocrine-pharmacology-diabetes-insulin-safety.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 34,
+              "title": "Endocrine pharmacology II: thyroid, adrenal and corticosteroid medicines",
+              "path": "./lessons/day-34-endocrine-pharmacology-thyroid-adrenal-corticosteroids.html",
               "status": "draft-teaching-module"
             }
           ]

@@ -1,0 +1,277 @@
+{
+  "bank_id": "NCLEXA-PH-040",
+  "title": "Endocrine Pharmacology II: Thyroid, Adrenal and Corticosteroid Medicines",
+  "version": 1,
+  "created_date": "2026-12-26",
+  "content_scope": "Levothyroxine, antithyroid medicines, serious adverse effects, thyroid emergencies, glucocorticoids, adrenal insufficiency/crisis and medication safety.",
+  "provenance": "Original NCLEX Academy questions; draft educational content.",
+  "status_note": "All items require qualified clinical, pharmacist and nurse-educator review before use as validated exam preparation.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.nclex.com/test-plans.page",
+      "publisher": "NCSBN",
+      "published": "2026",
+      "accessed": "2026-12-26",
+      "use": "Medication safety, monitoring, adverse effects, patient education and clinical judgement mapping."
+    },
+    {
+      "source_id": "SRC-NICE-NG145",
+      "title": "Thyroid disease: assessment and management (NG145)",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations",
+      "publisher": "NICE",
+      "published": "2019; online recommendations checked 2026-12-26",
+      "accessed": "2026-12-26",
+      "use": "Levothyroxine first-line treatment, antithyroid baseline checks and monitoring."
+    },
+    {
+      "source_id": "SRC-SPS-LEVOTHYROXINE",
+      "title": "Levothyroxine monitoring",
+      "url": "https://sps.nhs.uk/monitorings/levothyroxine-monitoring/",
+      "publisher": "NHS Specialist Pharmacy Service",
+      "published": "2024-06-03",
+      "accessed": "2026-12-26",
+      "use": "Monitoring after initiation and dose changes."
+    },
+    {
+      "source_id": "SRC-ES-ADRENAL",
+      "title": "Primary adrenal insufficiency clinical practice guideline",
+      "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency",
+      "publisher": "Endocrine Society",
+      "published": "2016",
+      "accessed": "2026-12-26",
+      "use": "Adrenal insufficiency and crisis principles."
+    }
+  ],
+  "items": [
+    {
+      "id": "PH040-001",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Levothyroxine administration and interactions",
+      "objective": "Identify a modifiable administration factor that may impair levothyroxine absorption.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Generate solutions",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient taking levothyroxine each morning says they swallow it together with an iron supplement and calcium tablet at breakfast. Which teaching is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Take all three together to improve absorption."
+        },
+        {
+          "id": "B",
+          "text": "Discuss a consistent levothyroxine schedule and separate iron and calcium according to product instructions and the prescriber's advice."
+        },
+        {
+          "id": "C",
+          "text": "Stop levothyroxine whenever calcium is prescribed."
+        },
+        {
+          "id": "D",
+          "text": "Double the levothyroxine dose on days calcium is taken."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Iron and calcium can reduce levothyroxine absorption. Consistent administration and appropriate separation, commonly several hours according to product guidance, can improve reliability. Do not independently change or double the dose.",
+      "sources": [
+        "SRC-NICE-NG145",
+        "SRC-SPS-LEVOTHYROXINE",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH040-002",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Antithyroid medicines and agranulocytosis",
+      "objective": "Recognise symptoms requiring urgent evaluation in a patient taking a thionamide.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "A patient taking carbimazole for Graves' disease telephones the clinic reporting fever and a severe sore throat. What is the safest response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reassure the patient that this is an expected sign that thyroid levels are improving."
+        },
+        {
+          "id": "B",
+          "text": "Advise the patient to take an extra dose with food."
+        },
+        {
+          "id": "C",
+          "text": "Arrange urgent same-day clinical assessment and full blood count because agranulocytosis is a serious possible adverse effect; follow local instructions about the next dose."
+        },
+        {
+          "id": "D",
+          "text": "Wait until the next routine thyroid function test."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Fever and sore throat during carbimazole/methimazole therapy may indicate agranulocytosis. Urgent assessment and blood count are required. The patient should follow the treating service's urgent advice about withholding further doses; do not simply reassure or delay.",
+      "sources": [
+        "SRC-NICE-NG145",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH040-003",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Corticosteroid withdrawal and adrenal suppression",
+      "objective": "Identify the risk of abrupt cessation after prolonged systemic corticosteroid therapy.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Generate solutions",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient who has taken oral prednisolone daily for several months says they plan to stop it abruptly because symptoms have improved. Which response is best?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Abrupt cessation is always safe once symptoms improve."
+        },
+        {
+          "id": "B",
+          "text": "Do not stop prolonged therapy without a prescriber-directed plan; adrenal suppression and disease relapse may occur, and tapering must be individualised."
+        },
+        {
+          "id": "C",
+          "text": "Take twice the dose for one day and then stop."
+        },
+        {
+          "id": "D",
+          "text": "Replace prednisolone with an over-the-counter anti-inflammatory without review."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Prolonged systemic glucocorticoid exposure can suppress the hypothalamic-pituitary-adrenal axis. Abrupt withdrawal may precipitate adrenal insufficiency and/or relapse of the treated condition. Any taper must be prescribed and individualised.",
+      "sources": [
+        "SRC-ES-ADRENAL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH040-004",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Suspected adrenal crisis",
+      "objective": "Prioritise emergency escalation for possible adrenal crisis.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "A patient with known adrenal insufficiency presents after 24 hours of vomiting and inability to retain prescribed oral hydrocortisone. The patient is confused and hypotensive. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Advise oral fluids and routine follow-up tomorrow."
+        },
+        {
+          "id": "B",
+          "text": "Wait for a cortisol result before escalating."
+        },
+        {
+          "id": "C",
+          "text": "Activate emergency response and follow the adrenal-crisis protocol for prompt parenteral glucocorticoid and fluid treatment while monitoring ABCs and glucose."
+        },
+        {
+          "id": "D",
+          "text": "Withhold all treatment until the patient can eat."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Vomiting with inability to retain replacement steroid, hypotension and altered mental status in adrenal insufficiency is concerning for adrenal crisis. This is time-critical. Escalate immediately and follow the emergency protocol; treatment should not be delayed for confirmatory testing when crisis is suspected.",
+      "sources": [
+        "SRC-ES-ADRENAL",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH040-005",
+      "version": 1,
+      "course": "Pharmacology",
+      "topic": "Medication arithmetic: scheduled hydrocortisone total",
+      "objective": "Calculate a 24-hour total from an explicitly stated schedule.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Analyse cues",
+        "Generate solutions"
+      ],
+      "difficulty": "Easy",
+      "format": "single_best_answer",
+      "stem": "An authorised order states hydrocortisone 50 mg IV every 6 hours. If all four scheduled doses are administered in 24 hours, what is the total amount administered?",
+      "options": [
+        {
+          "id": "A",
+          "text": "100 mg"
+        },
+        {
+          "id": "B",
+          "text": "150 mg"
+        },
+        {
+          "id": "C",
+          "text": "200 mg"
+        },
+        {
+          "id": "D",
+          "text": "300 mg"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Every 6 hours gives 24 ÷ 6 = 4 doses in 24 hours. 50 mg × 4 = 200 mg. This checks arithmetic only; it does not recommend this regimen for a particular patient.",
+      "sources": [
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

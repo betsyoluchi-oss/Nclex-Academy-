@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -429,7 +429,8 @@
             "Cardiovascular pharmacology II: nitrates, antiarrhythmics, antiplatelets, anticoagulants and lipid-lowering medicines",
             "Respiratory pharmacology: asthma and COPD medicines, ICS-containing asthma therapy, bronchodilators, inhaler technique and escalation",
             "Endocrine pharmacology I: diabetes medicines, insulin preparations, basal/prandial/correction therapy, hypoglycaemia and DKA/HHS safety",
-            "Endocrine pharmacology II: thyroid hormone replacement, antithyroid medicines, corticosteroids, adrenal insufficiency and emergency recognition"
+            "Endocrine pharmacology II: thyroid hormone replacement, antithyroid medicines, corticosteroids, adrenal insufficiency and emergency recognition",
+            "Reproductive hormones, contraception, emergency contraception, hormone therapy and maternity medicines"
           ],
           "available_lessons": [
             {
@@ -466,6 +467,12 @@
               "day": 34,
               "title": "Endocrine pharmacology II: thyroid, adrenal and corticosteroid medicines",
               "path": "./lessons/day-34-endocrine-pharmacology-thyroid-adrenal-corticosteroids.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 35,
+              "title": "Reproductive hormones, contraception and maternity medicines",
+              "path": "./lessons/day-35-reproductive-hormones-contraceptives.html",
               "status": "draft-teaching-module"
             }
           ]

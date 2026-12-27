@@ -1,0 +1,282 @@
+{
+  "bank_id": "NCLEXA-PH-041",
+  "title": "Reproductive Hormones, Contraception and Maternity Medicines",
+  "version": 1,
+  "created_date": "2026-12-27",
+  "content_scope": "Hormonal contraception, emergency contraception, HRT, oxytocin, magnesium sulphate and maternity medication safety.",
+  "provenance": "Original NCLEX Academy draft educational items.",
+  "status_note": "All items require qualified clinical, pharmacist and nurse-educator review.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.nclex.com/test-plans.page",
+      "publisher": "NCSBN",
+      "published": "2026",
+      "accessed": "2026-12-27"
+    },
+    {
+      "source_id": "SRC-CDC-USMEC-2024",
+      "title": "U.S. Medical Eligibility Criteria for Contraceptive Use, 2024",
+      "url": "https://www.cdc.gov/contraception/hcp/usmec/index.html",
+      "publisher": "CDC",
+      "published": "2024",
+      "accessed": "2026-12-27"
+    },
+    {
+      "source_id": "SRC-CDC-USSPR",
+      "title": "U.S. Selected Practice Recommendations for Contraceptive Use",
+      "url": "https://www.cdc.gov/contraception/hcp/usspr/index.html",
+      "publisher": "CDC",
+      "published": "2024",
+      "accessed": "2026-12-27"
+    },
+    {
+      "source_id": "SRC-WHO-MEC",
+      "title": "Medical eligibility criteria for contraceptive use",
+      "url": "https://www.who.int/publications/i/item/9789241563888",
+      "publisher": "WHO",
+      "published": "2015; current updates to be checked locally",
+      "accessed": "2026-12-27"
+    },
+    {
+      "source_id": "SRC-WHO-PREECLAMPSIA",
+      "title": "WHO recommendations for prevention and treatment of pre-eclampsia and eclampsia",
+      "url": "https://www.who.int/publications/i/item/9789241548502",
+      "publisher": "WHO",
+      "published": "2011",
+      "accessed": "2026-12-27"
+    }
+  ],
+  "items": [
+    {
+      "id": "PH041-001",
+      "version": 1,
+      "course": "Pharmacology and Maternal-Newborn Nursing",
+      "topic": "Combined hormonal contraception risk",
+      "objective": "Apply medication safety, assessment, counselling and escalation principles.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A client using a combined hormonal contraceptive reports a new migraine with visual aura. Which response is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue and review at the annual appointment."
+        },
+        {
+          "id": "B",
+          "text": "Arrange prompt clinical review; do not advise continued use without reassessment."
+        },
+        {
+          "id": "C",
+          "text": "Double the dose for three days."
+        },
+        {
+          "id": "D",
+          "text": "Add aspirin and continue."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Arrange prompt clinical review because migraine with aura is a contraindication to combined hormonal contraception in current US MEC guidance; assess symptoms and discuss safer alternatives.",
+      "sources": [
+        "SRC-CDC-USMEC-2024",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH041-002",
+      "version": 1,
+      "course": "Pharmacology and Maternal-Newborn Nursing",
+      "topic": "Emergency contraception counselling",
+      "objective": "Apply medication safety, assessment, counselling and escalation principles.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A client requests emergency contraception four days after unprotected intercourse. Which nursing response is best?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Explain that no method can work after 72 hours."
+        },
+        {
+          "id": "B",
+          "text": "Tell the client emergency contraception ends an established pregnancy."
+        },
+        {
+          "id": "C",
+          "text": "Assess and discuss time-appropriate options promptly, including copper IUD and ulipristal where suitable."
+        },
+        {
+          "id": "D",
+          "text": "Delay discussion until the next menstrual period."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Assess timing, medicines, pregnancy possibility and preferences; promptly discuss available options including copper IUD and ulipristal where eligible and accessible, following current local guidance.",
+      "sources": [
+        "SRC-CDC-USSPR",
+        "SRC-WHO-MEC",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH041-003",
+      "version": 1,
+      "course": "Pharmacology and Maternal-Newborn Nursing",
+      "topic": "Magnesium sulphate toxicity",
+      "objective": "Apply medication safety, assessment, counselling and escalation principles.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient receiving magnesium sulphate for severe pre-eclampsia develops respiratory depression and absent deep tendon reflexes. What is the priority action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stop the infusion, call for emergency help and follow the magnesium toxicity protocol."
+        },
+        {
+          "id": "B",
+          "text": "Increase the infusion to prevent seizures."
+        },
+        {
+          "id": "C",
+          "text": "Encourage oral fluids and reassess in one hour."
+        },
+        {
+          "id": "D",
+          "text": "Document the finding as an expected therapeutic effect."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Stop the magnesium infusion, summon emergency assistance and follow the local toxicity protocol, including prescribed calcium gluconate and respiratory support as indicated.",
+      "sources": [
+        "SRC-WHO-PREECLAMPSIA",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH041-004",
+      "version": 1,
+      "course": "Pharmacology and Maternal-Newborn Nursing",
+      "topic": "Oxytocin infusion safety",
+      "objective": "Apply medication safety, assessment, counselling and escalation principles.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "During an oxytocin infusion, uterine tachysystole occurs with a concerning fetal heart-rate pattern. What should the nurse do first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increase the infusion to shorten labour."
+        },
+        {
+          "id": "B",
+          "text": "Wait for the next scheduled observation."
+        },
+        {
+          "id": "C",
+          "text": "Ask the client to push with each contraction."
+        },
+        {
+          "id": "D",
+          "text": "Stop or reduce oxytocin as directed by protocol and urgently escalate the abnormal findings."
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "rationale": "Promptly address the oxytocin infusion and initiate the facility's intrauterine resuscitation/escalation protocol; ongoing fetal and uterine assessment is essential.",
+      "sources": [
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH041-005",
+      "version": 1,
+      "course": "Pharmacology and Maternal-Newborn Nursing",
+      "topic": "HRT and endometrial protection",
+      "objective": "Apply medication safety, assessment, counselling and escalation principles.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A postmenopausal client with an intact uterus asks about systemic oestrogen-only hormone therapy. Which principle should guide the discussion?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oestrogen-only therapy is always preferred with an intact uterus."
+        },
+        {
+          "id": "B",
+          "text": "Systemic oestrogen generally needs endometrial protection with a progestogen when the uterus is present."
+        },
+        {
+          "id": "C",
+          "text": "HRT provides reliable contraception."
+        },
+        {
+          "id": "D",
+          "text": "No review is needed once therapy begins."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Systemic oestrogen without progestogen increases endometrial hyperplasia/cancer risk in a person with an intact uterus; an appropriate progestogen is generally needed, with individualised review.",
+      "sources": [
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

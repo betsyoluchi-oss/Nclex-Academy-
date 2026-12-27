@@ -1,7 +1,7 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 51,
-  "last_updated": "2026-12-26",
+  "version": 52,
+  "last_updated": "2026-12-27",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
     {
@@ -283,9 +283,16 @@
       "title": "Endocrine Pharmacology II: Thyroid, Adrenal and Corticosteroid Medicines",
       "item_count": 5,
       "review_status": "Draft; current source verification and qualified clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-PH-041",
+      "path": "./question-bank/batch-041-reproductive-hormones-contraception.json",
+      "title": "Reproductive Hormones, Contraception and Maternity Medicines",
+      "item_count": 5,
+      "review_status": "Draft; current source verification and qualified clinical/educational review pending"
     }
   ],
-  "actual_item_count": 648,
+  "actual_item_count": 653,
   "approved_item_count": 0,
   "notice": "The count reflects authored draft items, not clinically approved or published exam-quality questions. Do not use as a pass predictor."
 }

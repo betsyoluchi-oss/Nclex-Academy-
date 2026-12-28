@@ -1,7 +1,7 @@
 {
   "bank_name": "NCLEX Academy Original Practice Question Bank",
-  "version": 52,
-  "last_updated": "2026-12-27",
+  "version": 53,
+  "last_updated": "2026-12-28",
   "status": "Development content; items require qualified human clinical approval before publication.",
   "batches": [
     {
@@ -290,6 +290,13 @@
       "title": "Reproductive Hormones, Contraception and Maternity Medicines",
       "item_count": 5,
       "review_status": "Draft; current source verification and qualified clinical/educational review pending"
+    },
+    {
+      "id": "NCLEXA-PH-042",
+      "path": "./question-bank/batch-042-antimicrobial-pharmacology-antibiotic-principles.json",
+      "title": "Antimicrobial Pharmacology I: Antibiotic Principles, Resistance and Safe Administration",
+      "item_count": 5,
+      "review_status": "Draft; source verification and qualified clinical/educational review pending"
     }
   ],
   "actual_item_count": 653,

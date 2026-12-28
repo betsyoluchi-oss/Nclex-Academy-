@@ -1,5 +1,5 @@
 {
-  "version": 33,
+  "version": 34,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -473,6 +473,12 @@
               "day": 35,
               "title": "Reproductive hormones, contraception and maternity medicines",
               "path": "./lessons/day-35-reproductive-hormones-contraceptives.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 36,
+              "title": "Antimicrobial pharmacology I: antibiotic principles and safe administration",
+              "path": "./lessons/day-36-antimicrobial-pharmacology-antibiotic-principles.html",
               "status": "draft-teaching-module"
             }
           ]

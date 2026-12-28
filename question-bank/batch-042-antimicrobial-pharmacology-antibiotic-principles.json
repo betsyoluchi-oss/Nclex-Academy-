@@ -1,0 +1,275 @@
+{
+  "bank_id": "NCLEXA-PH-042",
+  "title": "Antimicrobial Pharmacology I: Antibiotic Principles, Resistance and Safe Administration",
+  "version": 1,
+  "created_date": "2026-12-28",
+  "content_scope": "Antibiotic mechanisms, beta-lactam allergy, culture and susceptibility, aminoglycoside toxicity, stewardship and sepsis timing.",
+  "provenance": "Original NCLEX Academy draft educational items.",
+  "status_note": "All items require qualified clinical, pharmacist and nurse-educator review.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.nclex.com/test-plans.page",
+      "publisher": "NCSBN",
+      "published": "2026",
+      "accessed": "2026-12-28"
+    },
+    {
+      "source_id": "SRC-WHO-GLASS-2025",
+      "title": "Global antibiotic resistance surveillance report 2025",
+      "url": "https://www.who.int/publications/i/item/9789240116337",
+      "publisher": "WHO",
+      "published": "2025-10-13",
+      "accessed": "2026-12-28"
+    },
+    {
+      "source_id": "SRC-WHO-GAP-AMR-2026",
+      "title": "Global Action Plan on Antimicrobial Resistance 2026–2036",
+      "url": "https://www.who.int/news/item/25-05-2026-the-world-health-assembly-adopts-updated-global-action-plan-on-antimicrobial-resistance-(2026-2036)",
+      "publisher": "WHO",
+      "published": "2026-05-25",
+      "accessed": "2026-12-28"
+    },
+    {
+      "source_id": "SRC-CDC-ABX-CORE",
+      "title": "Core Elements of Hospital Antibiotic Stewardship Programs",
+      "url": "https://www.cdc.gov/antibiotic-use/hcp/core-elements/hospital.html",
+      "publisher": "CDC",
+      "published": "2024",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "items": [
+    {
+      "id": "PH042-001",
+      "version": 1,
+      "course": "Pharmacology and Infection Prevention",
+      "topic": "Beta-lactam allergy assessment",
+      "objective": "Apply antimicrobial medication safety, assessment, monitoring and stewardship principles.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient is prescribed a penicillin. The record describes a previous reaction with urticaria, wheezing and hypotension shortly after a dose. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer the dose and observe closely."
+        },
+        {
+          "id": "B",
+          "text": "Give half the dose."
+        },
+        {
+          "id": "C",
+          "text": "Ask the patient to take an antihistamine and proceed."
+        },
+        {
+          "id": "D",
+          "text": "Withhold the dose and urgently clarify the order through the allergy and escalation pathway."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "A prior immediate multisystem reaction is concerning for anaphylaxis. Do not administer the suspected agent until urgently reviewed; document the reaction details and follow local policy.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-CDC-ABX-CORE"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH042-002",
+      "version": 1,
+      "course": "Pharmacology and Infection Prevention",
+      "topic": "Aminoglycoside toxicity",
+      "objective": "Apply antimicrobial medication safety, assessment, monitoring and stewardship principles.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "A patient receiving gentamicin reports new tinnitus. The latest creatinine is also higher than baseline. What is the priority nursing response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reassure the patient that tinnitus is unrelated."
+        },
+        {
+          "id": "B",
+          "text": "Promptly report the findings and seek review before the next dose."
+        },
+        {
+          "id": "C",
+          "text": "Document only and continue the prescribed schedule."
+        },
+        {
+          "id": "D",
+          "text": "Increase the dose to shorten treatment."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Tinnitus may indicate ototoxicity and rising creatinine may indicate nephrotoxicity. Prompt clinical and pharmacy review is needed; monitoring and dose decisions are patient-specific.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-CDC-ABX-CORE"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH042-003",
+      "version": 1,
+      "course": "Pharmacology and Infection Prevention",
+      "topic": "Culture collection and sepsis",
+      "objective": "Apply antimicrobial medication safety, assessment, monitoring and stewardship principles.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "A patient with suspected septic shock needs urgent prescribed antimicrobial treatment. Blood cultures have not yet been obtained because venous access is difficult. What is the best action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue trying for cultures for as long as needed before treatment."
+        },
+        {
+          "id": "B",
+          "text": "Wait until the next routine review."
+        },
+        {
+          "id": "C",
+          "text": "Promptly report the difficulty but delay all treatment until cultures are collected."
+        },
+        {
+          "id": "D",
+          "text": "Escalate immediately and follow the sepsis pathway; do not allow prolonged culture attempts to delay time-critical treatment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Cultures should be obtained first when feasible without substantial delay. In suspected septic shock, avoid delaying urgent antimicrobial therapy for repeated difficult collection attempts.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-WHO-GLASS-2025"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH042-004",
+      "version": 1,
+      "course": "Pharmacology and Infection Prevention",
+      "topic": "Antibiotic stewardship",
+      "objective": "Apply antimicrobial medication safety, assessment, monitoring and stewardship principles.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A non-pregnant adult has a positive urine culture but no urinary symptoms or systemic signs. Which principle is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Treat every positive culture to prevent sepsis."
+        },
+        {
+          "id": "B",
+          "text": "Start a broad-spectrum antibiotic independently."
+        },
+        {
+          "id": "C",
+          "text": "Repeat the culture until it is negative."
+        },
+        {
+          "id": "D",
+          "text": "Do not assume the culture alone requires antibiotics; assess for a recognised indication and follow current guidance."
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "rationale": "A positive culture may represent asymptomatic bacteriuria or contamination. Treatment is not routinely indicated for most non-pregnant adults without symptoms; exceptions require current guideline review.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-WHO-GLASS-2025"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH042-005",
+      "version": 1,
+      "course": "Pharmacology and Infection Prevention",
+      "topic": "Tetracycline administration",
+      "objective": "Apply antimicrobial medication safety, assessment, monitoring and stewardship principles.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient taking doxycycline asks how to reduce oesophageal irritation and avoid an interaction with an iron supplement. Which instruction is best?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Take the medicine with iron to improve absorption."
+        },
+        {
+          "id": "B",
+          "text": "Take with a full glass of water, remain upright after the dose, and separate iron according to product guidance."
+        },
+        {
+          "id": "C",
+          "text": "Crush the capsule and mix it with the iron supplement."
+        },
+        {
+          "id": "D",
+          "text": "Take with milk to prevent all adverse effects."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Water and remaining upright reduce oesophageal irritation. Iron and other polyvalent cations can reduce absorption; follow the product-specific separation interval.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-CDC-ABX-CORE"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

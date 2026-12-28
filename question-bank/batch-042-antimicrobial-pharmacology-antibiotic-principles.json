@@ -153,7 +153,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Continue trying for cultures for as long as needed before treatment."
+          "text": "Escalate immediately and follow the sepsis pathway; do not allow prolonged culture attempts to delay time-critical treatment."
         },
         {
           "id": "B",
@@ -161,11 +161,11 @@
         },
         {
           "id": "C",
-          "text": "Promptly report the difficulty but delay all treatment until cultures are collected."
+          "text": "Continue trying for cultures for as long as needed before treatment."
         },
         {
           "id": "D",
-          "text": "Escalate immediately and follow the sepsis pathway; do not allow prolonged culture attempts to delay time-critical treatment."
+          "text": "Promptly report the difficulty but delay all treatment until cultures are collected."
         }
       ],
       "answer": [

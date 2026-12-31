@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -479,6 +479,12 @@
               "day": 36,
               "title": "Antimicrobial pharmacology I: antibiotic principles and safe administration",
               "path": "./lessons/day-36-antimicrobial-pharmacology-antibiotic-principles.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 37,
+              "title": "Antimicrobial pharmacology II: tuberculosis, antifungal, antiviral and antiparasitic medicines",
+              "path": "./lessons/day-37-antimicrobial-pharmacology-ii-tb-antifungal-antiviral-antiparasitic.html",
               "status": "draft-teaching-module"
             }
           ]

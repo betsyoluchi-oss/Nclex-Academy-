@@ -1,0 +1,290 @@
+{
+  "bank_id": "NCLEXA-PH-043",
+  "title": "Antimicrobial Pharmacology II: Tuberculosis, Antifungal, Antiviral and Antiparasitic Medicines",
+  "version": 1,
+  "created_date": "2026-12-31",
+  "content_scope": "TB first-line medicine safety and monitoring, drug-resistant TB guideline awareness, antifungal toxicity, antiretroviral adherence, malaria escalation and patient teaching.",
+  "provenance": "Original NCLEX Academy draft educational items.",
+  "status_note": "All items require qualified clinical, pharmacist and nurse-educator review.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.nclex.com/test-plans.page",
+      "publisher": "NCSBN",
+      "published": "2026",
+      "accessed": "2026-12-31"
+    },
+    {
+      "source_id": "SRC-WHO-TB-M4-2026",
+      "title": "WHO consolidated guidelines on tuberculosis: module 4: treatment and care, second edition",
+      "url": "https://www.who.int/publications/i/item/9789240125124",
+      "publisher": "WHO",
+      "published": "2026-09-25",
+      "accessed": "2026-12-31"
+    },
+    {
+      "source_id": "SRC-WHO-TB-UPDATE-2026",
+      "title": "WHO updates guidelines on drug-resistant tuberculosis and palliative care",
+      "url": "https://www.who.int/news/item/30-09-2026-who-updates-guidelines-on-drug-resistant-tuberculosis-and-palliative-care",
+      "publisher": "WHO",
+      "published": "2026-09-30",
+      "accessed": "2026-12-31"
+    },
+    {
+      "source_id": "SRC-WHO-MALARIA",
+      "title": "WHO Guidelines for malaria",
+      "url": "https://www.who.int/teams/global-malaria-programme/guidelines-for-malaria",
+      "publisher": "WHO",
+      "published": "Current online guidance",
+      "accessed": "2026-12-31"
+    },
+    {
+      "source_id": "SRC-CDC-TB-TREAT",
+      "title": "Tuberculosis treatment for healthcare professionals",
+      "url": "https://www.cdc.gov/tb/hcp/treatment/index.html",
+      "publisher": "CDC",
+      "published": "Current online guidance",
+      "accessed": "2026-12-31"
+    }
+  ],
+  "items": [
+    {
+      "id": "PH043-001",
+      "version": 1,
+      "course": "Pharmacology and Infection Prevention",
+      "topic": "Ethambutol visual toxicity",
+      "objective": "Recognise antimicrobial toxicity, interactions and time-critical deterioration; apply safe monitoring, teaching and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "A patient receiving ethambutol as part of a TB treatment programme reports new blurred vision and difficulty distinguishing red from green. What is the nurse's priority response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reassure the patient that this is expected."
+        },
+        {
+          "id": "B",
+          "text": "Promptly report the change and arrange assessment according to the TB programme."
+        },
+        {
+          "id": "C",
+          "text": "Tell the patient to double the next dose."
+        },
+        {
+          "id": "D",
+          "text": "Wait until the end of the treatment course."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "New visual or colour-vision changes may indicate ethambutol optic toxicity. Prompt assessment and prescriber/TB-team review are required; the nurse should not independently alter the regimen.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-WHO-TB-M4-2026",
+        "SRC-CDC-TB-TREAT"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH043-002",
+      "version": 1,
+      "course": "Pharmacology and Infection Prevention",
+      "topic": "Rifampicin interactions and contraception",
+      "objective": "Recognise antimicrobial toxicity, interactions and time-critical deterioration; apply safe monitoring, teaching and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient starting rifampicin tells the nurse that a combined oral contraceptive is their only method of pregnancy prevention. Which response is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rifampicin may reduce hormonal contraceptive effectiveness; arrange prompt advice about additional or alternative contraception."
+        },
+        {
+          "id": "B",
+          "text": "Rifampicin increases contraceptive effectiveness."
+        },
+        {
+          "id": "C",
+          "text": "No interaction is possible if the tablet is taken at night."
+        },
+        {
+          "id": "D",
+          "text": "Stop rifampicin without contacting the TB team."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Rifampicin induces drug-metabolising enzymes and can reduce the effectiveness of some hormonal contraceptives. Provide timely, non-judgemental counselling and refer to current contraception guidance; do not stop TB treatment independently.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-WHO-TB-M4-2026",
+        "SRC-CDC-TB-TREAT"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH043-003",
+      "version": 1,
+      "course": "Pharmacology and Infection Prevention",
+      "topic": "Amphotericin B toxicity",
+      "objective": "Recognise antimicrobial toxicity, interactions and time-critical deterioration; apply safe monitoring, teaching and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "During amphotericin B therapy, a patient's creatinine rises and potassium falls. Which nursing action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue without reporting because these changes are expected."
+        },
+        {
+          "id": "B",
+          "text": "Encourage an unprescribed potassium supplement."
+        },
+        {
+          "id": "C",
+          "text": "Promptly escalate the findings and follow prescribed renal and electrolyte monitoring/intervention."
+        },
+        {
+          "id": "D",
+          "text": "Withhold all fluids permanently."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Amphotericin B can cause nephrotoxicity and electrolyte loss. Rising creatinine and hypokalaemia need prompt clinical review and protocol-directed monitoring and treatment.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH043-004",
+      "version": 1,
+      "course": "Pharmacology and Infection Prevention",
+      "topic": "Antiretroviral adherence",
+      "objective": "Recognise antimicrobial toxicity, interactions and time-critical deterioration; apply safe monitoring, teaching and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient living with HIV says they have missed several antiretroviral doses because of nausea and fear of disclosure. What is the best initial nursing response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Scold the patient about resistance."
+        },
+        {
+          "id": "B",
+          "text": "Tell the patient to stop all medicines until nausea resolves."
+        },
+        {
+          "id": "C",
+          "text": "Explore barriers confidentially and non-judgementally, assess adverse effects and link the patient with the HIV team for regimen support."
+        },
+        {
+          "id": "D",
+          "text": "Share the diagnosis with family without consent."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Patient-centred, confidential assessment can identify treatable adverse effects and practical or social barriers. Support adherence and timely specialist review; do not independently change therapy or breach confidentiality.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH043-005",
+      "version": 1,
+      "course": "Pharmacology and Infection Prevention",
+      "topic": "Severe malaria recognition",
+      "objective": "Recognise antimicrobial toxicity, interactions and time-critical deterioration; apply safe monitoring, teaching and escalation.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "A traveller returning from a malaria-endemic area presents with fever, confusion and hypotension. What is the priority nursing action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arrange routine outpatient review next week."
+        },
+        {
+          "id": "B",
+          "text": "Treat as a medical emergency and activate urgent assessment and local severe-malaria protocol."
+        },
+        {
+          "id": "C",
+          "text": "Assume it is uncomplicated malaria and provide only oral fluids."
+        },
+        {
+          "id": "D",
+          "text": "Wait for symptoms to resolve before obtaining clinical review."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Altered mental status and hypotension in a person with possible malaria are danger signs requiring emergency assessment and urgent protocol-based management. Diagnostic testing and treatment must not be delayed by routine scheduling.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-WHO-MALARIA"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}

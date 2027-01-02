@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "description": "Six-month NCLEX-RN course map. Items marked planned are curriculum outlines, not completed teaching lessons.",
   "months": [
     {
@@ -485,6 +485,12 @@
               "day": 37,
               "title": "Antimicrobial pharmacology II: tuberculosis, antifungal, antiviral and antiparasitic medicines",
               "path": "./lessons/day-37-antimicrobial-pharmacology-ii-tb-antifungal-antiviral-antiparasitic.html",
+              "status": "draft-teaching-module"
+            },
+            {
+              "day": 38,
+              "title": "Antimicrobial safety, resistance and complex infection scenarios",
+              "path": "./lessons/day-38-antimicrobial-safety-resistance-complex-infections.html",
               "status": "draft-teaching-module"
             }
           ]

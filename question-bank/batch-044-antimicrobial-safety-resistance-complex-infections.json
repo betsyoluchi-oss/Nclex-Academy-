@@ -1,0 +1,279 @@
+{
+  "bank_id": "NCLEXA-PH-044",
+  "title": "Antimicrobial Safety, Resistance and Complex Infection Scenarios",
+  "version": 1,
+  "created_date": "2027-01-02",
+  "content_scope": "C. difficile precautions, vancomycin safety, renal monitoring, sepsis escalation and antimicrobial stewardship.",
+  "provenance": "Original NCLEX Academy draft educational items.",
+  "status_note": "All items require qualified clinical, pharmacist and nurse-educator review.",
+  "source_registry": [
+    {
+      "source_id": "SRC-NCSBN-RN-2026",
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.nclex.com/test-plans.page",
+      "publisher": "NCSBN",
+      "published": "2026",
+      "accessed": "2027-01-02"
+    },
+    {
+      "source_id": "SRC-CDC-STEWARD",
+      "title": "Core Elements of Hospital Antibiotic Stewardship Programs",
+      "url": "https://www.cdc.gov/antibiotic-use/hcp/core-elements/",
+      "publisher": "CDC",
+      "published": "2025-09-10",
+      "accessed": "2027-01-02"
+    },
+    {
+      "source_id": "SRC-CDC-CDI",
+      "title": "C. difficile clinical overview",
+      "url": "https://www.cdc.gov/c-diff/hcp/clinical-overview/",
+      "publisher": "CDC",
+      "published": "Current online guidance",
+      "accessed": "2027-01-02"
+    },
+    {
+      "source_id": "SRC-WHO-AMR-NG",
+      "title": "After Abuja, Nigeria moves to turn AMR commitments into action",
+      "url": "https://www.afro.who.int/countries/nigeria/news/after-abuja-nigeria-moves-turn-amr-commitments-action",
+      "publisher": "WHO Regional Office for Africa",
+      "published": "2026",
+      "accessed": "2027-01-02"
+    }
+  ],
+  "items": [
+    {
+      "id": "PH044-001",
+      "version": 1,
+      "course": "Pharmacology and Infection Prevention",
+      "topic": "Suspected C. difficile infection",
+      "objective": "Recognise infection-related harm and apply precautions, escalation and stewardship.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Safety and Infection Prevention and Control",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A hospitalised patient develops frequent unformed stools after a course of broad-spectrum antibiotics. C. difficile infection is suspected. Which nursing action is most appropriate while awaiting evaluation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use contact precautions and soap-and-water hand hygiene according to facility policy."
+        },
+        {
+          "id": "B",
+          "text": "Use alcohol hand rub alone because it reliably removes spores."
+        },
+        {
+          "id": "C",
+          "text": "Move the patient into a shared bay without precautions."
+        },
+        {
+          "id": "D",
+          "text": "Give an antidiarrhoeal medicine automatically before assessment."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "rationale": "Suspected C. difficile requires prompt assessment and appropriate contact precautions. Soap and water mechanically remove spores more effectively than alcohol hand rub; environmental cleaning should follow the approved sporicidal protocol. Treatment decisions require clinical assessment.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-CDC-CDI"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH044-002",
+      "version": 1,
+      "course": "Pharmacology and Infection Prevention",
+      "topic": "Vancomycin-associated renal risk",
+      "objective": "Interpret trends in medication monitoring and escalate possible toxicity.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "A patient receiving IV vancomycin has a rising serum creatinine and falling urine output compared with baseline. What should the nurse do first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Document the findings as expected and wait until discharge."
+        },
+        {
+          "id": "B",
+          "text": "Promptly notify the responsible clinician and verify the prescribed renal and vancomycin monitoring plan."
+        },
+        {
+          "id": "C",
+          "text": "Independently reduce the next dose by half."
+        },
+        {
+          "id": "D",
+          "text": "Encourage the patient to take an over-the-counter diuretic."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "A rising creatinine and reduced urine output may indicate acute kidney injury. Prompt escalation and review of renal function, dose, timing and the prescribed concentration/AUC monitoring plan are required. Nurses do not independently alter the regimen unless acting under an authorised protocol.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-CDC-STEWARD"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH044-003",
+      "version": 1,
+      "course": "Pharmacology and Infection Prevention",
+      "topic": "Vancomycin infusion reaction",
+      "objective": "Differentiate infusion-related adverse effects from anaphylaxis and respond safely.",
+      "client_needs": "Physiological Integrity",
+      "subcategory": "Pharmacological and Parenteral Therapies",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "During a vancomycin infusion, a patient develops flushing and pruritus but has no wheeze, airway swelling or hypotension. What is the nurse's best response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ignore the symptoms and continue the infusion at the same rate."
+        },
+        {
+          "id": "B",
+          "text": "Stop or pause the infusion, assess the patient and follow the prescribed/local infusion-reaction protocol; escalate urgently if anaphylaxis features develop."
+        },
+        {
+          "id": "C",
+          "text": "Label the patient permanently allergic without further assessment."
+        },
+        {
+          "id": "D",
+          "text": "Administer an unprescribed antihistamine and restart immediately."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Vancomycin infusion reactions can cause flushing and pruritus and are associated with infusion rate. Stop or pause and assess in line with local protocol and obtain clinical advice before any restart. Airway compromise, bronchospasm or hypotension requires emergency treatment for possible anaphylaxis.",
+      "sources": [
+        "SRC-NCSBN-RN-2026"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH044-004",
+      "version": 1,
+      "course": "Pharmacology and Infection Prevention",
+      "topic": "Cultures and time-critical sepsis treatment",
+      "objective": "Prioritise diagnostic sampling without creating avoidable treatment delays.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Prioritise hypotheses",
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "difficulty": "Hard",
+      "format": "single_best_answer",
+      "stem": "A patient with suspected sepsis is deteriorating. Blood cultures are ordered, but collection is proving difficult and would substantially delay prescribed time-critical antimicrobial treatment. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Delay all treatment until cultures can be obtained regardless of the delay."
+        },
+        {
+          "id": "B",
+          "text": "Abandon escalation because cultures are unavailable."
+        },
+        {
+          "id": "C",
+          "text": "Escalate the collection delay, continue the sepsis pathway and avoid a clinically significant delay in prescribed treatment."
+        },
+        {
+          "id": "D",
+          "text": "Collect cultures after several doses without informing the team."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "rationale": "Cultures should be obtained before antimicrobials when indicated and feasible, but difficult collection must not cause a clinically significant delay in time-critical sepsis treatment. Communicate promptly and follow the local sepsis pathway.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-CDC-STEWARD"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    },
+    {
+      "id": "PH044-005",
+      "version": 1,
+      "course": "Pharmacology and Infection Prevention",
+      "topic": "Antimicrobial stewardship and de-escalation",
+      "objective": "Support evidence-informed antimicrobial review and safe communication.",
+      "client_needs": "Safe and Effective Care Environment",
+      "subcategory": "Management of Care",
+      "cjmm": [
+        "Recognise cues",
+        "Analyse cues",
+        "Generate solutions",
+        "Take action",
+        "Evaluate outcomes"
+      ],
+      "difficulty": "Moderate",
+      "format": "single_best_answer",
+      "stem": "A patient's culture and susceptibility results are now available and identify an organism susceptible to a narrower-spectrum antibiotic. The patient is clinically improving. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Independently discontinue the current antibiotic and prescribe the narrower agent."
+        },
+        {
+          "id": "B",
+          "text": "Communicate the results and clinical response to the prescriber/pharmacist to support review and possible narrowing of therapy."
+        },
+        {
+          "id": "C",
+          "text": "Continue broad-spectrum therapy indefinitely without review."
+        },
+        {
+          "id": "D",
+          "text": "Discard the result because the patient is improving."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "rationale": "Stewardship includes reassessing therapy against microbiology, clinical response and patient factors. The nurse communicates relevant findings and supports authorised prescriber/pharmacist review; the nurse does not independently prescribe or change treatment.",
+      "sources": [
+        "SRC-NCSBN-RN-2026",
+        "SRC-CDC-STEWARD",
+        "SRC-WHO-AMR-NG"
+      ],
+      "review_status": "Draft; qualified clinical/educational review pending",
+      "provenance": "Original NCLEX Academy item"
+    }
+  ]
+}
